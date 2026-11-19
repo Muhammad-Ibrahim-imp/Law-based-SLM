@@ -25,7 +25,7 @@ GPU = "L40S"
 image = (
     modal.Image.debian_slim(python_version="3.12")
     .pip_install("torch==2.14.0", "transformers==5.17.0", "numpy", "huggingface_hub",
-                 "lm_eval", "datasets")
+                 "lm_eval", "datasets", "accelerate")
     .env({"PYTHONPATH": f"{PROJ}:{PROJ}/eval_general_base", "HF_HOME": f"{VOL}/hf_cache",
           "TOKENIZERS_PARALLELISM": "false"})
 )
@@ -245,8 +245,9 @@ def step1_kv_bf16(ckpt: str = DEFAULT_CKPT, config: str = DEFAULT_CONFIG) -> dic
 # ---------------------------------------------------------------- step 2
 @app.function(gpu=GPU, cpu=4, memory=65536, timeout=4 * 3600, volumes={VOL: vol})
 def step2_scores(specs: list[str], config: str = DEFAULT_CONFIG, max_tokens: int = 8192,
-                 limit_docs: int | None = None) -> dict:
-    """Per-token NLL of every validation doc and every fresh-text article, scored from its start."""
+                 limit_docs: int | None = None, part: str = "val") -> dict:
+    """Per-token NLL of every validation doc (part='val') or fresh-text article (part='fresh'),
+    each scored from its own start. Output: results/step2/{part}_<model>.npz (offsets, nll)."""
     import numpy as np
     import torch
     from transformers import AutoTokenizer
@@ -254,26 +255,28 @@ def step2_scores(specs: list[str], config: str = DEFAULT_CONFIG, max_tokens: int
 
     dev = torch.device("cuda")
     tok = AutoTokenizer.from_pretrained("HuggingFaceTB/SmolLM2-135M")
-    docs = split_documents(np.fromfile(f"{DATASET}/general_validation/shard_00000.bin", dtype=np.uint16))
-    docs = docs[:limit_docs] if limit_docs else docs
-    fresh = [json.loads(l) for l in Path(VOL, "fresh_text/articles.jsonl").read_text(encoding="utf-8").splitlines()]
-    fresh_docs = [np.array(tok.encode(a["text"], add_special_tokens=False), dtype=np.int64) for a in fresh]
+    if part == "val":
+        docs = split_documents(np.fromfile(f"{DATASET}/general_validation/shard_00000.bin", dtype=np.uint16))
+        docs = docs[:limit_docs] if limit_docs else docs
+    else:
+        fresh = [json.loads(l) for l in
+                 Path(VOL, "fresh_text/articles.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+        docs = [np.array(tok.encode(a["text"], add_special_tokens=False), dtype=np.int64) for a in fresh]
     timings = {}
     for spec in specs:
         lm = load_model(spec, dev, config)
         name = "ours" if spec.startswith("ours:") else lm.name
         mt = min(max_tokens, lm.max_len)
         t0 = time.time()
-        off_v, nll_v = score_documents(lm, docs, mt)
-        off_f, nll_f = score_documents(lm, fresh_docs, mt)
-        timings[name] = {"seconds": time.time() - t0, "max_tokens": mt, "model_max_len": lm.max_len}
-        np.savez_compressed(_out("step2") / f"scores_{name}.npz", val_offsets=off_v, val_nll=nll_v,
-                            fresh_offsets=off_f, fresh_nll=nll_f)
-        print(name, timings[name], "val mean", float(nll_v.mean()), flush=True)
+        off, nll = score_documents(lm, docs, mt)
+        timings[name] = {"seconds": time.time() - t0, "max_tokens": mt, "model_max_len": lm.max_len,
+                         "n_docs": len(docs), "n_targets": int(off[-1])}
+        np.savez_compressed(_out("step2") / f"{part}_{name}.npz", offsets=off, nll=nll)
+        print(name, timings[name], "mean", float(nll.mean()), flush=True)
         vol.commit()
         del lm
         torch.cuda.empty_cache()
-    _done("step2_" + "_".join(s.split("/")[-1].replace(":", "-").replace("@", "-")[:30] for s in specs), timings)
+    _done(f"step2_{part}", timings)
     return timings
 
 
@@ -424,7 +427,8 @@ def step4_generate(ckpt: str = DEFAULT_CKPT, config: str = DEFAULT_CONFIG, use_c
 # ---------------------------------------------------------------- launcher
 @app.local_entrypoint()
 def launch(job: str, ckpt: str = DEFAULT_CKPT, config: str = DEFAULT_CONFIG, specs: str = "",
-           limit: int = 0, expected: str = "", use_cache: bool = True, limit_docs: int = 0):
+           limit: int = 0, expected: str = "", use_cache: bool = True, limit_docs: int = 0,
+           part: str = "val"):
     """Spawn one job and return immediately (use with `modal run --detach`)."""
     spec_list = [s for s in specs.split(",") if s]
     lim = limit or None
@@ -439,7 +443,7 @@ def launch(job: str, ckpt: str = DEFAULT_CKPT, config: str = DEFAULT_CONFIG, spe
     elif job == "step1_kv_bf16":
         call = step1_kv_bf16.spawn(ckpt, config)
     elif job == "step2":
-        call = step2_scores.spawn(spec_list, config, 8192, limit_docs or None)
+        call = step2_scores.spawn(spec_list, config, 8192, limit_docs or None, part)
     elif job == "step3_validate":
         call = step3_validate.spawn(limit or 300)
     elif job == "step3_bench":

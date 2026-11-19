@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "fineweb-edu-dedup": 20295,
+    "cosmopedia-v2": 5183,
+    "ambiguous": 114
+  },
+  "roundtrip_ok": 25592,
+  "n_docs": 25592,
+  "eos_token_id": 0,
+  "bos_token_id": 0,
+  "encode_adds_specials": false
+}

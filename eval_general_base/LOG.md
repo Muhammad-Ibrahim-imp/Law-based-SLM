@@ -83,3 +83,33 @@ Times are local (PKT). Costs are estimates from Modal list prices × measured wa
   datasets 5.2.0. GPU: L40S (≈$1.95/h list price).
 - Modal detail: `modal run --detach` + `.spawn()` in the local entrypoint keeps the spawned call alive after the
   client exits (verified: jobs finish and write DONE).
+- Problems fixed on the way: app.py computed the repo root with `parents[2]` at import time, which fails inside the
+  container (fixed with `modal.is_local()`); lm_eval's hf backend needs `accelerate` (added to the image).
+- Wikipedia API returned 429 with 1 request per article; switched to batched page-info pre-filtering (50 titles per
+  request), 1 s pacing and Retry-After back-off. Generic User-Agent, no personal details.
+
+## Step 1 — sanity checks
+- Loss reproduction (`step1_loss`, L40S, 393 s per pass): repo `evaluate_validation` on the 5B validation shard,
+  sequence 8,192, batch 2, bf16 autocast, fp32 weights → **2.924335** over 24,993,792 tokens / 1,526 batches
+  (summary.json 2.924314; |diff| 2.1e-5). The training code averages per token (sum / tokens), so the training-style
+  and plain per-token averages are the same number; mean of per-batch means = 2.924239 for reference. PASS.
+- KV cache, fp32 on CPU (`step1_kv_fp32`): 10 prompts (5 short, 5 of 601 tokens so decoding crosses the 512-token
+  sliding window), 100 greedy tokens each, repo `generate()` with and without cache: token sequences identical in
+  10/10; max |logit diff| 1.4e-5 (teacher-forced over all 100 steps). No generation/KV-cache bug. Step 4 uses the cache.
+- KV cache, bf16 weights on CUDA (as generation/load.py runs it; `step1_kv_bf16`): 5/10 token sequences identical;
+  the other 5 first diverge at steps 14, 15, 23, 31, 46, each at a near-tie (top-2 gap 0.0–0.125 logits, i.e. ~1 bf16
+  rounding step at these logit magnitudes). Max |logit diff| 0.18, mean ≈0.10. Normal bf16 drift (prefill uses
+  FLASH/masked SDPA kernels, decode uses plain SDPA), not a bug.
+
+## Step 3 — benchmarks (full test sets, zero-shot, lm_eval 0.4.13)
+- Job A (ours, SmolLM2-135M, SmolLM2-360M via wrapper, doc_start, bf16 autocast): 161 + 133 + 167 s.
+  Job B (Pythia 160m/410m @ step2000/3000, native hf, fp32): 167 + 152 + 229 + 228 s. Both on one L40S each.
+- Results in results/step3_tables.md and results/step3.json (paired bootstrap, 10,000 resamples over examples).
+
+## Step 3 — wrapper validation (run early, independent of Step 1)
+- SmolLM2-135M, first 300 examples of each task, fp32, no autocast: our wrapper (hf_default format) vs lm_eval 0.4.13
+  native `hf` backend. Identical accuracy on every task/metric, 0 per-example disagreements, max |loglik diff|
+  1.8e-4; lambada_openai acc 0.447 on both (so `is_greedy` is correct). PASS.
+- Cost estimate for the full runs from this timing (300×6 tasks in 30 s with the wrapper): ~6–12 min per model,
+  ~1.3 L40S-h ≈ $2.6 for all 7 models → full test sets, no subsetting. Run as two parallel jobs
+  (ours + SmolLM2 ×2; Pythia ×4 via native hf, fp32).
