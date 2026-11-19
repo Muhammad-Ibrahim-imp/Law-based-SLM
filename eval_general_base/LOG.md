@@ -1,0 +1,85 @@
+# Evaluation log — general base model (Gemma 3 200M, step 9,490)
+
+Times are local (PKT). Costs are estimates from Modal list prices × measured wall time.
+
+## Step 0 — prepare (20 Nov 2026)
+
+- Branch `eval/general-base` created from `main`. Permission rules merged into `.claude/settings.local.json`.
+- Wrappers: `tools/modal_data.py` (profile mibrahimsh2006; only `profile current|list`, `volume list|ls|get`;
+  refusal tested with `app list`) and `tools/modal_compute.py` (profile eldrago1029).
+  - Data wrapper check: `profile current` = mibrahimsh2006, and `law-slm-training:/training_sweep/gemma3_200m/summary.json`
+    records `optimizer_steps` 9490, validation_loss 2.9243141773, 24,993,792 tokens, 1,526 batches. PASS.
+  - Compute wrapper check: `profile current` = eldrago1029. PASS.
+- Local Python has no torch/transformers/datasets (numpy, pandas, matplotlib, requests only). So all model work runs on
+  Modal (compute account); local work = downloads, Wikipedia fetch, analysis of saved per-token losses, plots.
+
+### Files on the data account (read-only)
+- `law-slm-training:/training_sweep/gemma3_200m/`: `checkpoint.pt` (2,401,152,451 B, includes optimizer state — one file,
+  so it can't be skipped), `metrics.jsonl` (284,762 B), `summary.json` (490 B).
+- `law-slm-training:/preserved/200m_general/gemma3_200m/`: same three files + `sha256.json` (used to verify downloads).
+- Only the LATEST checkpoint exists (the runner overwrites `checkpoint.pt` every 200 steps). No intermediate checkpoints.
+- `law-slm-data:/dataset_5b/manifest.json` and `general_validation/shard_00000.bin` (25,000,974 tokens).
+
+### How the model was trained (from code + config + logs)
+- Model: `architectures/gemma3.py` via `experiments/models.build_experiment_model`, config
+  `configs/training/200m/gemma3_200m.json` (d 832, 18 layers = 3×(5 sliding-512 + 1 global), 4 q heads, 1 KV head,
+  head dim 256, GeGLU 2,688, tied embeddings, 200,069,440 params).
+- Data: SmolLM-Corpus fineweb-edu-dedup / cosmopedia-v2 at 80/20 per document; split by
+  `sha256(f"{seed}\0{source}\0{text}")[:8] < 0.005·2^64` → validation. Each document = `tokenizer.encode(text)` + EOS,
+  concatenated; no BOS.
+- Windows: `ShardedTokenDataset` takes non-overlapping 8,193-token windows (input = first 8,192, labels = shifted).
+  Attention is plain causal over the whole window: **no per-document mask, attention crosses EOS boundaries**.
+- Optimisation: AdamW (0.9, 0.95), wd 0.1, peak LR 2e-4, 9,490 steps × 524,288 tokens (micro-batch 2 × 32 accum),
+  linear warmup 190 steps (2%), cosine to 0.1 × peak (2e-5) at step 9,490. fp32 weights, bf16 autocast, grad clip 1.0.
+- Validation (`evaluation/validation.py`): bf16 autocast, batch 2, no shuffle, sums token NLL over all batches and divides
+  by total tokens → it is a **plain per-token average** (not a mean of per-batch means).
+- Checkpoint: `{"model_state_dict", optimizer, scheduler, step, configs, runtime RNG}` in one `checkpoint.pt`.
+- Generation (`generation/generate.py`): prefill once into `GemmaCache` (per-layer `AttentionSlot`, sliding layers only
+  see the last 512 keys on decode), then one token at a time; `sample_token` = argmax at T=0, else temperature → top-k →
+  top-p → multinomial; stops on `eos_id` if given. Global layers force the FLASH SDPA backend on CUDA, which has no fp32
+  kernel, so the fp32 KV-cache check must run on CPU (same code path otherwise).
+- Note: `Gemma3Config` has `bos_id=1, eos_id=2` (`<|im_start|>`, `<|im_end|>`), but the pretraining shards use the
+  tokenizer's EOS **id 0** (`<|endoftext|>`; the SmolLM2 tokenizer's bos_token_id is also 0 and `encode` adds no
+  special tokens). Verified: the validation shard contains 25,592 zeros = 25,592 docs, and no ids 1–4. Base-model
+  generation must stop on id 0, not `config.eos_id`.
+
+### The run was two phases (from metrics.jsonl)
+- Steps 1–1,907: a ~1B-token run (warmup 38, cosine to 2e-5 reached at step 1,907), validated on the OLD 5,021,696-token
+  split. Then the run was RESUMED from that checkpoint under the 5B config (9,490 steps): the LR jumped from 2.0e-5 back
+  to 1.85e-4 (= the 5B cosine at step 1,910), grad norm 0.51 → 2.79, train loss 3.447 → 3.597 (recovered by ~2,180).
+  Validation from step 2,000 on uses the 5B split (24,993,792 tokens).
+- The old 5,026,238-token split is an exact prefix of the 5B split (SHA-256 of the first 5,026,238 tokens = dc0e60…),
+  so both phases used the same document stream and split rule: no validation leakage across phases, and the 1B train
+  set is the start of the 5B train stream.
+- Sampler on resume: `StatefulBatchSampler` restored (epoch 0, batch ≈61,024) onto the 5B dataset's permutation, so
+  phase 2 skipped the first ~20% of the 5B permutation and wrapped ~67 batches into epoch 1. Net: ~5.0B tokens trained,
+  roughly 4.2B unique (phase-1 documents partly seen twice). Not a bug in the model; recorded for Step 5.
+
+### Checkpoint download problem (resolved)
+- First download of `training_sweep/.../checkpoint.pt` had SHA-256 05bf01f3…, not the preserved 952f433a…; same size.
+  `tools/byte_diff.py`: 4,768,508 differing bytes in one contiguous block at offset 1,798,766,592 (64 MiB-aligned
+  chunk, inside the optimizer-state part). Looks like a corrupted transfer. Downloaded `preserved/.../checkpoint.pt`
+  instead: matches 952f433a… (preserved sha256.json). Corrupt copy deleted; ALL results use the verified copy.
+  (I could not hash the training_sweep copy server-side: running anything on the data account is forbidden.)
+
+### Validation-document sources (Step 2.1 prerequisite)
+- Recovered exactly from the split rule: a validation doc satisfies sha256("42\0<source>\0<text>")[:8] < 0.005·2^64
+  for its true source; the wrong source passes only with p = 0.005. Decoding each doc's tokens (all 25,592 re-encode
+  to identical ids) and testing both sources: fineweb 20,295, cosmopedia 5,183, ambiguous (both pass) 114, none 0.
+  Manifest: 20,387 / 5,205 → consistent (92 + 22 of the ambiguous). No HF download needed.
+
+### Document-start format (decision)
+- Training documents start right after EOS (id 0) in >99.99% of cases (only the very first doc of a shard has none);
+  no BOS is ever used. So: **prefix = [EOS] (id 0), nothing else**, for our model and SmolLM2-135M/360M everywhere
+  (doc scoring, fresh text, benchmark contexts, generation prompts). Exception: Step 3.2 wrapper validation (hf default
+  format = no prefix, empty context → [EOS]). Pythia: harness default format (native hf backend).
+- Per-doc scoring sequence = [EOS] + doc + [EOS], truncated to 8,193 tokens (≤ 8,192 targets, incl. the closing EOS).
+
+### Volume `eval-general-base` (compute account)
+- Uploaded: `/checkpoints/gemma3_200m_step9490.pt`, `/dataset_5b/manifest.json`,
+  `/dataset_5b/general_validation/shard_00000.bin`, `/configs/gemma3_200m.json`. Verified inside a CPU function
+  (`verify_volume`): all 4 SHA-256 match the local copies (logs/volume_sha256_check.json).
+- Image: debian-slim py3.12, torch 2.14.0 + transformers 5.17.0 (same pins as the training launcher), lm_eval 0.4.13,
+  datasets 5.2.0. GPU: L40S (≈$1.95/h list price).
+- Modal detail: `modal run --detach` + `.spawn()` in the local entrypoint keeps the spawned call alive after the
+  client exits (verified: jobs finish and write DONE).

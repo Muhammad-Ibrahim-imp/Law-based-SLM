@@ -1,0 +1,22 @@
+[
+  {"id": "ency_reef", "kind": "encyclopedia", "text": "The Great Barrier Reef is the world's largest coral reef system, located"},
+  {"id": "ency_curie", "kind": "encyclopedia", "text": "Marie Curie was a Polish and naturalised-French physicist and chemist who"},
+  {"id": "ency_revolution", "kind": "encyclopedia", "text": "The French Revolution was a period of political and societal change in France that began"},
+  {"id": "story_village", "kind": "story", "text": "Once upon a time, in a small village at the edge of a dark forest, there lived"},
+  {"id": "story_letter", "kind": "story", "text": "The rain had not stopped for three days when Maya finally opened the letter. Inside, she found"},
+  {"id": "expl_photosynthesis", "kind": "explanation", "text": "Photosynthesis is the process by which"},
+  {"id": "expl_sky", "kind": "explanation", "text": "The main reason the sky appears blue during the day is that"},
+  {"id": "expl_inflation", "kind": "explanation", "text": "In economics, inflation refers to"},
+  {"id": "howto_bread", "kind": "how-to", "text": "How to make a simple loaf of bread at home\n\nStep 1:"},
+  {"id": "howto_running", "kind": "how-to", "text": "If you want to start running regularly, the first thing you should do is"},
+  {"id": "list_sleep", "kind": "list", "text": "Here are five tips for improving your sleep:\n\n1."},
+  {"id": "list_planets", "kind": "list", "text": "The planets of the solar system, in order from the Sun, are:\n\n-"},
+  {"id": "dial_teacher", "kind": "dialogue", "text": "Teacher: Can anyone tell me why leaves change color in the fall?\nStudent:"},
+  {"id": "dial_mother", "kind": "dialogue", "text": "\"Where have you been all night?\" asked her mother.\n\"I"},
+  {"id": "news_bill", "kind": "news", "text": "WASHINGTON (Reuters) - Lawmakers on Tuesday approved a bill that would"},
+  {"id": "news_species", "kind": "news", "text": "Scientists at a university in Sweden have discovered a new species of"},
+  {"id": "legal_opinion", "kind": "legal", "text": "IN THE SUPREME COURT OF THE STATE OF CALIFORNIA\n\nOPINION\n\nThe question presented in this appeal is whether"},
+  {"id": "legal_statute", "kind": "legal", "text": "§ 1203. Definitions.\n\nFor purposes of this chapter, the following definitions apply:\n\n(a)"},
+  {"id": "legal_criminal", "kind": "legal", "text": "The defendant was charged with burglary in the second degree. At trial, the prosecution presented evidence that"},
+  {"id": "legal_family", "kind": "legal", "text": "In a divorce proceeding, the court must determine the custody of any minor children based on"}
+]
