@@ -1,0 +1,7 @@
+{
+  "checkpoints/gemma3_200m_step9490.pt": "952f433ad3ac8aa7285b6aea568e81f05254daf34e9ca91595a1f5febeac1167",
+  "dataset_5b/manifest.json": "747c233215496519d84419a5ba9a271b49ecf8a8a118cc670b5ea19ae65e773e",
+  "dataset_5b/general_validation/shard_00000.bin": "8070375271ea69a11f59b960cc32d691132b634a63c41166a69664ac62e1545f",
+  "configs/gemma3_200m.json": "b8dd75ebb7ae4ca373ed95d64be70fe4a6e3a989aa9ecaa0fbf4b569cdeca249",
+  "fresh_text/articles.jsonl": "ea70df6793ea5a020760257b6747265e9c0acd9bf7e8a2568bb7637a45780580"
+}

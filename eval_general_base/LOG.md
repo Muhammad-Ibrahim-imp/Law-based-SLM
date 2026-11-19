@@ -124,6 +124,15 @@ Times are local (PKT). Costs are estimates from Modal list prices × measured wa
   bf16). Stop on EOS id 0. Saved to generations.jsonl.
 - All 160 outputs read. Metrics in results/step4.json (word-level n-grams incl. punctuation; bootstrap over prompts).
 
+## Step 2 — fresh text
+- 137 Wikipedia articles created Jan–Oct 2026 (987 KB, 237k tokens), uploaded and re-verified on the volume (all 5
+  files match). Ours 3.110 [3.029, 3.194]; SmolLM2-135M 2.592; 360M 2.355. Gap to 135M 0.518 [0.491, 0.548] (> the
+  0.386 validation gap → contamination is not what makes SmolLM2 look better).
+
+## Step 6 — wrap-up
+- REPORT.md written. Verdict SOUND. All 14 Modal apps of this evaluation are `stopped` (0 tasks). Billing report:
+  $0.51 for the first complete hour; total estimated ≈ $3.5.
+
 ## Step 3 — wrapper validation (run early, independent of Step 1)
 - SmolLM2-135M, first 300 examples of each task, fp32, no autocast: our wrapper (hf_default format) vs lm_eval 0.4.13
   native `hf` backend. Identical accuracy on every task/metric, 0 per-example disagreements, max |loglik diff|

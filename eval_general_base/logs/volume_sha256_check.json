@@ -1,0 +1,27 @@
+{
+  "checkpoints/gemma3_200m_step9490.pt": {
+    "sha256": "952f433ad3ac8aa7285b6aea568e81f05254daf34e9ca91595a1f5febeac1167",
+    "match": true,
+    "size": 2401152451
+  },
+  "dataset_5b/manifest.json": {
+    "sha256": "747c233215496519d84419a5ba9a271b49ecf8a8a118cc670b5ea19ae65e773e",
+    "match": true,
+    "size": 5957
+  },
+  "dataset_5b/general_validation/shard_00000.bin": {
+    "sha256": "8070375271ea69a11f59b960cc32d691132b634a63c41166a69664ac62e1545f",
+    "match": true,
+    "size": 50001948
+  },
+  "configs/gemma3_200m.json": {
+    "sha256": "b8dd75ebb7ae4ca373ed95d64be70fe4a6e3a989aa9ecaa0fbf4b569cdeca249",
+    "match": true,
+    "size": 690
+  },
+  "fresh_text/articles.jsonl": {
+    "sha256": "ea70df6793ea5a020760257b6747265e9c0acd9bf7e8a2568bb7637a45780580",
+    "match": true,
+    "size": 1016660
+  }
+}

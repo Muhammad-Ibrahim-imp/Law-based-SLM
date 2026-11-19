@@ -1,0 +1,23 @@
+{
+  "ours": {
+    "seconds": 3.4309632778167725,
+    "max_tokens": 8192,
+    "model_max_len": 8192,
+    "n_docs": 137,
+    "n_targets": 237132
+  },
+  "SmolLM2-135M": {
+    "seconds": 4.656095504760742,
+    "max_tokens": 8192,
+    "model_max_len": 8192,
+    "n_docs": 137,
+    "n_targets": 237132
+  },
+  "SmolLM2-360M": {
+    "seconds": 4.528942108154297,
+    "max_tokens": 8192,
+    "model_max_len": 8192,
+    "n_docs": 137,
+    "n_targets": 237132
+  }
+}

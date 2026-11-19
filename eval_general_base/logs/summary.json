@@ -1,0 +1,17 @@
+{
+  "name": "gemma3_200m",
+  "architecture": "gemma3",
+  "size": "200m",
+  "parameter_count": 200069440,
+  "copy_mechanism": false,
+  "target_train_tokens": 4975000000,
+  "actual_train_tokens": 4975493120,
+  "optimizer_steps": 9490,
+  "train_seconds": 57122.41636337076,
+  "tokens_per_second": 87102.28727632207,
+  "peak_memory_bytes": 25649924608,
+  "validation_loss": 2.9243141773371413,
+  "perplexity": 18.621450656696986,
+  "validation_tokens": 24993792,
+  "validation_batches": 1526
+}
