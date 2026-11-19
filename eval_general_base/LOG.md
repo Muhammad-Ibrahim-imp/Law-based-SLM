@@ -106,6 +106,24 @@ Times are local (PKT). Costs are estimates from Modal list prices × measured wa
   Job B (Pythia 160m/410m @ step2000/3000, native hf, fp32): 167 + 152 + 229 + 228 s. Both on one L40S each.
 - Results in results/step3_tables.md and results/step3.json (paired bootstrap, 10,000 resamples over examples).
 
+## Step 2 — loss analysis (validation part)
+- `step2_scores --part val` (L40S): every one of the 25,592 validation docs scored from its own start
+  ([EOS]+doc+[EOS], ≤ 8,192 targets; 23,621,187 targets): ours 310 s, SmolLM2-135M 266 s, SmolLM2-360M 438 s.
+  Both SmolLM2 models report max_position_embeddings = 8,192, so no extra truncation was needed.
+- Ours 2.930 [2.921, 2.939] (doc-start scoring; packed-window number 2.924). fineweb 3.069, cosmopedia 2.188.
+  SmolLM2-135M 2.544, 360M 2.303 (CONTAMINATED: SmolLM2 trained on this corpus).
+- Position, fixed set of 205 docs ≥ 8,192 tokens: ours 4.34 (0–15) → 2.98 (256–511) → ~3.06–3.08 (1k–5k) → 2.97
+  (7,168–8,191). Last bin minus 5,120–6,143: −0.085 [−0.140, −0.031]. The mid-document bump is shared by both SmolLM2
+  models (content effect). Ours − SmolLM2-135M per bin grows 0.39 (256–511) → 0.46 (4k–7k): our model gains less from
+  long context than SmolLM2 (15 of 18 layers are 512-token sliding-window; no doc masking; 5B tokens).
+- Decision: added a per-bin paired "ours − model" curve to separate model effects from document effects.
+
+## Step 4 — generation
+- `step4_generate` (L40S): 20 prompts × (greedy + 3 samples at T 0.7/top-p 0.9, seeds 1–3) × 256 tokens, ours (repo
+  generate() with KV cache, bf16 weights) and SmolLM2-135M (same generate()/sample_token through a no-cache adapter,
+  bf16). Stop on EOS id 0. Saved to generations.jsonl.
+- All 160 outputs read. Metrics in results/step4.json (word-level n-grams incl. punctuation; bootstrap over prompts).
+
 ## Step 3 — wrapper validation (run early, independent of Step 1)
 - SmolLM2-135M, first 300 examples of each task, fp32, no autocast: our wrapper (hf_default format) vs lm_eval 0.4.13
   native `hf` backend. Identical accuracy on every task/metric, 0 per-example disagreements, max |loglik diff|

@@ -139,7 +139,19 @@ def main():
             trend = {"compare": [f"{hi_b[0]}-{hi_b[1] - 1}", f"{lo_b[0]}-{lo_b[1] - 1}"],
                      "diff_later_minus_earlier": [float(s2.sum() / n2.sum() - s1.sum() / n1.sum()),
                                                   float(np.percentile(b, 2.5)), float(np.percentile(b, 97.5))]}
-        fixed[f">={min_len}"] = {"n_docs": int(docs.size), "bins": rows, "ours_late_trend": trend}
+        # Model-relative curve: ours minus each comparison model per bin (paired over the same docs),
+        # which removes document-content effects shared by all models.
+        gaps = {}
+        if docs.size:
+            for m in names[1:]:
+                g = {}
+                for lo, hi in bins:
+                    sa, n = range_sums(data["ours"]["val_offsets"], data["ours"]["val_nll"], lo, hi, docs)
+                    sb, _ = range_sums(data[m]["val_offsets"], data[m]["val_nll"], lo, hi, docs)
+                    g[f"{lo}-{hi - 1}"] = diff_ci(sa, sb, n, bi)
+                gaps[m] = g
+        fixed[f">={min_len}"] = {"n_docs": int(docs.size), "bins": rows, "ours_late_trend": trend,
+                                 "ours_minus_model_by_bin": gaps}
     out["position_fixed_sets"] = fixed
 
     # 2.4 fresh text
