@@ -51,7 +51,7 @@
 }
 
 .home-brand .brand-mark .icon { width: 1.15rem; height: 1.15rem; }
-.home-brand .wordmark { font: 700 1.3rem/1 var(--sans); letter-spacing: -.025em; }
+.home-brand .wordmark { font: 700 1.3rem/1 var(--font-heading); letter-spacing: -.025em; }
 
 .home-nav, .home-footer-links {
   display: flex;
@@ -101,16 +101,13 @@
 
 .home-intro h1, .landing h2 {
   color: var(--color-base-content);
-  font-family: var(--sans);
-  letter-spacing: -.035em;
+  letter-spacing: -.02em;
   text-wrap: balance;
 }
 
 .home-intro h1 {
-  max-width: 14ch;
-  font-size: clamp(2.75rem, 6.2vw, 5rem);
-  font-weight: 650;
-  line-height: 1.04;
+  max-width: 15ch;
+  font: 300 clamp(2.75rem, 6.2vw, 5.35rem)/1.02 var(--font-display);
 }
 
 .home-intro > p:first-of-type {
@@ -155,7 +152,7 @@
 }
 
 .home-example:last-child { border-bottom: 1px solid var(--home-rule); }
-.home-example dt { font-size: .875rem; font-weight: 700; }
+.home-example dt { font-family: var(--font-heading); font-size: .875rem; font-weight: 700; }
 .home-example .topic-icon {
   position: absolute;
   inset: .9rem auto auto 0;
