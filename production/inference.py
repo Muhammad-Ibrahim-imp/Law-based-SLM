@@ -2,11 +2,12 @@
 
 import json
 import sys
+from concurrent.futures import Future, TimeoutError
+from queue import Empty, Full, Queue
+from threading import Thread
+from time import monotonic
 from urllib.error import URLError
 from urllib.request import Request, urlopen
-
-from .config import ROOT
-
 
 ROLE_PROMPTS = {
     "family": "Explain family law in plain English.",
@@ -24,7 +25,6 @@ SHARED_PROMPT = (
     "State uncertainty and do not invent sources, citations, or facts. "
     "Do not claim to be a lawyer or to have checked external sources."
 )
-CONTEXT_TOKENS = 4096
 OUTPUT_TOKENS = 256
 
 
@@ -32,13 +32,80 @@ class InferenceError(RuntimeError):
     """The model pipeline could not complete this request."""
 
 
+class RoutingBatcher:
+    """Collect independent states and return each caller's own classification."""
+
+    def __init__(self, classify, capacity):
+        self.classify = classify
+        self.queue = Queue(maxsize=capacity)
+        self.worker = Thread(target=self._run, name="laya-routing", daemon=True)
+        self.worker.start()
+
+    def submit(self, state):
+        result = Future()
+        try:
+            self.queue.put_nowait((state, result))
+        except Full:
+            raise InferenceError("Routing is busy. Try again shortly.") from None
+        try:
+            return result.result(timeout=120)
+        except TimeoutError:
+            result.cancel()
+            raise InferenceError("Routing took too long. Try again.") from None
+
+    def _run(self):
+        while (first := self.queue.get()) is not None:
+            batch = [first]
+            deadline = monotonic() + .02
+            stopping = False
+            while len(batch) < 30:
+                try:
+                    entry = self.queue.get(timeout=max(0, deadline - monotonic()))
+                except Empty:
+                    break
+                if entry is None:
+                    stopping = True
+                    break
+                batch.append(entry)
+            ready = [(state, result) for state, result in batch if result.set_running_or_notify_cancel()]
+            if ready:
+                try:
+                    labels = self.classify([state for state, _ in ready])
+                    if len(labels) != len(ready):
+                        raise ValueError("Laya returned the wrong number of labels.")
+                except Exception:
+                    for _, result in ready:
+                        result.set_exception(InferenceError("Could not route the question. Try again."))
+                else:
+                    for (_, result), label in zip(ready, labels):
+                        result.set_result(label)
+            if stopping:
+                return
+
+    def close(self):
+        self.queue.put(None)
+        self.worker.join()
+
+
 class LocalModels:
     def __init__(self, settings):
-        sys.path.insert(0, str(ROOT / "System Design"))
-        from sd1 import load_laya_router, tokenizer
+        runtime = settings.artifacts / "laya_routing/c-20261115-finalist-02/runtime/3a38cbe83f6ef556f3125fb0065fdc5a55d05792"
+        sys.path.insert(0, str(runtime))
+        import torch
+        from transformers import AutoTokenizer
+        from laya.train import encode_state
+        from scripts.run_laya_router import Router
 
-        self.route = load_laya_router(settings.checkpoint)
-        self.tokenizer = tokenizer
+        torch.set_num_threads(2)
+        router = Router(settings.checkpoint, "cpu", low_memory=True)
+        encoder_limit = router.model.encoder.config.max_position_embeddings
+        length = min(settings.routing_tokens, encoder_limit)
+        router.lengths = (length, router.lengths[1])
+        self.routing_room = length - router.head_size
+        self.encode_route = lambda text, limit: encode_state(router.tokenizer, text, limit)
+        self.tokenizer = AutoTokenizer.from_pretrained(settings.artifacts / "qwen-demo")
+        self.router = RoutingBatcher(router.route_states, settings.max_active)
+        self.context_tokens = settings.context_tokens
         self.origin = settings.ollama_origin
         self.model_id = settings.model_id
 
@@ -53,23 +120,34 @@ class LocalModels:
                 self.messages(profile, context), tokenize=True, return_dict=True,
                 add_generation_prompt=True, enable_thinking=False,
             )
-            if len(encoded["input_ids"]) > CONTEXT_TOKENS - OUTPUT_TOKENS - 64:
+            if len(encoded["input_ids"]) > self.context_tokens - OUTPUT_TOKENS - 64:
                 return False
         return True
 
     def answer(self, history, question, emit):
         latest = ("user", question)
         try:
-            route = self.route((*history, latest))
+            route = self.router.submit(self.routing_state(history, question))
             profiles = ROUTES[route]
             context = (latest,)
             if not self.fits(context, profiles):
                 raise InferenceError("Your question is too long for the model. Shorten it and try again.")
-            for index in range(len(history) - 2, -1, -2):
-                candidate = (*history[index:index + 2], *context)
-                if not self.fits(candidate, profiles):
+            total = len(history) // 2
+            low, high = 0, min(1, total)
+            while high and self.fits((*history[-2 * high:], latest), profiles):
+                context = (*history[-2 * high:], latest)
+                low = high
+                if high == total:
                     break
-                context = candidate
+                high = min(2 * high, total)
+            while low + 1 < high:
+                turns = (low + high + 1) // 2
+                candidate = (*history[-2 * turns:], latest)
+                if self.fits(candidate, profiles):
+                    context = candidate
+                    low = turns
+                else:
+                    high = turns
         except (ValueError, KeyError, RuntimeError) as error:
             if isinstance(error, InferenceError):
                 raise
@@ -81,13 +159,34 @@ class LocalModels:
             sections.append({"profile": profile, "text": text})
         return route, sections
 
+    def routing_state(self, history, question):
+        latest = self.encode_route(f"user: {question}", self.routing_room + 1)
+        if len(latest) > self.routing_room:
+            # Encode the end independently so the decisive final words survive truncation.
+            tail = self.encode_route(question, len(question.encode("utf-8")) + 1)
+            half = self.routing_room // 2
+            return latest[:half] + tail[-(self.routing_room - half):]
+        prior = []
+        remaining = self.routing_room - len(latest)
+        for index in range(len(history) - 2, -1, -2):
+            pair = history[index:index + 2]
+            encoded = self.encode_route("".join(f"{role}: {text}\n" for role, text in pair), remaining + 1)
+            if len(encoded) > remaining:
+                break
+            prior.append(encoded)
+            remaining -= len(encoded)
+        return [token for turn in reversed(prior) for token in turn] + latest
+
+    def close(self):
+        self.router.close()
+
     def generate(self, profile, context, emit):
         payload = json.dumps({
             "model": self.model_id,
             "messages": self.messages(profile, context),
             "stream": True,
             "think": False,
-            "options": {"num_ctx": CONTEXT_TOKENS, "num_predict": OUTPUT_TOKENS},
+            "options": {"num_ctx": self.context_tokens, "num_predict": OUTPUT_TOKENS},
         }).encode()
         request = Request(
             self.origin + "/api/chat", data=payload,

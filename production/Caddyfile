@@ -10,7 +10,7 @@
 
 {$SD1_DOMAIN} {
     request_body {
-        max_size 24KB
+        max_size 5242880
     }
     reverse_proxy {$SD1_UPSTREAM:127.0.0.1:8082}
 }

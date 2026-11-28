@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from queue import Full, Queue
 from threading import Event, Lock
 from time import monotonic
+from uuid import uuid4
 
 from .inference import InferenceError
 from .storage import StorageLimit
@@ -48,7 +49,6 @@ class ReplyPool:
         self.models = models
         self.max_active = settings.max_active
         self.per_user_active = settings.per_user_active
-        self.max_guests = min(5, max(1, self.max_active - 1))
         self.executor = ThreadPoolExecutor(max_workers=self.max_active, thread_name_prefix="reply")
         self.lock = Lock()
         self.active = {}
@@ -57,18 +57,14 @@ class ReplyPool:
     def submit(self, user_id, conversation, question):
         return self._submit(("account", user_id), conversation["id"], question, conversation=conversation)
 
-    def submit_guest(self, address, history, question):
-        return self._submit(("guest",), address, question, history=history)
+    def submit_guest(self, history, question):
+        return self._submit(("guest",), uuid4(), question, history=history)
 
     def _submit(self, owner, target, question, *, conversation=None, history=()):
         key = (owner, target)
         with self.lock:
             if key in self.active:
-                if conversation is None:
-                    raise AdmissionError(429, "Wait for the current guest reply to finish.")
                 raise AdmissionError(409, "This chat already has a reply in progress.")
-            if conversation is None and self.active_by_owner[owner] >= self.max_guests:
-                raise AdmissionError(503, "Guest chat is busy. Try again shortly.")
             if conversation is not None and self.active_by_owner[owner] >= self.per_user_active:
                 raise AdmissionError(429, "Wait for one of your replies to finish.")
             if len(self.active) >= self.max_active:

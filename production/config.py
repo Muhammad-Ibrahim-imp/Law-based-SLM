@@ -34,8 +34,11 @@ class Settings:
     ollama_origin: str = "http://127.0.0.1:11434"
     model_id: str = "qwen3.5:0.8b"
     checkpoint: Path = ROOT / "results/laya_routing/c-20261115-finalist-02/final/final-inference"
+    artifacts: Path = ROOT / "results"
     max_active: int = 30
     per_user_active: int = 2
+    context_tokens: int = 16384
+    routing_tokens: int = 1024
     session_seconds: int = 60 * 60 * 24 * 7
 
     def __post_init__(self):
@@ -52,6 +55,8 @@ class Settings:
             raise ValueError("Set both Google OAuth credentials or leave both blank.")
         if not 1 <= self.per_user_active <= self.max_active <= 30:
             raise ValueError("Set 1 <= per-user request limit <= total request limit <= 30.")
+        if not 4096 <= self.context_tokens <= 262144 or not 512 <= self.routing_tokens <= 8192:
+            raise ValueError("Set Qwen context to 4096â€“262144 and Laya context to 512â€“8192 tokens.")
         ollama = urlsplit(self.ollama_origin)
         if (
             ollama.scheme not in {"http", "https"} or not ollama.hostname
@@ -73,6 +78,8 @@ class Settings:
 
     @classmethod
     def from_env(cls):
+        artifacts = Path(os.environ.get("SD1_ARTIFACT_ROOT", str(ROOT / "results")))
+        checkpoint = artifacts / "laya_routing/c-20261115-finalist-02/final/final-inference"
         return cls(
             public_origin=os.environ.get("SD1_PUBLIC_ORIGIN", "http://127.0.0.1:8000"),
             google_client_id=os.environ.get("SD1_GOOGLE_CLIENT_ID", ""),
@@ -80,7 +87,10 @@ class Settings:
             database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
             ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
             model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:0.8b"),
-            checkpoint=Path(os.environ.get("SD1_LAYA_CHECKPOINT", str(cls.checkpoint))),
+            context_tokens=int(os.environ.get("SD1_CONTEXT_TOKENS", "16384")),
+            routing_tokens=int(os.environ.get("SD1_ROUTING_TOKENS", "1024")),
+            checkpoint=Path(os.environ.get("SD1_LAYA_CHECKPOINT", str(checkpoint))),
+            artifacts=artifacts,
             max_active=int(os.environ.get("SD1_MAX_ACTIVE", "30")),
             per_user_active=int(os.environ.get("SD1_PER_USER_ACTIVE", "2")),
         )

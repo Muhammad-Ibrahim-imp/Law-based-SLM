@@ -28,7 +28,9 @@ from .storage import DEFAULT_CHAT_TITLE, StorageLimit, Store
 
 STATIC = Path(__file__).with_name("static")
 LOG = logging.getLogger(__name__)
-MAX_GUEST_HISTORY_BYTES = 8192
+MAX_GUEST_HISTORY_BYTES = 512 * 1024
+MAX_QUESTION_CHARS = 262144
+MAX_GUEST_MESSAGES = 200
 
 
 class NewChat(BaseModel):
@@ -36,16 +38,16 @@ class NewChat(BaseModel):
 
 
 class Question(BaseModel):
-    question: str = Field(min_length=1, max_length=8000)
+    question: str = Field(min_length=1, max_length=MAX_QUESTION_CHARS)
 
 
 class GuestMessage(BaseModel):
     role: Literal["user", "assistant"]
-    text: str = Field(min_length=1, max_length=8000)
+    text: str = Field(min_length=1, max_length=MAX_QUESTION_CHARS)
 
 
 class GuestQuestion(Question):
-    history: list[GuestMessage] = Field(default_factory=list, max_length=12)
+    history: list[GuestMessage] = Field(default_factory=list, max_length=MAX_GUEST_MESSAGES)
 
 
 def clean_question(question):
@@ -121,6 +123,8 @@ def create_app(settings=None, *, store=None, models=None):
             yield
         finally:
             await asyncio.to_thread(app.state.replies.close)
+            if models is None:
+                await asyncio.to_thread(engine.close)
 
     app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
     app.add_middleware(
@@ -185,8 +189,7 @@ def create_app(settings=None, *, store=None, models=None):
         require_same_origin(request, settings)
         question = clean_question(data.question)
         history = guest_history(data.history)
-        address = request.client.host if request.client else "unknown"
-        return stream_reply(app.state.replies.submit_guest, address, history, question)
+        return stream_reply(app.state.replies.submit_guest, history, question)
 
     @app.get("/api/conversations")
     def list_chats(user=Depends(signed_in)):

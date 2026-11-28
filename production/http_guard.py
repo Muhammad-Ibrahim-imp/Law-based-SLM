@@ -7,8 +7,9 @@ from time import monotonic
 from starlette.datastructures import Headers, MutableHeaders
 from starlette.responses import JSONResponse
 
-MAX_BODY_BYTES = 24 * 1024
-RATE_PER_MINUTE = {"password": 10, "auth": 90, "api": 180}
+MAX_BODY_BYTES = 5 * 1024 * 1024
+SMALL_BODY_BYTES = 24 * 1024
+RATE_PER_MINUTE = {"password": 30, "auth": 90, "api": 180}
 
 
 class HTTPGuard:
@@ -80,13 +81,14 @@ class HTTPGuard:
             if path.startswith("/api/") and content_types.get("content-type", "").split(";")[0].lower() != "application/json":
                 await reject(415, "Send application/json.")
                 return
+            limit = MAX_BODY_BYTES if path.endswith("/messages") else SMALL_BODY_BYTES
             body = bytearray()
             while True:
                 message = await receive()
                 if message["type"] == "http.disconnect":
                     return
                 body.extend(message.get("body", b""))
-                if len(body) > MAX_BODY_BYTES:
+                if len(body) > limit:
                     await reject(413, "Request body is too large.")
                     return
                 if not message.get("more_body", False):

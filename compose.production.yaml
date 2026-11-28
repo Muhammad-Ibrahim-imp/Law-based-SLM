@@ -31,6 +31,8 @@ services:
       SD1_GOOGLE_CLIENT_SECRET: ${SD1_GOOGLE_CLIENT_SECRET:-}
       SD1_OLLAMA_ORIGIN: http://ollama:11434
       SD1_DATABASE: /data/chat.sqlite3
+      SD1_CONTEXT_TOKENS: ${SD1_CONTEXT_TOKENS:-16384}
+      SD1_ROUTING_TOKENS: ${SD1_ROUTING_TOKENS:-1024}
       SD1_MAX_ACTIVE: ${SD1_MAX_ACTIVE:-30}
       SD1_PER_USER_ACTIVE: ${SD1_PER_USER_ACTIVE:-2}
       FORWARDED_ALLOW_IPS: 172.29.81.2
@@ -62,6 +64,7 @@ services:
     image: ollama/ollama:0.40.18
     restart: unless-stopped
     environment:
+      OLLAMA_CONTEXT_LENGTH: ${SD1_CONTEXT_TOKENS:-16384}
       OLLAMA_NUM_PARALLEL: ${SD1_OLLAMA_PARALLEL:-2}
       OLLAMA_NO_CLOUD: "1"
     volumes:

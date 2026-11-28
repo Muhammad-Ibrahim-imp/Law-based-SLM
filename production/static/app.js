@@ -290,11 +290,11 @@ function recentGuestHistory(history) {
   const encoder = new TextEncoder();
   const result = [];
   let bytes = 0;
-  for (let index = history.length - 2; index >= 0 && result.length < 12; index -= 2) {
+  for (let index = history.length - 2; index >= 0 && result.length < 200; index -= 2) {
     const question = history[index];
     const answer = history[index + 1];
     bytes += encoder.encode(question.text).length + encoder.encode(answer.text).length;
-    if (bytes > 8192) break;
+    if (bytes > 512 * 1024) break;
     result.unshift(question, answer);
   }
   return result;

@@ -14,7 +14,7 @@ import requests
 from argon2 import PasswordHasher, Type
 from argon2.exceptions import HashingError, InvalidHashError, VerificationError
 from fastapi import APIRouter, HTTPException, Request, Response
-from fastapi.concurrency import run_in_threadpool
+from anyio import CapacityLimiter, to_thread
 from fastapi.responses import JSONResponse, RedirectResponse
 from google.auth.exceptions import GoogleAuthError
 from google.auth.transport.requests import Request as GoogleRequest
@@ -32,7 +32,7 @@ _TOKEN_FORMAT = re.compile(r"[A-Za-z0-9_-]{43}")
 _USERNAME_FORMAT = re.compile(r"[A-Za-z0-9_]{3,32}")
 _PRIVATE_HEADERS = {"Cache-Control": "no-store", "Referrer-Policy": "no-referrer"}
 _PASSWORD_HASHER = PasswordHasher(type=Type.ID)
-_PASSWORD_SLOTS = BoundedSemaphore(2)
+_PASSWORD_SLOTS = BoundedSemaphore(30)
 _INVALID_SIGNIN = "Invalid username or password."
 
 
@@ -182,27 +182,26 @@ def _google_identity(code, flow, settings):
 
 def create_auth_router(settings, store):
     router = APIRouter(prefix="/auth")
+    hash_workers = CapacityLimiter(4)
     dummy_hash = _PASSWORD_HASHER.hash(secrets.token_urlsafe(32))
 
     def create_local_session(request, username, password):
-        with _password_slot():
-            try:
-                password_hash = _PASSWORD_HASHER.hash(password)
-            except HashingError:
-                raise HTTPException(503, "Account creation is temporarily unavailable.") from None
+        try:
+            password_hash = _PASSWORD_HASHER.hash(password)
+        except HashingError:
+            raise HTTPException(503, "Account creation is temporarily unavailable.") from None
         user = store.create_local_user(username, password_hash)
         if user is None:
             raise HTTPException(409, "That username is already in use.")
         return _local_session(request, user, 201, settings, store)
 
     def authenticate_local_session(request, username, password):
-        with _password_slot():
-            credentials = store.local_credentials(username)
-            password_hash = credentials["password_hash"] if credentials is not None else dummy_hash
-            try:
-                verified = _PASSWORD_HASHER.verify(password_hash, password)
-            except (InvalidHashError, VerificationError):
-                verified = False
+        credentials = store.local_credentials(username)
+        password_hash = credentials["password_hash"] if credentials is not None else dummy_hash
+        try:
+            verified = _PASSWORD_HASHER.verify(password_hash, password)
+        except (InvalidHashError, VerificationError):
+            verified = False
         if credentials is None or not verified:
             raise HTTPException(401, _INVALID_SIGNIN)
         return _local_session(request, credentials, 200, settings, store)
@@ -210,12 +209,14 @@ def create_auth_router(settings, store):
     @router.post("/signup", status_code=201)
     async def signup(request: Request):
         username, password = await _credentials(request, settings, signup=True)
-        return await run_in_threadpool(create_local_session, request, username, password)
+        with _password_slot():
+            return await to_thread.run_sync(create_local_session, request, username, password, limiter=hash_workers)
 
     @router.post("/signin")
     async def signin(request: Request):
         username, password = await _credentials(request, settings, signup=False)
-        return await run_in_threadpool(authenticate_local_session, request, username, password)
+        with _password_slot():
+            return await to_thread.run_sync(authenticate_local_session, request, username, password, limiter=hash_workers)
 
     @router.get("/login")
     def login():

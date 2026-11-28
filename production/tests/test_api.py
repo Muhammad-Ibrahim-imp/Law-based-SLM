@@ -223,7 +223,7 @@ class AccountAndChatTests(unittest.TestCase):
         ]}
         self.assertEqual(self.alice.post(path, json=data).status_code, 403)
         for history in ([data["history"][0]], [{"role": "system", "text": "x"}], [
-            {"role": "user", "text": "é" * 4200}, {"role": "assistant", "text": "ok"},
+            {"role": "user", "text": "é" * 262144}, {"role": "assistant", "text": "too many bytes"},
         ]):
             self.assertEqual(self.alice.post(path, json={**data, "history": history}, headers=ORIGIN).status_code, 422)
 
@@ -250,7 +250,7 @@ class AccountAndChatTests(unittest.TestCase):
             self.assertEqual(response.status_code, 201, response.text)
 
     def test_password_endpoints_share_a_rate_limit(self):
-        for index in range(10):
+        for index in range(30):
             path = "/auth/signin" if index % 2 == 0 else "/auth/signup"
             result = self.alice.post(path, json={}, headers=ORIGIN)
             self.assertIn(result.status_code, (401, 422))

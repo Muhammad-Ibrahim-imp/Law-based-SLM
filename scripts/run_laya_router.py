@@ -65,10 +65,13 @@ class Router:
               "expected": {QUESTION_ID: label}} for label in LABELS),
             *self.lengths,
         )
+        from laya.common import build_head
+
         if skipped or len(self.templates) != len(LABELS) or any(
             row["target"].index(1.0) != i for i, row in enumerate(self.templates)
         ):
             raise ValueError("Checkpoint class ordering differs from the routing question")
+        self.head_size = len(build_head(self.tokenizer, self.templates[0]["q"], self.lengths[1])[0]) + 1
 
     @torch.inference_mode()
     def logits(self, prompts):
@@ -78,14 +81,22 @@ class Router:
             {**self.templates[0], "state_ids": encode_state(self.tokenizer, prompt, self.lengths[0])}
             for prompt in prompts
         ]
-        scores = []
-        for start in range(0, len(items), 16):
-            for _, logits, _, _ in calibration_records(
-                self.model, self.tokenizer, items[start:start + 16], self.device, *self.lengths
-            ):
-                scores.append(logits)
+        return self._score(items, 16)
+
+    @torch.inference_mode()
+    def route_states(self, states):
+        items = [{**self.templates[0], "state_ids": state} for state in states]
+        # Bound the padded token count as well as the batch size.
+        longest = max(map(len, states)) + self.head_size
+        batch_size = min(30, max(1, 30720 // longest))
+        return [row["route"] for row in decisions(self._score(items, batch_size) / self.temperature)]
+
+    def _score(self, items, batch_size):
+        scores = [logits for _, logits, _, _ in calibration_records(
+            self.model, self.tokenizer, items, self.device, *self.lengths, batch_size=batch_size,
+        )]
         values = torch.from_numpy(np.asarray(scores, dtype=np.float32))
-        if values.shape != (len(prompts), len(LABELS)) or not values.isfinite().all():
+        if values.shape != (len(items), len(LABELS)) or not values.isfinite().all():
             raise ValueError("Unexpected routing logits")
         return values
 

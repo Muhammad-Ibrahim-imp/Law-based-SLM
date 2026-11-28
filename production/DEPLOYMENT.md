@@ -90,7 +90,22 @@ docker compose --env-file .env.production -f compose.production.yaml ps
 
 Open your HTTPS URL. Caddy can obtain a certificate when the domain resolves to the host and ports 80 and 443 are reachable. Check `https://your-domain/health`, then sign in, send a short message, and reopen that chat. Use a second test account to confirm the first account's chats are private. [Caddy HTTPS requirements](https://caddyserver.com/docs/automatic-https)
 
-The default configuration admits 30 active reply requests and allows two active replies per user. It requests two parallel Ollama generations. A setting of 30 Ollama slots requires separate verification on the deployment hardware.
+The app admits up to 30 active replies across guests and accounts. All 30 may be guests, including visitors behind one proxy address. Signed-in accounts can run two replies across separate chats, with one reply at a time per chat. The same IP may submit 30 username signup or sign-in requests per minute. Up to 30 password requests can be active, with four workers sharing the Argon2 work and a busy response when admission is full.
+
+Laya collects waiting requests for up to 20 milliseconds, preserves each request's own context, and classifies up to 30 rows together with one CPU model. A padded-token budget of 30,720 splits batches of long inputs to limit working memory. The routing window defaults to 1,024 tokens including the decision template. Set `SD1_ROUTING_TOKENS` to 512 for the checkpoint training length or up to the encoder limit of 8,192 for evaluation. Confirm routing quality on long input before increasing it.
+
+Qwen defaults to 16,384 context tokens including the reply budget. Set `SD1_CONTEXT_TOKENS` as high as 262,144 for the bundled Qwen model if the runner has enough memory. Compose requests two Ollama generation slots. On Windows, set the same context in Ollama settings or set `OLLAMA_CONTEXT_LENGTH` for the Ollama process before starting it. Ollama's own process configuration also controls its slots. Check the loaded window and processor placement with `ollama ps`. Use the measured completion time and memory on your target laptop to pick a setting. Thirty active app requests can wait on fewer generation slots.
+
+Questions accept up to 262,144 characters. Guest history accepts up to 100 complete turns and 512 KiB of UTF-8 text. Message endpoints accept up to 5 MiB of JSON. The model token budget still applies, and earlier complete turns are removed as needed. Guest history stays in the open browser tab.
+
+From the repository root, exercise admission with `python -m production.test_concurrency --clients 30` or add `--guest` for guest requests. Add `--real` to load the real models and `--context 16384` to choose the test window. If the model files live in a different checkout, point `SD1_ARTIFACT_ROOT` to its `results` directory.
+
+### Capacity decisions
+
+- **Admission and hashing.** Keep password attempts in a bounded queue, with four workers so password memory and CPU use have a ceiling. At Argon2's current 64 MiB per-operation default, four active hashes use about 256 MiB before overhead. Thirty active hashes would use about 1.9 GiB before overhead.
+- **Routing.** A FIFO queue and one model reuse the current PyTorch checkpoint. Batched inference processes a list of independent prompts and returns a label for each. The 30-job app cap bounds outstanding routing demand, and the collection delay adds up to 20 milliseconds before model work when the queue is otherwise empty.
+- **Context.** Exponential search followed by binary search finds a recent suffix with few tokenizer passes. Raising both windows comes with additional CPU or cache memory. Qwen's window can grow independently of the routing window.
+- **Alternatives.** NVIDIA Triton provides configurable batching and metrics if classification needs a dedicated service. vLLM provides continuous batching for token generation if compatible Linux/CUDA deployment and generation throughput justify changing runtimes. PostgreSQL makes sense when multiple app hosts need one shared database. Redis can coordinate admission and limits across processes. Keeping these pieces in one app avoids extra services on the current laptop.
 
 To run the local API checks, install the web requirements and `httpx2`, then run `python -m unittest discover -s production/tests -v` from the repo root. These tests use a temporary database and a simulated Google token exchange.
 
