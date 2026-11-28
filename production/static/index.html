@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" data-theme="laya">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="same-origin">
+  <meta name="theme-color" content="#162333">
+  <title>Laya | Legal Chat</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/vendor/daisyui.css">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <section class="entry" id="entry" aria-labelledby="entry-title">
+    <div class="entry-cover">
+      <a class="brand cover-brand entry-home-link" href="/" aria-label="Laya home">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#mark"></use></svg></span>
+        <span class="wordmark">Laya</span>
+      </a>
+      <div class="cover-copy">
+        <p>Explore the law<br>in <em>plain language.</em></p>
+        <p>Ask about family law, criminal law, or a general legal concept.</p>
+      </div>
+    </div>
+
+    <div class="entry-panel">
+      <div class="entry-card">
+        <a class="brand entry-mobile-brand entry-home-link" href="/" aria-label="Laya home">
+          <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#mark"></use></svg></span>
+          <span class="wordmark">Laya</span>
+        </a>
+        <h1 id="entry-title">Welcome to Laya</h1>
+        <p id="entry-status" role="status">Checking your session…</p>
+        <div id="entry-options" hidden>
+          <form id="account-form" method="post" action="/auth/signin">
+            <div class="field">
+              <label for="username">Username</label>
+              <input class="input" id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="32" pattern="[A-Za-z0-9_]{3,32}" aria-describedby="username-hint" required>
+              <p class="field-hint" id="username-hint" hidden>Use 3–32 letters, numbers, or underscores.</p>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input class="input" id="password" name="password" type="password" autocomplete="current-password" minlength="15" maxlength="128" aria-describedby="password-hint" required>
+              <p class="field-hint" id="password-hint" hidden>Use 15–128 characters.</p>
+            </div>
+            <button class="btn btn-primary" type="submit" id="account-submit">Sign in</button>
+          </form>
+          <button class="btn btn-ghost account-mode" type="button" id="account-mode">Create an account</button>
+          <div class="entry-alternatives">
+            <a class="btn btn-outline" id="sign-in" href="/auth/login" hidden>Continue with Google</a>
+            <button class="btn btn-outline" type="button" id="continue-guest">Continue as guest</button>
+            <p class="field-hint">Guest chats clear when you refresh or sign in.</p>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="button" id="retry" hidden>Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="workspace" id="workspace" hidden>
+    <aside class="sidebar" id="sidebar" aria-label="Chat navigation">
+      <header class="sidebar-header">
+        <div class="brand">
+          <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#mark"></use></svg></span>
+          <span class="brand-text"><span class="wordmark">Laya</span><span class="brand-description">Legal chat</span></span>
+        </div>
+        <button class="btn btn-primary new-chat" type="button" id="new-chat">
+          <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#plus"></use></svg>
+          New chat
+        </button>
+      </header>
+
+      <nav class="history" aria-labelledby="history-label">
+        <h2 id="history-label">Chat history</h2>
+        <p id="empty-history">Your saved chats will appear here.</p>
+        <p id="guest-notice" hidden>Sign in to save and revisit your chats.</p>
+        <ul id="chat-list"></ul>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <button class="btn btn-ghost account-button" type="button" id="account-button">
+          <span id="profile-initial" class="profile-initial" aria-hidden="true"></span>
+          <span id="profile-name">Account</span>
+          <svg class="icon account-chevron" aria-hidden="true"><use href="/static/icons.svg#chevron"></use></svg>
+        </button>
+        <button class="btn btn-outline guest-exit" type="button" id="guest-exit" hidden>Sign in</button>
+      </footer>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <button class="btn btn-ghost icon-button" type="button" id="sidebar-toggle" aria-label="Chat navigation" aria-controls="sidebar" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#menu"></use></svg>
+        </button>
+        <svg class="icon chat-title-icon" aria-hidden="true"><use href="/static/icons.svg#chat"></use></svg>
+        <h1 id="chat-title" tabindex="-1">New chat</h1>
+        <span class="badge guest-badge" id="guest-badge" hidden>Guest mode</span>
+        <button class="btn btn-ghost delete-chat" type="button" id="delete-chat" hidden>Delete chat</button>
+      </header>
+
+      <div class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-hero">
+            <div class="hero-copy">
+              <h2>Explore the law<br>in <em>plain language.</em></h2>
+              <p>Ask about family law, criminal law, or a general legal concept.</p>
+            </div>
+          </div>
+
+          <section class="suggestions" aria-labelledby="suggestions-title">
+            <h3 id="suggestions-title">Start with a question</h3>
+            <div class="suggestion-list">
+              <button class="btn btn-outline suggestion" type="button">
+                <span class="topic-icon" aria-hidden="true"><svg class="icon"><use href="/static/icons.svg#family"></use></svg></span>
+                <span class="suggestion-copy"><strong>Family law</strong><span>How does child custody work?</span></span>
+              </button>
+              <button class="btn btn-outline suggestion" type="button">
+                <span class="topic-icon" aria-hidden="true"><svg class="icon"><use href="/static/icons.svg#scales"></use></svg></span>
+                <span class="suggestion-copy"><strong>Criminal law</strong><span>What happens at an arraignment?</span></span>
+              </button>
+              <button class="btn btn-outline suggestion" type="button">
+                <span class="topic-icon" aria-hidden="true"><svg class="icon"><use href="/static/icons.svg#book"></use></svg></span>
+                <span class="suggestion-copy"><strong>Legal basics</strong><span>What is a civil lawsuit?</span></span>
+              </button>
+            </div>
+          </section>
+        </div>
+        <section class="transcript" id="transcript" aria-label="Chat messages"></section>
+      </div>
+
+      <footer class="chat-footer">
+        <div class="response-status">
+          <span class="reply-indicator" id="reply-indicator" aria-hidden="true" hidden></span>
+          <p class="status" id="status" role="status"></p>
+        </div>
+        <form id="composer">
+          <label class="visually-hidden" for="question">Your question</label>
+          <textarea class="textarea" id="question" rows="2" placeholder="Ask a legal question…" autocomplete="off" required></textarea>
+          <div class="composer-tools">
+            <span class="composer-hint">Shift + Enter for a new line</span>
+            <button class="btn btn-primary" type="submit" id="send">
+              Send <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#send"></use></svg>
+            </button>
+          </div>
+        </form>
+        <p class="notice">
+          <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#info"></use></svg>
+          <span>AI-generated legal information. Verify important details and avoid sharing sensitive information.</span>
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="account-dialog" aria-labelledby="account-title">
+    <h2 id="account-title">Your account</h2>
+    <p id="account-email"></p>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" type="button" id="close-account">Close</button>
+      <button class="btn btn-outline" type="button" id="sign-out">Sign out</button>
+      <button class="btn btn-error" type="button" id="delete-account">Delete account</button>
+    </div>
+  </dialog>
+
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-detail">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-detail"></p>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" value="cancel" autofocus>Cancel</button>
+        <button class="btn btn-error" id="confirm-delete" value="confirm">Delete</button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript>Enable JavaScript to open your chats and receive replies.</noscript>
+</body>
+</html>

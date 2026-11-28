@@ -1,0 +1,70 @@
+"""Read and validate production settings at server startup."""
+
+import os
+from dataclasses import dataclass, field
+from pathlib import Path
+from urllib.parse import urlsplit
+
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+@dataclass(frozen=True)
+class Settings:
+    public_origin: str
+    google_client_id: str
+    google_client_secret: str = field(repr=False)
+    database: Path
+    ollama_origin: str = "http://127.0.0.1:11434"
+    model_id: str = "qwen3.5:0.8b"
+    checkpoint: Path = ROOT / "results/laya_routing/c-20261115-finalist-02/final/final-inference"
+    max_active: int = 30
+    per_user_active: int = 2
+    session_seconds: int = 60 * 60 * 24 * 7
+
+    def __post_init__(self):
+        origin = urlsplit(self.public_origin)
+        if (
+            origin.scheme not in {"http", "https"} or not origin.hostname
+            or origin.path or origin.query or origin.fragment or origin.username is not None
+            or self.public_origin != f"{origin.scheme}://{origin.netloc.lower()}"
+        ):
+            raise ValueError("SD1_PUBLIC_ORIGIN must be a complete origin with no trailing slash.")
+        if origin.scheme == "http" and origin.hostname not in {"localhost", "127.0.0.1"}:
+            raise ValueError("Use HTTPS for any public origin.")
+        if bool(self.google_client_id) != bool(self.google_client_secret):
+            raise ValueError("Set both Google OAuth credentials or leave both blank.")
+        if not 1 <= self.per_user_active <= self.max_active <= 30:
+            raise ValueError("Set 1 <= per-user request limit <= total request limit <= 30.")
+        ollama = urlsplit(self.ollama_origin)
+        if (
+            ollama.scheme not in {"http", "https"} or not ollama.hostname
+            or ollama.path or ollama.query or ollama.fragment or ollama.username is not None
+        ):
+            raise ValueError("SD1_OLLAMA_ORIGIN must be an HTTP or HTTPS origin.")
+
+    @property
+    def secure_cookies(self):
+        return self.public_origin.startswith("https://")
+
+    @property
+    def google_sign_in(self):
+        return bool(self.google_client_id and self.google_client_secret)
+
+    @property
+    def google_redirect_uri(self):
+        return self.public_origin + "/auth/callback"
+
+    @classmethod
+    def from_env(cls):
+        return cls(
+            public_origin=os.environ.get("SD1_PUBLIC_ORIGIN", "http://127.0.0.1:8000"),
+            google_client_id=os.environ.get("SD1_GOOGLE_CLIENT_ID", ""),
+            google_client_secret=os.environ.get("SD1_GOOGLE_CLIENT_SECRET", ""),
+            database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
+            ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
+            model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:0.8b"),
+            checkpoint=Path(os.environ.get("SD1_LAYA_CHECKPOINT", str(cls.checkpoint))),
+            max_active=int(os.environ.get("SD1_MAX_ACTIVE", "30")),
+            per_user_active=int(os.environ.get("SD1_PER_USER_ACTIVE", "2")),
+        )
