@@ -1,6 +1,8 @@
 """Regression checks for ownership, sign-in state, and saved replies."""
 
+import hashlib
 import json
+import os
 import sqlite3
 import tempfile
 import unittest
@@ -12,7 +14,8 @@ from urllib.parse import parse_qs, urlsplit
 from fastapi.testclient import TestClient
 
 from production.app import create_app
-from production.config import Settings
+from production.auth import _google_identity
+from production.config import Settings, google_client_secret_from_env
 
 BASE = "https://chat.example.test"
 ORIGIN = {"Origin": BASE}
@@ -92,6 +95,71 @@ class AccountAndChatTests(unittest.TestCase):
         self.assertEqual(repeated.headers["location"], "/chat?auth=failed")
         self.assertEqual(self.alice.post("/auth/logout", headers=ORIGIN).status_code, 204)
         self.assertEqual(self.alice.get("/api/me").status_code, 401)
+
+    def test_google_cancel_consumes_the_flow_without_exchanging_a_code(self):
+        login = self.alice.get("/auth/login", follow_redirects=False)
+        params = parse_qs(urlsplit(login.headers["location"]).query)
+        self.assertEqual(params["redirect_uri"], [BASE + "/auth/callback"])
+        self.assertEqual(params["scope"], ["openid email profile"])
+        self.assertEqual(params["prompt"], ["select_account"])
+        state = params["state"][0]
+        with patch("production.auth._google_identity") as exchange:
+            remote = self.bob.get("/auth/callback", params={"state": state, "code": "unused"}, follow_redirects=False)
+            self.assertEqual(remote.headers["location"], "/chat?auth=failed")
+            cancelled = self.alice.get("/auth/callback", params={"state": state, "error": "access_denied"}, follow_redirects=False)
+            self.assertEqual(cancelled.headers["location"], "/chat?auth=cancelled")
+            self.assertEqual(self.alice.get("/api/me").status_code, 401)
+            exchange.assert_not_called()
+        with closing(sqlite3.connect(self.database)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM pending_logins").fetchone()[0], 0)
+
+    def test_google_login_keeps_local_account_separate_and_rotates_the_session(self):
+        signup = self.alice.post("/auth/signup", headers=ORIGIN,
+                                 json={"username": "alice", "password": "example passphrase"})
+        self.assertEqual(signup.status_code, 201)
+        old_token = self.alice.cookies["sd1_session"]
+        self.sign_in(self.alice, "alice")
+        user = self.alice.get("/api/me").json()
+        self.assertNotEqual(user["id"], signup.json()["id"])
+        self.assertNotEqual(self.alice.cookies["sd1_session"], old_token)
+        self.assertEqual(self.bob.get("/api/me", headers={"Cookie": f"sd1_session={old_token}"}).status_code, 401)
+        with closing(sqlite3.connect(self.database)) as db:
+            expected = hashlib.sha256(self.alice.cookies["sd1_session"].encode("ascii")).hexdigest()
+            self.assertEqual(db.execute("SELECT token_hash FROM sessions").fetchall(), [(expected,)])
+        self.sign_in(self.alice, "alice")
+        self.assertEqual(self.alice.get("/api/me").json()["id"], user["id"])
+
+    def test_google_secret_can_be_loaded_from_a_private_file(self):
+        secret_path = self.database.parent / "oauth.secret"
+        secret_path.write_text("test-secret\n", encoding="utf-8")
+        with patch.dict(os.environ, {"SD1_GOOGLE_CLIENT_SECRET_FILE": str(secret_path),
+                                     "SD1_GOOGLE_CLIENT_SECRET": ""}):
+            self.assertEqual(google_client_secret_from_env(), "test-secret")
+        with patch.dict(os.environ, {"SD1_GOOGLE_CLIENT_SECRET_FILE": str(secret_path),
+                                     "SD1_GOOGLE_CLIENT_SECRET": "other-secret"}):
+            with self.assertRaises(ValueError):
+                google_client_secret_from_env()
+
+    def test_google_exchange_passes_audience_and_rejects_invalid_claims(self):
+        nonce = "a" * 43
+        settings = Settings(BASE, "test-id", "test-secret", self.database)
+        claims = {"nonce": nonce, "sub": "1234", "email": "alice@example.test",
+                  "email_verified": True, "name": "Alice"}
+        with patch("production.auth.requests.Session") as session, \
+                patch("production.auth.id_token.verify_oauth2_token") as verify:
+            exchange = session.return_value.__enter__.return_value.post
+            exchange.return_value.status_code = 200
+            exchange.return_value.json.return_value = {"id_token": "test-token"}
+            verify.return_value = claims
+            flow = {"nonce": nonce, "verifier": "test-verifier"}
+            self.assertEqual(_google_identity("code", flow, settings), ("1234", "alice@example.test", "Alice"))
+            self.assertEqual(verify.call_args.kwargs["audience"], "test-id")
+            self.assertEqual(exchange.call_args.kwargs["data"]["code_verifier"], "test-verifier")
+            for changes in ({"nonce": "b" * 43}, {"email_verified": False},
+                            {"azp": "another-client"}, {"sub": "local:reserved"}):
+                with self.subTest(changes=changes), self.assertRaises(ValueError):
+                    verify.return_value = claims | changes
+                    _google_identity("code", flow, settings)
 
     def test_host_body_and_content_type(self):
         self.assertEqual(self.alice.get("/", headers={"Host": "untrusted.test"}).status_code, 400)

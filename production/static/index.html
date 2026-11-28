@@ -13,26 +13,26 @@
 </head>
 <body>
   <section class="entry" id="entry" aria-labelledby="entry-title">
-    <div class="entry-cover">
-      <a class="brand cover-brand entry-home-link" href="/" aria-label="Laya home">
+    <header class="entry-header">
+      <a class="brand entry-home-link" href="/" aria-label="Laya home">
         <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#mark"></use></svg></span>
         <span class="wordmark">Laya</span>
       </a>
-      <div class="cover-copy">
-        <p>Explore the law<br>in <em>plain language.</em></p>
-        <p>Ask about family law, criminal law, or a general legal concept.</p>
-      </div>
-    </div>
+      <a class="btn btn-ghost entry-back" href="/">Back to home</a>
+    </header>
 
     <div class="entry-panel">
       <div class="entry-card">
-        <a class="brand entry-mobile-brand entry-home-link" href="/" aria-label="Laya home">
-          <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#mark"></use></svg></span>
-          <span class="wordmark">Laya</span>
-        </a>
-        <h1 id="entry-title">Welcome to Laya</h1>
+        <h1 id="entry-title">Sign in to Laya</h1>
+        <p id="entry-description">Sign in to save and revisit your legal chats.</p>
         <p id="entry-status" role="status">Checking your session…</p>
         <div id="entry-options" hidden>
+          <div id="google-option" hidden>
+            <a id="sign-in" class="btn google-sign-in" href="/auth/login" aria-label="Sign in with Google">
+              <img src="/static/google-sign-in.png" alt="" width="177" height="40">
+            </a>
+            <p class="entry-divider" aria-hidden="true">or use your username</p>
+          </div>
           <form id="account-form" method="post" action="/auth/signin">
             <div class="field">
               <label for="username">Username</label>
@@ -46,10 +46,11 @@
             </div>
             <button class="btn btn-primary" type="submit" id="account-submit">Sign in</button>
           </form>
-          <button class="btn btn-ghost account-mode" type="button" id="account-mode">Create an account</button>
+          <p class="account-mode"><span id="account-mode-prompt">New to Laya?</span>
+            <button class="btn btn-link" type="button" id="account-mode">Create an account</button>
+          </p>
           <div class="entry-alternatives">
-            <a class="btn btn-outline" id="sign-in" href="/auth/login" hidden>Continue with Google</a>
-            <button class="btn btn-outline" type="button" id="continue-guest">Continue as guest</button>
+            <button class="btn btn-ghost" type="button" id="continue-guest">Continue as guest</button>
             <p class="field-hint">Guest chats clear when you refresh or sign in.</p>
           </div>
         </div>

@@ -21,6 +21,17 @@ To add Google as a third option, register `http://127.0.0.1:8082/auth/callback` 
 powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -OAuthClientFile "C:\path\to\google-web-client.json"
 ```
 
+Open `http://127.0.0.1:8082/chat`. A first Google sign-in creates an SD-1 account and later sign-ins reopen that same account. Use the original sign-in method for existing saved chats. Google accounts are keyed by the verified Google subject. Username accounts are keyed separately, so a matching name or email cannot give access to an existing account.
+
+### Google sign-in on the public site
+
+1. In Google Auth Platform, configure Branding, Audience, and a **Web application** client. If people outside the organization will use it, select an External audience subject to your Google project's policies. Follow Google's publishing and verification instructions for that audience.
+2. Register the exact URL `https://YOUR-HOST/auth/callback` under **Authorized redirect URIs**. Keep a separate client for local testing. On Windows, pass its downloaded JSON to the public launcher with `-OAuthClientFile`. With Docker Compose, supply the client ID and secret via your protected deployment environment.
+3. For a service managed by another supervisor, supply `SD1_GOOGLE_CLIENT_ID` and either `SD1_GOOGLE_CLIENT_SECRET_FILE` (the path to a service-readable secret file) or `SD1_GOOGLE_CLIENT_SECRET`. Keep the file and the downloaded JSON readable only by authorized accounts. With both values absent, username login and guest access are available.
+4. Keep HTTPS enabled and redact the callback query string at any reverse proxy that logs requests. After restarting, check the button appears at `/chat`. Sign in with an authorized Google account, sign out, then sign in again and reopen a saved chat.
+
+The login service uses the authorization code flow with PKCE, a browser-bound single-use state, and nonce verification. SQLite stores the Google subject, verified email and name, Argon2id hashes for username accounts, and hashes of the app's session tokens. Google tokens are discarded after verification. The OAuth client secret lives in deployment configuration. [Google OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect) · [Google sign-in branding](https://developers.google.com/identity/branding-guidelines)
+
 ## Share a free HTTPS demo from your Windows PC
 
 ### Restart the SD-1 demo using srv.us

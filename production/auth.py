@@ -67,10 +67,10 @@ def clear_session_cookie(response):
 
 def _start_session(request, response, user, settings, store):
     session = secrets.token_urlsafe(32)
-    old_session_hash = _session_hash(request)
-    if old_session_hash is not None:
-        store.delete_session(old_session_hash)
-    store.create_session(user["id"], _token_hash(session), int(time()) + settings.session_seconds)
+    store.create_session(
+        user["id"], _token_hash(session), int(time()) + settings.session_seconds,
+        replaces=_session_hash(request),
+    )
     response.set_cookie(
         SESSION_COOKIE, session, max_age=settings.session_seconds,
         httponly=True, secure=settings.secure_cookies, samesite="lax", path="/",
@@ -171,7 +171,7 @@ def _google_identity(code, flow, settings):
 
     subject = claims.get("sub")
     email = claims.get("email")
-    if not isinstance(subject, str) or not subject.strip() or len(subject) > 255:
+    if not isinstance(subject, str) or not re.fullmatch(r"[!-~]{1,255}", subject) or subject.startswith("local:"):
         raise ValueError("Google did not return an account ID.")
     if not isinstance(email, str) or not email.strip() or len(email) > 320 or claims.get("email_verified") is not True:
         raise ValueError("Google did not return a verified email.")
@@ -235,6 +235,7 @@ def create_auth_router(settings, store):
             "redirect_uri": settings.google_redirect_uri,
             "response_type": "code",
             "scope": "openid email profile",
+            "prompt": "select_account",
             "state": state,
             "nonce": nonce,
             "code_challenge": challenge,
@@ -262,11 +263,12 @@ def create_auth_router(settings, store):
         if flow is None:
             return _redirect("/chat?auth=failed")
 
-        response = _redirect("/chat?auth=failed")
+        errors = request.query_params.getlist("error")
+        response = _redirect("/chat?auth=cancelled" if errors == ["access_denied"] else "/chat?auth=failed")
         codes = request.query_params.getlist("code")
         if (
             settings.google_sign_in
-            and "error" not in request.query_params
+            and not errors
             and len(codes) == 1
             and 0 < len(codes[0]) <= 4096
         ):

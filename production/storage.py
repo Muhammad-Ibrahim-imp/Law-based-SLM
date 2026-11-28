@@ -141,13 +141,15 @@ class Store:
             ).fetchone()
             return dict(row) if row is not None else None
 
-    def create_session(self, user_id, token_hash, expires_at):
+    def create_session(self, user_id, token_hash, expires_at, *, replaces=None):
         with self._connect() as db:
             db.execute("DELETE FROM sessions WHERE expires_at <= ?", (int(time()),))
             db.execute(
                 "INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)",
                 (token_hash, user_id, expires_at),
             )
+            if replaces is not None:
+                db.execute("DELETE FROM sessions WHERE token_hash = ?", (replaces,))
 
     def session_user(self, token_hash):
         with self._connect() as db:

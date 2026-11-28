@@ -61,14 +61,19 @@ function setAccountMode(signUp) {
   byId("password").autocomplete = signingUp ? "new-password" : "current-password";
   byId("username-hint").hidden = !signingUp;
   byId("password-hint").hidden = !signingUp;
-  byId("entry-title").textContent = signingUp ? "Create your account" : "Welcome to Laya";
+  byId("entry-title").textContent = signingUp ? "Create your Laya account" : "Sign in to Laya";
+  byId("entry-description").textContent = signingUp
+    ? "Choose a username and password, or continue with Google."
+    : "Sign in to save and revisit your legal chats.";
   byId("account-submit").textContent = signingUp ? "Create account" : "Sign in";
-  byId("account-mode").textContent = signingUp ? "Back to sign in" : "Create an account";
+  byId("account-mode-prompt").textContent = signingUp ? "Already have an account?" : "New to Laya?";
+  byId("account-mode").textContent = signingUp ? "Sign in" : "Create an account";
 }
 
 function setEntryStatus(message, error = false) {
   const status = byId("entry-status");
   status.textContent = message;
+  status.hidden = !message;
   status.dataset.error = String(error);
 }
 
@@ -94,11 +99,13 @@ function showSignIn(message = "", error = false) {
   byId("profile-initial").textContent = "";
   byId("account-email").textContent = "";
   entry.hidden = false;
-  const authFailed = new URLSearchParams(location.search).get("auth") === "failed";
-  setEntryStatus(message || (authFailed
-    ? "Google sign-in could not be completed. Try again."
-    : "Sign in to save and revisit your chats."), authFailed || error);
-  if (authFailed) history.replaceState(null, "", location.pathname);
+  const auth = new URLSearchParams(location.search).get("auth");
+  const notices = new Map([
+    ["failed", "Google sign-in could not be completed. Try again."],
+    ["cancelled", "Google sign-in was cancelled."],
+  ]);
+  setEntryStatus(message || notices.get(auth) || "", auth === "failed" || error);
+  if (notices.has(auth)) history.replaceState(null, "", location.pathname);
   accountForm.reset();
   setAccountMode(false);
   entryOptions.hidden = false;
@@ -476,16 +483,16 @@ async function showAvailableSignInOptions() {
   try {
     const response = await request("/api/features", {authRequired: false, credentials: "omit"});
     const features = await response.json();
-    byId("sign-in").hidden = features.google_sign_in !== true;
+    byId("google-option").hidden = features.google_sign_in !== true;
   } catch {
-    byId("sign-in").hidden = true;
+    byId("google-option").hidden = true;
   }
 }
 
 byId("account-mode").onclick = () => {
   setAccountMode(!signingUp);
   byId("password").value = "";
-  setEntryStatus(signingUp ? "Create an account to save your chats." : "Sign in to open your saved chats.");
+  setEntryStatus("");
   byId("username").focus();
 };
 

@@ -9,6 +9,22 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def google_client_secret_from_env():
+    secret = os.environ.get("SD1_GOOGLE_CLIENT_SECRET", "")
+    filename = os.environ.get("SD1_GOOGLE_CLIENT_SECRET_FILE", "")
+    if not filename:
+        return secret
+    if secret:
+        raise ValueError("Set one source for the Google OAuth client secret.")
+    try:
+        from_file = Path(filename).read_text(encoding="utf-8").strip()
+    except (OSError, UnicodeError):
+        raise ValueError("Could not read the Google OAuth client secret file.") from None
+    if not from_file:
+        raise ValueError("The Google OAuth client secret file is empty.")
+    return from_file
+
+
 @dataclass(frozen=True)
 class Settings:
     public_origin: str
@@ -60,7 +76,7 @@ class Settings:
         return cls(
             public_origin=os.environ.get("SD1_PUBLIC_ORIGIN", "http://127.0.0.1:8000"),
             google_client_id=os.environ.get("SD1_GOOGLE_CLIENT_ID", ""),
-            google_client_secret=os.environ.get("SD1_GOOGLE_CLIENT_SECRET", ""),
+            google_client_secret=google_client_secret_from_env(),
             database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
             ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
             model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:0.8b"),
