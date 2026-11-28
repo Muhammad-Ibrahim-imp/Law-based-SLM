@@ -6,6 +6,7 @@ const workspace = byId("workspace");
 const transcript = byId("transcript");
 const scrollArea = byId("conversation");
 const questionInput = byId("question");
+const welcome = byId("welcome");
 const entryOptions = byId("entry-options");
 const accountForm = byId("account-form");
 const accountDialog = byId("account-dialog");
@@ -17,6 +18,38 @@ const profileLabels = new Map([
   ["criminal", "Criminal law"],
   ["general", "General"],
 ]);
+const welcomeMessages = [
+  "Order in court",
+  "My Lord",
+  "Case open",
+  "Court is in session",
+  "All rise",
+  "Objection overruled",
+  "Counsel is ready",
+  "The bench welcomes you",
+  "Burden of proof is yours",
+  "Presumed innocent",
+  "Precedent awaits",
+  "Case law calls",
+  "Brief in hand",
+  "Evidence admitted",
+  "The record shows",
+  "Pro bono",
+  "Due process",
+  "Justice",
+  "Contract's clear",
+  "Witness is ready",
+  "Verdict pending",
+  "Rule of law",
+  "Fair hearing",
+  "Motion granted",
+  "Your Honour",
+  "Cross-examine this",
+  "Off the record",
+  "Statute of the day",
+  "Bar exam ready",
+  "Court adjourned",
+];
 
 let chats = [];
 let active = null;
@@ -24,6 +57,10 @@ let busy = false;
 let guest = false;
 let guestHistory = [];
 let signingUp = false;
+function chooseWelcome() {
+  const options = welcomeMessages.filter(message => message !== welcome.textContent);
+  welcome.textContent = options[Math.floor(Math.random() * options.length)];
+}
 
 async function request(path, {
   method = "GET", body, accept = "application/json", authRequired = true, credentials = "same-origin",
@@ -184,7 +221,7 @@ function addMessage(role, text, profile, animate = false) {
   content.append(value);
   article.append(label, content);
   transcript.append(article);
-  byId("welcome").hidden = true;
+  welcome.hidden = true;
   return {article, value};
 }
 
@@ -193,7 +230,8 @@ function showChat(chat) {
   byId("chat-title").textContent = chat?.title || "New chat";
   byId("delete-chat").hidden = guest || !chat;
   transcript.replaceChildren();
-  byId("welcome").hidden = false;
+  chooseWelcome();
+  welcome.hidden = false;
   questionInput.value = "";
   for (const message of chat?.messages || []) {
     addMessage(message.role, message.text);
@@ -325,13 +363,6 @@ byId("new-chat").onclick = () => {
   });
 };
 
-for (const prompt of document.querySelectorAll(".suggestion")) {
-  prompt.onclick = () => {
-    questionInput.value = prompt.querySelector(".suggestion-copy span").textContent;
-    questionInput.focus();
-  };
-}
-
 questionInput.addEventListener("keydown", event => {
   if (event.key !== "Enter" || event.shiftKey || event.isComposing || !keyboardComposer.matches) return;
   event.preventDefault();
@@ -386,7 +417,7 @@ byId("composer").onsubmit = event => {
     } catch (error) {
       if (!sections.size) {
         pending.article.remove();
-        byId("welcome").hidden = transcript.childElementCount > 0;
+        welcome.hidden = transcript.childElementCount > 0;
       }
       throw new Error(sections.size ? `Reply interrupted. ${error.message}` : error.message);
     }

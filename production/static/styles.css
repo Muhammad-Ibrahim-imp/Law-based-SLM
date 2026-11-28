@@ -267,52 +267,39 @@ a { text-underline-offset: .2em; }
 }
 
 .welcome, .transcript, .chat-footer > * { width: 100%; max-width: 57rem; margin-inline: auto; }
-.welcome-hero {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  align-items: center;
-  min-height: clamp(15rem, 31vh, 19.25rem);
-  padding: clamp(1.6rem, 4vw, 3.35rem);
-  overflow: hidden;
-  border-radius: 1rem;
-  color: #fffaf2;
-  background: var(--navy);
+.welcome {
+  max-width: 57rem;
+  margin-bottom: 1.1rem;
+  color: var(--ink);
+  font: 300 clamp(2rem, 4vw, 3rem)/1.18 var(--font-display);
+  letter-spacing: -.015em;
+  text-align: center;
+  text-wrap: balance;
+  animation: welcome-in var(--reveal) var(--ease-out) both;
+}
+.workspace:has(.welcome:not([hidden])) {
+  grid-template-rows: auto minmax(0, 1fr) 0px;
+}
+.workspace:has(.welcome:not([hidden])) .conversation {
+  padding: 0;
+}
+.workspace:has(.welcome:not([hidden])) .chat-footer {
+  grid-row: 2;
+  align-self: center;
+  z-index: 1;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background: transparent;
+}
+.workspace:has(.welcome:not([hidden])) .response-status:has(.status:empty) {
+  min-height: 0;
+  margin-bottom: 0;
+}
+@keyframes welcome-in {
+  from { opacity: 0; transform: translateY(.35rem); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-.welcome-hero::before {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  content: "";
-  background: linear-gradient(90deg, var(--navy) 7%, #162333f8 34%, #16233360 70%, #1623331a), url("courthouse.webp") right 47% / 72% auto no-repeat;
-}
-
-.hero-copy { max-width: 28rem; }
-.hero-copy h2 { font: 300 3.85rem/1.04 var(--font-display); letter-spacing: -.02em; }
-.hero-copy p { max-width: 34ch; margin-top: 1rem; color: #efe4d7; }
-
-.suggestions { margin-top: clamp(1.25rem, 3.3vh, 2rem); }
-.suggestions h3 { margin-bottom: .7rem; font-size: .9375rem; font-weight: 700; }
-.suggestion-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
-
-.suggestion.btn {
-  --btn-color: var(--line);
-  min-height: 5rem;
-  min-width: 0;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: .65rem;
-  padding: .8rem .7rem;
-  border-radius: .8rem;
-  background: var(--paper);
-  text-align: left;
-  white-space: normal;
-}
-.suggestion.btn:hover:not(:disabled) { border-color: #a88253; background: #fbf3e7; }
-.suggestion-copy { display: grid; min-width: 0; gap: .2rem; }
-.suggestion-copy strong { font-family: var(--font-heading); font-size: .875rem; }
-.suggestion-copy span { color: var(--muted); font-size: .8125rem; font-weight: 450; }
 .topic-icon {
   display: grid;
   width: 2.1rem;
@@ -429,10 +416,7 @@ dialog p { color: var(--muted); overflow-wrap: anywhere; }
 }
 
 @media (max-width: 68rem) {
-  .hero-copy h2 { font-size: 3.4rem; }
-  .suggestion-list { grid-template-columns: 1fr; gap: .4rem; }
-  .suggestion.btn { align-items: center; min-height: 2.75rem; padding-block: .45rem; }
-  .suggestion-copy { display: flex; align-items: baseline; flex-wrap: wrap; gap: .08rem .7rem; }
+  .welcome { font-size: clamp(2rem, 5vw, 2.65rem); }
 }
 
 @media (max-width: 48rem) {
@@ -440,11 +424,16 @@ dialog p { color: var(--muted); overflow-wrap: anywhere; }
   .entry-cover { display: none; }
   .entry-mobile-brand { display: flex; margin-bottom: 2rem; }
   .entry-card h1 { font-size: 2.85rem; }
-
   .workspace {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto minmax(0, 1fr) auto;
   }
+  .workspace:has(.welcome:not([hidden])) {
+    grid-template-rows: auto auto minmax(0, 1fr) 0px;
+  }
+  .workspace:has(.welcome:not([hidden])) .conversation { grid-row: 3; }
+  .workspace:has(.welcome:not([hidden])) .chat-footer { grid-row: 3; }
+  .welcome { margin-bottom: .9rem; font-size: clamp(1.85rem, 7vw, 2.5rem); }
   .chat-header, .conversation, .chat-footer { grid-column: 1; }
   .chat-header { min-height: 3.6rem; }
   .chat-title-icon { display: none; }
@@ -464,21 +453,6 @@ dialog p { color: var(--muted); overflow-wrap: anywhere; }
   .sidebar-header { padding: 0; }
   .sidebar-header .brand { display: none; }
   .sidebar-footer { padding-top: .55rem; }
-
-  .welcome-hero { min-height: 13.25rem; }
-  .welcome-hero::before {
-    background-image: linear-gradient(90deg, var(--navy) 5%, #162333ed 32%, #16233395 75%, #16233330), url("courthouse.webp");
-    background-size: auto, cover;
-  }
-  .hero-copy h2 { font-size: 3rem; }
-  .hero-copy p { margin-top: .8rem; }
-}
-
-@media (max-width: 25rem) {
-  .hero-copy h2 { font-size: clamp(2.3rem, 10vw, 2.7rem); }
-  .hero-copy p { font-size: .9375rem; }
-  .welcome-hero { min-height: 12rem; padding: 1.2rem; }
-  .suggestion-copy { display: grid; }
 }
 
 @media (hover: none), (pointer: coarse) {

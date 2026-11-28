@@ -100,32 +100,6 @@
       </header>
 
       <div class="conversation" id="conversation">
-        <div class="welcome" id="welcome">
-          <div class="welcome-hero">
-            <div class="hero-copy">
-              <h2>Explore the law<br>in <em>plain language.</em></h2>
-              <p>Ask about family law, criminal law, or a general legal concept.</p>
-            </div>
-          </div>
-
-          <section class="suggestions" aria-labelledby="suggestions-title">
-            <h3 id="suggestions-title">Start with a question</h3>
-            <div class="suggestion-list">
-              <button class="btn btn-outline suggestion" type="button">
-                <span class="topic-icon" aria-hidden="true"><svg class="icon"><use href="/static/icons.svg#family"></use></svg></span>
-                <span class="suggestion-copy"><strong>Family law</strong><span>How does child custody work?</span></span>
-              </button>
-              <button class="btn btn-outline suggestion" type="button">
-                <span class="topic-icon" aria-hidden="true"><svg class="icon"><use href="/static/icons.svg#scales"></use></svg></span>
-                <span class="suggestion-copy"><strong>Criminal law</strong><span>What happens at an arraignment?</span></span>
-              </button>
-              <button class="btn btn-outline suggestion" type="button">
-                <span class="topic-icon" aria-hidden="true"><svg class="icon"><use href="/static/icons.svg#book"></use></svg></span>
-                <span class="suggestion-copy"><strong>Legal basics</strong><span>What is a civil lawsuit?</span></span>
-              </button>
-            </div>
-          </section>
-        </div>
         <section class="transcript" id="transcript" aria-label="Chat messages"></section>
       </div>
 
@@ -134,6 +108,7 @@
           <span class="reply-indicator" id="reply-indicator" aria-hidden="true" hidden></span>
           <p class="status" id="status" role="status"></p>
         </div>
+        <h2 class="welcome" id="welcome"></h2>
         <form id="composer">
           <label class="visually-hidden" for="question">Your question</label>
           <textarea class="textarea" id="question" rows="2" placeholder="Ask a legal question…" autocomplete="off" required></textarea>
