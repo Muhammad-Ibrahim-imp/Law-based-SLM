@@ -1,13 +1,21 @@
 @font-face {
-  font-family: "Instrument Serif";
-  src: url("vendor/instrument-serif.woff2") format("woff2");
+  font-family: "Mukta Vaani";
+  src: url("vendor/mukta-vaani-latin-300-normal.woff2") format("woff2");
+  font-weight: 300;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Instrument Serif";
-  src: url("vendor/instrument-serif-italic.woff2") format("woff2");
-  font-style: italic;
+  font-family: Quicksand;
+  src: url("vendor/quicksand-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Trykker;
+  src: url("vendor/trykker-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
   font-display: swap;
 }
 
@@ -25,8 +33,9 @@
   --brass-ink: #795326;
   --brass-wash: #f1e7d7;
   --danger: #9a382f;
-  --serif: "Instrument Serif", Georgia, serif;
-  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Mukta Vaani", system-ui, sans-serif;
+  --font-heading: Quicksand, system-ui, sans-serif;
+  --font-body: Trykker, Georgia, serif;
   --quick: 160ms;
   --reveal: 220ms;
   --ease-out: cubic-bezier(.2, .75, .25, 1);
@@ -54,13 +63,14 @@ body {
   margin: 0;
   background: var(--parchment);
   color: var(--ink);
-  font: 1rem/1.55 var(--sans);
+  font: 1rem/1.6 var(--font-body);
   scrollbar-color: #a69b89 transparent;
   caret-color: var(--brass-ink);
 }
 
 ::selection { background: var(--brass); color: var(--navy); }
 h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3 { font-family: var(--font-heading); }
 button, input, textarea { font: inherit; }
 a { text-underline-offset: .2em; }
 :where(button, a, input, textarea):focus-visible {
@@ -80,6 +90,7 @@ a { text-underline-offset: .2em; }
 }
 
 .btn {
+  font-family: var(--font-body);
   height: auto;
   min-height: 2.75rem;
   gap: .55rem;
@@ -108,7 +119,7 @@ a { text-underline-offset: .2em; }
 
 .brand-mark .icon { width: 1.4rem; height: 1.4rem; }
 .brand-text { display: grid; gap: .15rem; }
-.wordmark { font: 2.35rem/.87 var(--serif); letter-spacing: -.025em; }
+.wordmark { font: 650 2.05rem/1 var(--font-heading); letter-spacing: -.025em; }
 .brand-description { font-size: .75rem; font-weight: 650; color: var(--muted); }
 
 .entry {
@@ -128,7 +139,6 @@ a { text-underline-offset: .2em; }
 }
 
 .entry-home-link { width: fit-content; color: inherit; text-decoration: none; }
-.hero-copy em { color: #edc794; }
 .entry-panel { display: grid; place-items: start center; padding: clamp(1.5rem, 7vh, 5rem) 1rem 2rem; }
 .entry-card {
   width: min(100%, 32rem);
@@ -137,7 +147,7 @@ a { text-underline-offset: .2em; }
   border-radius: 1rem;
   background: var(--paper);
 }
-.entry-card h1 { font: clamp(2.75rem, 6vw, 3.6rem)/1 var(--serif); letter-spacing: -.025em; }
+.entry-card h1 { font: 300 clamp(2.75rem, 6vw, 3.6rem)/1.07 var(--font-display); letter-spacing: -.025em; }
 #entry-description { margin: .65rem 0 1.5rem; color: var(--muted); }
 #entry-status { margin: 0 0 1rem; color: var(--muted); }
 #entry-status[data-error="true"] { color: var(--danger); }
@@ -256,52 +266,39 @@ a { text-underline-offset: .2em; }
 }
 
 .welcome, .transcript, .chat-footer > * { width: 100%; max-width: 57rem; margin-inline: auto; }
-.welcome-hero {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  align-items: center;
-  min-height: clamp(15rem, 31vh, 19.25rem);
-  padding: clamp(1.6rem, 4vw, 3.35rem);
-  overflow: hidden;
-  border-radius: 1rem;
-  color: #fffaf2;
-  background: var(--navy);
+.welcome {
+  max-width: 57rem;
+  margin-bottom: 1.1rem;
+  color: var(--ink);
+  font: 300 clamp(2rem, 4vw, 3rem)/1.18 var(--font-display);
+  letter-spacing: -.015em;
+  text-align: center;
+  text-wrap: balance;
+  animation: welcome-in var(--reveal) var(--ease-out) both;
+}
+.workspace:has(.welcome:not([hidden])) {
+  grid-template-rows: auto minmax(0, 1fr) 0px;
+}
+.workspace:has(.welcome:not([hidden])) .conversation {
+  padding: 0;
+}
+.workspace:has(.welcome:not([hidden])) .chat-footer {
+  grid-row: 2;
+  align-self: center;
+  z-index: 1;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background: transparent;
+}
+.workspace:has(.welcome:not([hidden])) .response-status:has(.status:empty) {
+  min-height: 0;
+  margin-bottom: 0;
+}
+@keyframes welcome-in {
+  from { opacity: 0; transform: translateY(.35rem); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-.welcome-hero::before {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  content: "";
-  background: linear-gradient(90deg, var(--navy) 7%, #162333f8 34%, #16233360 70%, #1623331a), url("courthouse.webp") right 47% / 72% auto no-repeat;
-}
-
-.hero-copy { max-width: 28rem; }
-.hero-copy h2 { font: 4.25rem/.96 var(--serif); letter-spacing: -.025em; }
-.hero-copy p { max-width: 34ch; margin-top: 1rem; color: #efe4d7; }
-
-.suggestions { margin-top: clamp(1.25rem, 3.3vh, 2rem); }
-.suggestions h3 { margin-bottom: .7rem; font-size: .9375rem; font-weight: 700; }
-.suggestion-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
-
-.suggestion.btn {
-  --btn-color: var(--line);
-  min-height: 5rem;
-  min-width: 0;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: .65rem;
-  padding: .8rem .7rem;
-  border-radius: .8rem;
-  background: var(--paper);
-  text-align: left;
-  white-space: normal;
-}
-.suggestion.btn:hover:not(:disabled) { border-color: #a88253; background: #fbf3e7; }
-.suggestion-copy { display: grid; min-width: 0; gap: .2rem; }
-.suggestion-copy strong { font-size: .875rem; }
-.suggestion-copy span { color: var(--muted); font-size: .8125rem; font-weight: 450; }
 .topic-icon {
   display: grid;
   width: 2.1rem;
@@ -329,7 +326,7 @@ a { text-underline-offset: .2em; }
   background: var(--brass-wash);
   border-color: transparent;
 }
-.message-name { margin-bottom: .35rem; color: var(--brass-ink); font-size: .875rem; font-weight: 700; }
+.message-name { margin-bottom: .35rem; color: var(--brass-ink); font: 700 .875rem/1.5 var(--font-heading); }
 .message-text { white-space: pre-wrap; overflow-wrap: anywhere; }
 .message-enter { animation: message-in var(--reveal) var(--ease-out) both; }
 @keyframes message-in {
@@ -402,7 +399,7 @@ dialog {
 }
 dialog[open] { animation: message-in var(--reveal) var(--ease-out) both; }
 dialog::backdrop { background: #16233385; }
-dialog h2 { margin-bottom: .45rem; font: 2.15rem/1 var(--serif); }
+dialog h2 { margin-bottom: .45rem; font: 650 1.85rem/1.18 var(--font-heading); }
 dialog p { color: var(--muted); overflow-wrap: anywhere; }
 .dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; margin-top: 1.15rem; }
 
@@ -418,19 +415,21 @@ dialog p { color: var(--muted); overflow-wrap: anywhere; }
 }
 
 @media (max-width: 68rem) {
-  .hero-copy h2 { font-size: 3.8rem; }
-  .suggestion-list { grid-template-columns: 1fr; gap: .4rem; }
-  .suggestion.btn { align-items: center; min-height: 2.75rem; padding-block: .45rem; }
-  .suggestion-copy { display: flex; align-items: baseline; flex-wrap: wrap; gap: .08rem .7rem; }
+  .welcome { font-size: clamp(2rem, 5vw, 2.65rem); }
 }
 
 @media (max-width: 48rem) {
   .entry { grid-template-columns: minmax(0, 1fr); }
-
   .workspace {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto minmax(0, 1fr) auto;
   }
+  .workspace:has(.welcome:not([hidden])) {
+    grid-template-rows: auto auto minmax(0, 1fr) 0px;
+  }
+  .workspace:has(.welcome:not([hidden])) .conversation { grid-row: 3; }
+  .workspace:has(.welcome:not([hidden])) .chat-footer { grid-row: 3; }
+  .welcome { margin-bottom: .9rem; font-size: clamp(1.85rem, 7vw, 2.5rem); }
   .chat-header, .conversation, .chat-footer { grid-column: 1; }
   .chat-header { min-height: 3.6rem; }
   .chat-title-icon { display: none; }
@@ -450,21 +449,6 @@ dialog p { color: var(--muted); overflow-wrap: anywhere; }
   .sidebar-header { padding: 0; }
   .sidebar-header .brand { display: none; }
   .sidebar-footer { padding-top: .55rem; }
-
-  .welcome-hero { min-height: 13.25rem; }
-  .welcome-hero::before {
-    background-image: linear-gradient(90deg, var(--navy) 5%, #162333ed 32%, #16233395 75%, #16233330), url("courthouse.webp");
-    background-size: auto, cover;
-  }
-  .hero-copy h2 { font-size: 3.35rem; }
-  .hero-copy p { margin-top: .8rem; }
-}
-
-@media (max-width: 25rem) {
-  .hero-copy h2 { font-size: 2.85rem; }
-  .hero-copy p { font-size: .9375rem; }
-  .welcome-hero { min-height: 12rem; padding: 1.2rem; }
-  .suggestion-copy { display: grid; }
 }
 
 @media (hover: none), (pointer: coarse) {
