@@ -22,3 +22,9 @@ logs/
 .DS_Store
 /.env.production
 /production-data/
+scripts/data/processed/
+.env
+.env.*
+!.env.example
+!.env.production.example
+.modal.toml
