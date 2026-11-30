@@ -280,6 +280,7 @@ The benchmarked training configuration selected for pre-training is:
 | GPU | NVIDIA H200 SXM |
 | Sequence length | 2,048 tokens |
 | Micro-batch size | 32 sequences |
+| Tokens per micro-step | 65,536 |
 | Gradient accumulation | 8 micro-steps |
 | Global batch size | 524,288 tokens |
 | Precision | BF16 |
