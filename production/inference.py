@@ -127,7 +127,7 @@ class LocalModels:
     def answer(self, history, question, emit):
         latest = ("user", question)
         try:
-            route = self.router.submit(self.routing_state(history, question))
+            route = self.router.submit(self.routing_state(question))
             profiles = ROUTES[route]
             context = (latest,)
             if not self.fits(context, profiles):
@@ -159,23 +159,14 @@ class LocalModels:
             sections.append({"profile": profile, "text": text})
         return route, sections
 
-    def routing_state(self, history, question):
+    def routing_state(self, question):
         latest = self.encode_route(f"user: {question}", self.routing_room + 1)
         if len(latest) > self.routing_room:
             # Encode the end independently so the decisive final words survive truncation.
             tail = self.encode_route(question, len(question.encode("utf-8")) + 1)
             half = self.routing_room // 2
             return latest[:half] + tail[-(self.routing_room - half):]
-        prior = []
-        remaining = self.routing_room - len(latest)
-        for index in range(len(history) - 2, -1, -2):
-            pair = history[index:index + 2]
-            encoded = self.encode_route("".join(f"{role}: {text}\n" for role, text in pair), remaining + 1)
-            if len(encoded) > remaining:
-                break
-            prior.append(encoded)
-            remaining -= len(encoded)
-        return [token for turn in reversed(prior) for token in turn] + latest
+        return latest
 
     def close(self):
         self.router.close()

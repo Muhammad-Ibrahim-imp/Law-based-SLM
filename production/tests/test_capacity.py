@@ -58,9 +58,15 @@ class CapacityTests(unittest.TestCase):
         models = LocalModels.__new__(LocalModels)
         models.routing_room = 12
         models.encode_route = lambda text, limit: list(text)[:limit]
-        result = models.routing_state((("user", "older"), ("assistant", "reply")), "A" * 40 + "ENDING")
+        result = models.routing_state("A" * 40 + "ENDING")
         self.assertEqual(len(result), 12)
         self.assertEqual(result[-6:], list("ENDING"))
+
+    def test_routing_state_uses_only_current_question(self):
+        models = LocalModels.__new__(LocalModels)
+        models.routing_room = 32
+        models.encode_route = lambda text, limit: text.split()
+        self.assertEqual(models.routing_state("new question"), ["user:", "new", "question"])
 
     def test_larger_guest_history_and_question_reach_the_model(self):
         class GuestModel:
