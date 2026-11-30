@@ -1,0 +1,86 @@
+services:
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SD1_DOMAIN: ${SD1_DOMAIN:?Set SD1_DOMAIN in .env.production}
+      SD1_UPSTREAM: app:8000
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./production/Caddyfile:/etc/caddy/Caddyfile:ro
+      - tls_data:/data
+      - tls_config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    networks:
+      edge:
+        ipv4_address: 172.29.81.2
+
+  app:
+    build:
+      context: .
+      dockerfile: production/Dockerfile
+    restart: unless-stopped
+    stop_grace_period: 150s
+    environment:
+      SD1_PUBLIC_ORIGIN: https://${SD1_DOMAIN:?Set SD1_DOMAIN in .env.production}
+      SD1_GOOGLE_CLIENT_ID: ${SD1_GOOGLE_CLIENT_ID:-}
+      SD1_GOOGLE_CLIENT_SECRET: ${SD1_GOOGLE_CLIENT_SECRET:-}
+      SD1_OLLAMA_ORIGIN: http://ollama:11434
+      SD1_DATABASE: /data/chat.sqlite3
+      SD1_CONTEXT_TOKENS: ${SD1_CONTEXT_TOKENS:-16384}
+      SD1_ROUTING_TOKENS: ${SD1_ROUTING_TOKENS:-1024}
+      SD1_MAX_ACTIVE: ${SD1_MAX_ACTIVE:-30}
+      SD1_PER_USER_ACTIVE: ${SD1_PER_USER_ACTIVE:-2}
+      FORWARDED_ALLOW_IPS: 172.29.81.2
+    volumes:
+      - chat_data:/data
+      - chat_backups:/backups
+      - ./results/qwen-demo:/app/results/qwen-demo:ro
+      - ./results/laya_routing/c-20261115-finalist-02/runtime/3a38cbe83f6ef556f3125fb0065fdc5a55d05792:/app/results/laya_routing/c-20261115-finalist-02/runtime/3a38cbe83f6ef556f3125fb0065fdc5a55d05792:ro
+      - ./results/laya_routing/c-20261115-finalist-02/final/final-inference:/app/results/laya_routing/c-20261115-finalist-02/final/final-inference:ro
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >-
+          import os,urllib.request,urllib.parse;
+          origin=urllib.parse.urlsplit(os.environ['SD1_PUBLIC_ORIGIN']);
+          urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:8000/health',
+          headers={'Host':origin.netloc}), timeout=3).close()
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 90s
+    depends_on:
+      - ollama
+    networks: [edge, inference]
+
+  ollama:
+    image: ollama/ollama:0.40.18
+    restart: unless-stopped
+    environment:
+      OLLAMA_CONTEXT_LENGTH: ${SD1_CONTEXT_TOKENS:-16384}
+      OLLAMA_NUM_PARALLEL: ${SD1_OLLAMA_PARALLEL:-2}
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks: [inference]
+
+networks:
+  edge:
+    ipam:
+      config:
+        - subnet: 172.29.81.0/24
+  inference:
+
+volumes:
+  tls_data:
+  tls_config:
+  chat_data:
+  chat_backups:
+  ollama_data:

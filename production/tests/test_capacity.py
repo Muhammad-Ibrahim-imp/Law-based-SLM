@@ -1,0 +1,86 @@
+"""Verify burst handling with small, isolated test fixtures."""
+
+import tempfile
+import unittest
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from threading import Barrier
+
+from fastapi.testclient import TestClient
+
+from production.app import create_app
+from production.config import Settings
+from production.inference import LocalModels, RoutingBatcher
+
+
+class CapacityTests(unittest.TestCase):
+    def test_thirty_password_requests_per_burst(self):
+        with tempfile.TemporaryDirectory() as directory:
+            origin = "https://capacity.test"
+            settings = Settings(origin, "", "", Path(directory) / "accounts.sqlite3")
+            for action, expected in (("signup", 201), ("signin", 200)):
+                # A fresh limiter for the second burst, using the same saved accounts.
+                with TestClient(create_app(settings, models=object()), base_url=origin) as client:
+                    start = Barrier(30)
+
+                    def attempt(index):
+                        start.wait(timeout=15)
+                        return client.post(
+                            f"/auth/{action}", headers={"Origin": origin},
+                            json={"username": f"tester_{index}", "password": "temporary test password"},
+                        ).status_code
+
+                    with ThreadPoolExecutor(max_workers=30) as pool:
+                        self.assertEqual(list(pool.map(attempt, range(30))), [expected] * 30)
+
+    def test_router_keeps_thirty_results_in_order(self):
+        seen = []
+
+        def classify(states):
+            seen.extend(states)
+            return [str(state[0]) for state in states]
+
+        batcher = RoutingBatcher(classify, 30)
+        try:
+            start = Barrier(30)
+
+            def route(index):
+                start.wait(timeout=15)
+                return batcher.submit([index])
+
+            with ThreadPoolExecutor(max_workers=30) as pool:
+                self.assertEqual(list(pool.map(route, range(30))), [str(i) for i in range(30)])
+            self.assertEqual(sorted(seen), [[i] for i in range(30)])
+        finally:
+            batcher.close()
+
+    def test_routing_keeps_end_of_long_question(self):
+        models = LocalModels.__new__(LocalModels)
+        models.routing_room = 12
+        models.encode_route = lambda text, limit: list(text)[:limit]
+        result = models.routing_state("A" * 40 + "ENDING")
+        self.assertEqual(len(result), 12)
+        self.assertEqual(result[-6:], list("ENDING"))
+
+    def test_routing_state_uses_only_current_question(self):
+        models = LocalModels.__new__(LocalModels)
+        models.routing_room = 32
+        models.encode_route = lambda text, limit: text.split()
+        self.assertEqual(models.routing_state("new question"), ["user:", "new", "question"])
+
+    def test_larger_guest_history_and_question_reach_the_model(self):
+        class GuestModel:
+            def answer(self, history, question, emit):
+                self.observed = len(history), len(question)
+                return "None", [{"profile": "general", "text": "OK"}]
+
+        with tempfile.TemporaryDirectory() as directory:
+            origin = "https://capacity.test"
+            settings = Settings(origin, "", "", Path(directory) / "accounts.sqlite3")
+            model = GuestModel()
+            history = [{"role": role, "text": "x" * 1500} for _ in range(20) for role in ("user", "assistant")]
+            with TestClient(create_app(settings, models=model), base_url=origin) as client:
+                response = client.post("/api/guest/messages", headers={"Origin": origin},
+                                       json={"history": history, "question": "x" * 12000})
+            self.assertIn("event: done", response.text)
+            self.assertEqual(model.observed, (40, 12000))

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laya server architecture</title>
+<style>
+:root{--paper:#f8f6f0;--surface:#fffcf7;--zone:#efebe2;--ink:#162333;--muted:#53606c;--rule:#dcd5c8;--accent:#795326;--tint:#f1e7d7}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1392px;margin:auto;padding:clamp(16px,3vw,40px)}
+h1{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(32px,5vw,56px);font-weight:400;margin:0 0 8px;line-height:1.04}
+header p{margin:0 0 20px;color:var(--muted);max-width:70ch}.diagram-scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+svg{min-width:1280px;width:100%;height:auto;display:block}.board{fill:var(--surface)}.boundary{fill:var(--zone);fill-opacity:.58;stroke:var(--rule)}
+.node,.store,.focus{fill:var(--surface);stroke:var(--rule)}.store{fill:var(--zone)}.focus{fill:var(--tint);stroke:var(--accent)}
+.edge,.external{stroke:var(--muted);stroke-width:1.5}.external{stroke-dasharray:5 4}.tip{fill:var(--muted)}
+.name{font-size:18px;font-weight:650;fill:var(--ink)}.body{font-size:13px;fill:var(--ink)}
+.tech,.label,.boundary-title{font-family:ui-monospace,Consolas,monospace;fill:var(--muted)}.tech{font-size:11px}.label{font-size:10px;text-anchor:middle;letter-spacing:.035em}.label-mask{fill:var(--surface)}
+.boundary-title{font-size:10px;font-weight:700;letter-spacing:.14em}.note-title{font-size:14px;fill:var(--accent);font-weight:650}.note{font-size:13px;fill:var(--ink)}
+@media print{body{background:white}main{padding:0}.diagram-scroll{overflow:visible}svg{min-width:0}}
+</style>
+</head>
+<body><main>
+<header><h1>Laya server architecture</h1><p>How SD‑1 signs users in, chooses a legal profile, streams replies, and saves chat history.</p></header>
+<div class="diagram-scroll" tabindex="0" aria-label="Scrollable architecture diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="laya-server-architecture-title laya-server-architecture-desc">
+<title id="laya-server-architecture-title">Laya server architecture</title>
+<desc id="laya-server-architecture-desc">FastAPI receives browser chats through HTTPS, verifies account sessions, uses a local Laya classifier to select Qwen profiles, streams replies, and saves completed signed-in turns to SQLite.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path class="tip" d="M0 0 L8 4 L0 8 Z"/></marker><marker id="return" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="tip" d="M0 0 L8 4 L0 8 Z"/></marker></defs>
+<rect class="board" x="0" y="0" width="1280" height="720"/>
+<rect class="boundary" x="16" y="160" width="1248" height="544" rx="8"/>
+<text x="36" y="182" class="boundary-title">ONE SERVER HOST</text>
+<line x1="380" y1="90" x2="468" y2="90" class="edge" marker-end="url(#arrow)" marker-start="url(#return)"/><rect x="404.5" y="65" width="39" height="14" rx="2" class="label-mask"/><text x="424" y="76" class="label">HTTPS</text>
+<line x1="640" y1="144" x2="640" y2="200" class="edge" marker-end="url(#arrow)" marker-start="url(#return)"/><rect x="664" y="162" width="72" height="14" rx="2" class="label-mask"/><text x="700" y="173" class="label">CHAT + SSE</text>
+<line x1="1072" y1="200" x2="1072" y2="144" class="external" marker-end="url(#arrow)" marker-start="url(#return)"/><rect x="1103.7" y="163" width="78.6" height="14" rx="2" class="label-mask"/><text x="1143" y="174" class="label">GOOGLE FLOW</text>
+<line x1="812" y1="264" x2="900" y2="264" class="edge" marker-end="url(#arrow)"/><rect x="829.9" y="237" width="52.199999999999996" height="14" rx="2" class="label-mask"/><text x="856" y="248" class="label">SIGN-IN</text>
+<line x1="1072" y1="328" x2="1072" y2="392" class="edge" marker-end="url(#arrow)"/><rect x="1100.6" y="352" width="58.8" height="14" rx="2" class="label-mask"/><text x="1130" y="363" class="label">SESSIONS</text>
+<line x1="640" y1="328" x2="640" y2="392" class="edge" marker-end="url(#arrow)" marker-start="url(#return)"/><rect x="666" y="352" width="72" height="14" rx="2" class="label-mask"/><text x="702" y="363" class="label">JOBS + SSE</text>
+<line x1="468" y1="456" x2="380" y2="456" class="edge" marker-end="url(#arrow)" marker-start="url(#return)"/><rect x="404.5" y="429" width="39" height="14" rx="2" class="label-mask"/><text x="424" y="440" class="label">ROUTE</text>
+<line x1="812" y1="456" x2="900" y2="456" class="edge" marker-end="url(#arrow)"/><rect x="823.3" y="429" width="65.4" height="14" rx="2" class="label-mask"/><text x="856" y="440" class="label">SAVE TURN</text>
+<line x1="640" y1="520" x2="640" y2="580" class="edge" marker-end="url(#arrow)" marker-start="url(#return)"/><rect x="665.6" y="541" width="58.8" height="14" rx="2" class="label-mask"/><text x="695" y="552" class="label">GENERATE</text>
+<path d="M 780,328 V 344 Q 780,352 788,352 H 932 Q 940,352 940,360 V 392" fill="none" class="edge" marker-end="url(#arrow)"/>
+<rect x="805" y="331" width="100" height="14" rx="2" class="label-mask"/><text x="855" y="342" class="label">LOAD OWN CHAT</text>
+<g aria-label="Browser"><rect x="36" y="36" width="344" height="108" rx="8" class="node"/><text x="52" y="63" class="name">Browser</text><text x="52" y="83" class="tech">Phone, tablet, or computer</text><text x="52" y="105" class="body">Username and password, Google, or guest</text><text x="52" y="122" class="body">Guest history stays in the open tab.</text></g>
+<g aria-label="HTTPS entry"><rect x="468" y="36" width="344" height="108" rx="8" class="node"/><text x="484" y="63" class="name">HTTPS entry</text><text x="484" y="83" class="tech">srv.us + OpenSSH  /  Caddy + Docker</text><text x="484" y="105" class="body">Laptop tunnel reconnects after a drop.</text><text x="484" y="122" class="body">Caddy is the HTTPS entry for Docker.</text></g>
+<g aria-label="Google Identity"><rect x="900" y="36" width="344" height="108" rx="8" class="node"/><text x="916" y="63" class="name">Google Identity</text><text x="916" y="83" class="tech">Optional · OAuth 2.0 / OpenID Connect</text><text x="916" y="105" class="body">User signs in at Google.</text><text x="916" y="122" class="body">Public callback must be registered.</text></g>
+<g aria-label="App server"><rect x="468" y="200" width="344" height="128" rx="8" class="node"/><text x="484" y="227" class="name">App server</text><text x="484" y="247" class="tech">FastAPI + Uvicorn</text><text x="484" y="269" class="body">Serves the chat and checks requests.</text><text x="484" y="286" class="body">Checks chat ownership, loads saved turns,</text><text x="484" y="303" class="body">and streams text, completion, or errors.</text></g>
+<g aria-label="Sign-in and sessions"><rect x="900" y="200" width="344" height="128" rx="8" class="node"/><text x="916" y="227" class="name">Sign-in and sessions</text><text x="916" y="247" class="tech">Server-side auth · secure HTTPS cookie</text><text x="916" y="269" class="body">Google uses PKCE and a one-use state.</text><text x="916" y="286" class="body">Argon2id Â· 30 requests, 4 hash workers.</text><text x="916" y="303" class="body">Client secret stays in server config.</text></g>
+<g aria-label="Laya router"><rect x="36" y="392" width="344" height="128" rx="8" class="focus"/><text x="52" y="419" class="name">Laya router</text><text x="52" y="439" class="tech">Fine-tuned ModernBERT · PyTorch on CPU</text><text x="52" y="461" class="body">Batches up to 30 independent prompts.</text><text x="52" y="478" class="body">1,024 tokens by default, including labels.</text><text x="52" y="495" class="body">Family, Criminal, Both, or None.</text></g>
+<g aria-label="Reply workers"><rect x="468" y="392" width="344" height="128" rx="8" class="node"/><text x="484" y="419" class="name">Reply workers</text><text x="484" y="439" class="tech">Python thread pool + event queue</text><text x="484" y="461" class="body">30 shared jobs, including guests.</text><text x="484" y="478" class="body">2 per account, 1 per saved chat.</text><text x="484" y="495" class="body">Selects recent complete turns for Qwen.</text></g>
+<g aria-label="SQLite database"><rect x="900" y="392" width="344" height="128" rx="8" class="store"/><text x="916" y="419" class="name">SQLite database</text><text x="916" y="439" class="tech">WAL · durable storage on one host</text><text x="916" y="461" class="body">Stores accounts, session hashes and chats.</text><text x="916" y="478" class="body">Writes the question and reply together.</text><text x="916" y="495" class="body">Guest turns stay out of the database.</text></g>
+<g aria-label="Answer generation"><rect x="468" y="580" width="344" height="104" rx="8" class="focus"/><text x="484" y="607" class="name">Answer generation</text><text x="484" y="627" class="tech">Ollama · Qwen3.5 0.8B</text><text x="484" y="649" class="body">One model, three distinct profile prompts.</text><text x="484" y="666" class="body">16,384-token window · up to 256 reply tokens.</text></g>
+<text x="36" y="570" class="note-title">How profiles share memory</text>
+<text x="36" y="593" class="note">The app gives each selected profile the same</text>
+<text x="36" y="612" class="note">recent chat and its own role instructions.</text>
+<text x="36" y="631" class="note">Earlier saved turns stay in SQLite when</text>
+<text x="36" y="650" class="note">they no longer fit in the model window.</text>
+<text x="900" y="570" class="note-title">What the routing labels do</text>
+<text x="900" y="593" class="note">Family and Criminal each choose one profile.</text>
+<text x="900" y="612" class="note">Both runs family, then criminal, and combines replies.</text>
+<text x="900" y="631" class="note">None uses the general profile.</text>
+<text x="900" y="660" class="tech">Dashed line = optional Google sign-in</text>
+</svg></div></main></body></html>
