@@ -36,6 +36,7 @@ services:
       LEGAL_EMBEDDING_REVISION: ${LEGAL_EMBEDDING_REVISION:-tag}
       LEGAL_QDRANT_URL: http://qdrant:6333
       LEGAL_QDRANT_COLLECTION: ${LEGAL_QDRANT_COLLECTION:-legal_chunks}
+      LEGAL_COVERAGE_REPORT: ${LEGAL_COVERAGE_REPORT:-/app/reports/legal_rag/coverage.json}
       SD1_DATABASE: /data/chat.sqlite3
       SD1_MAX_ACTIVE: ${SD1_MAX_ACTIVE:-30}
       SD1_PER_USER_ACTIVE: ${SD1_PER_USER_ACTIVE:-2}

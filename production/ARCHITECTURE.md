@@ -1,5 +1,9 @@
 # Legal RAG architecture and runbook
 
+See the [architecture diagram](rag-architecture.html) for the offline build and request paths.
+
+The local candidate contains 4,231 points and uses corpus SHA-256 `0294cc1b4bf1d1d5af70a5fb13389f31d80ad9dfb5c4c4f0c96492f1b9ffc1d8`. The model-free rollback check switched a temporary embedded Qdrant alias from the previous 4,129-point collection to the candidate and back. Use `python -m scripts.check_legal_snapshot_rollback --path <directory> <previous-version> <candidate-version>` for embedded Qdrant or `--url` for a staging server. The check verifies the target and point count after each switch and removes its temporary alias. Public deployment and lawyer-reviewed evaluation remain separate release checks.
+
 ## Request flow
 
 ```mermaid
