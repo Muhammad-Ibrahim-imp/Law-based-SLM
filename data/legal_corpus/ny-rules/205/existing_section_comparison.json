@@ -1,0 +1,38 @@
+{
+  "capture_sha256": "498ecbdbc4a5c4c32bd6c06752d8892e2c7a43894beb432d50579a0f1d2c3efc",
+  "preserved_sources": [
+    {
+      "section_id": "205/19",
+      "source_url": "https://www.nycourts.gov/rules/part-205-uniform-rules-family-court",
+      "source_title": "Financial Eligibility for Publicly Funded Counsel",
+      "captured_text_sha256": "cdd85282c1e4c7f06bbd7cfb8cce5608ff654e9ea3d528c79a288d8207952c67",
+      "captured_text_bytes": 8720,
+      "preserved_file": "ny-rules/legacy/22NYCRR-205.19.txt",
+      "preserved_file_sha256": "4ab6375535820aeaf386e768b2ba3f29170e86fbe806a256260ba64b01341f88",
+      "preserved_file_bytes": 8743,
+      "exact_text_match": false,
+      "whitespace_normalized_body_match": false,
+      "first_body_difference": {
+        "capture": "-c or 722-d of the County Law, respectively. g) Nothing in this rule shall impair or preve",
+        "preserved": "-c or 722-d of the County Law, respectively. (g) Nothing in this rule shall impair or preve"
+      },
+      "effective_date": "2022-09-28",
+      "reconciliation": "Retain the preserved standalone section text. Current Part page capture differs at the final subdivision label: capture has 'g)' and preserved file has '(g)'."
+    },
+    {
+      "section_id": "205/43",
+      "source_url": "https://www.nycourts.gov/rules/part-205-uniform-rules-family-court",
+      "source_title": "Hearings to determine willful nonpayment of child support",
+      "captured_text_sha256": "a3bef4ed2f07e60f611ac7444d59037ab0e5c2d142f79fa433c04ac53d145cda",
+      "captured_text_bytes": 2826,
+      "preserved_file": "ny-rules/legacy/22NYCRR-205.43.txt",
+      "preserved_file_sha256": "f40b847e0b207c5e261e68d334b3be692d4472dfb2cb097bd91ade3dbdb8f20f",
+      "preserved_file_bytes": 2834,
+      "exact_text_match": false,
+      "whitespace_normalized_body_match": true,
+      "first_body_difference": null,
+      "effective_date": "2026-01-05",
+      "reconciliation": "Retain the preserved standalone section text; normalized body text matches. Title capitalization and hyphenation differ."
+    }
+  ]
+}

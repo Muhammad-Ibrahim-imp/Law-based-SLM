@@ -1,0 +1,786 @@
+{
+  "sources": [
+    {
+      "url": "https://www.nycourts.gov/rules/rules-amendments",
+      "scope": "Current amendments page; entries for §§ 205.3(c), 205.27, 205.37(c), and 205.43.",
+      "retrieved_at_utc": "2026-12-05"
+    },
+    {
+      "url": "https://www.nycourts.gov/rules/rules-amendments-archive",
+      "scope": "Official archive; every Part 205 entry found on the page, 2003–2016.",
+      "retrieved_at_utc": "2026-12-05"
+    },
+    {
+      "url": "https://www.nycourts.gov/rules/requests-public-comment",
+      "scope": "Official proposals/adoption records for §§ 205.19, 205.3, 205.27, 205.37, and 205.43.",
+      "retrieved_at_utc": "2026-12-05"
+    }
+  ],
+  "generated_from": "amendment_history.json",
+  "operative_section_count": 76,
+  "sections_with_listed_events": 35,
+  "sections_with_verified_effective_date": 6,
+  "sections": [
+    {
+      "section_id": "205/1",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/2",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/3",
+      "special_status": "operative",
+      "event_count_found": 3,
+      "latest_listed_action_date": "2026-01-07",
+      "latest_listed_action_change": "amended in case-transfer/assignment rule changes",
+      "latest_verified_effective_date": "2026-01-20",
+      "latest_effective_source_url": "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-AO.13.26.pdf",
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/4",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/5",
+      "special_status": "operative",
+      "event_count_found": 3,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/6",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/7",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2005-10-26",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/7-a",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2011-05-25",
+      "latest_listed_action_change": "amended §§ 205.7-a and 205.12; added § 205.29",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/7-b",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2016-03-28",
+      "latest_listed_action_change": "added",
+      "latest_verified_effective_date": "2016-04-01",
+      "latest_effective_source_url": "https://www.nycourts.gov/rules/rules-amendments-archive",
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/8",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/9",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/10",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/11",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/12",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2011-05-25",
+      "latest_listed_action_change": "amended §§ 205.7-a and 205.12; added § 205.29",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/13",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/14",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/15",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2005-10-26",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/16",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/17",
+      "special_status": "operative",
+      "event_count_found": 3,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/18",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/19",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2022-09-28",
+      "latest_listed_action_change": "added",
+      "latest_verified_effective_date": "2022-09-28",
+      "latest_effective_source_url": "https://www.nycourts.gov/LegacyPDFS/rules/comments/orders/AO220.pdf",
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/20",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/21",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/22",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/23",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/24",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/25",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/26",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/27",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2026-01-07",
+      "latest_listed_action_change": "amended in case-transfer/assignment rule changes",
+      "latest_verified_effective_date": "2026-01-20",
+      "latest_effective_source_url": "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-AO.13.26.pdf",
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/28",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/29",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2011-05-25",
+      "latest_listed_action_change": "amended §§ 205.7-a and 205.12; added § 205.29",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/30",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/31",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/32",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2013-11-21",
+      "latest_listed_action_change": "amended subdivision (c)(1)(i)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/33",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2003-08-11",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/34",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2003-08-11",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/35",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2003-08-11",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/36",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2003-08-11",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/37",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2025-09-30",
+      "latest_listed_action_change": "amended subdivision (c) to remove 'poor person' terminology",
+      "latest_verified_effective_date": "2025-11-10",
+      "latest_effective_source_url": "https://www.nycourts.gov/LegacyPDFS/RULES/chiefadmin/AO%20278.25-Signed%20Letter%20to%20DOS.pdf",
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/38",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/39",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/40",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/41",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/42",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/43",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2025-11-17",
+      "latest_listed_action_change": "amended time deadlines for child support violation proceedings",
+      "latest_verified_effective_date": "2026-01-05",
+      "latest_effective_source_url": "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-AO.294.25.pdf",
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/44",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/48",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2008-09-24",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/49",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/50",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/51",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/52",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/53",
+      "special_status": "operative",
+      "event_count_found": 4,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/54",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/55",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/56",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/57",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/58",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/59",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/60",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/61",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/62",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2005-10-26",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/64",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/65",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/66",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2007-11-16",
+      "latest_listed_action_change": "amended subdivision (a)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/67",
+      "special_status": "operative",
+      "event_count_found": 2,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/70",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/71",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/72",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/73",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/74",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/80",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/81",
+      "special_status": "operative",
+      "event_count_found": 3,
+      "latest_listed_action_date": "2010-10-05",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/82",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/83",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2005-10-26",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    },
+    {
+      "section_id": "205/85",
+      "special_status": "operative",
+      "event_count_found": 0,
+      "latest_listed_action_date": null,
+      "latest_listed_action_change": null,
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Archive/public-comment search yielded no dated event for this section; this is not proof of no historical amendment."
+    },
+    {
+      "section_id": "205/86",
+      "special_status": "operative",
+      "event_count_found": 1,
+      "latest_listed_action_date": "2007-02-13",
+      "latest_listed_action_change": "amended (subsections unspecified)",
+      "latest_verified_effective_date": null,
+      "latest_effective_source_url": null,
+      "history_coverage_note": "Dates are limited to official listed events; action date and effective date are distinct fields."
+    }
+  ],
+  "limitations": "Coverage summaries should be generated from events: latest verified effective date only when an official source states it; latest action date is separately retained. Absence of a listed event is not evidence that a section has never been amended. The archive page yielded 11 entries from 2003–2016; the current page/comment records yielded the listed 2022–2026 entries."
+}

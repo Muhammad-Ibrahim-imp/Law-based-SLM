@@ -1,0 +1,369 @@
+{
+  "publisher": "New York Courts",
+  "retrieved_at_utc": "2026-12-05T11:08:23Z",
+  "page_url": "https://www.nycourts.gov/rules/part-200-uniform-rules-courts-exercising-criminal-jurisdiction",
+  "completeness": "All text from the official page's 268 extracted lines was captured. Current page renders sections 200.1-200.16, 200.20-200.26, 200.27, 200.28-200.40. It does not render 200.17-200.19. Reserved labels: 200.27 (duplicate with active .27 below), 200.28-.29, 200.34-.39. The current page also repeats active 200.27 after a [Reserved] label; active section retained for chunking, both preserved in capture. Of the present sections, 200.25 is quarantined for unresolved 1..20; 200.23 is retained source-verbatim despite page-rendered spelling defects; 200.26 is admitted after full signed-order crosswalk and glyph repair. Section 200.9-a was already in the corpus and is excluded from pending chunks.",
+  "sections": [
+    {
+      "section_id": "200/1",
+      "section": "200.1",
+      "title": "Application; definitions",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/2",
+      "section": "200.2",
+      "title": "Terms and parts of court",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/3",
+      "section": "200.3",
+      "title": "Papers filed in a criminal court; form",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/4",
+      "section": "200.4",
+      "title": "Submission of papers to judge of a criminal court",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/5",
+      "section": "200.5",
+      "title": "Appearance of counsel in criminal actions",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/6",
+      "section": "200.6",
+      "title": "Engagement of counsel",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/7",
+      "section": "200.7",
+      "title": "Authorization to administer oaths",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/8",
+      "section": "200.8",
+      "title": "Official forms",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/9",
+      "section": "200.9",
+      "title": "Certificate of relief from disabilities; notification of eligibility",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/9-a",
+      "section": "200.9-a",
+      "title": "Electronic Appearances",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/10",
+      "section": "200.10",
+      "title": "Applicability of sections 200.10-200.14.",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/11",
+      "section": "200.11",
+      "title": "Assignment of criminal actions",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/12",
+      "section": "200.12",
+      "title": "Preliminary conference",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/13",
+      "section": "200.13",
+      "title": "Impaneling of grand juries",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/14",
+      "section": "200.14",
+      "title": "Transfer of indictments between superior courts",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/15",
+      "section": "200.15",
+      "title": "Appointment of a special district attorney",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/16",
+      "section": "200.16",
+      "title": "Issuance of Order Confirming Disclosure and Notice Obligations",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible",
+      "note": "Captured prosecutor equals artifact repaired to apostrophe based on AO/393/19."
+    },
+    {
+      "section_id": "200/20",
+      "section": "200.20",
+      "title": "Applicability of sections 200.20-200.22",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/21",
+      "section": "200.21",
+      "title": "Procedure in local criminal courts; local court rules",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/22",
+      "section": "200.22",
+      "title": "Assignment of criminal actions",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/23",
+      "section": "200.23",
+      "title": "Recordkeeping requirements for town and village courts",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible_source_verbatim",
+      "note": "Current official page renders defendent and diposition; retained verbatim without normalization."
+    },
+    {
+      "section_id": "200/24",
+      "section": "200.24",
+      "title": "Recordkeeping in city courts",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/25",
+      "section": "200.25",
+      "title": "Procedure for Accepting Guilty Pleas by Mail in the New York City Criminal Court",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "quarantined",
+      "note": "Current official page/standalone section page renders 1..20 in CPL citation. No signed amendment text was found to establish the intended characters; omitted from pending chunks."
+    },
+    {
+      "section_id": "200/26",
+      "section": "200.26",
+      "title": "Issuance of certain securing orders in town and village courts; duties of the court, assignment of and notification to counsel; notification to pretrial services agency",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible_after_official_order_crosswalk",
+      "note": "Full subdivisions (a)-(i) crosswalked against official signed 200-25_amend.pdf; current section is renumbered 200.26. Captured damaged citation glyphs repaired only to signed order text."
+    },
+    {
+      "section_id": "200/27",
+      "section": "200.27",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/27",
+      "section": "200.27",
+      "title": "Issuance of Order Confirming Disclosure and Notice Obligations",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "active_text_selected",
+      "note": "Captured prosecutor equals artifact repaired to apostrophe based on AO/393/19."
+    },
+    {
+      "section_id": "200/28",
+      "section": "200.28",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/29",
+      "section": "200.29",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/30",
+      "section": "200.30",
+      "title": "Applicability of sections 200.30-200.33",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/31",
+      "section": "200.31",
+      "title": "Judges who may stay judgment pending appeal to county court",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/32",
+      "section": "200.32",
+      "title": "Duration of order staying or suspending execution of judgment",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/33",
+      "section": "200.33",
+      "title": "Perfection of criminal appeals",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    },
+    {
+      "section_id": "200/34",
+      "section": "200.34",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/35",
+      "section": "200.35",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/36",
+      "section": "200.36",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/37",
+      "section": "200.37",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/38",
+      "section": "200.38",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/39",
+      "section": "200.39",
+      "title": "[Reserved]",
+      "inventory_status": "reserved",
+      "chunking": "inventory_only"
+    },
+    {
+      "section_id": "200/40",
+      "section": "200.40",
+      "title": "Obligation of the court to advise of right to counsel on people's appeal",
+      "inventory_status": "present_on_current_official_page",
+      "chunking": "eligible"
+    }
+  ],
+  "absent_section_numbers": [
+    "200.17",
+    "200.18",
+    "200.19"
+  ],
+  "reserved": [
+    "200.27 (listed as reserved and then as active; current page rendering conflict)",
+    "200.28",
+    "200.29",
+    "200.34",
+    "200.35",
+    "200.36",
+    "200.37",
+    "200.38",
+    "200.39"
+  ],
+  "history": [
+    {
+      "sections": [
+        "200.4"
+      ],
+      "amendment": "Amended Dec. 20, 2019; effective Jan. 1, 2020.",
+      "source": "https://www.nycourts.gov/rules/rules-amendments-archive"
+    },
+    {
+      "sections": [
+        "200.16",
+        "200.27"
+      ],
+      "amendment": "Added Nov. 6, 2017, effective Jan. 1, 2018; amended Dec. 20, 2019, effective Jan. 1, 2020.",
+      "sources": [
+        "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/AO-291-17.pdf",
+        "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/AO-393-19.pdf",
+        "https://www.nycourts.gov/rules/rules-amendments-archive"
+      ]
+    },
+    {
+      "sections": [
+        "200.25",
+        "200.26"
+      ],
+      "amendment": "Archive says 200.25 added Mar. 22, 2005; 200.25 revised and 200.26 added Aug. 1, 2005. Archive does not specify effective dates.",
+      "source": "https://www.nycourts.gov/rules/rules-amendments-archive"
+    },
+    {
+      "sections": [
+        "200.9-a"
+      ],
+      "amendment": "Provisional rule effective July 8, 2025 under AO/163/25; revised under AO/295/25. AO letter states effective Jan. 5, 2026; amendments index says added Nov. 17, 2025 effective Jan. 6, 2026. Existing NY Register snapshot manifest reports Jan. 5, 2026. Discrepancy retained, not normalized.",
+      "sources": [
+        "https://www.nycourts.gov/legacypdfs/press/pdfs/AdministrativeOrder-CAJ-163-2025-CPLSection182-ElectronicAppearances-070725.pdf",
+        "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-A.O.295.25.pdf",
+        "https://www.nycourts.gov/rules/rules-amendments"
+      ]
+    }
+  ],
+  "quarantined_sections": [
+    "200.25: unverified 1..20 CPL citation artifact."
+  ],
+  "text_reconciliation": [
+    {
+      "section": "200.26",
+      "finding": "All subdivisions (a)-(i) in the captured section match the official signed order text after renumbering the order's §200.25 to current §200.26. Corrected only damaged captured glyphs in CPL references and County Law citation; no substantive mismatch found.",
+      "source": "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/200-25_amend.pdf"
+    },
+    {
+      "sections": [
+        "200.16",
+        "200.27"
+      ],
+      "finding": "Replaced captured prosecutor equals artifact with apostrophe; AO/393/19 final text supports the spelling. Source capture remains unchanged.",
+      "source": "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/AO-393-19.pdf"
+    },
+    {
+      "section": "200.23",
+      "finding": "Current official page renders defendent and diposition; these are retained source-verbatim without normalization."
+    },
+    {
+      "section": "200.25",
+      "finding": "Current official page and standalone section page render 1..20; no signed amendment text was found to resolve the apparent citation defect. Section quarantined and omitted from pending chunks.",
+      "source": "https://www.nycourts.gov/rules/rule/section-20025-procedure-accepting-guilty-pleas-mail-new-york-city-criminal-court"
+    }
+  ]
+}
