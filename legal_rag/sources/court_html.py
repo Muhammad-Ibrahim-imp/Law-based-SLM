@@ -49,11 +49,12 @@ def sections(source, payload: bytes):
         end = heads[i + 1].start() if i + 1 < len(heads) else len(text)
         body = text[match.start():end].strip()
         body = re.sub(r"\n{3,}", "\n\n", body)
-        if len(body) >= 30:
-            heading = match.group(1).strip()
-        if source.law_code == "202" and not (re.search(r"202\.16(?:-[a-z])?\b", heading, re.I) or "matrimonial" in heading.lower()):
+        if len(body) < 30:
             continue
-            yield f"{prefix} § {heading}", body, "unknown", None, {
-                "source_version": "Official New York Courts web page at retrieval; version date not stated",
-                "status_basis": "The source page does not provide item-level status metadata",
-            }
+        heading = match.group(1).strip()
+        if source.law_code == "202" and not (re.search(r"\b202\.16(?:-[a-z])?(?![\w-])", heading, re.I) or "matrimonial" in heading.lower()):
+            continue
+        yield f"{prefix} § {heading}", body, "unknown", None, {
+            "source_version": "Official New York Courts web page at retrieval; version date not stated",
+            "status_basis": "The source page does not provide item-level status metadata",
+        }

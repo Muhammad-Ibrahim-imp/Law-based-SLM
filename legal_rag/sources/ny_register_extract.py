@@ -8,8 +8,8 @@ import re
 _RULES = {
     "NY-205.19": {
         "citation": "22 NYCRR § 205.19",
-        "status_basis": "Promulgated Oct. 26, 2022, effective immediately; current New York Courts Part 205 page confirms the complete section text.",
-        "effective_date": "2022-10-26",
+        "status_basis": "AO/220/22 adopted and took effect September 28, 2022. The October 26 State Register notice was published later.",
+        "effective_date": "2022-09-28",
         "source_document_url": "https://dos.ny.gov/system/files/documents/2022/10/fe1cb28b-633a-4add-8418-052b3bb40d9b.102622.pdf",
     },
     "NY-205.43": {
