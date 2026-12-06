@@ -6,6 +6,10 @@ param(
     [int]$Port = 8082,
     [string]$PublicOrigin,
     [string]$Database = "production-data/chat.sqlite3",
+    [ValidateRange(1,128)]
+    [int]$MaxActive,
+    [ValidateRange(4096,262144)]
+    [int]$ContextTokens,
     [switch]$TrustLoopbackProxy
 )
 
@@ -45,6 +49,8 @@ $variables = @{
     SD1_OLLAMA_ORIGIN = "http://127.0.0.1:11434"
     SD1_DATABASE = $Database
 }
+if ($PSBoundParameters.ContainsKey("MaxActive")) { $variables.SD1_MAX_ACTIVE = [string]$MaxActive }
+if ($PSBoundParameters.ContainsKey("ContextTokens")) { $variables.SD1_CONTEXT_TOKENS = [string]$ContextTokens }
 $previous = @{}
 foreach ($name in $variables.Keys) {
     $previous[$name] = [Environment]::GetEnvironmentVariable($name)

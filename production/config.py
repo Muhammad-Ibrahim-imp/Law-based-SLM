@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parent.parent
+MAX_ACTIVE_REPLIES = 128  # Leave room below the launchers' 160-connection limit.
 
 
 def google_client_secret_from_env():
@@ -53,8 +54,8 @@ class Settings:
             raise ValueError("Use HTTPS for any public origin.")
         if bool(self.google_client_id) != bool(self.google_client_secret):
             raise ValueError("Set both Google OAuth credentials or leave both blank.")
-        if not 1 <= self.per_user_active <= self.max_active <= 30:
-            raise ValueError("Set 1 <= per-user request limit <= total request limit <= 30.")
+        if not 1 <= self.per_user_active <= self.max_active <= MAX_ACTIVE_REPLIES:
+            raise ValueError(f"Set 1 <= SD1_PER_USER_ACTIVE <= SD1_MAX_ACTIVE <= {MAX_ACTIVE_REPLIES}.")
         if not 4096 <= self.context_tokens <= 262144 or not 512 <= self.routing_tokens <= 8192:
             raise ValueError("Set Qwen context to 4096â€“262144 and Laya context to 512â€“8192 tokens.")
         ollama = urlsplit(self.ollama_origin)
@@ -80,6 +81,7 @@ class Settings:
     def from_env(cls):
         artifacts = Path(os.environ.get("SD1_ARTIFACT_ROOT", str(ROOT / "results")))
         checkpoint = artifacts / "laya_routing/c-20261115-finalist-02/final/final-inference"
+        max_active = int(os.environ.get("SD1_MAX_ACTIVE", "30"))
         return cls(
             public_origin=os.environ.get("SD1_PUBLIC_ORIGIN", "http://127.0.0.1:8000"),
             google_client_id=os.environ.get("SD1_GOOGLE_CLIENT_ID", ""),
@@ -91,6 +93,6 @@ class Settings:
             routing_tokens=int(os.environ.get("SD1_ROUTING_TOKENS", "1024")),
             checkpoint=Path(os.environ.get("SD1_LAYA_CHECKPOINT", str(checkpoint))),
             artifacts=artifacts,
-            max_active=int(os.environ.get("SD1_MAX_ACTIVE", "30")),
-            per_user_active=int(os.environ.get("SD1_PER_USER_ACTIVE", "2")),
+            max_active=max_active,
+            per_user_active=int(os.environ.get("SD1_PER_USER_ACTIVE", str(min(2, max_active)))),
         )

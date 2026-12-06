@@ -5,6 +5,7 @@ import unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from threading import Barrier
+from unittest.mock import patch
 
 from fastapi.testclient import TestClient
 
@@ -14,6 +15,15 @@ from production.inference import LocalModels, RoutingBatcher
 
 
 class CapacityTests(unittest.TestCase):
+    def test_reply_capacity_can_be_calibrated_above_and_below_the_default(self):
+        with patch.dict("os.environ", {"SD1_MAX_ACTIVE": "64"}, clear=True):
+            self.assertEqual(Settings.from_env().max_active, 64)
+        with patch.dict("os.environ", {"SD1_MAX_ACTIVE": "1"}, clear=True):
+            self.assertEqual(Settings.from_env().per_user_active, 1)
+        with patch.dict("os.environ", {"SD1_MAX_ACTIVE": "129"}, clear=True):
+            with self.assertRaisesRegex(ValueError, "SD1_MAX_ACTIVE"):
+                Settings.from_env()
+
     def test_thirty_password_requests_per_burst(self):
         with tempfile.TemporaryDirectory() as directory:
             origin = "https://capacity.test"
