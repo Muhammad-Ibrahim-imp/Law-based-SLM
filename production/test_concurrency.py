@@ -161,7 +161,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--clients", type=int, default=5)
     parser.add_argument("--real", action="store_true")
-    parser.add_argument("--context", type=int, default=4096, help="Qwen window for this test process only")
+    parser.add_argument("--context", type=int, help="Override the configured Qwen window for this test only")
     parser.add_argument("--guest", action="store_true")
     parser.add_argument("--rounds", type=int, default=1, help="Run repeated real-model bursts on the same chats")
     parser.add_argument("--question", action="append", help="Representative question; repeat to mix prompts")
@@ -169,8 +169,10 @@ if __name__ == "__main__":
     settings = Settings.from_env()
     if not 1 <= args.clients <= settings.max_active:
         parser.error(f"--clients must be 1 to {settings.max_active}; set SD1_MAX_ACTIVE up to {MAX_ACTIVE_REPLIES}.")
-    if not 4096 <= args.context <= 262144:
-        parser.error("--context must be 4096 to 262144 tokens.")
+    if args.context is not None:
+        if not 4096 <= args.context <= 262144:
+            parser.error("--context must be 4096 to 262144 tokens.")
+        settings = replace(settings, context_tokens=args.context)
     # Guest requests accept at most 100 complete turns of history.
     if not 1 <= args.rounds <= 100 or (args.rounds != 1 and not args.real):
         parser.error("--rounds must be 1 to 100 and can exceed 1 only with --real.")
@@ -180,6 +182,5 @@ if __name__ == "__main__":
         "Explain the difference between a misdemeanor and a felony in five sentences.",
     ]
     with tempfile.TemporaryDirectory() as directory:
-        passed = run(Path(directory), replace(settings, context_tokens=args.context), args.clients,
-                     args.real, args.guest, args.rounds, questions)
+        passed = run(Path(directory), settings, args.clients, args.real, args.guest, args.rounds, questions)
     raise SystemExit(0 if passed else 1)

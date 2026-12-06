@@ -85,10 +85,12 @@ class Router:
 
     @torch.inference_mode()
     def route_states(self, states):
+        if not states:
+            return []
         items = [{**self.templates[0], "state_ids": state} for state in states]
-        # Bound the padded token count as well as the batch size.
+        # Split the collected requests into batches that fit the padded token budget.
         longest = max(map(len, states)) + self.head_size
-        batch_size = min(30, max(1, 30720 // longest))
+        batch_size = min(len(states), max(1, 30720 // longest))
         return [row["route"] for row in decisions(self._score(items, batch_size) / self.temperature)]
 
     def _score(self, items, batch_size):

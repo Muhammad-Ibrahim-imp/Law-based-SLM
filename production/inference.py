@@ -37,6 +37,7 @@ class RoutingBatcher:
 
     def __init__(self, classify, capacity):
         self.classify = classify
+        self.capacity = capacity
         self.queue = Queue(maxsize=capacity)
         self.worker = Thread(target=self._run, name="laya-routing", daemon=True)
         self.worker.start()
@@ -58,7 +59,7 @@ class RoutingBatcher:
             batch = [first]
             deadline = monotonic() + .02
             stopping = False
-            while len(batch) < 30:
+            while len(batch) < self.capacity:
                 try:
                     entry = self.queue.get(timeout=max(0, deadline - monotonic()))
                 except Empty:

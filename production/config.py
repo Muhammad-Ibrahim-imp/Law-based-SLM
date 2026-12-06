@@ -7,6 +7,8 @@ from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_ACTIVE_REPLIES = 126
+DEFAULT_CONTEXT_TOKENS = 4096
 MAX_ACTIVE_REPLIES = 128  # Leave room below the launchers' 160-connection limit.
 
 
@@ -36,9 +38,9 @@ class Settings:
     model_id: str = "qwen3.5:0.8b"
     checkpoint: Path = ROOT / "results/laya_routing/c-20261115-finalist-02/final/final-inference"
     artifacts: Path = ROOT / "results"
-    max_active: int = 30
+    max_active: int = DEFAULT_ACTIVE_REPLIES
     per_user_active: int = 2
-    context_tokens: int = 16384
+    context_tokens: int = DEFAULT_CONTEXT_TOKENS
     routing_tokens: int = 1024
     session_seconds: int = 60 * 60 * 24 * 7
 
@@ -81,7 +83,7 @@ class Settings:
     def from_env(cls):
         artifacts = Path(os.environ.get("SD1_ARTIFACT_ROOT", str(ROOT / "results")))
         checkpoint = artifacts / "laya_routing/c-20261115-finalist-02/final/final-inference"
-        max_active = int(os.environ.get("SD1_MAX_ACTIVE", "30"))
+        max_active = int(os.environ.get("SD1_MAX_ACTIVE", str(DEFAULT_ACTIVE_REPLIES)))
         return cls(
             public_origin=os.environ.get("SD1_PUBLIC_ORIGIN", "http://127.0.0.1:8000"),
             google_client_id=os.environ.get("SD1_GOOGLE_CLIENT_ID", ""),
@@ -89,7 +91,7 @@ class Settings:
             database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
             ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
             model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:0.8b"),
-            context_tokens=int(os.environ.get("SD1_CONTEXT_TOKENS", "16384")),
+            context_tokens=int(os.environ.get("SD1_CONTEXT_TOKENS", str(DEFAULT_CONTEXT_TOKENS))),
             routing_tokens=int(os.environ.get("SD1_ROUTING_TOKENS", "1024")),
             checkpoint=Path(os.environ.get("SD1_LAYA_CHECKPOINT", str(checkpoint))),
             artifacts=artifacts,

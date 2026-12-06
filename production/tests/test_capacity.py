@@ -15,6 +15,12 @@ from production.inference import LocalModels, RoutingBatcher
 
 
 class CapacityTests(unittest.TestCase):
+    def test_default_capacity_and_context(self):
+        with patch.dict("os.environ", {}, clear=True):
+            settings = Settings.from_env()
+            self.assertEqual(settings.max_active, 126)
+            self.assertEqual(settings.context_tokens, 4096)
+
     def test_reply_capacity_can_be_calibrated_above_and_below_the_default(self):
         with patch.dict("os.environ", {"SD1_MAX_ACTIVE": "64"}, clear=True):
             self.assertEqual(Settings.from_env().max_active, 64)
@@ -43,24 +49,25 @@ class CapacityTests(unittest.TestCase):
                     with ThreadPoolExecutor(max_workers=30) as pool:
                         self.assertEqual(list(pool.map(attempt, range(30))), [expected] * 30)
 
-    def test_router_keeps_thirty_results_in_order(self):
+    def test_router_keeps_126_results_in_order(self):
+        count = 126
         seen = []
 
         def classify(states):
             seen.extend(states)
             return [str(state[0]) for state in states]
 
-        batcher = RoutingBatcher(classify, 30)
+        batcher = RoutingBatcher(classify, count)
         try:
-            start = Barrier(30)
+            start = Barrier(count)
 
             def route(index):
                 start.wait(timeout=15)
                 return batcher.submit([index])
 
-            with ThreadPoolExecutor(max_workers=30) as pool:
-                self.assertEqual(list(pool.map(route, range(30))), [str(i) for i in range(30)])
-            self.assertEqual(sorted(seen), [[i] for i in range(30)])
+            with ThreadPoolExecutor(max_workers=count) as pool:
+                self.assertEqual(list(pool.map(route, range(count))), [str(i) for i in range(count)])
+            self.assertEqual(sorted(seen), [[i] for i in range(count)])
         finally:
             batcher.close()
 

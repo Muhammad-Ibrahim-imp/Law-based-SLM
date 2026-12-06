@@ -1,6 +1,6 @@
 # Run and deploy SD-1
 
-This setup runs the browser app, Python API, saved Laya checkpoint, Ollama, and SQLite on one Linux host. Caddy is the public HTTPS entry point. SQLite and the model endpoints stay on the host's private network. Keep one Python application worker for this deployment so its 30-request limit applies across the app.
+This setup runs the browser app, Python API, saved Laya checkpoint, Ollama, and SQLite on one Linux host. Caddy is the public HTTPS entry point. SQLite and the model endpoints stay on the host's private network. Keep one Python application worker so its reply limit applies across the app.
 
 ## Local preview on Windows
 
@@ -90,41 +90,42 @@ docker compose --env-file .env.production -f compose.production.yaml ps
 
 Open your HTTPS URL. Caddy can obtain a certificate when the domain resolves to the host and ports 80 and 443 are reachable. Check `https://your-domain/health`, then sign in, send a short message, and reopen that chat. Use a second test account to confirm the first account's chats are private. [Caddy HTTPS requirements](https://caddyserver.com/docs/automatic-https)
 
-The app admits 30 active replies by default across guests and accounts. Set `SD1_MAX_ACTIVE` from 1 to 128 based on measurements. This includes replies waiting on Laya or Ollama. When full, new reply requests get HTTP 503 and a `Retry-After` header. All reply slots may be used by guests. Signed-in accounts can run two replies across separate chats by default, with one reply at a time per chat. The same IP may submit 30 username signup or sign-in requests per minute. Up to 30 password requests can be active, with four workers sharing the Argon2 work and a busy response when admission is full.
+The app admits 126 active replies by default across guests and accounts. Set `SD1_MAX_ACTIVE` from 1 to 128 based on measurements. This includes replies waiting on Laya or Ollama. When full, new reply requests get HTTP 503 and a `Retry-After` header. All reply slots may be used by guests. Signed-in accounts can run two replies across separate chats by default, with one reply at a time per chat. The same IP may submit 30 username signup or sign-in requests per minute. Up to 30 password requests can be active, with four workers sharing the Argon2 work and a busy response when admission is full.
 
-Laya collects waiting requests for up to 20 milliseconds and classifies up to 30 current questions together with one CPU model. Conversation history is excluded from routing; recent history is still supplied to Qwen when generating an answer. A padded-token budget of 30,720 splits batches of long inputs to limit working memory. The routing window defaults to 1,024 tokens including the decision template. Set `SD1_ROUTING_TOKENS` to 512 for the checkpoint training length or up to the encoder limit of 8,192 for evaluation. Confirm routing quality on long input before increasing it.
+Laya uses one CPU model to route the current question from each request. It collects up to 126 questions at the default admission limit, with a collection window of up to 20 milliseconds. It splits collected questions into model passes of at most 30,720 padded tokens to limit working memory. Qwen receives recent history for answer generation. The routing window defaults to 1,024 tokens including the decision template. Set `SD1_ROUTING_TOKENS` to 512 for the checkpoint training length or up to the encoder limit of 8,192 for evaluation. Confirm routing quality on long input before increasing it.
 
-Qwen defaults to 16,384 context tokens including the reply budget. Set `SD1_CONTEXT_TOKENS` as high as 262,144 for the bundled Qwen model if the runner has enough memory. SD-1 passes that window as `num_ctx` on every inference request. Ollama controls GPU generation slots separately. Compose requests two slots by default through `SD1_OLLAMA_PARALLEL`. [Ollama concurrency settings](https://docs.ollama.com/faq#how-does-ollama-handle-concurrent-requests)
+Qwen defaults to 4,096 context tokens including the reply budget. Set `SD1_CONTEXT_TOKENS` as high as 262,144 for the bundled Qwen model if the runner has enough memory. SD-1 passes that window as `num_ctx` on every inference request. The three answer profiles share one Ollama model and its generation slots. The Linux Compose setup requests two generation slots unless you set `SD1_OLLAMA_PARALLEL` in your private deployment environment. The Windows launcher below requests 126. [Ollama concurrency settings](https://docs.ollama.com/faq#how-does-ollama-handle-concurrent-requests)
 
 Questions accept up to 262,144 characters. Guest history accepts up to 100 complete turns and 512 KiB of UTF-8 text. Message endpoints accept up to 5 MiB of JSON. The model token budget still applies, and earlier complete turns are removed as needed. Guest history stays in the open browser tab.
 
-### Calibrate on a Windows GPU laptop
+### Run the 126-reply setup on Windows
 
-1. Stop SD-1 during the benchmark, then quit Ollama from the system tray. Use [Ollama 0.40.15 or later](https://github.com/ollama/ollama/releases/tag/v0.40.15) for parallel Qwen 3.5 generation. In PowerShell, start Ollama with this initial configuration:
+1. Quit Ollama from the system tray. Use [Ollama 0.40.15 or later](https://github.com/ollama/ollama/releases/tag/v0.40.15) for parallel Qwen 3.5 generation. From the repository root in PowerShell, start the 126-slot configuration:
 
    ```powershell
-   $env:OLLAMA_HOST = "127.0.0.1:11434"
-   $env:OLLAMA_NUM_PARALLEL = "2"
-   ollama serve
+   powershell -NoProfile -ExecutionPolicy Bypass -File production\start_ollama.ps1
    ```
 
-2. In a second PowerShell window, go to the repository root. The benchmark starts SD-1 in process and uses a temporary database. Run it with the real models and the shortest supported context first. Increase `--clients` through 2, 4, 8, 16, 24, and 30 until any requests fail or the wait exceeds your target. Set `$env:SD1_MAX_ACTIVE = "64"` in the benchmark window to try more than 30. Use `--guest` to repeat the final check with guest requests.
+   The launcher sets a queue limit of 126, enables Flash Attention, and uses an 8-bit KV cache to reduce memory use. Start with one real reply to check that the model loads. Ollama allocates memory for its configured slots even when only one request is active. If it runs out of memory or uses CPU offload, stop it and relaunch with fewer GPU slots, for example `-Parallel 4`. SD-1 can still admit up to 126 replies with fewer generation slots, and excess generations wait their turn. [Ollama memory and GPU placement](https://docs.ollama.com/faq)
+
+2. In a second PowerShell window, go to the repository root. Stop the regular SD-1 app during the benchmark. The benchmark starts its own SD-1 instance with a temporary database. Start with one client, then increase `--clients` through 4, 16, 32, 64, and 126 as long as all replies finish within your latency target. Use `--guest` to repeat the final check with guests.
 
    ```powershell
-   .\production\.venv\Scripts\python.exe -m production.test_concurrency --clients 4 --real --context 4096 --rounds 3
+   .\production\.venv\Scripts\python.exe -m production.test_concurrency --clients 1 --real
+   .\production\.venv\Scripts\python.exe -m production.test_concurrency --clients 4 --real --rounds 3
    ```
 
    The benchmark prints successful replies, stream errors and p95 times for first text and completion for each round. The p95 is the time within which 95% of the successful requests reached that point. For example, require all replies to finish and 95% to start within five seconds. Use repeatable questions that match real chats. Repeat `--question` to include a mix of short questions, long questions and requests likely to reach both legal profiles. Later rounds reuse each chat's history. If model files live outside this checkout, point `SD1_ARTIFACT_ROOT` to their `results` directory.
 
-3. While a run is active, check `ollama ps` for `100% GPU` and run `nvidia-smi -l 1` to watch VRAM. Compare two slots against one and four by changing `OLLAMA_NUM_PARALLEL` and restarting `ollama serve` between comparisons. Try eight if four improves capacity with VRAM to spare. Ollama allocates more memory for longer contexts and more slots. Test at 16,384 instead if that is the window you want to serve. [Ollama GPU placement and concurrency](https://docs.ollama.com/faq)
+3. While a run is active, check `ollama ps` for `100% GPU` and run `nvidia-smi -l 1` to watch VRAM. If you change the context, use the same token count for `start_ollama.ps1 -ContextTokens`, the benchmark's `--context`, and `start_local.ps1 -ContextTokens`.
 
-4. Keep the Ollama slot setting that passed and restart SD-1 with the highest verified client count and the same context. This example assumes eight clients passed at 4,096. Keep your existing port, public origin, database, and OAuth arguments if you had them.
+4. Keep the Ollama slot setting that passed and restart SD-1. To use the requested 126-reply cap, start with these settings and your existing port, public origin, database, and OAuth arguments. If 126 clients missed your latency target, use the highest client count that passed as `-MaxActive`.
 
    ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -MaxActive 8 -ContextTokens 4096
+   powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -MaxActive 126 -ContextTokens 4096
    ```
 
-For an admission check without model dependencies, run `python -m production.test_concurrency --clients 30` or add `--guest`. At the configured cap, it also checks the next reply request gets HTTP 503.
+For an admission check without model dependencies, run `python -m production.test_concurrency --clients 126` or add `--guest`. At the default cap, it also checks that the 127th request gets HTTP 503.
 
 ### Capacity decisions
 
