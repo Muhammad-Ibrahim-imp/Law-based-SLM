@@ -12,9 +12,34 @@ from fastapi.testclient import TestClient
 from production.app import create_app
 from production.config import Settings
 from production.inference import LocalModels, RoutingBatcher
+from production.storage import Store
 
 
 class CapacityTests(unittest.TestCase):
+    def test_126_simultaneous_replies_save_complete_turns(self):
+        count = 126
+        with tempfile.TemporaryDirectory() as directory:
+            store = Store(Path(directory) / "concurrent.sqlite3")
+            store.initialize()
+            user = store.upsert_user("test-user", "tester@example.test", "Tester")
+            chats = [store.create_conversation(user["id"], f"Chat {i}")["id"] for i in range(count)]
+            start = Barrier(count)
+
+            def save(index):
+                start.wait(timeout=30)
+                return store.append_turn(user["id"], chats[index], 0, f"Question {index}", "Answer")
+
+            # No SQLite waiting: concurrent app writers must be serialized before connecting.
+            with patch("production.storage.BUSY_TIMEOUT", 0), ThreadPoolExecutor(max_workers=count) as pool:
+                self.assertEqual(list(pool.map(save, range(count))), [True] * count)
+            for index, chat_id in enumerate(chats):
+                chat = store.get_conversation(user["id"], chat_id)
+                self.assertEqual(chat["revision"], 1)
+                self.assertEqual(chat["messages"], [
+                    {"role": "user", "text": f"Question {index}"},
+                    {"role": "assistant", "text": "Answer"},
+                ])
+
     def test_default_capacity_and_context(self):
         with patch.dict("os.environ", {}, clear=True):
             settings = Settings.from_env()

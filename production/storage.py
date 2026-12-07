@@ -1,9 +1,10 @@
 """Account, session and chat storage for the single-host deployment."""
 
 import sqlite3
-from contextlib import closing, contextmanager
+from contextlib import closing, contextmanager, nullcontext
 from datetime import UTC, datetime
 from pathlib import Path
+from threading import Lock
 from time import monotonic, time
 from uuid import uuid4
 
@@ -74,10 +75,13 @@ def _timestamp():
 class Store:
     def __init__(self, path: Path):
         self.path = Path(path)
+        self._write_lock = Lock()
 
     @contextmanager
-    def _connect(self):
-        with closing(sqlite3.connect(self.path, timeout=BUSY_TIMEOUT)) as db, db:
+    def _connect(self, *, write=False):
+        # SQLite permits one writer. Keep the lock through commit or rollback.
+        guard = self._write_lock if write else nullcontext()
+        with guard, closing(sqlite3.connect(self.path, timeout=BUSY_TIMEOUT)) as db, db:
             db.row_factory = sqlite3.Row
             db.execute("PRAGMA foreign_keys = ON")
             yield db
@@ -86,7 +90,7 @@ class Store:
         if sqlite3.sqlite_version_info < (3, 35, 0):
             raise RuntimeError("The production database requires SQLite 3.35 or later.")
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             if db.execute("PRAGMA journal_mode = WAL").fetchone()[0] != "wal":
                 raise RuntimeError("The production database requires SQLite WAL on local storage.")
             # Keep schema changes and their version bump in the same transaction.
@@ -102,7 +106,7 @@ class Store:
     def upsert_user(self, google_sub, email, name):
         if google_sub.startswith(_LOCAL_SUB_PREFIX):
             raise ValueError("Google subject uses a reserved prefix.")
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             row = db.execute(
                 """INSERT INTO users (id, google_sub, email, name) VALUES (?, ?, ?, ?)
                    ON CONFLICT(google_sub) DO UPDATE
@@ -115,7 +119,7 @@ class Store:
     def create_local_user(self, username, password_hash):
         username = username.lower()
         user_id = uuid4().hex
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             db.execute("BEGIN IMMEDIATE")
             if db.execute(
                 "SELECT 1 FROM local_credentials WHERE username = ?", (username,)
@@ -142,7 +146,7 @@ class Store:
             return dict(row) if row is not None else None
 
     def create_session(self, user_id, token_hash, expires_at, *, replaces=None):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             db.execute("DELETE FROM sessions WHERE expires_at <= ?", (int(time()),))
             db.execute(
                 "INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)",
@@ -162,11 +166,11 @@ class Store:
             return dict(row) if row is not None else None
 
     def delete_session(self, token_hash):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             db.execute("DELETE FROM sessions WHERE token_hash = ?", (token_hash,))
 
     def create_login(self, state_hash, browser_hash, nonce, verifier, expires_at):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             db.execute("DELETE FROM pending_logins WHERE expires_at <= ?", (int(time()),))
             db.execute(
                 """INSERT INTO pending_logins (state_hash, browser_hash, nonce, verifier, expires_at)
@@ -175,7 +179,7 @@ class Store:
             )
 
     def consume_login(self, state_hash, browser_hash):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             row = db.execute(
                 """DELETE FROM pending_logins
                    WHERE state_hash = ? AND browser_hash = ? AND expires_at > ?
@@ -196,7 +200,7 @@ class Store:
             ]
 
     def create_conversation(self, user_id, title):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             row = db.execute(
                 """INSERT INTO conversations (id, user_id, title, updated_at)
                    SELECT ?, ?, ?, ?
@@ -230,7 +234,7 @@ class Store:
             return {**dict(row), "messages": messages}
 
     def delete_conversation(self, user_id, conversation_id):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             result = db.execute(
                 "DELETE FROM conversations WHERE id = ? AND user_id = ?",
                 (conversation_id, user_id),
@@ -242,7 +246,7 @@ class Store:
         title = compact_question
         if len(title) > 72:
             title = title[:71].rstrip() + "…"
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             row = db.execute(
                 """UPDATE conversations
                    SET revision = revision + 1,
@@ -271,7 +275,7 @@ class Store:
             return True
 
     def delete_user(self, user_id):
-        with self._connect() as db:
+        with self._connect(write=True) as db:
             db.execute("DELETE FROM users WHERE id = ?", (user_id,))
 
     def backup(self, destination: Path):
