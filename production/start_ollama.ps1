@@ -1,6 +1,6 @@
 param(
     [ValidateRange(1,126)]
-    [int]$Parallel = 126,
+    [int]$Parallel = 8,
     [ValidateRange(4096,262144)]
     [int]$ContextTokens = 4096,
     [ValidateSet("f16", "q8_0", "q4_0")]

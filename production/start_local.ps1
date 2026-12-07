@@ -10,6 +10,8 @@ param(
     [int]$MaxActive,
     [ValidateRange(4096,262144)]
     [int]$ContextTokens,
+    [ValidateRange(1,2147483647)]
+    [int]$LayaThreads,
     [switch]$TrustLoopbackProxy
 )
 
@@ -51,6 +53,7 @@ $variables = @{
 }
 if ($PSBoundParameters.ContainsKey("MaxActive")) { $variables.SD1_MAX_ACTIVE = [string]$MaxActive }
 if ($PSBoundParameters.ContainsKey("ContextTokens")) { $variables.SD1_CONTEXT_TOKENS = [string]$ContextTokens }
+if ($PSBoundParameters.ContainsKey("LayaThreads")) { $variables.SD1_LAYA_THREADS = [string]$LayaThreads }
 $previous = @{}
 foreach ($name in $variables.Keys) {
     $previous[$name] = [Environment]::GetEnvironmentVariable($name)

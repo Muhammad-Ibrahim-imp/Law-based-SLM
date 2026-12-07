@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_ACTIVE_REPLIES = 126
+DEFAULT_ACTIVE_REPLIES = 6
 DEFAULT_CONTEXT_TOKENS = 4096
 MAX_ACTIVE_REPLIES = 128  # Leave room below the launchers' 160-connection limit.
 
@@ -35,12 +35,13 @@ class Settings:
     google_client_secret: str = field(repr=False)
     database: Path
     ollama_origin: str = "http://127.0.0.1:11434"
-    model_id: str = "qwen3.5:0.8b"
+    model_id: str = "qwen3.5:2b"
     checkpoint: Path = ROOT / "results/laya_routing/c-20261115-finalist-02/final/final-inference"
     artifacts: Path = ROOT / "results"
     max_active: int = DEFAULT_ACTIVE_REPLIES
     per_user_active: int = 2
     context_tokens: int = DEFAULT_CONTEXT_TOKENS
+    laya_threads: int = 6
     routing_tokens: int = 1024
     session_seconds: int = 60 * 60 * 24 * 7
 
@@ -60,6 +61,8 @@ class Settings:
             raise ValueError(f"Set 1 <= SD1_PER_USER_ACTIVE <= SD1_MAX_ACTIVE <= {MAX_ACTIVE_REPLIES}.")
         if not 4096 <= self.context_tokens <= 262144 or not 512 <= self.routing_tokens <= 8192:
             raise ValueError("Set Qwen context to 4096â€“262144 and Laya context to 512â€“8192 tokens.")
+        if self.laya_threads < 1:
+            raise ValueError("SD1_LAYA_THREADS must be positive.")
         ollama = urlsplit(self.ollama_origin)
         if (
             ollama.scheme not in {"http", "https"} or not ollama.hostname
@@ -90,8 +93,9 @@ class Settings:
             google_client_secret=google_client_secret_from_env(),
             database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
             ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
-            model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:0.8b"),
+            model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:2b"),
             context_tokens=int(os.environ.get("SD1_CONTEXT_TOKENS", str(DEFAULT_CONTEXT_TOKENS))),
+            laya_threads=int(os.environ.get("SD1_LAYA_THREADS", str(cls.laya_threads))),
             routing_tokens=int(os.environ.get("SD1_ROUTING_TOKENS", "1024")),
             checkpoint=Path(os.environ.get("SD1_LAYA_CHECKPOINT", str(checkpoint))),
             artifacts=artifacts,

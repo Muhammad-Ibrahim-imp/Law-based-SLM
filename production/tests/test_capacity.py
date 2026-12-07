@@ -43,7 +43,9 @@ class CapacityTests(unittest.TestCase):
     def test_default_capacity_and_context(self):
         with patch.dict("os.environ", {}, clear=True):
             settings = Settings.from_env()
-            self.assertEqual(settings.max_active, 126)
+            self.assertEqual(settings.max_active, 6)
+            self.assertEqual(settings.model_id, "qwen3.5:2b")
+            self.assertEqual(settings.laya_threads, 6)
             self.assertEqual(settings.context_tokens, 4096)
 
     def test_reply_capacity_can_be_calibrated_above_and_below_the_default(self):

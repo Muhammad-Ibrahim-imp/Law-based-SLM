@@ -97,7 +97,7 @@ class LocalModels:
         from laya.train import encode_state
         from scripts.run_laya_router import Router
 
-        torch.set_num_threads(2)
+        torch.set_num_threads(settings.laya_threads)
         router = Router(settings.checkpoint, "cpu", low_memory=True)
         encoder_limit = router.model.encoder.config.max_position_embeddings
         length = min(settings.routing_tokens, encoder_limit)
