@@ -1,0 +1,247 @@
+{
+  "purpose": "small source-verified retrieval development pilot; no answer generation",
+  "gold_used": false,
+  "frozen_gold_used": false,
+  "active_index_mutated": false,
+  "query_count": 16,
+  "candidate_authorities": {
+    "criminal": 64,
+    "family": 64
+  },
+  "seed": 641,
+  "corpus_path": "data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b_romualdo_correction/parent_plus_chart_and_ny_sos_2b.jsonl",
+  "corpus_sha256": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+  "model": "nomic-embed-text",
+  "model_revision": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "role_preprocessing_revision": "nomic-search-roles-longtext-800w-mean-l2-v1",
+  "method": "cosine-normalized dense ranking; same-domain target plus fixed distractors; paired cross-role metrics",
+  "metrics": {
+    "criminal": {
+      "legacy_doc_legacy_query": {
+        "n": 8,
+        "mrr": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_5": 1.0,
+        "median_rank": 1
+      },
+      "role_doc_role_query": {
+        "n": 8,
+        "mrr": 0.9375,
+        "recall_at_1": 0.875,
+        "recall_at_5": 1.0,
+        "median_rank": 1
+      },
+      "role_doc_legacy_query": {
+        "n": 8,
+        "mrr": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_5": 1.0,
+        "median_rank": 1
+      },
+      "legacy_doc_role_query": {
+        "n": 8,
+        "mrr": 0.9375,
+        "recall_at_1": 0.875,
+        "recall_at_5": 1.0,
+        "median_rank": 1
+      }
+    },
+    "family": {
+      "legacy_doc_legacy_query": {
+        "n": 8,
+        "mrr": 0.53125,
+        "recall_at_1": 0.375,
+        "recall_at_5": 0.75,
+        "median_rank": 4
+      },
+      "role_doc_role_query": {
+        "n": 8,
+        "mrr": 0.5830357142857143,
+        "recall_at_1": 0.5,
+        "recall_at_5": 0.75,
+        "median_rank": 4
+      },
+      "role_doc_legacy_query": {
+        "n": 8,
+        "mrr": 0.5854707792207792,
+        "recall_at_1": 0.5,
+        "recall_at_5": 0.75,
+        "median_rank": 4
+      },
+      "legacy_doc_role_query": {
+        "n": 8,
+        "mrr": 0.5163194444444444,
+        "recall_at_1": 0.375,
+        "recall_at_5": 0.75,
+        "median_rank": 4
+      }
+    }
+  },
+  "queries": [
+    {
+      "domain": "criminal",
+      "prompt": "How does New York define stealing property for a lower-level theft charge?",
+      "target_citation": "N.Y. Penal Law \u00a7 155.25",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/155.25",
+      "source_chunk_id": "c15b074f17483297119abea21480ab576d79dfba9a46fb9c8f73558bc46ade0d",
+      "source_text_sha256": "d1900f1162edd2c680409130fd5249b070a272d454978297c6a4de260f275f90"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "What kinds of intent or injury can make an attack a third-degree assault?",
+      "target_citation": "N.Y. Penal Law \u00a7 120.00",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/120.00",
+      "source_chunk_id": "dd0dd15967bfa4a59184d45159322a9a1a81cc4405098db2edf4f8568b7aae70",
+      "source_text_sha256": "fc153658e735cb690cf0da88c98af2ceb946be837df3fd329b7f5c6e78985812"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "When can taking property by force amount to robbery in the third degree?",
+      "target_citation": "N.Y. Penal Law \u00a7 160.05",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/160.05",
+      "source_chunk_id": "a7bc28b8e7b841edda880e42a8e4e047136ee674b6c364edce7af1250da2db7e",
+      "source_text_sha256": "7fe5fece8921eaa82213d7084e7775b8a000e0e00b2af641f6dc7fd3c79e2373"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "What must someone intend when entering a building unlawfully to commit another crime?",
+      "target_citation": "N.Y. Penal Law \u00a7 140.20",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/140.20",
+      "source_chunk_id": "1c3ac293f06c700e2b9f3748c46b95fbac7924f3ef2e87ebf34f75470d356ce7",
+      "source_text_sha256": "c5c16d81e7fe8b8ddfe0b74c90ee4b49452148f642d2a23965b8d2e762d68c88"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "When does damaging someone else's property count as criminal mischief?",
+      "target_citation": "N.Y. Penal Law \u00a7 145.00",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/145.00",
+      "source_chunk_id": "e9856bea744c3d579543a65b4ac6924e95993c041c840cdff2351c42338bb39f",
+      "source_text_sha256": "b562e5757d4965688f906da5ba0ac96f9b04ac0223fad86e1750d054288131ac"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "What conduct can amount to criminal impersonation rather than ordinary misrepresentation?",
+      "target_citation": "N.Y. Penal Law \u00a7 190.25",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/190.25",
+      "source_chunk_id": "97b8e27d191bd90fcf5f6dafff04bd6ebb2970a96d572debb49f8a38aac527db",
+      "source_text_sha256": "dff9ba6fff98718b6818f035bd4afc2152604bcdcf5487602e52a4b60a5403f5"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "What conduct can lead to a criminal contempt charge for defying a court directive?",
+      "target_citation": "N.Y. Penal Law \u00a7 215.50",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/215.50",
+      "source_chunk_id": "022ffdc6eb5c22d495a9a12628e7f1feb3ab5f2a5a6db914bac1c9a524d2eb2d",
+      "source_text_sha256": "b97d288c275c3d5ac35d79446089e07ba7dfde358b49a8367b71bbc028b60f5c"
+    },
+    {
+      "domain": "criminal",
+      "prompt": "When is possessing or presenting a forged writing with intent to deceive a crime?",
+      "target_citation": "N.Y. Penal Law \u00a7 170.20",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/170.20",
+      "source_chunk_id": "624b4c56d685ec209dd52f7d961a6e1d67475a2e4b49263988126a54e267be17",
+      "source_text_sha256": "becb1cb785b598f8f1ba8f71570ee2a8adb3b45009d157acf6c4e5a21c23a3a6"
+    },
+    {
+      "domain": "family",
+      "prompt": "How does the court determine each parent's share of routine financial support for a child?",
+      "target_citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/413",
+      "source_chunk_id": "added8201ca8df21b31302fe9a8141f6fada3cdfe52a6a544d710e54b03dc07d",
+      "source_text_sha256": "ef383664b10faa4eb2015ea2e1cee905e697ab4b0674962887016bc228ac7cbb"
+    },
+    {
+      "domain": "family",
+      "prompt": "What does a New York judge weigh when deciding where a child will live and how parents share time?",
+      "target_citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Domestic Relations Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/DOM/240",
+      "source_chunk_id": "7629dc14cf445abed71e916664c7fbec191544ebd472251dc8ffb96bd807a853",
+      "source_text_sha256": "0fc7ce9e105259a2a8ebfee7f42995285938c86eaf36b78943eaded6a35346b5"
+    },
+    {
+      "domain": "family",
+      "prompt": "Which disputes involving family or household members can be handled as family offenses?",
+      "target_citation": "N.Y. Fam. Ct. Act \u00a7 812",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/812",
+      "source_chunk_id": "856c5b6ad3188905fdb70f2e987de00976e5dc60ca77f50b16ed48b7462d57fd",
+      "source_text_sha256": "88d65a8ac103aa7a551dba895197839e6c64ea6e7d60077df8b93b111384eaa5"
+    },
+    {
+      "domain": "family",
+      "prompt": "How can a parent request a periodic cost-of-living review for a support order handled through public assistance or collection services?",
+      "target_citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/413-a",
+      "source_chunk_id": "2ddd9e7aadd6055a51deec7c0f39c60a3e98286132ec823881d9030aa2e11a15",
+      "source_text_sha256": "7152d87c306a01748dec31c72999db314966d8d24f9d1b1d8ed067041cf892e1"
+    },
+    {
+      "domain": "family",
+      "prompt": "When may Family Court decide custody or visitation after a higher court sends it the case?",
+      "target_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/651",
+      "source_chunk_id": "f778b9a70adcbb84cf69f1183666a3bcc32058cbf76dda5ecab5868a17422ecd",
+      "source_text_sha256": "0fe4c9a97dd7b6ba885d6240420327c751497cc0f985ea6320ae42cbd98f9ea5"
+    },
+    {
+      "domain": "family",
+      "prompt": "How may a divorcing court divide marital property or provide support between spouses?",
+      "target_citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Domestic Relations Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/DOM/236",
+      "source_chunk_id": "662f1c15a88b2a1e3401cefd1ed21e89f59dc875da348373de701e92ec2e44ac",
+      "source_text_sha256": "5dc4a9ee49c40db481df71350b66628b493ecbf84a8a9fe5e7e9b60a5e6305c4"
+    },
+    {
+      "domain": "family",
+      "prompt": "What can happen if a parent fails to comply with an order to provide support?",
+      "target_citation": "N.Y. Fam. Ct. Act \u00a7 454",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/454",
+      "source_chunk_id": "06d55c3240a2e6c52128d27a4f4ff733175c3678c1b09915930748792692ac32",
+      "source_text_sha256": "2f08731e5565c87f115dc796791a07b29d22154c9771ad7aaac741b02827cc6c"
+    },
+    {
+      "domain": "family",
+      "prompt": "What enforcement options apply when someone breaches a family court protection order?",
+      "target_citation": "N.Y. Fam. Ct. Act \u00a7 846-a",
+      "target_status": "unknown",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/846-a",
+      "source_chunk_id": "03c453cd735b69c9200d803e3678d05537ac24ff138438b63889e91c0de004cd",
+      "source_text_sha256": "fdc1981a5a69b49c7e117cf441f3a5f97f2419eac4b3c3a529cfdfe2e967e497"
+    }
+  ],
+  "limitations": [
+    "Small development probe with manually authored, authority-specific queries; not a broad benchmark.",
+    "Synthetic query prompts do not measure legal answer correctness.",
+    "The sample is not representative of the frozen evaluation set."
+  ]
+}

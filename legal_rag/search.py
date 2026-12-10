@@ -202,11 +202,11 @@ class SearchService:
         self.token_counter = token_counter or (lambda text: math.ceil(len(text) / 3))
         self.context_budget = context_budget
         self.dense_threshold = dense_threshold
-        if strategy not in {"layered", "hybrid_rrf"}:
-            raise ValueError("strategy must be layered or hybrid_rrf")
+        if strategy not in {"layered", "hybrid_rrf", "hybrid_rrf_guarded"}:
+            raise ValueError("strategy must be layered, hybrid_rrf, or hybrid_rrf_guarded")
         self.strategy = strategy
         self._hybrid_fts = None
-        if strategy == "hybrid_rrf":
+        if strategy in {"hybrid_rrf", "hybrid_rrf_guarded"}:
             if not hybrid_fts_path or not hybrid_corpus_sha256:
                 raise ValueError("hybrid_rrf requires a pinned FTS index path and corpus SHA-256")
             from .hybrid_fts import HybridFtsIndex
@@ -330,7 +330,7 @@ class SearchService:
         if requested_version and not self._has_eligible_ny_version(requested_version, as_of):
             return SearchResult([], {"state": state, "secondary_state": secondary_state,
                 "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count()}, True)
-        if self.strategy == "hybrid_rrf":
+        if self.strategy in {"hybrid_rrf", "hybrid_rrf_guarded"}:
             return self._search_hybrid_rrf(query, state, domain, secondary_state=secondary_state, as_of=as_of)
         dense = self.encoder.encode(query)
         indices, values = _sparse_vector(query)
@@ -461,12 +461,24 @@ class SearchService:
 
     def _search_hybrid_rrf(self, query: str, state: str, domain: str, *,
                            secondary_state: str | None, as_of: date) -> SearchResult:
-        """Fuse independent top-80 distinct-citation BM25 and dense pools with RRF k=60."""
-        from .hybrid_fts import citation_key
+        """Use frozen compatibility behavior for v4 and the current ranker otherwise."""
+        if self._hybrid_fts.metadata.get("schema_version") == "hybrid-fts-v4":
+            from .hybrid_legacy import search_v4
+            return search_v4(self, query, state, domain, secondary_state=secondary_state, as_of=as_of)
+        from .hybrid_fts import authority_matches, citation_key, explicit_authority_hint
         from qdrant_client import models
 
         fts_rows = self._hybrid_fts.search(query, state, domain, as_of=as_of,
                                            version_ok=self._current_version)
+        authority_hint = explicit_authority_hint(query)
+        use_title_pool = (self.strategy == "hybrid_rrf" or bool(authority_hint and (
+            authority_hint.get("kind") in {"citation", "case"}
+            or (authority_hint.get("kind") == "rule" and authority_hint.get("family"))
+        )))
+        title_search = getattr(self._hybrid_fts, "title_search", None)
+        title_rows = (title_search(query, state, domain, as_of=as_of,
+                                   version_ok=self._current_version)
+                      if use_title_pool and title_search else [])
         dense = self.encoder.encode(query)
         allowed = {state, "federal"} | ({secondary_state} if secondary_state else set())
         filt = models.Filter(must=[
@@ -498,15 +510,22 @@ class SearchService:
                 break
 
         union: dict[str, dict[str, Any]] = {}
-        for source, rows in (("fts", fts_rows), ("dense", dense_rows)):
+        for source, rows in (("fts", fts_rows), ("dense", dense_rows), ("title", title_rows)):
             for rank, row in enumerate(rows, 1):
                 key = citation_key(str(row.get("citation", "")))
                 if not key:
                     continue
-                entry = union.setdefault(key, {"row": row, "rrf": 0.0, "sources": []})
+                entry = union.setdefault(key, {"row": row, "rrf": 0.0, "sources": [],
+                                               "fts_rank": None, "dense_rank": None,
+                                               "title_rank": None, "dense_score": None})
                 entry["rrf"] += 1 / (60 + rank)
                 entry["sources"].append(source)
+                entry[source + "_rank"] = rank
                 if source == "dense":
+                    entry["dense_score"] = float(row["hybrid_dense_score"])
+                # FTS ranks passages using citation and official section heading.
+                # Keep that passage when it is the stronger lexical match.
+                if source == "fts" or entry["row"] is None:
                     entry["row"] = row
         exact_keys = set()
         match = _USC_CITATION.search(query)
@@ -527,48 +546,68 @@ class SearchService:
                     key = citation_key(str(row.get("citation", "")))
                     if key:
                         exact_keys.add(key)
-                        union[key] = {"row": {**row, "hybrid_dense_score": float(point.score)},
-                                      "rrf": max((entry["rrf"] for entry in union.values()), default=0.0) + 1.0,
-                                      "sources": ["exact_citation"]}
-        ranked = sorted(union.values(), key=lambda item: (citation_key(
-            str(item["row"].get("citation", ""))) not in exact_keys, -item["rrf"], citation_key(
-            str(item["row"].get("citation", "")))))
+                        entry = union.setdefault(key, {"row": row, "rrf": 0.0, "sources": [],
+                                                       "fts_rank": None, "dense_rank": None,
+                                                       "title_rank": None, "dense_score": None})
+                        entry["row"] = {**row, "hybrid_dense_score": float(point.score)}
+                        entry["dense_score"] = float(point.score)
+                        entry["rrf"] += 1.0
+                        if "exact_citation" not in entry["sources"]:
+                            entry["sources"].append("exact_citation")
+        for item in union.values():
+            key = citation_key(str(item["row"].get("citation", "")))
+            item["authority_compatible"] = authority_matches(item["row"], authority_hint)
+            item["exact_authority"] = (authority_hint is not None
+                                       and authority_hint.get("kind") in {"citation", "rule", "case"}
+                                       and item["authority_compatible"])
+            if item["exact_authority"]:
+                exact_keys.add(key)
+        has_compatible = any(item["authority_compatible"] for item in union.values())
+        ranked = sorted(union.values(), key=lambda item: (
+            has_compatible and not item["authority_compatible"],
+            citation_key(str(item["row"].get("citation", ""))) not in exact_keys,
+            -item["rrf"], citation_key(str(item["row"].get("citation", "")))))
         ranked_rows = [dict(item["row"], hybrid_rrf_score=item["rrf"],
-                            hybrid_sources=item["sources"]) for item in ranked]
-        procedural = bool(re.search(r"\b(file|filing|sue|defend|procedure|hearing|appeal|motion|serve|service|plead|rules?|rule\s+\d+)\b", query, re.I))
-        federal_requested = bool(re.search(r"\bfederal\b|\bunited states code\b|\bu\.s\.c\.", query, re.I))
+                            hybrid_sources=item["sources"], hybrid_fts_rank=item["fts_rank"],
+                            hybrid_dense_rank=item["dense_rank"], hybrid_title_rank=item["title_rank"],
+                            hybrid_dense_score=item["dense_score"],
+                            hybrid_exact_authority=item["exact_authority"])
+                       for item in ranked]
         selected, used = [], 0
-        for payload in ranked_rows:
-            if len(selected) >= 5:
-                break
-            header = f"{payload.get('citation', '')} {payload.get('source_url', '')}\n"
+        candidates = ranked_rows[:5]
+        for index, payload in enumerate(candidates):
+            header = f"[Source {len(selected) + 1}] {payload.get('citation', '')} | {payload.get('source_url', '')}\n"
             rendered = header + str(payload.get("text", ""))
             tokens = int(self.token_counter(rendered))
             remaining = self.context_budget - used
+            slots_left = len(candidates) - index
+            allowance = remaining // slots_left
             selected_payload = payload
-            if tokens > remaining:
+            if tokens > allowance:
                 excerpt, start, end = self._relevant_excerpt(str(payload.get("text", "")), query,
-                    max(0, remaining - int(self.token_counter(header))), citation=str(payload.get("citation", "")))
+                    max(0, allowance - int(self.token_counter(header))), citation=str(payload.get("citation", "")))
                 if not excerpt:
                     continue
                 selected_payload = {**payload, "text": excerpt, "text_is_excerpt": True,
                                     "excerpt_start": start, "excerpt_end": end}
                 rendered = header + excerpt
                 tokens = int(self.token_counter(rendered))
-                if tokens > remaining:
+                if tokens > allowance:
                     continue
             selected.append({**selected_payload, "score": payload["hybrid_rrf_score"],
-                             "relevance": payload.get("hybrid_dense_score", 0.0),
+                             "relevance": payload.get("hybrid_dense_score") or 0.0,
                              "exact_citation_match": citation_key(str(payload.get("citation", ""))) in exact_keys,
                              "context_token_count": tokens})
             used += tokens
-        weak = not selected or not any(item.get("state") == state for item in selected) and not federal_requested
-        weak = weak or (not exact_keys and max((row.get("relevance", 0.0) for row in selected), default=0.0) < self.dense_threshold)
-        weak = weak or (procedural and not any(item.get("layer") in {"rule", "rules", "procedure"} for item in selected))
+        from .hybrid_confidence import hybrid_low_confidence
+        weak = hybrid_low_confidence(query, selected, dense_threshold=self.dense_threshold)
         return SearchResult(selected, {"state": state, "secondary_state": secondary_state,
             "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count(),
-            "retrieval_strategy": "hybrid_rrf", "fts_candidates": len(fts_rows),
-            "dense_candidates": len(dense_rows), "distinct_union": len(union)}, weak)
+            "retrieval_strategy": self.strategy,
+            "ranking_policy": "rrf_k60_fts_dense_title_top80" if use_title_pool else "rrf_k60_fts_dense_only",
+            "fts_candidates": len(fts_rows),
+            "dense_candidates": len(dense_rows), "title_candidates": len(title_rows),
+            "distinct_union": len(union)}, weak)
 
     def _legacy_ambiguous(self, payload: dict[str, Any], cache: dict[tuple[str, str, str], bool]) -> bool:
         if payload.get("state") != "NY" or payload.get("version_eligibility") not in (None, ""):

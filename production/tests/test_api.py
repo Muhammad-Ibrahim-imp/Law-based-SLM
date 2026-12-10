@@ -84,16 +84,19 @@ class AccountAndChatTests(unittest.TestCase):
 
     def test_hybrid_retrieval_requires_explicit_pinned_snapshot_configuration(self):
         digest = "a" * 64
-        with self.assertRaisesRegex(ValueError, "requires LEGAL_HYBRID_FTS_INDEX"):
-            Settings(BASE, "", "", self.database, retrieval_strategy="hybrid_rrf")
-        settings = Settings(BASE, "", "", self.database,
-            qdrant_collection="candidate-" + digest[:12], retrieval_strategy="hybrid_rrf",
-            hybrid_fts_index=Path("hybrid.sqlite"), hybrid_corpus_sha256=digest)
-        self.assertEqual(settings.retrieval_strategy, "hybrid_rrf")
-        with self.assertRaisesRegex(ValueError, "matching immutable corpus snapshot"):
-            Settings(BASE, "", "", self.database, qdrant_collection="legal_chunks",
-                retrieval_strategy="hybrid_rrf", hybrid_fts_index=Path("hybrid.sqlite"),
-                hybrid_corpus_sha256=digest)
+        for strategy in ("hybrid_rrf", "hybrid_rrf_guarded"):
+            with self.subTest(strategy=strategy):
+                with self.assertRaisesRegex(ValueError, "requires LEGAL_HYBRID_FTS_INDEX"):
+                    Settings(BASE, "", "", self.database, retrieval_strategy=strategy)
+                settings = Settings(BASE, "", "", self.database,
+                    qdrant_collection="candidate-" + digest[:12], retrieval_strategy=strategy,
+                    hybrid_fts_index=Path("hybrid.sqlite"), hybrid_corpus_sha256=digest)
+                self.assertEqual(settings.retrieval_strategy, strategy)
+                with self.assertRaisesRegex(ValueError, "matching immutable corpus snapshot"):
+                    Settings(BASE, "", "", self.database, qdrant_collection="legal_chunks",
+                        retrieval_strategy=strategy, hybrid_fts_index=Path("hybrid.sqlite"),
+                        hybrid_corpus_sha256=digest)
+        self.assertEqual(Settings(BASE, "", "", self.database).retrieval_strategy, "layered")
 
     def test_login_state_cannot_be_replayed(self):
         state = self.sign_in(self.alice, "alice")

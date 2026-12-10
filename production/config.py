@@ -55,9 +55,9 @@ class Settings:
                 raise ValueError(f"{name} must be an HTTP or HTTPS origin.")
         if not self.qdrant_collection or not self.model_id or not self.embedding_model or self.embedding_dimension < 1:
             raise ValueError("Model names, Qdrant collection, and embedding dimension must be valid.")
-        if self.retrieval_strategy not in {"layered", "hybrid_rrf"}:
-            raise ValueError("LEGAL_RETRIEVAL_STRATEGY must be layered or hybrid_rrf.")
-        if self.retrieval_strategy == "hybrid_rrf":
+        if self.retrieval_strategy not in {"layered", "hybrid_rrf", "hybrid_rrf_guarded"}:
+            raise ValueError("LEGAL_RETRIEVAL_STRATEGY must be layered, hybrid_rrf, or hybrid_rrf_guarded.")
+        if self.retrieval_strategy in {"hybrid_rrf", "hybrid_rrf_guarded"}:
             if not self.hybrid_fts_index or not self.hybrid_corpus_sha256:
                 raise ValueError("Hybrid retrieval requires LEGAL_HYBRID_FTS_INDEX and LEGAL_HYBRID_CORPUS_SHA256.")
             if not re.fullmatch(r"[0-9a-f]{64}", self.hybrid_corpus_sha256):

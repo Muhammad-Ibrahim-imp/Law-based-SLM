@@ -1,5 +1,7 @@
 # New York and federal retrieval expansion
 
+**Rank calibration:** [fixed-corpus comparison, reproduction steps, and release result](hybrid_rank_calibration.md).
+
 ## December 9 release decision
 
 **Hold promotion.** On the 7,923-chunk authority candidate, the fixed hybrid retriever returned the expected citation for 140 of 200 questions (70%). Applying the application's low-confidence refusal rule leaves 107 hits (53.5%). The required overall minimum is 180 of 200. Gold citations exist in the routed authority corpus for 196 questions. Both identifying sources and ranking retrieved passages matter for release.

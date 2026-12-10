@@ -2,14 +2,35 @@
 import argparse
 import hashlib
 import json
-from tokenizers import Tokenizer
+import sys
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
+try:
+    from tokenizers import Tokenizer
+except ImportError:
+    sys.path.insert(0, str(Path(".scratch/tokenizers-runtime").resolve()))
+    from tokenizers import Tokenizer
+
 from legal_rag.evaluate import load_jsonl
 from legal_rag.search import OllamaEmbeddingEncoder, SearchService
 from legal_rag.hybrid_fts import citation_key
+
+EXPECTED_DOMAINS = {"family", "criminal"}
+EXPECTED_DOC_TYPES = {"statutes", "rules", "opinions", "guides", "jury_instructions", "figures", "sentencing_guidelines"}
+
+
+def _recall_target_status(scores, *, metric, expected):
+    failed = []
+    for group, threshold in expected.items():
+        value = scores.get(group, {}).get(metric)
+        recall = value.get("recall_at_5") if value else None
+        if value is None or value.get("n", 0) == 0 or recall is None or recall < threshold:
+            failed.append({"group": group, "threshold": threshold,
+                           "n": value.get("n", 0) if value else 0, "recall_at_5": recall,
+                           "reason": "missing expected slice" if value is None or value.get("n", 0) == 0 else "below threshold"})
+    return {"meets_recall_targets": not failed, "failed_groups": failed}
 
 
 def main():
@@ -22,6 +43,7 @@ def main():
     parser.add_argument("--as-of", type=date.fromisoformat, default=date(2026, 12, 9))
     parser.add_argument("--expected-rows", type=int, default=7923)
     parser.add_argument("--answer-tokenizer", type=Path, default=Path("results/qwen-demo/tokenizer.json"))
+    parser.add_argument("--strategy", choices=("hybrid_rrf", "hybrid_rrf_guarded"), default="hybrid_rrf")
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     corpus_hash = hashlib.sha256(args.corpus.read_bytes()).hexdigest()
@@ -33,12 +55,12 @@ def main():
     if manifest.get("chunks") != args.expected_rows:
         raise ValueError(f"expected a {args.expected_rows}-row candidate snapshot")
     encoder = OllamaEmbeddingEncoder(model=manifest["model"], revision=manifest["model_digest"],
-                                    cache_path=manifest["embedding_cache"])
+                                     cache_path=manifest["embedding_cache"])
     answer_tokenizer = Tokenizer.from_file(str(args.answer_tokenizer.resolve()))
     answer_tokenizer_hash = hashlib.sha256(args.answer_tokenizer.read_bytes()).hexdigest()
     service = SearchService(path=manifest["qdrant_path"], collection=manifest["snapshot"],
         encoder=encoder, token_counter=lambda value: len(answer_tokenizer.encode(value, add_special_tokens=False).ids),
-        context_budget=1500, strategy="hybrid_rrf", hybrid_fts_path=str(args.fts_index.resolve()),
+        context_budget=1500, strategy=args.strategy, hybrid_fts_path=str(args.fts_index.resolve()),
         hybrid_corpus_sha256=corpus_hash)
     groups = defaultdict(lambda: {"before_abstention": [], "after_abstention": []})
     results = []
@@ -48,36 +70,84 @@ def main():
         encoder.encode_many([row["query"] for row in rows])
         for item in rows:
             found = service.search(item["query"], "NY", item["domain"], as_of=args.as_of)
-            returned = [chunk.get("citation", "") for chunk in found.chunks[:5]]
+            returned_chunks = found.chunks[:5]
+            returned = [chunk.get("citation", "") for chunk in returned_chunks]
             gold = {citation_key(value) for value in item["gold_citations"]}
             raw = len(gold.intersection(citation_key(value) for value in returned)) / len(gold)
-            served = [] if found.low_confidence else returned
+            accepted_chunks = [] if found.low_confidence else returned_chunks
+            served = [chunk.get("citation", "") for chunk in accepted_chunks]
             after = len(gold.intersection(citation_key(value) for value in served)) / len(gold)
-            rendered = [f"{chunk.get('citation', '')} {chunk.get('source_url', '')}\n{chunk.get('text', '')}"
-                        for chunk in found.chunks]
+            render_source = lambda index, chunk: (
+                f"[Source {index}] {chunk.get('citation', 'Citation unavailable')} | "
+                f"{chunk.get('source_url', '')}\n{chunk.get('text', '')}")
+            candidate_rendered = [render_source(index, chunk)
+                                  for index, chunk in enumerate(returned_chunks, 1)]
+            candidate_source_tokens = [len(answer_tokenizer.encode(text, add_special_tokens=False).ids)
+                                       for text in candidate_rendered]
+            rendered = [render_source(index, chunk) for index, chunk in enumerate(accepted_chunks, 1)]
             actual_source_tokens = [len(answer_tokenizer.encode(text, add_special_tokens=False).ids) for text in rendered]
             for key in ("overall", item["domain"], item["doc_type"]):
                 groups[key]["before_abstention"].append(raw)
                 groups[key]["after_abstention"].append(after)
             results.append({"id": item["id"], "domain": item["domain"], "doc_type": item["doc_type"],
-                "returned": returned, "low_confidence": found.low_confidence,
-                "actual_sources_returned": len(found.chunks), "actual_source_token_counts": actual_source_tokens,
+                "returned_candidate_citations_top5": returned,
+                "returned": returned,
+                "accepted_citations_top5": served,
+                "low_confidence": found.low_confidence,
+                "abstained": found.low_confidence,
+                "returned_candidate_count_top5": len(returned_chunks),
+                "actual_sources_returned": len(returned_chunks),
+                "accepted_source_count_top5": len(accepted_chunks),
+                "abstained_candidate_count_top5": len(returned_chunks) if found.low_confidence else 0,
+                "candidate_source_token_counts": candidate_source_tokens,
+                "candidate_context_tokens": sum(candidate_source_tokens),
+                "actual_source_token_counts": actual_source_tokens,
                 "actual_context_tokens": sum(actual_source_tokens),
+                "searchservice_context_token_counts": [chunk.get("context_token_count") for chunk in accepted_chunks],
                 "coverage": found.coverage, "recall_at_5_before_abstention": raw,
-                "recall_at_5_after_abstention": after})
+                "recall_at_5_after_abstention": after,
+                "candidate_diagnostics": [{key: chunk.get(key) for key in (
+                    "citation", "source_url", "hybrid_sources", "hybrid_fts_rank", "hybrid_dense_rank",
+                    "hybrid_title_rank", "hybrid_dense_score", "hybrid_rrf_score", "hybrid_exact_authority",
+                    "exact_citation_match", "context_token_count")} for chunk in returned_chunks]})
     finally:
         service.client.close()
     scores = {key: {metric: {"n": len(values), "recall_at_5": sum(values) / len(values)}
                     for metric, values in metrics.items()} for key, metrics in groups.items()}
-    report = {"method": "actual legal_rag.search.SearchService; opt-in SQLite BM25 + Qdrant dense top-80; distinct citations; RRF k=60",
-        "strategy": "hybrid_rrf", "production_default_changed": False, "activation": False,
+    expected_groups = {"overall": 0.90, **{name: 0.85 for name in EXPECTED_DOMAINS | EXPECTED_DOC_TYPES}}
+    raw_targets = _recall_target_status(scores, metric="before_abstention", expected=expected_groups)
+    served_targets = _recall_target_status(scores, metric="after_abstention", expected=expected_groups)
+    fts_metadata = service._hybrid_fts.metadata
+    abstained_queries = sum(result["abstained"] for result in results)
+    rank_policies = sorted({str(result["coverage"].get("ranking_policy", "legacy")) for result in results})
+    title_pool_mode = ("top-80" if args.strategy == "hybrid_rrf" else "conditional: explicit citation/rule/case only")
+    report = {"method": "actual legal_rag.search.SearchService; distinct-citation FTS5 passage top-80 + Qdrant dense top-80; RRF k=60, compatible-authority preference, exact-citation boost",
+        "strategy": args.strategy, "production_default_changed": False, "activation": False,
+        "rank_strategy": {"fts_passage_pool": 80, "dense_pool": 80,
+            "title_pool": title_pool_mode if fts_metadata.get("schema_version") == "hybrid-fts-v6" else 0,
+            "title_pool_enabled": args.strategy == "hybrid_rrf" or
+                (args.strategy == "hybrid_rrf_guarded" and fts_metadata.get("schema_version") == "hybrid-fts-v6"),
+            "ranking_policies_observed": rank_policies,
+            "fusion": "reciprocal rank fusion, k=60; prefer compatible explicit authority when present; exact citations receive a score boost"},
         "corpus_path": args.corpus.as_posix(), "corpus_sha256": corpus_hash, "corpus_rows": args.expected_rows,
         "qdrant_snapshot": manifest["snapshot"], "qdrant_model_digest": manifest["model_digest"],
+        "embedding_preprocessing_revision": manifest.get("preprocessing_revision"),
         "answer_tokenizer_path": str(args.answer_tokenizer.resolve()), "answer_tokenizer_sha256": answer_tokenizer_hash,
         "searchservice_context_budget_tokens": 1500,
         "fts_index_path": str(args.fts_index.resolve()), "fts_index_sha256": hashlib.sha256(args.fts_index.read_bytes()).hexdigest(),
+        "fts_schema_version": fts_metadata.get("schema_version"),
+        "fts_bm25_weights": fts_metadata.get("bm25_weights"),
         "gold_path": args.gold.as_posix(), "gold_sha256": hashlib.sha256(args.gold.read_bytes()).hexdigest(),
         "gold_rows": len(rows), "as_of": args.as_of.isoformat(), "scores": scores,
+        "query_totals": {"total": len(results), "accepted": len(results) - abstained_queries,
+            "abstained": abstained_queries,
+            "accepted_sources_top5": sum(result["accepted_source_count_top5"] for result in results),
+            "abstained_candidate_sources_top5": sum(result["abstained_candidate_count_top5"] for result in results)},
+        "recall_targets": {"thresholds": expected_groups,
+            "before_abstention": raw_targets, "after_abstention": served_targets,
+            "meets_recall_targets": raw_targets["meets_recall_targets"] and served_targets["meets_recall_targets"],
+            "failed_groups": {"before_abstention": raw_targets["failed_groups"],
+                              "after_abstention": served_targets["failed_groups"]}},
         "limitations": ["Scores are retrieval-only; no answer generation or SearchService activation.",
                         "SearchService context counting uses the pinned production Qwen tokenizer without special tokens and a 1,500-token budget.",
                         "After-abstention scores treat low_confidence results as no source context, matching the legal-answer refusal path."],
