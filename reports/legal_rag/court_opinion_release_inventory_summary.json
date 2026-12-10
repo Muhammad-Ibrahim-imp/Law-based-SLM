@@ -1,0 +1,145 @@
+{
+  "inventory_path": "reports/legal_rag/court_opinion_release_inventory.json.gz",
+  "inventory_sha256": "792423c20ad85af10eabd54a528de3346d6c7f1741ae522786097fd5d8ec0db9",
+  "uncompressed_inventory_sha256": "f2563208f6c6ba9259f1c6f5c274dd7bee5a347ad0533462405e5f869d97c3ef",
+  "uncompressed_bytes": 21258503,
+  "compressed_bytes": 1556931,
+  "artifact_files": 28079,
+  "raw_archive_rollups": 4,
+  "files_by_production_eligibility": {
+    "False": 28078,
+    "True": 1
+  },
+  "release_candidate": {
+    "path": "data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl",
+    "sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+    "row_count": 7871,
+    "base_rules_rows": 7497,
+    "cssa_chart_reader_rows": 374,
+    "inactive": true,
+    "serving_alias_changed": false,
+    "index_policy": "candidate only; must remain in the separately named inactive snapshot pending approval",
+    "doc_type_counts": {
+      "statutes": 5872,
+      "rules": 597,
+      "opinions": 10,
+      "guides": 14,
+      "official_rule_summary": 1,
+      "official_guidance_summary": 1,
+      "court_rule_section": 114,
+      "guideline_section": 888,
+      "figures": 374
+    }
+  },
+  "paired_evaluation": {
+    "method": "real legal_rag.search.SearchService; paired 200-question evaluation; no alternate retrieval fallback",
+    "as_of": "2026-12-08",
+    "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+    "gold_rows_each": 200,
+    "model": "nomic-embed-text",
+    "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "preprocessing_revision": "longtext-800w-mean-l2-v1",
+    "eligibility_revision": "distinct-parent-section-v1",
+    "embedding_cache": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\production-data\\embedding-cache.sqlite3",
+    "baseline": {
+      "report_path": "reports/legal_rag/serving_parent_corrected_eligibility.json",
+      "snapshot": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-distinct-parent-section-v1-ba7e462189e1",
+      "corpus_sha256": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+      "scores": {
+        "overall": {
+          "n": 200,
+          "recall_at_5": 0.34
+        },
+        "family": {
+          "n": 100,
+          "recall_at_5": 0.38
+        },
+        "statutes": {
+          "n": 128,
+          "recall_at_5": 0.4296875
+        },
+        "rules": {
+          "n": 48,
+          "recall_at_5": 0.20833333333333334
+        },
+        "opinions": {
+          "n": 8,
+          "recall_at_5": 0.0
+        },
+        "figures": {
+          "n": 2,
+          "recall_at_5": 0.5
+        },
+        "guides": {
+          "n": 8,
+          "recall_at_5": 0.25
+        },
+        "criminal": {
+          "n": 100,
+          "recall_at_5": 0.3
+        },
+        "jury_instructions": {
+          "n": 4,
+          "recall_at_5": 0.0
+        },
+        "sentencing_guidelines": {
+          "n": 2,
+          "recall_at_5": 0.0
+        }
+      }
+    },
+    "chart_candidate": {
+      "report_path": "reports/legal_rag/serving_cssa_chart_candidate.json",
+      "snapshot": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-distinct-parent-section-v1-84ad33af0eaf",
+      "corpus_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+      "scores": {
+        "overall": {
+          "n": 200,
+          "recall_at_5": 0.34
+        },
+        "family": {
+          "n": 100,
+          "recall_at_5": 0.38
+        },
+        "statutes": {
+          "n": 128,
+          "recall_at_5": 0.4296875
+        },
+        "rules": {
+          "n": 48,
+          "recall_at_5": 0.20833333333333334
+        },
+        "opinions": {
+          "n": 8,
+          "recall_at_5": 0.0
+        },
+        "figures": {
+          "n": 2,
+          "recall_at_5": 0.5
+        },
+        "guides": {
+          "n": 8,
+          "recall_at_5": 0.25
+        },
+        "criminal": {
+          "n": 100,
+          "recall_at_5": 0.3
+        },
+        "jury_instructions": {
+          "n": 4,
+          "recall_at_5": 0.0
+        },
+        "sentencing_guidelines": {
+          "n": 2,
+          "recall_at_5": 0.0
+        }
+      }
+    },
+    "delta_recall_at_5": {
+      "overall": 0.0,
+      "family": 0.0,
+      "criminal": 0.0
+    }
+  },
+  "opinion_policy": "No opinion-stage artifact is part of the CSSA release candidate or active serving snapshot. All opinion files below are separately inventoried with their own source policy and eligibility."
+}
