@@ -206,5 +206,17 @@
     "CA2 is COLD's viewer-partial cohort only; no exhaustive Second Circuit claim.",
     "Subsequent treatment, current precedential status, and all extracted opinions have not been human-reviewed."
   ],
-  "retrieval": "Deterministic SQLite FTS5 search; query-only; no generation; no evaluation-set tuning."
+  "retrieval": "Deterministic SQLite FTS5 search; query-only; no generation; no evaluation-set tuning.",
+  "release_artifact": {
+    "path": "data/legal_corpus/case_reference_2026/case-chunks.jsonl.gz",
+    "format": "gzip-compressed UTF-8 JSONL",
+    "compression": "gzip level 9; mtime=0; original filename omitted",
+    "compressed_bytes": 14684650,
+    "compressed_sha256": "97799e8a86adb13567510b50d192fc0ec03cae735ff5b8a9ccb89ae08237a700",
+    "decompressed_sha256": "009d1df9580ed6352f19de92b5d35925ba190080c36d0ffcfbb032ccb5b0fa90",
+    "decompressed_rows": 20505,
+    "reproduce_command": "rtk proxy python scripts/package_cross_court_reference_cases.py",
+    "unpack_command": "python -c \"import gzip,pathlib; pathlib.Path('case-chunks.jsonl').write_bytes(gzip.decompress(pathlib.Path('data/legal_corpus/case_reference_2026/case-chunks.jsonl.gz').read_bytes()))\"",
+    "role": "research/reference-only; not answer-serving"
+  }
 }
