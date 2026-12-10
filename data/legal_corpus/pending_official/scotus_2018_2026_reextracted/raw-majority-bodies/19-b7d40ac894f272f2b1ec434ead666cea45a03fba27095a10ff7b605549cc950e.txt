@@ -1,0 +1,677 @@
+Justice Alito delivered the opinion of the Court. 
+We are asked in this case to extend Bivens v. Six Un-
+known Fed. Narcotics Agents, 403 U. S. 388 (1971), and cre-
+ate a damages remedy for a cross-border shooting. As we 
+have made clear in many prior cases, however, the Constitu-
+tion's separation of powers requires us to exercise caution 
+before extending Bivens to a new “context,” and a claim 
+based on a cross-border shooting arises in a context that is 
+markedly new. Unlike any previously recognized Bivens claim, a cross-border shooting claim has foreign relations and 
+national security implications. In addition, Congress has 
+been notably hesitant to create claims based on allegedly tor-
+tious conduct abroad. Because of the distinctive character-
+istics of cross-border shooting claims, we refuse to extend Bivens into this new feld. 
+I 
+The facts of this tragic case are set forth in our earlier 
+opinion in this matter, Hernández v. Mesa, 582 U. S. 548 
+(2017) (per curiam). Sergio Adrián Hernández Güereca, a 
+15-year-old Mexican national, was with a group of friends in 
+Former Offcials of U. S. Customs and Border Protection Agency by Kelsi 
+Brown Corkran and Thomas M. Bondy; for the Government of the United 
+Mexican States by Donald Francis Donovan and Carl J. Micarelli; for 
+Immigrant and Civil Rights Organizations by Matthew E. Price, Trina 
+Realmuto, Mary A. Kenney, and Matt Adams; for the Institute for Justice 
+by Robert Frommer and Darpana Sheth; for the Tahirih Justice Center 
+et al. by Sharon Katz and Julie Goldscheid; for Douglas Laycock et al. by Joshua Matz; for Alan Mygatt-Tauber by Mr. Mygatt-Tauber, pro se; for 
+Gregory C. Sisk by Ari J. Savitzky and David Sapir Lesser; and for Carlos 
+M. Vazquez et al. by Hyland Hunt and Ruthanne M. Deutsch. Briefs of amici curiae urging affrmance were fled for APA Watch by Lawrence J. Joseph; and for the Criminal Justice Legal Foundation by Kent S. Scheidegger and Kymberlee C. Stapleton. Briefs of amici curiae were fled for the Border Network for Human 
+Rights et al. by Arleigh P. Helfer III and Stephen A. Fogdall; for Border 
+Scholars by Joshua S. Lipshutz and Ethan D. Dettmer; and for the Coun-
+cil on American-Islamic Relations et al. by Lena F. Masri and Justin 
+Sadowsky. 
+Cite as: 589 U. S. 93 (2020) 97 
+Opinion of the Court 
+a concrete culvert that separates El Paso, Texas, from Ciu-
+dad Juarez, Mexico. The border runs through the center of 
+the culvert, which was designed to hold the waters of the 
+Rio Grande River but is now largely dry. Border Patrol 
+Agent Jesus Mesa, Jr., detained one of Hernández's friends 
+who had run onto the United States' side of the culvert. 
+After Hernández, who was also on the United States' side, 
+ran back across the culvert onto Mexican soil, Agent Mesa 
+fred two shots at Hernández; one struck and killed him on 
+the other side of the border. 
+Petitioners and Agent Mesa disagree about what Her-
+nández and his friends were doing at the time of shooting. 
+According to petitioners, they were simply playing a game, 
+running across the culvert, touching the fence on the U. S. 
+side, and then running back across the border. According 
+to Agent Mesa, Hernández and his friends were involved in 
+an illegal border crossing attempt, and they pelted him 
+with rocks.1 
+The shooting quickly became an international incident, 
+with the United States and Mexico disagreeing about how 
+the matter should be handled. On the United States' side, 
+the Department of Justice conducted an investigation. 
+When it fnished, the Department, while expressing regret 
+over Hernández's death, concluded that Agent Mesa had not 
+violated Customs and Border Patrol policy or training, and 
+it declined to bring charges or take other action against him. 
+Mexico was not and is not satisfed with the U. S. investiga-
+tion. It requested that Agent Mesa be extradited to face 
+criminal charges in a Mexican court, a request that the 
+United States has denied. 
+Petitioners, Hernández's parents, were also dissatisfed 
+and therefore brought suit for damages in the United States 
+1 See App. to Pet. for Cert. 198–199; Dept. of Justice, Federal Offcials 
+Close Investigation Into the Death of Sergio Hernandez-Guereca (Apr. 27, 
+2012), https://www.justice.gov/opa/pr/federal-officials-close-investigation-
+death-sergio-hernandez-guereca (hereinafter DOJ Press Release). 
+98 HERNANDEZ v. MESA 
+Opinion of the Court 
+District Court for the Western District of Texas. Among 
+other claims, they sought recovery of damages under Bivens, 
+alleging that Mesa violated Hernández's Fourth and Fifth 
+Amendment rights. The District Court granted Mesa's mo-
+tion to dismiss, and the Court of Appeals for the Fifth Cir-
+cuit sitting en banc has twice affrmed this dismissal. 
+On the frst occasion, the court held that Hernández was 
+not entitled to Fourth Amendment protection because he 
+was “a Mexican citizen who had no `signifcant voluntary con-
+nection' to the United States” and “was on Mexican soil at 
+the time he was shot.” Hernandez v. United States, 785 
+F. 3d 117, 119 (CA5 2015) (per curiam). It further con-
+cluded that Mesa was entitled to qualifed immunity on peti-
+tioners' Fifth Amendment claim. Id., at 120. 
+After granting review, we vacated the Fifth Circuit's de-
+cision and remanded the case, instructing the court “to 
+consider how the reasoning and analysis” of Ziglar v. Abbasi, 
+582 U. S. 120 (2017), our most recent explication of Bivens, 
+“[might] bear on this case.” Hernández, 582 U. S., at 553. 
+We found it “appropriate for the Court of Appeals, rather 
+than this Court, to address the Bivens question in the frst 
+instance.” Ibid. And with the Bivens issue unresolved, we 
+thought it “imprudent” to resolve the “sensitive” question 
+whether the Fourth Amendment applies to a cross-border 
+shooting. 582 U. S., at 554. In addition, while rejecting the 
+ground on which the Court of Appeals had held that Agent 
+Mesa was entitled to qualifed immunity, we declined to de-
+cide whether he was entitled to qualifed immunity on a dif-
+ferent ground or whether petitioners' claim was cognizable 
+under the Fifth Amendment. Id., at 554–555. 
+On remand, the en banc Fifth Circuit evaluated petition-
+ers' case in light of Abbasi and refused to recognize a Bivens 
+claim for a cross-border shooting. 885 F. 3d 811 (2018). 
+The court reasoned that such an incident presents a “ `new 
+context' ” and that multiple factors—including the incident's 
+relationship to foreign affairs and national security, the ex-
+Cite as: 589 U. S. 93 (2020) 99 
+Opinion of the Court 
+traterritorial aspect of the case, and Congress's “repeated 
+refusals” to create a damages remedy for injuries incurred 
+on foreign soil––counseled against an extension of Bivens. 
+885 F. 3d, at 816–823. 
+We granted certiorari, 587 U. S. 1025 (2019), and now affrm. 
+II 
+In Bivens v. Six Unknown Fed. Narcotics Agents, 403 
+U. S. 388, the Court broke new ground by holding that a per-
+son claiming to be the victim of an unlawful arrest and search 
+could bring a Fourth Amendment claim for damages against 
+the responsible agents even though no federal statute au-
+thorized such a claim. The Court subsequently extended 
+Bivens to cover two additional constitutional claims: in 
+Davis v. Passman, 442 U. S. 228 (1979), a former congres-
+sional staffer's Fifth Amendment claim of dismissal based on 
+sex, and in Carlson v. Green, 446 U. S. 14 (1980), a federal 
+prisoner's Eighth Amendment claim for failure to provide 
+adequate medical treatment. After those decisions, how-
+ever, the Court changed course. 
+Bivens, Davis, and Carlson were the products of an era 
+when the Court routinely inferred “causes of action” that 
+were “not explicit” in the text of the provision that was 
+allegedly violated. Abbasi, 582 U. S., at 132. As Abbasi 
+recounted: 
+“During this `ancien regime,' . . . the Court assumed it 
+to be a proper judicial function to `provide such reme-
+dies as are necessary to make effective' a statute's pur-
+pose . . . . Thus, as a routine matter with respect to 
+statutes, the Court would imply causes of action not ex-
+plicit in the statutory text itself.” Ibid. (quoting Alex-
+ander v. Sandoval, 532 U. S. 275, 287 (2001); J. I. Case 
+Co. v. Borak, 377 U. S. 426, 433 (1964)). 
+Bivens extended this practice to claims based on the Consti-
+tution itself. 582 U. S., at 131–132; Bivens, 403 U. S., at 402 
+(Harlan, J., concurring in judgment) (Court can infer availabil-
+100 HERNANDEZ v. MESA 
+Opinion of the Court 
+ity of damages when, “in its view, damages are necessary to 
+effectuate” the “policy underpinning the substantive 
+provisio[n]”). 
+In later years, we came to appreciate more fully the ten-
+sion between this practice and the Constitution's separation 
+of legislative and judicial power. The Constitution grants 
+legislative power to Congress; this Court and the lower fed-
+eral courts, by contrast, have only “judicial Power.” Art. 
+III, § 1. But when a court recognizes an implied claim for 
+damages on the ground that doing so furthers the “purpose” 
+of the law, the court risks arrogating legislative power. No 
+law “ `pursues its purposes at all costs.' ” American Ex-
+press Co. v. Italian Colors Restaurant, 570 U. S. 228, 234 
+(2013) (quoting Rodriguez v. United States, 480 U. S. 522, 
+525–526 (1987) (per curiam)). Instead, lawmaking involves 
+balancing interests and often demands compromise. See 
+Board of Governors, FRS v. Dimension Financial Corp., 
+474 U. S. 361, 373–374 (1986). Thus, a lawmaking body that 
+enacts a provision that creates a right or prohibits specifed 
+conduct may not wish to pursue the provision's purpose to 
+the extent of authorizing private suits for damages. For 
+this reason, fnding that a damages remedy is implied by a 
+provision that makes no reference to that remedy may upset 
+the careful balance of interests struck by the lawmakers. 
+See ibid. 
+This problem does not exist when a common-law court, 
+which exercises a degree of lawmaking authority, feshes out 
+the remedies available for a common-law tort. Analogizing 
+Bivens to the work of a common-law court, petitioners and 
+some of their amici make much of the fact that common-law 
+claims against federal offcers for intentional torts were once 
+available. See, e. g., Brief for Petitioners 10–20. But Erie 
+R. Co. v. Tompkins, 304 U. S. 64, 78 (1938), held that “[t]here 
+is no federal general common law,” and therefore federal 
+courts today cannot fashion new claims in the way that they 
+could before 1938. See Alexander, 532 U. S., at 287 (“ `Rais-
+Cite as: 589 U. S. 93 (2020) 101 
+Opinion of the Court 
+ing up causes of action where a statute has not created them 
+may be a proper function for common-law courts, but not for 
+federal tribunals' ”). 
+With the demise of federal general common law, a federal 
+court's authority to recognize a damages remedy must rest 
+at bottom on a statute enacted by Congress, see id., at 286 
+(“private rights of action to enforce federal law must be cre-
+ated by Congress”), and no statute expressly creates a 
+Bivens remedy. Justice Harlan's Bivens concurrence ar-
+gued that this power is inherent in the grant of federal ques-
+tion jurisdiction, see 403 U. S., at 396 (majority opinion); id., 
+at 405 (opinion of Harlan, J.), but our later cases have de-
+manded a clearer manifestation of congressional intent, see 
+Abbasi, 582 U. S., at 134–135. 
+In both statutory and constitutional cases, our watchword 
+is caution. For example, in Jesner v. Arab Bank, PLC, 584 
+U. S. 241, 264–265 (2018) we expressed doubt about our au-
+thority to recognize any causes of action not expressly cre-
+ated by Congress. See also Abbasi, 582 U. S., at 133 (“If 
+the statute does not itself so provide, a private cause of 
+action will not be created through judicial mandate”). And 
+we declined to recognize a claim against a foreign corpor-
+ation under the Alien Tort Statute. Jesner, 584 U. S., 
+at 274. 
+In constitutional cases, we have been at least equally re-
+luctant to create new causes of action. We have recognized 
+that Congress is best positioned to evaluate “whether, and 
+the extent to which, monetary and other liabilities should be 
+imposed upon individual offcers and employees of the Fed-
+eral Government” based on constitutional torts. Abbasi, 
+582 U. S., at 134. We have stated that expansion of Bivens 
+is “a `disfavored' judicial activity,” 582 U. S., at 135 (quoting 
+Ashcroft v. Iqbal, 556 U. S. 662, 675 (2009)), and have gone 
+so far as to observe that if “the Court's three Bivens cases 
+[had] been . . . decided today,” it is doubtful that we would 
+have reached the same result, 582 U. S., at 134. And for 
+102 HERNANDEZ v. MESA 
+Opinion of the Court 
+almost 40 years, we have consistently rebuffed requests to 
+add to the claims allowed under Bivens. See 582 U. S., at 
+146; Minneci v. Pollard, 565 U. S. 118 (2012); Wilkie 
+v. Robbins, 551 U. S. 537 (2007); Correctional Services Corp. 
+v. Malesko, 534 U. S. 61 (2001); FDIC v. Meyer, 510 U. S. 
+471 (1994); Schweiker v. Chilicky, 487 U. S. 412 (1988); 
+United States v. Stanley, 483 U. S. 669 (1987); Chappell v. 
+Wallace, 462 U. S. 296 (1983); Bush v. Lucas, 462 U. S. 367 
+(1983). 
+When asked to extend Bivens, we engage in a two-step 
+inquiry. We frst inquire whether the request involves a 
+claim that arises in a “new context” or involves a “new cate-
+gory of defendants.” Malesko, 534 U. S., at 68. And our 
+understanding of a “new context” is broad. We regard a 
+context as “new” if it is “different in a meaningful way from 
+previous Bivens cases decided by this Court.” Abbasi, 582 
+U. S., at 139. 
+When we fnd that a claim arises in a new context, we 
+proceed to the second step and ask whether there are any 
+“ ` “special factors [that] counse[l] hesitation” ' ” about grant-
+ing the extension. Id., at 136 (quoting Carlson, 446 U. S., at 
+18, in turn quoting Bivens, 403 U. S., at 396). If there are–– 
+that is, if we have reason to pause before applying Bivens in 
+a new context or to a new class of defendants—we reject 
+the request. 
+We have not attempted to “create an exhaustive list” of 
+factors that may provide a reason not to extend Bivens, 
+but we have explained that “central to [this] analysis” are 
+“separation-of-powers principles.” Abbasi, 582 U. S., at 135. 
+We thus consider the risk of interfering with the authority 
+of the other branches, and we ask whether “there are sound 
+reasons to think Congress might doubt the effcacy or neces-
+sity of a damages remedy,” id., at 137, and “whether the Judi-
+ciary is well suited, absent congressional action or instruc-
+tion, to consider and weigh the costs and benefts of allowing 
+a damages action to proceed,” id., at 136. 
+Cite as: 589 U. S. 93 (2020) 103 
+Opinion of the Court 
+III 
+A 
+The Bivens claims in this case assuredly arise in a new 
+context. Petitioners contend that their Fourth and Fifth 
+Amendment claims do not involve a new context because 
+Bivens and Davis involved claims under those same two 
+Amendments, but that argument rests on a basic misunder-
+standing of what our cases mean by a new context. A claim 
+may arise in a new context even if it is based on the same 
+constitutional provision as a claim in a case in which a dam-
+ages remedy was previously recognized. Compare Carlson, 
+446 U. S., at 16–18 (allowing Bivens remedy for an Eighth 
+Amendment claim for failure to provide adequate medical 
+treatment), with Malesko, 534 U. S., at 71–74 (declining to 
+create a Bivens remedy in similar circumstances because the 
+suit was against a private prison operator, not federal off-
+cials). And once we look beyond the constitutional provi-
+sions invoked in Bivens, Davis, and the present case, it is 
+glaringly obvious that petitioners' claims involve a new con-
+text, i. e., one that is meaningfully different. Bivens con-
+cerned an allegedly unconstitutional arrest and search car-
+ried out in New York City, 403 U. S., at 389; Davis concerned 
+alleged sex discrimination on Capitol Hill, 442 U. S., at 230. 
+There is a world of difference between those claims and peti-
+tioners' cross-border shooting claims, where “the risk of dis-
+ruptive intrusion by the Judiciary into the functioning of 
+other branches” is signifcant. Abbasi, 582 U. S., at 140; see 
+Parts III–B and III–C, infra. 
+Because petitioners assert claims that arise in a new con-
+text, we must proceed to the next step and ask whether 
+there are factors that counsel hesitation. As we will ex-
+plain, there are multiple, related factors that raise warning 
+fags. 
+B 
+The frst is the potential effect on foreign relations. “The 
+political branches, not the Judiciary, have the responsibility 
+104 HERNANDEZ v. MESA 
+Opinion of the Court 
+and institutional capacity to weigh foreign-policy concerns.” 
+Jesner, 584 U. S., at 265. Indeed, we have said that “matters 
+relating `to the conduct of foreign relations . . . are so exclu-
+sively entrusted to the political branches of government as 
+to be largely immune from judicial inquiry or interference.' ” 
+Haig v. Agee, 453 U. S. 280, 292 (1981) (quoting Harisiades 
+v. Shaughnessy, 342 U. S. 580, 589 (1952)). “Thus, unless 
+Congress specifcally has provided otherwise, courts tradi-
+tionally have been reluctant to intrude upon the authority of 
+the Executive in [these matters].” Department of Navy v. 
+Egan, 484 U. S. 518, 530 (1988). We must therefore be espe-
+cially wary before allowing a Bivens remedy that impinges 
+on this arena. 
+A cross-border shooting is by defnition an international 
+incident; it involves an event that occurs simultaneously in 
+two countries and affects both countries' interests. Such an 
+incident may lead to a disagreement between those coun-
+tries, as happened in this case. 
+The United States, through the Executive Branch, which 
+has “ `the lead role in foreign policy,' ” Medellín v. Texas, 552 
+U. S. 491, 524 (2008) (alteration omitted), has taken the posi-
+tion that this incident should be handled in a particular 
+way—namely, that Agent Mesa should not face charges in 
+the United States nor be extradited to stand trial in Mexico. 
+As noted, the Executive decided not to take action against 
+Agent Mesa because it found that he “did not act inconsist-
+ently with [Border Patrol] policy or training regarding use 
+of force.” DOJ Press Release. We presume that Border 
+Patrol policy and training incorporate both the Executive's 
+understanding of the Fourth Amendment's prohibition of 
+unreasonable seizures and the Executive's assessment of 
+circumstances at the border. Thus, the Executive judged 
+Agent Mesa's conduct by what it regards as reasonable con-
+duct by an agent under the circumstances that Mesa faced 
+at the time of the shooting, and based on the application of 
+Cite as: 589 U. S. 93 (2020) 105 
+Opinion of the Court 
+those standards, it declined to prosecute. The Executive 
+does not want a Mexican criminal court to judge Agent 
+Mesa's conduct by whatever standards would be applicable 
+under Mexican law; nor does it want a jury in a Bivens 
+action to apply its own understanding of what constituted 
+reasonable conduct by a Border Patrol agent under the cir-
+cumstances of this case. Such a jury determination, the 
+Executive claims, would risk the “ ` “embarrassment of our 
+government abroad” through “multifarious pronouncements 
+by various departments on one question.” ' ” Brief for 
+United States as Amicus Curiae 18 (quoting Sanchez-
+Espinoza v. Reagan, 770 F. 2d 202, 209 (CADC 1985) 
+(Scalia, J.)). 
+The Government of Mexico has taken a different view of 
+what should be done. It has requested that Agent Mesa be 
+extradited for criminal prosecution in a Mexican court under 
+Mexican law, and it has supported petitioners' Bivens suit. 
+In a brief fled in this Court, Mexico suggests that shootings 
+by Border Patrol agents are a persistent problem and argues 
+that the United States has an obligation under international 
+law, specifcally Article 6(1) of the International Covenant 
+on Civil and Political Rights, Dec. 19, 1966, S. Treaty Doc. 
+No. 95–20, 999 U. N. T. S. 174, to provide a remedy for the 
+shooting in this case. Brief for Government of United Mexi-
+can States as Amicus Curiae 2, 20–22. Mexico states that 
+it “has a responsibility to look after the well-being of its na-
+tionals” and that “it is a priority to Mexico to see that the 
+United States provides adequate means to hold the agents 
+accountable and to compensate the victims.” Id., at 3. 
+Both the United States and Mexico have legitimate and 
+important interests that may be affected by the way in which 
+this matter is handled. The United States has an interest 
+in ensuring that agents assigned the diffcult and important 
+task of policing the border are held to standards and judged 
+by procedures that satisfy United States law and do not un-
+106 HERNANDEZ v. MESA 
+Opinion of the Court 
+dermine the agents' effectiveness and morale. Mexico has 
+an interest in exercising sovereignty over its territory and 
+in protecting and obtaining justice for its nationals. It is 
+not our task to arbitrate between them. 
+In the absence of judicial intervention, the United States 
+and Mexico would attempt to reconcile their interests 
+through diplomacy––and that has occurred. The broad issue 
+of violence along the border, the occurrence of cross-border 
+shootings, and this particular matter have been addressed 
+through diplomatic channels. In 2014, Mexico and the 
+United States established a joint Border Violence Prevention 
+Council, and the two countries have addressed cross-border 
+shootings through the United States-Mexico bilateral Human 
+Rights Dialogue.2 Following the Justice Department inves-
+tigation in the present case, the United States reaffrmed its 
+commitment to “work with the Mexican government within 
+existing mechanisms and agreements to prevent future inci-
+dents.” DOJ Press Release. 
+For these reasons, petitioners' assertion that their claims 
+have “nothing to do with the substance or conduct of U. S. 
+foreign . . . policy,” Brief for Petitioners 29, is plainly wrong.3 
+2 See Dept. of Homeland Security, Written Testimony for House Commit-
+tee on Oversight and Govt. Reform Hearing (Sept. 9, 2015), https:// 
+www.dhs.gov/news/2015/09/09/written-testimony-dhs-southern-border-
+and-approaches-campaign-joint-task-force-west (discussing creation of 
+Border Violence Prevention Council); Dept. of Homeland Security, Border 
+Violence Prevention Council Fact Sheet, https://www.dhs.gov/sites/ 
+default/fles/publications/ bvpc-fact-sheet.pdf (outlining areas of collabora-
+tion); Dept. of State, Joint Statement on the U. S.-Mexico Bilateral High 
+Level Dialogue on Human Rights (Oct. 27, 2016), https://2009-2017. 
+state.gov/r/pa/prs/ps/2016/10/263759.htm (noting discussion of “the use of 
+force at the border”). 
+3 It is no answer to argue, as Mexico does, that refusing to extend Bivens 
+“is what [would] negatively affect international relations.” Brief for Gov-
+ernment of United Mexican States as Amicus Curiae 12. When a third 
+party intervenes and takes sides in a dispute between two countries, one 
+country is likely to be pleased and the other displeased. But no matter 
+which side the third party supports, it will have injected itself into their 
+relations. 
+Cite as: 589 U. S. 93 (2020) 107 
+Opinion of the Court 
+C 
+Petitioners are similarly incorrect in deprecating the Fifth 
+Circuit's conclusion that the issue here implicates an element 
+of national security. 
+One of the ways in which the Executive protects this coun-
+try is by attempting to control the movement of people and 
+goods across the border, and that is a daunting task. The 
+United States' border with Mexico extends for 1,900 miles, 
+and every day thousands of persons and a large volume of 
+goods enter this country at ports of entry on the southern 
+border.4 The lawful passage of people and goods in both di-
+rections across the border is benefcial to both countries. 
+Unfortunately, there is also a large volume of illegal cross-
+border traffc. During the last fscal year, approximately 
+850,000 persons were apprehended attempting to enter the 
+United States illegally from Mexico,5 and large quantities of 
+drugs were smuggled across the border.6 In addition, pow-
+erful criminal organizations operating on both sides of the 
+border present a serious law enforcement problem for both 
+countries.7 
+4 See Dept. of Transp., Bureau of Transp. Statistics, Border Crossing/ 
+Entry Data, https://explore.dot.gov/views/BorderCrossingData/Monthly 
+(detailing the millions of individuals and vehicles that cross the U. S.-
+Mexico border each month); U. S. Int'l Trade Comm'n, The Year in Trade 
+2018, p. 190 (USITC Pub. No. 4986, 2019) (explaining that in 2018 the 
+United States imported $346.5 billion of goods from Mexico). 
+5 Dept. of Homeland Security, U. S. Customs and Border Protection, 
+Southwest Border Migration FY 2019, https://cbp.gov/newsroom/stats/ 
+sw-border-migration/fy-2019. 
+6 Dept. of Homeland Security, U. S. Customs and Border Protection, 
+CBP Enforcement Statistics FY2019, https://cbp.gov/newsroom/stats/cbp-
+enforcement-statistics-fy2019 (explaining that in FY2019, Border Patrol 
+offcers seized 11,682 pounds of cocaine, 266,882 pounds of marijuana, and 
+14,434 pounds of methamphetamine). 
+7 Cong. Research Serv., Mexico: Organized Crime and Drug Traffcking 
+Organizations, Summary (2019) (“Mexican drug traffcking organizations 
+. . . pose the greatest crime threat to the United States”); Dept. of Justice, 
+Drug Enforcement Admin., 2018 National Drug Threat Assessment 97 
+(DEA–DCT–DIR–032–18) (explaining that “Mexican [transnational crimi-
+108 HERNANDEZ v. MESA 
+Opinion of the Court 
+On the United States' side, the responsibility for attempt-
+ing to prevent the illegal entry of dangerous persons and 
+goods rests primarily with the U. S. Customs and Border 
+Protection Agency, and one of its main responsibilities is to 
+“detect, respond to, and interdict terrorists, drug smugglers 
+and traffckers, human smugglers and traffckers, and other 
+persons who may undermine the security of the United 
+States.” 6 U. S. C. § 211(c)(5). While Border Patrol agents 
+often work miles from the border, some, like Agent Mesa, 
+are stationed right at the border and have the responsibility 
+of attempting to prevent illegal entry. For these reasons, 
+the conduct of agents positioned at the border has a clear and 
+strong connection to national security, as the Fifth Circuit 
+understood. 885 F. 3d, at 819. 
+Petitioners protest that “ `shooting people who are just 
+walking down a street in Mexico' ” does not involve national 
+security, Brief for Petitioners 28, but that misses the point. 
+The question is not whether national security requires such 
+conduct––of course, it does not––but whether the Judiciary 
+should alter the framework established by the political 
+branches for addressing cases in which it is alleged that 
+lethal force was unlawfully employed by an agent at the 
+border. Cf. Abbasi, 582 U. S., at 142 (explaining that 
+“[n]ational-security policy is the prerogative of the Congress 
+and President”). 
+We have declined to extend Bivens where doing so would 
+interfere with the system of military discipline created by 
+statute and regulation, see Chappell, 462 U. S. 296; Stanley, 
+483 U. S. 669, and a similar consideration is applicable here. 
+Since regulating the conduct of agents at the border unques-
+tionably has national security implications, the risk of under-
+mining border security provides reason to hesitate before 
+extending Bivens into this feld. See Abbasi, 582 U. S., 
+at 142 (“Judicial inquiry into the national-security realm 
+nal organizations] maintain the greatest drug traffcking infuence in the 
+United States”). 
+Cite as: 589 U. S. 93 (2020) 109 
+Opinion of the Court 
+raises `concerns for the separation of powers' ” (quoting 
+Christopher v. Harbury, 536 U. S. 403, 417 (2002))). 
+D 
+Our reluctance to take that step is reinforced by our sur-
+vey of what Congress has done in statutes addressing related 
+matters. We frequently “loo[k] to analogous statutes for 
+guidance on the appropriate boundaries of judge-made 
+causes of action.” Jesner, 584 U. S., at 265 (opinion of Ken-
+nedy, J.). When foreign relations are implicated, it “is even 
+more important . . . `to look for legislative guidance before 
+exercising innovative authority over substantive law.' ” 
+Ibid. (quoting Sosa v. Alvarez-Machain, 542 U. S. 692, 726 
+(2004)). Accordingly, it is “telling,” Abbasi, 582 U. S., at 144, 
+that Congress has repeatedly declined to authorize the 
+award of damages for injury inficted outside our borders. 
+A leading example is Rev. Stat. § 1979, 42 U. S. C. § 1983, 
+which permits the recovery of damages for constitutional vio-
+lations by offcers acting under color of state law. We have de-
+scribed Bivens as a “more limited” “federal analog” to § 1983. 
+Hartman v. Moore, 547 U. S. 250, 254, n. 2 (2006). It is there-
+fore instructive that Congress chose to make § 1983 available 
+only to “citizen[s] of the United States or other person[s] within 
+the jurisdiction thereof.” It would be “anomalous to impute 
+. . . a judicially implied cause of action beyond the bounds 
+[Congress has] delineated for [a] comparable express caus[e] 
+of action.” Blue Chip Stamps v. Manor Drug Stores, 421 
+U. S. 723, 736 (1975). Thus, the limited scope of § 1983 
+weighs against recognition of the Bivens claim at issue here. 
+Section 1983's express limitation to the claims brought by 
+citizens and persons subject to United States jurisdiction is 
+especially signifcant, but even if this explicit limitation were 
+lacking, we would presume that § 1983 did not apply abroad. 
+See RJR Nabisco, Inc. v. European Community, 579 U. S. 
+325, 335 (2016) (“Absent clearly expressed congressional in-
+tent to the contrary, federal laws will be construed to have 
+110 HERNANDEZ v. MESA 
+Opinion of the Court 
+only domestic application”). We presume that statutes do 
+not apply extraterritorially to “ensure that the Judiciary 
+does not erroneously adopt an interpretation of U. S. law that 
+carries foreign policy consequences not clearly intended by 
+the political branches.” Kiobel v. Royal Dutch Petroleum 
+Co., 569 U. S. 108, 116 (2013); see also EEOC v. Arabian 
+American Oil Co., 499 U. S. 244, 248 (1991). 
+If this danger provides a reason for caution when Congress 
+has enacted a statute but has not provided expressly 
+whether it applies abroad, we have even greater reason for 
+hesitation in deciding whether to extend a judge-made cause 
+of action beyond our borders. “[T]he danger of unwar-
+ranted judicial interference in the conduct of foreign policy 
+is magnifed” where “the question is not what Congress has 
+done but instead what courts may do.” Kiobel, 569 U. S., at 
+116. Where Congress has not spoken at all, the likelihood of 
+impinging on its foreign affairs authority is especially acute. 
+Congress's treatment of ordinary tort claims against fed-
+eral offcers is also revealing. As petitioners and their 
+amici stress, the traditional way in which civil litigation ad-
+dressed abusive conduct by federal offcers was by subject-
+ing them to liability for common-law torts. See Brief for 
+Petitioners 10–17. For many years, such claims could be 
+raised in state or federal court,8 and this Court occasionally 
+considered tort suits against federal offcers for extraterrito-
+rial injuries. See, e. g., Mitchell v. Harmony, 13 How. 115 
+(1852) (affrming award in trespass suit brought by U. S. citi-
+zen against U. S. Army offcer who seized personal property 
+in Mexico during the Mexican-American war). After Erie, 
+federal common-law claims were out, but we recognized the 
+continuing viability of state-law tort suits against federal of-
+fcials as recently as Westfall v. Erwin, 484 U. S. 292 (1988). 
+8 State-law claims could be asserted in federal court if the parties' citi-
+zenship was diverse, and federal common-law claims could be raised until 
+Erie R. Co. v. Tompkins, 304 U. S. 64 (1938). 
+Cite as: 589 U. S. 93 (2020) 111 
+Opinion of the Court 
+In response to that decision, Congress passed the so-called 
+Westfall Act, formally the Federal Employees Liability Re-
+form and Tort Compensation Act of 1988, 28 U. S. C. § 2679. 
+That Act makes the Federal Tort Claims Act (FTCA) “the 
+exclusive remedy for most claims against Government em-
+ployees arising out of their offcial conduct.” Hui v. Cas-
+taneda, 559 U. S. 799, 806 (2010).9 Thus, a person injured by 
+a federal employee may seek recovery directly from the 
+United States under the FTCA, but the FTCA bars “[a]ny 
+claim arising in a foreign country.” § 2680(k).10 The upshot 
+is that claims that would otherwise permit the recovery of 
+damages are barred if the injury occurred abroad. 
+Yet another example is provided by the Torture Victim 
+Protection Act of 1991, note following 28 U. S. C. § 1350, 
+which created a cause of action that may be brought by an 
+alien in a U. S. court under the Alien Tort Statute, § 1350. 
+Under the Torture Victim Protection Act, a damages action 
+may be brought by or on behalf of a victim of torture or an 
+extrajudicial killing carried out by a person who acted under 
+9 The Act also permits claims “brought for a violation of the Constitu-
+tion.” 28 U. S. C. § 2679(b)(2)(A). By enacting this provision, Congress 
+made clear that it was not attempting to abrogate Bivens, but the provi-
+sion certainly does not suggest, as one of petitioners' amici contends, that 
+Congress “intended for a robust enforcement of Bivens remedies.” Brief 
+for Institute for Justice as Amicus Curiae 21. Instead, the provision sim-
+ply left Bivens where it found it. It is not a license to create a new 
+Bivens remedy in a context we have never before addressed, see Correc-
+tional Services Corp. v. Malesko, 534 U. S. 61, 68 (2001). 
+10 Petitioners contend that Congress excluded claims arising abroad in 
+order to avoid subjecting the United States to liability under foreign law, 
+something that cannot occur under Bivens. Reply Brief 11. But neither 
+the legislative history recounted in Sosa v. Alvarez-Machain, 542 U. S. 
+692, 707 (2004), nor anything else offered by petitioners shows that this 
+was the only reason for this limitation. And the fact remains that the 
+FTCA does not permit claims for torts committed abroad, a limitation that 
+is consistent with Congress's general practice of avoiding extraterritorial 
+legislation. See, e. g., Kiobel v. Royal Dutch Petroleum Co., 569 U. S. 108, 
+115–116 (2013). 
+112 HERNANDEZ v. MESA 
+Opinion of the Court 
+the authority of a foreign state. Consequently, this pro-
+vision, which is often employed to seek redress for acts 
+committed abroad,11 cannot be used to sue a United States 
+offcer. See Meshal v. Higgenbotham, 804 F. 3d 417, 430 
+(CADC 2015) (Kavanaugh, J., concurring). 
+These statutes form a pattern that is important for pres-
+ent purposes. When Congress has enacted statutes creat-
+ing a damages remedy for persons injured by United States 
+Government offcers, it has taken care to preclude claims for 
+injuries that occurred abroad. 
+Instead, when Congress has provided compensation for in-
+juries suffered by aliens outside the United States, it has 
+done so by empowering Executive Branch offcials to make 
+payments under circumstances found to be appropriate. 
+Thus, the Foreign Claims Act, 10 U. S. C. § 2734, frst enacted 
+during World War II, ch. 645, 55 Stat. 880, allows the Secre-
+tary of Defense to appoint claims commissions to settle and 
+pay claims for personal injury and property damage result-
+ing from the noncombat activities of the Armed Forces out-
+side this country. § 2734(a). Similarly, § 2734a allows the 
+Secretary of Defense and the Secretary of Homeland Secu-
+rity to make payments pursuant to “an international agree-
+ment which provides for the settlement or adjudication and 
+cost sharing of claims against the United States” that arise 
+out of “acts or omissions” of the Armed Forces. § 2734a(a); 
+see also 22 U. S. C. § 2669(b) (State Department may settle 
+and pay certain claims for death, injury, or property loss or 
+damage “for the purpose of promoting and maintaining 
+friendly relations with foreign countries”); § 2669–1 (Secre-
+tary of State has authority to pay tort claims arising in for-
+eign countries in connection with State Department opera-
+11 See, e. g., Samantar v. Yousuf, 560 U. S. 305, 308 (2010) (bringing claim 
+under the Torture Victim Protection Act against the former First Vice 
+President and Minister of Defense of Somalia for alleged torture and ex-
+trajudicial killing in Somalia). 
+Cite as: 589 U. S. 93 (2020) 113 
+Opinion of the Court 
+tions); 21 U. S. C. § 904 (Attorney General has authority to 
+pay tort claims arising in connection with the operations of 
+the Drug Enforcement Administration abroad). 
+This pattern of congressional action—refraining from au-
+thorizing damages actions for injury inficted abroad by Gov-
+ernment offcers, while providing alternative avenues for 
+compensation in some situations—gives us further reason to 
+hesitate about extending Bivens in this case. 
+E 
+In sum, this case features multiple factors that counsel 
+hesitation about extending Bivens, but they can all be con-
+densed to one concern—respect for the separation of powers. 
+See Abbasi, 582 U. S., at 135–136. “Foreign policy and na-
+tional security decisions are `delicate, complex, and involve 
+large elements of prophecy' for which `the Judiciary has nei-
+ther aptitude, facilities[,] nor responsibility.' ” Jesner, 584 
+U. S., at 284 (Gorsuch, J., concurring in part and concurring 
+in judgment) (quoting Chicago & Southern Air Lines, Inc. v. 
+Waterman S. S. Corp., 333 U. S. 103, 111 (1948)). To avoid 
+upsetting the delicate web of international relations, we typi-
+cally presume that even congressionally crafted causes of ac-
+tion do not apply outside our borders. These concerns are 
+only heightened when judges are asked to fashion constitu-
+tional remedies. Congress, which has authority in the feld 
+of foreign affairs, has chosen not to create liability in similar 
+statutes, leaving the resolution of extraterritorial claims 
+brought by foreign nationals to executive offcials and the 
+diplomatic process. 
+Congress's decision not to provide a judicial remedy does 
+not compel us to step into its shoes. “The absence of statu-
+tory relief for a constitutional violation . . . does not by any 
+means necessarily imply that courts should award money 
+damages against the offcers responsible for the violation.” 
+Schweiker, 487 U. S., at 421–422; see also Stanley, 483 U. S.,

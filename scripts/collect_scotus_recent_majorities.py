@@ -38,16 +38,17 @@ DATE_RE = re.compile(r"^(\d{1,2})/(\d{1,2})/(\d{2,4})$")
 US_CITE_RE = re.compile(r"\b(\d{1,3})\s+U\.?\s*S\.?\s+(\d{1,4})\b", re.I)
 STOP_TAIL = re.compile(r"\n\s*(?:Reporter[’']s Note|A list of counsel|List of counsel|Counsel who argued|It is so ordered\.)\b", re.I)
 SEPARATE_START = re.compile(
-    r"(?:^|\n)(?:Cite as:[^\n]{1,160}|\d{1,4}\s+[^\n]{2,100})\s+"
+    r"(?:^|\n)\s*(?:(?:Cite as:[^\n]{1,160}|\d{1,4}\s+[^\n]{2,100})\s+)?"
     r"(?:JUSTICE\s+|CHIEF JUSTICE\s+)?[A-Z][A-Za-z.'-]{1,28},\s*J\.,?\s*"
     r"(?:concurring|dissenting|concurring in the judgment|concurring in part|dissenting in part)\b",
     re.I,
 )
 COURT_DELIVERY = re.compile(
-    r"\b(?:Justice|Chief Justice)\s+[A-Z][A-Za-z'’-]*\s+(?:delivered|announced)\s+the\s+opinion\s+of\s+the\s+Court\b",
+    r"\b(?:Justice|Chief Justice)\s+[A-Z][A-Za-z'’-]*\s+(?:(?:announced\s+the\s+judgment\s+of\s+the\s+Court\s+and\s+)?delivered|announced)\s+the\s+opinion\s+of\s+the\s+Court\b",
     re.I,
 )
 MAJORITY_HEADING = re.compile(r"Opinion of the Court|Opinion for the Court", re.I)
+FORMAL_OPINION_HEADING = re.compile(r"(?im)^[ \t]{0,40}Opinion (?:of|for) the Court[ \t]*$")
 PER_CURIAM_HEADING = re.compile(r"^[ \t]{0,24}PER CURIAM\.?[ \t]*$", re.I | re.M)
 
 
@@ -151,17 +152,22 @@ def raw_case_keys(paths: list[Path]) -> set[str]:
 
 def extract_majority(pdf_text: str) -> tuple[str | None, str | None, str | None]:
     """Return majority text, role marker, and failure reason; never use syllabus."""
-    start = None
-    for delivery in COURT_DELIVERY.finditer(pdf_text):
-        # The Court's signed delivery line is itself a formal majority marker.
-        # Slip opinions often omit the separate "Opinion of the Court" heading
-        # used by preliminary prints, so requiring both loses valid opinions.
+    syllabus_heads = list(re.finditer(r"(?im)^\s*Syllabus\s*$", pdf_text))
+    last_syllabus_end = syllabus_heads[-1].end() if syllabus_heads else -1
+    # Preliminary prints can put a Reporter-written delivery summary in the
+    # syllabus. Start at the first formal opinion heading after its final
+    # Syllabus page header; slip opinions often have only a delivery line.
+    heading = next((m for m in FORMAL_OPINION_HEADING.finditer(pdf_text) if m.start() >= last_syllabus_end), None)
+    delivery = next((m for m in COURT_DELIVERY.finditer(pdf_text) if m.start() >= last_syllabus_end), None)
+    if heading:
+        start = heading.start()
+        role = "opinion_of_the_court"
+    elif delivery:
+        # The Court's signed delivery line is a formal majority marker.
         start = delivery.start()
-        break
-    if start is not None:
         role = "opinion_of_the_court"
     else:
-        per_curiam = PER_CURIAM_HEADING.search(pdf_text)
+        per_curiam = next((m for m in PER_CURIAM_HEADING.finditer(pdf_text) if m.start() >= last_syllabus_end), None)
         if not per_curiam:
             return None, None, "majority_marker_not_found"
         start = per_curiam.start()

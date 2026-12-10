@@ -1,0 +1,2027 @@
+Opinion of the Court 
+respect to Parts II and IV–A, in which Ginsburg, Breyer, and Soto-
+mayor, JJ., joined. Gorsuch, J., fled an opinion concurring in part and 
+concurring in the judgment, post, p. 175. Roberts, C. J., fled a dissent-
+ing opinion, in which Kennedy, Thomas, and Alito, JJ., joined, post, 
+p. 192. Thomas, J., fled a dissenting opinion, in which Kennedy and 
+Alito, JJ., joined as to Parts I–C–2, II–A–1, and II–B, post, p. 205. 
+Deputy Solicitor General Kneedler argued and reargued 
+the cause for petitioner. With him on the briefs were Act-
+ing Solicitor General Gershengorn, Principal Deputy As-
+sistant Attorney General Mizer, John F. Bash, Donald E. 
+Keener, and Bryan S. Beier. 
+E. Joshua Rosenkranz argued and reargued the cause 
+for respondent. With him on the brief were Thomas M. 
+Bondy, Brian P. Goldman, Naomi J. Mower, and Andrew 
+Knapp.* 
+Justice Kagan announced the judgment of the Court and 
+delivered the opinion of the Court with respect to Parts I, 
+III, IV–B, and V, and an opinion with respect to Parts II and 
+IV–A, in which Justice Ginsburg, Justice Breyer, and 
+Justice Sotomayor join. 
+Three Terms ago, in Johnson v. United States, this Court 
+held that part of a federal law's defnition of “violent felony” 
+was impermissibly vague. See 576 U. S. 591 (2015). The 
+question in this case is whether a similarly worded clause 
+in a statute's defnition of “crime of violence” suffers from 
+the same constitutional defect. Adhering to our analysis in 
+Johnson, we hold that it does. 
+*Briefs of amici curiae urging affrmance were fled for the National 
+Association of Federal Defenders by Kara Hartzler, Vincent J. Brunkow, 
+Daniel L. Kaplan, Donna F. Coltharp, and Sarah S. Gannett; for the Na-
+tional Immigration Law Center by Andrew J. Pincus, Charles A. Roth-
+feld, Michael B. Kimberly, Paul W. Hughes, and Eugene R. Fidell; for the 
+National Immigration Project of the National Lawyers Guild et al. by 
+Sejal R. Zota and Eamon P. Joyce; and for Retired Article III Judges by 
+Justin Florence and Jonathan Ference-Burke. 
+Cite as: 584 U. S. 148 (2018) 153 
+Opinion of the Court 
+I 
+The Immigration and Nationality Act (INA) renders de-
+portable any alien convicted of an “aggravated felony” after 
+entering the United States. 8 U. S. C. § 1227(a)(2)(A)(iii). 
+Such an alien is also ineligible for cancellation of removal, a 
+form of discretionary relief allowing some deportable aliens 
+to remain in the country. See §§ 1229b(a)(3), (b)(1)(C). Ac-
+cordingly, removal is a virtual certainty for an alien found to 
+have an aggravated-felony conviction, no matter how long he 
+has previously resided here. 
+The INA defnes “aggravated felony” by listing numerous 
+offenses and types of offenses, often with cross-references to 
+federal criminal statutes. § 1101(a)(43); see Luna Torres v. 
+Lynch, 578 U. S. 452, 455 (2016). According to one item on 
+that long list, an aggravated felony includes “a crime of vio-
+lence (as defned in section 16 of title 18 . . . ) for which the 
+term of imprisonment [is] at least one year.” § 1101(a) 
+(43)(F). The specifed statute, 18 U. S. C. § 16, provides the 
+federal criminal code's defnition of “crime of violence.” Its 
+two parts, often known as the elements clause and the resid-
+ual clause, cover: 
+“(a) an offense that has as an element the use, at-
+tempted use, or threatened use of physical force against 
+the person or property of another, or 
+“(b) any other offense that is a felony and that, by 
+its nature, involves a substantial risk that physical force 
+against the person or property of another may be used 
+in the course of committing the offense.” 
+Section 16(b), the residual clause, is the part of the statute 
+at issue in this case. 
+To decide whether a person's conviction “falls within the 
+ambit” of that clause, courts use a distinctive form of what 
+we have called the categorical approach. Leocal v. Ashcroft, 
+543 U. S. 1, 7 (2004). The question, we have explained, is 
+not whether “the particular facts” underlying a conviction 
+154 SESSIONS v. DIMAYA 
+Opinion of the Court 
+posed the substantial risk that § 16(b) demands. Ibid. Nei-
+ther is the question whether the statutory elements of a 
+crime require (or entail) the creation of such a risk in each 
+case that the crime covers.1 The § 16(b) inquiry instead 
+turns on the “nature of the offense” generally speaking. 
+Ibid. (referring to § 16(b)'s “by its nature” language). More 
+precisely, § 16(b) requires a court to ask whether “the ordi-
+nary case” of an offense poses the requisite risk. James v. 
+United States, 550 U. S. 192, 208 (2007); see infra, at 160. 
+In the case before us, Immigration Judges employed that 
+analysis to conclude that respondent James Dimaya is de-
+portable as an aggravated felon. A native of the Philip-
+pines, Dimaya has resided lawfully in the United States since 
+1992. But he has not always acted lawfully during that 
+time. Twice, Dimaya was convicted of frst-degree burglary 
+under California law. See Cal. Penal Code Ann. §§ 459, 
+460(a). Following his second offense, the Government initi-
+ated a removal proceeding against him. Both an Immigra-
+tion Judge and the Board of Immigration Appeals held that 
+California frst-degree burglary is a “crime of violence” 
+under § 16(b). “[B]y its nature,” the Board reasoned, the of-
+fense “carries a substantial risk of the use of force.” App. 
+to Pet. for Cert. 46a. Dimaya sought review in the Court 
+of Appeals for the Ninth Circuit. 
+While his appeal was pending, this Court held unconstitu-
+tional part of the defnition of “violent felony” in the Armed 
+Career Criminal Act (ACCA), 18 U. S. C. § 924(e). ACCA 
+prescribes a 15-year mandatory minimum sentence if a per-
+son convicted of being a felon in possession of a frearm has 
+1 The analysis thus differs from the form of categorical approach used to 
+determine whether a prior conviction is for a particular listed offense (say, 
+murder or arson). In that context, courts ask what the elements of a 
+given crime always require—in effect, what is legally necessary for a con-
+viction. See, e. g., Descamps v. United States, 570 U. S. 254, 260–261 
+(2013); Moncrieffe v. Holder, 569 U. S. 184, 190–191 (2013). 
+Cite as: 584 U. S. 148 (2018) 155 
+Opinion of Kagan, J. 
+three prior convictions for a “violent felony.” § 924(e)(1). 
+The defnition of that statutory term goes as follows: 
+“any crime punishable by imprisonment for a term ex-
+ceeding one year . . . that— 
+“(i) has as an element the use, attempted use, or 
+threatened use of physical force against the person of 
+another; or 
+“(ii) is burglary, arson, or extortion, involves use of 
+explosives, or otherwise involves conduct that presents 
+a serious potential risk of physical injury to another.” 
+§ 924(e)(2)(B) (emphasis added). 
+The italicized portion of that defnition (like the similar lan-
+guage of § 16(b)) came to be known as the statute's residual 
+clause. In Johnson v. United States, the Court declared 
+that clause “void for vagueness” under the Fifth Amend-
+ment's Due Process Clause. 576 U. S., at 597–598. 
+Relying on Johnson, the Ninth Circuit held that § 16(b), 
+as incorporated into the INA, was also unconstitutionally 
+vague, and accordingly ruled in Dimaya's favor. See Di-
+maya v. Lynch, 803 F. 3d 1110, 1120 (2015). Two other Cir-
+cuits reached the same conclusion, but a third distinguished 
+ACCA's residual clause from § 16's.2 We granted certiorari 
+to resolve the confict. Lynch v. Dimaya, 579 U. S. 969 
+(2016). 
+II 
+“The prohibition of vagueness in criminal statutes,” our 
+decision in Johnson explained, is an “essential” of due proc-
+ess, required by both “ordinary notions of fair play and the 
+settled rules of law.” 576 U. S., at 595 (quoting Connally v. 
+General Constr. Co., 269 U. S. 385, 391 (1926)). The void-
+2 Compare Shuti v. Lynch, 828 F. 3d 440 (CA6 2016) (fnding § 16(b) un-
+constitutionally vague); United States v. Vivas-Ceja, 808 F. 3d 719 (CA7 
+2015) (same), with United States v. Gonzalez-Longoria, 831 F. 3d 670 (CA5 
+2016) (en banc) (upholding § 16(b)). 
+156 SESSIONS v. DIMAYA 
+Opinion of Kagan, J. 
+for-vagueness doctrine, as we have called it, guarantees that 
+ordinary people have “fair notice” of the conduct a statute 
+proscribes. Papachristou v. Jacksonville, 405 U. S. 156, 162 
+(1972). And the doctrine guards against arbitrary or dis-
+criminatory law enforcement by insisting that a statute pro-
+vide standards to govern the actions of police offcers, prose-
+cutors, juries, and judges. See Kolender v. Lawson, 461 
+U. S. 352, 357–358 (1983). In that sense, the doctrine is a 
+corollary of the separation of powers—requiring that Con-
+gress, rather than the executive or judicial branch, defne 
+what conduct is sanctionable and what is not. Cf. id., at 358, 
+n. 7 (“[I]f the legislature could set a net large enough to catch 
+all possible offenders, and leave it to the courts to step inside 
+and say who could be rightfully detained, [it would] substi-
+tute the judicial for the legislative department” (internal 
+quotation marks omitted)). 
+The Government argues that a less searching form of the 
+void-for-vagueness doctrine applies here than in Johnson be-
+cause this is not a criminal case. See Brief for Petitioner 
+13–15. As the Government notes, this Court has stated that 
+“[t]he degree of vagueness that the Constitution [allows] de-
+pends in part on the nature of the enactment”: In particular, 
+the Court has “expressed greater tolerance of enactments 
+with civil rather than criminal penalties because the conse-
+quences of imprecision are qualitatively less severe.” Hoff-
+man Estates v. Flipside, Hoffman Estates, Inc., 455 U. S. 
+489, 498–499 (1982). The removal of an alien is a civil mat-
+ter. See Arizona v. United States, 567 U. S. 387, 396 (2012). 
+Hence, the Government claims, the need for clarity is not so 
+strong; even a law too vague to support a conviction or sen-
+tence may be good enough to sustain a deportation order. 
+See Brief for Petitioner 25–26. 
+But this Court's precedent forecloses that argument, be-
+cause we long ago held that the most exacting vagueness 
+standard should apply in removal cases. In Jordan v. De 
+George, we considered whether a provision of immigration 
+Cite as: 584 U. S. 148 (2018) 157 
+Opinion of the Court 
+law making an alien deportable if convicted of a “crime in-
+volving moral turpitude” was “suffciently defnite.” 341 
+U. S. 223, 229 (1951). That provision, we noted, “is not a 
+criminal statute” (as § 16(b) actually is). Id., at 231; supra, 
+at 153. Still, we chose to test (and ultimately uphold) it 
+“under the established criteria of the `void for vagueness' 
+doctrine” applicable to criminal laws. 341 U. S., at 231. 
+That approach was demanded, we explained, “in view of the 
+grave nature of deportation,” ibid.—a “drastic measure,” 
+often amounting to lifelong “banishment or exile,” ibid. 
+(quoting Fong Haw Tan v. Phelan, 333 U. S. 6, 10 (1948)). 
+Nothing in the ensuing years calls that reasoning into 
+question. To the contrary, this Court has reiterated that 
+deportation is “a particularly severe penalty,” which may be 
+of greater concern to a convicted alien than “any potential 
+jail sentence.” Jae Lee v. United States, 582 U. S. 357, 370 
+(2017) (quoting Padilla v. Kentucky, 559 U. S. 356, 365, 368 
+(2010)). And we have observed that as federal immigration 
+law increasingly hinged deportation orders on prior convic-
+tions, removal proceedings became ever more “intimately re-
+lated to the criminal process.” Chaidez v. United States, 
+568 U. S. 342, 352 (2013) (quoting Padilla, 559 U. S., at 365). 
+What follows, as Jordan recognized, is the use of the same 
+standard in the two settings. 
+For that reason, the Government cannot take refuge in a 
+more permissive form of the void-for-vagueness doctrine 
+than the one Johnson employed. To salvage § 16's residual 
+clause, even for use in immigration hearings, the Govern-
+ment must instead persuade us that it is materially clearer 
+than its now-invalidated ACCA counterpart. That is the 
+issue we next address, as guided by Johnson's analysis. 
+III 
+Johnson is a straightforward decision, with equally 
+straightforward application here. Its principal section be-
+gins as follows: “Two features of [ACCA's] residual clause 
+158 SESSIONS v. DIMAYA 
+Opinion of the Court 
+conspire to make it unconstitutionally vague.” 576 U. S., at 
+597. The opinion then identifes each of those features and 
+explains how their joinder produced “hopeless indetermi-
+nacy,” inconsistent with due process. Id., at 598. And with 
+that reasoning, Johnson effectively resolved the case now 
+before us. For § 16's residual clause has the same two 
+features as ACCA's, combined in the same constitutionally 
+problematic way. Consider those two, just as Johnson de-
+scribed them: 
+“In the frst place,” Johnson explained, ACCA's residual 
+clause created “grave uncertainty about how to estimate the 
+risk posed by a crime” because it “tie[d] the judicial assess-
+ment of risk” to a hypothesis about the crime's “ordinary 
+case.” Id., at 597. Under the clause, a court focused on nei-
+ther the “real-world facts” nor the bare “statutory elements” 
+of an offense. Ibid. Instead, a court was supposed to 
+“imagine” an “idealized ordinary case of the crime”—or oth-
+erwise put, the court had to identify the “kind of conduct the 
+`ordinary case' of a crime involves.” Ibid. But how, John-
+son asked, should a court fgure that out? By using a “sta-
+tistical analysis of the state reporter? A survey? Expert 
+evidence? Google? Gut instinct?” Ibid. (internal quota-
+tion marks omitted). ACCA provided no guidance, render-
+ing judicial accounts of the “ordinary case” wholly “specula-
+tive.” Ibid. Johnson gave as its prime example the crime 
+of attempted burglary. One judge, contemplating the “ordi-
+nary case,” would imagine the “violent encounter” apt to 
+ensue when a “would-be burglar [was] spotted by a police 
+offcer [or] private security guard.” Ibid. Another judge 
+would conclude that “any confrontation” was more “likely to 
+consist of [an observer's] yelling `Who's there?' . . . and the 
+burglar's running away.” Ibid. But how could either judge 
+really know? “The residual clause,” Johnson summarized, 
+“offer[ed] no reliable way” to discern what the ordinary ver-
+sion of any offense looked like. Id., at 598. And without 
+that, no one could tell how much risk the offense generally 
+posed. 
+Cite as: 584 U. S. 148 (2018) 159 
+Opinion of the Court 
+Compounding that frst uncertainty, Johnson continued, 
+was a second: ACCA's residual clause left unclear what 
+threshold level of risk made any given crime a “violent fel-
+ony.” See ibid. The Court emphasized that this feature 
+alone would not have violated the void-for-vagueness doc-
+trine: Many perfectly constitutional statutes use imprecise 
+terms like “serious potential risk” (as in ACCA's residual 
+clause) or “substantial risk” (as in § 16's). The problem came 
+from layering such a standard on top of the requisite “ordi-
+nary case” inquiry. As the Court explained: 
+“[W]e do not doubt the constitutionality of laws that call 
+for the application of a qualitative standard such as `sub-
+stantial risk' to real-world conduct; the law is full of in-
+stances where a man's fate depends on his estimating 
+rightly . . . some matter of degree[.] The residual 
+clause, however, requires application of the `serious po-
+tential risk' standard to an idealized ordinary case of the 
+crime. Because the elements necessary to determine 
+the imaginary ideal are uncertain[,] this abstract inquiry 
+offers signifcantly less predictability than one that deals 
+with the actual . . . facts.” Id., at 603–604 (some inter-
+nal quotation marks, citations, and alterations omitted). 
+So much less predictability, in fact, that ACCA's residual 
+clause could not pass constitutional muster. As the Court 
+again put the point, in the punch line of its decision: “By 
+combining indeterminacy about how to measure the risk 
+posed by a crime with indeterminacy about how much risk 
+it takes for the crime to qualify as a violent felony, the 
+residual clause” violates the guarantee of due process. Id., 
+at 598.3 
+3 Johnson also anticipated and rejected a signifcant aspect of Justice 
+Thomas's dissent in this case. According to Justice Thomas, a court 
+may not invalidate a statute for vagueness if it is clear in any of its applica-
+tions—as he thinks is true of completed burglary, which is the offense 
+Dimaya committed. See post, at 220–223. But as an initial matter, John-
+son explained that supposedly easy applications of the residual clause 
+might not be “so easy after all.” 576 U. S., at 602. The crime of com-
+160 SESSIONS v. DIMAYA 
+Opinion of the Court 
+Section 16's residual clause violates that promise in just 
+the same way. To begin where Johnson did, § 16(b) also 
+calls for a court to identify a crime's “ordinary case” in order 
+to measure the crime's risk. The Government explicitly ac-
+knowledges that point here. See Brief for Petitioner 11 
+(“Section 16(b), like [ACCA's] residual clause, requires a 
+court to assess the risk posed by the ordinary case of a par-
+ticular offense”). And indeed, the Government's briefng in 
+Johnson warned us about that likeness, observing that 
+§ 16(b) would be “equally susceptible to [an] objection” that 
+focused on the problems of positing a crime's ordinary case. 
+Supp. Brief for Respondent, O. T. 2014, No. 13–7120, pp. 22– 
+23. Nothing in § 16(b) helps courts to perform that task, 
+just as nothing in ACCA did. We can as well repeat here 
+what we asked in Johnson: How does one go about divining 
+the conduct entailed in a crime's ordinary case? Statisti-
+cal analyses? Surveys? Experts? Google? Gut instinct? 
+See Johnson, 576 U. S., at 597; supra, at 158; post, at 189 
+(Gorsuch, J., concurring in part and concurring in judg-
+ment). And we can as well reiterate Johnson's example: In 
+the ordinary case of attempted burglary, is the would-be cul-
+prit spotted and confronted, or scared off by a yell? See 
+post, at 189 (opinion of Gorsuch, J.) (offering other knotty 
+examples). Once again, the questions have no good an-
+swers; the “ordinary case” remains, as Johnson described it, 
+pleted burglary at issue here illustrates that point forcefully. See id., at 
+598 (asking whether an “ordinary burglar invade[s] an occupied home by 
+night or an unoccupied home by day”); Dimaya v. Lynch, 803 F. 3d 1110, 
+1116, n. 7 (CA9 2015) (noting that only about seven percent of burglaries 
+actually involve violence); Cal. Penal Code Ann. §§ 459, 460 (West 2010) 
+(sweeping so broadly as to cover even dishonest door-to-door salesmen). 
+And still more fundamentally, Johnson made clear that our decisions 
+“squarely contradict the theory that a vague provision is constitutional 
+merely because there is some conduct that clearly falls within the provi-
+sion's grasp.” 576 U. S., at 602. 
+Cite as: 584 U. S. 148 (2018) 161 
+Opinion of the Court 
+an excessively “speculative,” essentially inscrutable thing. 
+576 U. S., at 597; accord post, at 230 (Thomas, J., dissenting).4 
+And § 16(b) also possesses the second fatal feature of 
+ACCA's residual clause: uncertainty about the level of risk 
+that makes a crime “violent.” In ACCA, that threshold was 
+“serious potential risk”; in § 16(b), it is “substantial risk.” 
+See supra, at 153, 155. But the Government does not argue 
+that the latter formulation is any more determinate than the 
+former, and for good reason. As The Chief Justice's val-
+iant attempt to do so shows, that would be slicing the balo-
+ney mighty thin. See post, at 196–198 (dissenting opinion). 
+And indeed, Johnson as much as equated the two phrases: 
+Return to the block quote above, and note how Johnson—as 
+though anticipating this case—refers to them interchange-
+ably, as alike examples of imprecise “qualitative standard[s].” 
+See supra, at 159; 576 U. S., at 604. Once again, the point 
+is not that such a non-numeric standard is alone problematic: 
+In Johnson's words, “we do not doubt” the constitutionality 
+of applying § 16(b)'s “substantial risk [standard] to real-world 
+conduct.” Id., at 603–604 (internal quotation marks omit-
+ted). The diffculty comes, in § 16's residual clause just as in 
+ACCA's, from applying such a standard to “a judge-imagined 
+abstraction”—i. e., “an idealized ordinary case of the crime.” 
+Id., at 598, 604. It is then that the standard ceases to work 
+in a way consistent with due process. 
+In sum, § 16(b) has the same “[t]wo features” that “con-
+spire[d] to make [ACCA's residual clause] unconstitutionally 
+4 The Chief Justice's dissent makes light of the diffculty of identifying 
+a crime's ordinary case. In a single footnote, The Chief Justice por-
+trays that task as no big deal: Just eliminate the “atypical” cases, and 
+(presto!) the crime's nature and risk are revealed. See post, at 196, n. 1. 
+That rosy view—at complete odds with Johnson—underlies his whole dis-
+sent (and especially, his analysis of how § 16(b) applies to particular of-
+fenses, see post, at 198–200). In effect, The Chief Justice is able to 
+conclude that § 16(b) can survive Johnson only by refusing to acknowledge 
+one of the two core insights of that decision. 
+162 SESSIONS v. DIMAYA 
+Opinion of Kagan, J. 
+vague.” Id., at 597. It too “requires a court to picture the 
+kind of conduct that the crime involves in `the ordinary case,' 
+and to judge whether that abstraction presents” some not-
+well-specifed-yet-suffciently-large degree of risk. Id., at 
+596. The result is that § 16(b) produces, just as ACCA's re-
+sidual clause did, “more unpredictability and arbitrariness 
+than the Due Process Clause tolerates.” Id., at 598. 
+IV 
+The Government and dissents offer two fundamentally dif-
+ferent accounts of how § 16(b) can escape unscathed from our 
+decision in Johnson. Justice Thomas accepts that the 
+ordinary-case inquiry makes § 16(b) “impossible to apply.” 
+Post, at 230. His solution is to overthrow our historic un-
+derstanding of the statute: We should now read § 16(b), he 
+says, to ask about the risk posed by a particular defendant's 
+particular conduct. In contrast, the Government, joined by 
+The Chief Justice, accepts that § 16(b), as long interpreted, 
+demands a categorical approach, rather than a case-specifc 
+one. They argue only that “distinctive textual features” of 
+§ 16's residual clause make applying it “more predictable” 
+than its ACCA counterpart. Brief for Petitioner 28, 29. 
+We disagree with both arguments. 
+A 
+The essentials of Justice Thomas's position go as follows. 
+Section 16(b), he says, cannot have one meaning, but could 
+have one of two others. See post, at 229. The provision 
+cannot demand an inquiry merely into the elements of a 
+crime, because that is the province of § 16(a). See supra, at 
+153 (setting out § 16(a)'s text). But that still leaves a pair 
+of options: the categorical, ordinary-case approach and the 
+“underlying-conduct approach,” which asks about the specifc 
+way in which a defendant committed a crime. Post, at 229. 
+According to Justice Thomas, each option is textually via-
+ble (although he gives a slight nod to the latter based on 
+Cite as: 584 U. S. 148 (2018) 163 
+Opinion of Kagan, J. 
+§ 16(b)'s use of the word “involves”). See post, at 227–229. 
+What tips the scales is that only one—the conduct ap-
+proach—is at all “workable.” Post, at 230. The diffculties 
+of the ordinary-case inquiry, Justice Thomas rightly ob-
+serves, underlie this Court's view that § 16(b) is too vague. 
+So abandon that inquiry, Justice Thomas urges. After all, 
+he reasons, it is the Court's “plain duty,” under the constitu-
+tional avoidance canon, to adopt any reasonable construction 
+of a statute that escapes constitutional problems. Post, at 
+231 (quoting United States ex rel. Attorney General v. Dela-
+ware & Hudson Co., 213 U. S. 366, 407 (1909)). 
+For anyone who has read Johnson, that argument will ring 
+a bell. The dissent there issued the same invitation, based 
+on much the same reasoning, to jettison the categorical ap-
+proach in residual-clause cases. 576 U. S., at 631–636 (opin-
+ion of Alito, J.). The Court declined to do so. It frst 
+noted that the Government had not asked us to switch to a 
+fact-based inquiry. It then observed that the Court “had 
+good reasons” for originally adopting the categorical ap-
+proach, based partly on ACCA's text (which, by the way, uses 
+the word “involves” identically) and partly on the “utter im-
+practicability” of the alternative. Id., at 604–605 (majority 
+opinion). “The only plausible interpretation” of ACCA's re-
+sidual clause, we concluded, “requires use of the categorical 
+approach”—even if that approach could not in the end satisfy 
+constitutional standards. Id., at 605 (internal quotation 
+marks and alteration omitted). 
+The same is true here—except more so. To begin where 
+Johnson did, the Government once again “has not asked 
+us to abandon the categorical approach in residual-clause 
+cases.” Id., at 604. To the contrary, and as already noted, 
+the Government has conceded at every step the correctness 
+of that statutory construction. See supra, at 160. And this 
+time, the Government's decision is even more noteworthy 
+than before—precisely because the Johnson dissent laid out 
+the opposite view, presenting it in prepackaged form for the 
+164 SESSIONS v. DIMAYA 
+Opinion of Kagan, J. 
+Government to take off the shelf and use in the § 16(b) con-
+text. Of course, we are not foreclosed from going down Jus-
+tice Thomas's path just because the Government has not 
+done so. But we fnd it signifcant that the Government can-
+not bring itself to say that the fact-based approach Justice 
+Thomas proposes is a tenable interpretation of § 16's resid-
+ual clause. 
+Perhaps one reason for the Government's reluctance is 
+that such an approach would generate its own constitutional 
+questions. As Justice Thomas relates, post, at 225, 231, 
+this Court adopted the categorical approach in part to 
+“avoid[ ] the Sixth Amendment concerns that would arise 
+from sentencing courts' making fndings of fact that properly 
+belong to juries.” Descamps v. United States, 570 U. S. 254, 
+267 (2013). Justice Thomas thinks that issue need not de-
+tain us here because “the right of trial by jury ha[s] no appli-
+cation in a removal proceeding.” Post, at 231 (internal quo-
+tation marks omitted). But although this particular case 
+involves removal, § 16(b) is a criminal statute, with criminal 
+sentencing consequences. See supra, at 153. And this 
+Court has held (it could hardly have done otherwise) that 
+“we must interpret the statute consistently, whether we en-
+counter its application in a criminal or noncriminal context.” 
+Leocal, 543 U. S., at 12, n. 8. So Justice Thomas's sugges-
+tion would merely ping-pong us from one constitutional issue 
+to another. And that means the avoidance canon cannot 
+serve, as he would like, as the interpretive tie breaker. 
+In any event, § 16(b)'s text creates no draw: Best read, it 
+demands a categorical approach. Our decisions have con-
+sistently understood language in the residual clauses of both 
+ACCA and § 16 to refer to “the statute of conviction, not 
+to the facts of each defendant's conduct.” Taylor v. United 
+States, 495 U. S. 575, 601 (1990); see Leocal, 543 U. S., at 7 
+(Section 16 “directs our focus to the `offense' of conviction 
+. . . rather than to the particular facts”). Simple references 
+to a “conviction,” “felony,” or “offense,” we have stated, are 
+Cite as: 584 U. S. 148 (2018) 165 
+Opinion of Kagan, J. 
+“read naturally” to denote the “crime as generally com-
+mitted.” Nijhawan v. Holder, 557 U. S. 29, 34 (2009); see 
+Leocal, 543 U. S., at 7; Johnson, 576 U. S., at 604–605. And 
+the words “by its nature” in § 16(b) make that meaning all 
+the clearer. The statute, recall, directs courts to consider 
+whether an offense, by its nature, poses the requisite risk of 
+force. An offense's “nature” means its “normal and charac-
+teristic quality.” Webster's Third New International Dic-
+tionary 1507 (2002). So § 16(b) tells courts to fgure out 
+what an offense normally—or, as we have repeatedly said, 
+“ordinarily”—entails, not what happened to occur on one oc-
+casion. And the same conclusion follows if we pay attention 
+to language that is missing from § 16(b). As we have ob-
+served in the ACCA context, the absence of terms alluding 
+to a crime's circumstances, or its commission, makes a fact-
+based interpretation an uncomfortable ft. See Descamps, 
+570 U. S., at 267. If Congress had wanted judges to look 
+into a felon's actual conduct, “it presumably would have said 
+so; other statutes, in other contexts, speak in just that way.” 
+Id., at 267–268.5 The upshot of all this textual evidence is 
+that § 16's residual clause—like ACCA's, except still more 
+plainly—has no “plausible” fact-based reading. Johnson, 
+576 U. S., at 605. 
+5 For example, in United States v. Hayes, 555 U. S. 415 (2009), this Court 
+held that a frearms statute referring to former crimes as “committed by” 
+specifed persons requires courts to consider underlying facts. Id., at 421. 
+And in Nijhawan v. Holder, 557 U. S. 29 (2009), the Court similarly 
+adopted a non-categorical interpretation of one of the aggravated felonies 
+listed in the INA because of the phrase, appended to the named offense, 
+“in which the loss to the victim or victims exceeds $10,000.” Id., at 32, 
+38 (emphasis deleted). Justice Thomas suggests that Nijhawan re-
+jected the relevance of our ACCA precedents in interpreting the INA's 
+aggravated-felony list—including its incorporation of § 16(b). Post, at 
+232. But that misreads the decision. In Nijhawan, we considered an 
+item on the INA's list that looks nothing like ACCA, and we concluded— 
+no surprise here—that our ACCA decisions did not offer a useful guide. 
+As to items on the INA's list that do mirror ACCA, the opposite conclusion 
+of course follows. 
+166 SESSIONS v. DIMAYA 
+Opinion of the Court 
+And fnally, the “utter impracticability”—and associated 
+inequities—of such an interpretation is as great in the one 
+statute as in the other. Ibid. This Court has often de-
+scribed the daunting diffculties of accurately “reconstruct-
+[ing],” often many years later, “the conduct underlying [a] 
+conviction.” Ibid.; Descamps, 570 U. S., at 270; Taylor, 495 
+U. S., at 601–602. According to Justice Thomas, we need 
+not worry here because immigration judges have some spe-
+cial factfnding talent, or at least experience, that would miti-
+gate the risk of error attaching to that endeavor in federal 
+courts. See post, at 232–233. But we cannot see putting so 
+much weight on the superior factfnding prowess of (notori-
+ously overburdened) immigration judges. And as we have 
+said before, § 16(b) is a criminal statute with applications out-
+side the immigration context. See supra, at 153, 164. Once 
+again, then, we have no ground for discovering a novel inter-
+pretation of § 16(b) that would remove us from the dictates 
+of Johnson. 
+B 
+Agreeing that is so, the Government (joined by The 
+Chief Justice) takes a narrower path to the same desired 
+result. It points to three textual discrepancies between 
+ACCA's residual clause and § 16(b), and argues that they 
+make § 16(b) signifcantly easier to apply. But each turns 
+out to be the proverbial distinction without a difference. 
+None relates to the pair of features—the ordinary-case in-
+quiry and a hazy risk threshold—that Johnson found to 
+produce impermissible vagueness. And none otherwise af-
+fects the determinacy of the statutory inquiry into whether 
+a prior conviction is for a violent crime. That is why, con-
+trary to the Government's fnal argument, the experience of 
+applying both statutes has generated confusion and division 
+among lower courts. 
+1 
+The Government frst—and foremost—relies on § 16(b)'s 
+express requirement (absent from ACCA) that the risk arise 
+Cite as: 584 U. S. 148 (2018) 167 
+Opinion of the Court 
+from acts taken “in the course of committing the offense.” 
+Brief for Petitioner 31. (The Chief Justice's dissent ech-
+oes much of this argument. See post, at 197–198.) Because 
+of that “temporal restriction,” a court applying § 16(b) may 
+not “consider risks arising after” the offense's commission 
+is over. Brief for Petitioner 31. In the Government's view, 
+§ 16(b)'s text thereby demands a “signifcantly more focused 
+inquiry” than did ACCA's residual clause. Id., at 32. 
+To assess that claim, start with the meaning of § 16(b)'s 
+“in the course of” language. That phrase, understood in the 
+normal way, includes the conduct occurring throughout a 
+crime's commission—not just the conduct suffcient to satisfy 
+the offense's formal elements. The Government agrees with 
+that construction, explaining that the words “in the course 
+of” sweep in everything that happens while a crime contin-
+ues. See Tr. of Oral Arg. 57–58 (Oct. 2, 2017) (illustrating 
+that idea with reference to conspiracy, burglary, kidnapping, 
+and escape from prison). So, for example, conspiracy may 
+be a crime of violence under § 16(b) because of the risk of 
+force while the conspiracy is ongoing (i. e., “in the course of” 
+the conspiracy); it is irrelevant that conspiracy's elements are 
+met as soon as the participants have made an agreement. 
+See ibid.; United States v. Doe, 49 F. 3d 859, 866 (CA2 1995). 
+Similarly, and closer to home, burglary may be a crime of 
+violence under § 16(b) because of the prospects of an encoun-
+ter while the burglar remains in a building (i. e., “in the 
+course of” the burglary); it does not matter that the elements 
+of the crime are met at the precise moment of his entry. See 
+Tr. of Oral Arg. 57–58 (Oct. 2, 2017); James, 550 U. S., at 203. 
+In other words, a court applying § 16(b) gets to consider ev-
+erything that is likely to take place for as long as a crime is 
+being committed. 
+Because that is so, § 16(b)'s “in the course of” language 
+does little to narrow or focus the statutory inquiry. All that 
+the phrase excludes is a court's ability to consider the risk 
+that force will be used after the crime has entirely con-
+168 SESSIONS v. DIMAYA 
+Opinion of the Court 
+cluded—so, for example, after the conspiracy has dissolved 
+or the burglar has left the building. We can construct law-
+school-type hypotheticals ftting that fact pattern—say, a 
+burglar who constructs a booby trap that later knocks out 
+the homeowner. But such imaginative forays cannot realis-
+tically affect a court's view of the ordinary case of a crime, 
+which is all that matters under the statute. See supra, at 
+153–154, 158. In the ordinary case, the riskiness of a crime 
+arises from events occurring during its commission, not events 
+occurring later. So with or without § 16(b)'s explicit temporal 
+language, a court applying the section would do the same 
+thing—ask what usually happens when a crime goes down. 
+And that is just what courts did when applying ACCA's 
+residual clause—and for the same reason. True, that clause 
+lacked an express temporal limit. But not a single one of 
+this Court's ACCA decisions turned on conduct that might 
+occur after a crime's commission; instead, each hinged on the 
+risk arising from events that could happen while the crime 
+was ongoing. See, e. g., Sykes v. United States, 564 U. S. 1, 
+10 (2011) (assessing the risks attached to the “confrontations 
+that initiate and terminate” vehicle fight, along with “inter-
+vening” events); Chambers v. United States, 555 U. S. 122, 
+128 (2009) (rejecting the Government's argument that vio-
+lent incidents “occur[ring] long after” a person unlawfully 
+failed to report to prison rendered that crime a violent fel-
+ony). Nor could those decisions have done otherwise, given 
+the statute's concern with the ordinary (rather than the out-
+landish) case. Once again, the riskiness of a crime in the 
+ordinary case depends on the acts taken during—not after— 
+its commission. Thus, the analyses under ACCA's residual 
+clause and § 16(b) coincide. 
+The upshot is that the phrase “in the course of” makes no 
+difference as to either outcome or clarity. Every offense 
+that could have fallen within ACCA's residual clause might 
+equally fall within § 16(b). And the diffculty of deciding 
+whether it does so remains just as intractable. Indeed, we 
+Cite as: 584 U. S. 148 (2018) 169 
+Opinion of the Court 
+cannot think of a single federal crime whose treatment be-
+comes more obvious under § 16(b) than under ACCA because 
+of the words “in the course of.”6 The phrase, then, cannot 
+cure the statutory indeterminacy Johnson described. 
+Second, the Government (and again, The Chief Justice's 
+dissent, see post, at 197) observes that § 16(b) focuses on the 
+risk of “physical force” whereas ACCA's residual clause 
+asked about the risk of “physical injury.” The § 16(b) in-
+quiry, the Government says, “trains solely” on the conduct 
+typically involved in a crime. Brief for Petitioner 36. By 
+contrast, the Government continues, ACCA's residual clause 
+required a second inquiry: After describing the ordinary 
+criminal's conduct, a court had to “speculate about a chain of 
+causation that could possibly result in a victim's injury.” 
+Ibid. The Government's conclusion is that the § 16(b) in-
+quiry is “more specifc.” Ibid. 
+6 In response to repeated questioning at two oral arguments, the Gov-
+ernment proposed one (and only one) such crime—but we disagree that 
+§ 16(b)'s temporal language would aid in its analysis. According to the 
+Government, possession of a short-barreled shotgun could count as violent 
+under ACCA but not under § 16(b) because shooting the gun is “not in the 
+course of committing the crime of possession.” Tr. of Oral Arg. 59–60 
+(Oct. 2, 2017); see Tr. of Oral Arg. 6–7 (Jan. 17, 2017); Brief for Petitioner 
+32–34. That is just wrong: When a criminal shoots a gun, he does so 
+while (“in the course of”) possessing it (except perhaps in some physics-
+defying fantasy world). What makes the offense diffcult to classify as 
+violent is something different: that while some people use the short-
+barreled shotguns they possess to commit murder, others merely store 
+them in a nearby frearms cabinet—and it is hard to settle which is the 
+more likely scenario. Compare Johnson, 576 U. S., at 642 (Alito, J., dis-
+senting) (“It is fanciful to assume that a person who [unlawfully possesses] 
+a notoriously dangerous weapon is unlikely to use that weapon in violent 
+ways”), with id., at 610 (Thomas, J., concurring) (Unlawful possession of a 
+short-barreled shotgun “takes place in a variety of ways . . . many, perhaps 
+most, of which do not involve likely accompanying violence” (internal quo-
+tation marks omitted)). But contrary to The Chief Justice's sugges-
+tion, see post, at 198–199 (which, again, is tied to his disregard of the 
+ordinary-case inquiry, see supra, at 161, n. 4), that issue must be settled 
+no less under § 16(b) than under ACCA. 
+170 SESSIONS v. DIMAYA 
+Opinion of the Court 
+But once more, we struggle to see how that statutory dis-
+tinction would matter. To begin with, the frst of the Gov-
+ernment's two steps—defning the conduct in the ordinary 
+case—is almost always the diffcult part. Once that is ac-
+complished, the assessment of consequences tends to follow 
+as a matter of course. So, for example, if a crime is likely 
+enough to lead to a shooting, it will also be likely enough to 
+lead to an injury. And still more important, § 16(b) involves 
+two steps as well—and essentially the same ones. In inter-
+preting statutes like § 16(b), this Court has made clear that 
+“physical force” means “force capable of causing physical 
+pain or injury.” Johnson v. United States, 559 U. S. 133, 140 
+(2010) (defning the term for purposes of deciding what 
+counts as a “violent” crime). So under § 16(b) too, a court 
+must not only identify the conduct typically involved in a 
+crime, but also gauge its potential consequences. Or said a 
+bit differently, evaluating the risk of “physical force” itself 
+entails considering the risk of “physical injury.” For those 
+reasons, the force/injury distinction is unlikely to affect a 
+court's analysis of whether a crime qualifes as violent. All 
+the same crimes might—or, then again, might not—satisfy 
+both requirements. Accordingly, this variance in wording 
+cannot make ACCA's residual clause vague and § 16(b) not. 
+Third, the Government briefy notes that § 16(b), unlike 
+ACCA's residual clause, is not preceded by a “confusing list 
+of exemplar crimes.” Brief for Petitioner 38. (The Chief 
+Justice's dissent reiterates this argument, with some addi-
+tional references to our caselaw. See post, at 201–203.) 
+Here, the Government is referring to the offenses ACCA 
+designated as violent felonies independently of the residual 
+clause (i. e., burglary, arson, extortion, and use of explosives). 
+See supra, at 155. According to the Government, those 
+crimes provided “contradictory and opaque indications” of 
+what non-specifed offenses should also count as violent. 
+Brief for Petitioner 38. Because § 16(b) lacks any such enu-
+merated crimes, the Government concludes, it avoids the 
+vagueness of ACCA's residual clause. 
+Cite as: 584 U. S. 148 (2018) 171 
+Opinion of the Court 
+We readily accept a part of that argument. This Court 
+for several years looked to ACCA's listed crimes for help in 
+giving the residual clause meaning. See, e. g., Begay v. 
+United States, 553 U. S. 137, 142 (2008); James, 550 U. S., 
+at 203. But to no avail. As the Government relates (and 
+Johnson explained), the enumerated crimes were themselves 
+too varied to provide such assistance. See Brief for Peti-
+tioner 38–40; 576 U. S., at 603. Trying to reconcile them 
+with each other, and then compare them to whatever unlisted 
+crime was at issue, drove many a judge a little batty. And 
+more to the point, the endeavor failed to bring any certainty 
+to the residual clause's application. See Brief for Petitioner 
+38–40. 
+But the Government's conclusion does not follow. To say 
+that ACCA's listed crimes failed to resolve the residual 
+clause's vagueness is hardly to say they caused the problem. 
+Had they done so, Johnson would not have needed to strike 
+down the clause. It could simply have instructed courts to 
+give up on trying to interpret the clause by reference to the 
+enumerated offenses. (Contrary to The Chief Justice's 
+suggestion, see post, at 171, discarding an interpretive tool 
+once it is found not to actually aid in interpretation hardly 
+“expand[s]” the scope of a statute.) That Johnson went so 
+much further—invalidating a statutory provision rather than 
+construing it independently of another—demonstrates that 
+the list of crimes was not the culprit. And indeed, Johnson 
+explicitly said as much. As described earlier, Johnson 
+found the residual clause's vagueness to reside in just “two” 
+of its features: the ordinary-case requirement and a fuzzy 
+risk standard. See 576 U. S., at 597–598; supra, at 158–159. 
+Strip away the enumerated crimes—as Congress did in 
+§ 16(b)—and those dual faws yet remain. And ditto the tex-
+tual indeterminacy that fows from them. 
+2 
+Faced with the two clauses' linguistic similarity, the Gov-
+ernment relies signifcantly on an argument rooted in judicial 
+172 SESSIONS v. DIMAYA 
+Opinion of the Court 
+experience. Our opinion in Johnson, the Government notes, 
+spoke of the longstanding “trouble” that this Court and oth-
+ers had in “making sense of [ACCA's] residual clause.” 576 
+U. S., at 601; see Brief for Petitioner 45. According to the 
+Government, § 16(b) has not produced “comparable diffcul-
+ties.” Id., at 46. Lower courts, the Government claims, 
+have divided less often about the provision's meaning, and 
+as a result this Court granted certiorari on “only a single 
+Section 16(b) case” before this one. Ibid.7 “The most likely 
+explanation,” the Government concludes, is that “Section 
+16(b) is clearer” than its ACCA counterpart. Id., at 47. 
+But in fact, a host of issues respecting § 16(b)'s application 
+to specifc crimes divide the federal appellate courts. Does 
+car burglary qualify as a violent felony under § 16(b)? Some 
+courts say yes, another says no.8 What of statutory rape? 
+Once again, the Circuits part ways.9 How about evading ar-
+rest? The decisions point in different directions.10 Resi-
+7 And, The Chief Justice emphasizes, we decided that one unani-
+mously! See post, at 194 (discussing Leocal v. Ashcroft, 543 U. S. 1 
+(2004)). But one simple application does not a clear statute make. As 
+we put the point in Johnson: Our decisions “squarely contradict the theory 
+that a vague provision is constitutional merely because there is some con-
+duct that clearly falls within the provision's grasp.” 576 U. S., at 602; see 
+supra, at 161, n. 4. 
+8 Compare Escudero-Arciniega v. Holder, 702 F. 3d 781, 784–785 (CA5 
+2012) (per curiam) (yes, it does), and United States v. Guzman-Landeros, 
+207 F. 3d 1034, 1035 (CA8 2000) (per curiam) (same), with Sareang Ye v. 
+INS, 214 F. 3d 1128, 1133–1134 (CA9 2000) (no, it does not). 
+9 Compare Aguiar v. Gonzales, 438 F. 3d 86, 89–90 (CA1 2006) (statutory 
+rape involves a substantial risk of force); Chery v. Ashcroft, 347 F. 3d 404, 
+408–409 (CA2 2003) (same); and United States v. Velazquez-Overa, 100 
+F. 3d 418, 422 (CA5 1996) (same), with Valencia v. Gonzales, 439 F. 3d 
+1046, 1052 (CA9 2006) (statutory rape does not involve such a risk). 
+10 Compare Dixon v. Attorney Gen., 768 F. 3d 1339, 1343–1346 (CA11 
+2014) (holding that one such statute falls under § 16(b)), with Flores-
+Lopez v. Holder, 685 F. 3d 857, 863–865 (CA9 2012) (holding that another 
+does not). 
+Cite as: 584 U. S. 148 (2018) 173 
+Opinion of the Court 
+dential trespass? The same is true.11 Those examples do 
+not exhaust the current catalogue of Circuit conficts con-
+cerning § 16(b)'s application. See Brief for National Immi-
+gration Project of the National Lawyers Guild et al. as 
+Amici Curiae 7–18 (citing divided appellate decisions as to 
+the unauthorized use of a vehicle, frearms possession, and 
+abduction). And that roster would just expand with time, 
+mainly because, as Johnson explained, precious few crimes 
+(of the thousands that fll the statute books) have an obvi-
+ous, non-speculative—and therefore undisputed—“ordinary 
+case.” See 576 U. S., at 597–598. 
+Nor does this Court's prior handling of § 16(b) cases sup-
+port the Government's argument. To be sure, we have 
+heard oral argument in only two cases arising from § 16(b) 
+(including this one), as compared with fve involving ACCA's 
+residual clause (including Johnson).12 But while some of 
+those ACCA suits were pending before us, we received a 
+number of petitions for certiorari presenting related issues 
+in the § 16(b) context. And after issuing the relevant ACCA 
+decisions, we vacated the judgments in those § 16(b) cases 
+11 Compare United States v. Venegas-Ornelas, 348 F. 3d 1273, 1277–1278 
+(CA10 2003) (residential trespass is a crime of violence), with Zivkovic v. 
+Holder, 724 F. 3d 894, 906 (CA7 2013) (it is not). 
+12 From all we can tell—and all the Government has told us, see Brief 
+for Petitioner 45–52—lower courts have also decided many fewer cases 
+involving § 16(b) than ACCA's residual clause. That disparity likely re-
+fects the Government's lesser need to rely on § 16(b). That provision is 
+mainly employed (as here) in the immigration context, to establish an “ag-
+gravated felony” requiring deportation. See supra, at 153. But immi-
+gration law offers many other ways to achieve that result. The INA lists 
+80 or so crimes that count as aggravated felonies; only if a conviction is 
+not for one of those specifed offenses need the Government resort to 
+§ 16(b) (or another catch-all provision). See Luna Torres v. Lynch, 578 
+U. S. 452, 455 (2016). By contrast, ACCA enumerates only four crimes as 
+a basis for enhancing sentences; the Government therefore had reason to 
+use the statute's residual clause more often. 
+174 SESSIONS v. DIMAYA 
+Opinion of the Court 
+and remanded them for further consideration.13 That we 
+disposed of the ACCA and § 16(b) petitions in that order, 
+rather than its opposite, provides no reason to disregard 
+the indeterminacy that § 16(b) shares with ACCA's residual 
+clause. 
+And of course, this Court's experience in deciding ACCA 
+cases only supports the conclusion that § 16(b) is too vague. 
+For that record reveals that a statute with all the same hall-
+marks as § 16(b) could not be applied with the predictability 
+the Constitution demands. See id., at 598–600; supra, at 
+157–159. The Government would condemn us to repeat the 
+past—to rerun the old ACCA tape, as though we remem-
+bered nothing from its frst showing. But why should we 
+disregard a lesson so hard learned? “Insanity,” Justice 
+Scalia wrote in the last ACCA residual-clause case before 
+Johnson, “is doing the same thing over and over again, but 
+expecting different results.” Sykes, 564 U. S., at 28 (dis-
+senting opinion). We abandoned that lunatic practice in 
+Johnson and see no reason to start it again. 
+V 
+Johnson tells us how to resolve this case. That decision 
+held that “[t]wo features of [ACCA's] residual clause con-
+spire[d] to make it unconstitutionally vague.” 576 U. S., at 
+597. Because the clause had both an ordinary-case require-
+ment and an ill-defned risk threshold, it necessarily “de-
+volv[ed] into guesswork and intuition,” invited arbitrary en-
+forcement, and failed to provide fair notice. Id., at 600. 
+Section 16(b) possesses the exact same two features. And 
+none of the minor linguistic disparities in the statutes makes 
+13 See, e. g., Amendariz-Moreno v. United States, 555 U. S. 1133 (2009) 
+(vacating and remanding for reconsideration in light of Begay v. United 
+States, 553 U. S. 137 (2008), and Chambers v. United States, 555 U. S. 122 
+(2009)); Castillo-Lucio v. United States, 555 U. S. 1133 (2009) (same); Addo 
+v. Mukasey, 555 U. S. 1132 (2009) (vacating and remanding in light of 
+Chambers); Serna-Guerra v. Holder, 556 U. S 1279 (2009) (same); Reyes-
+Figueroa v. United States, 555 U. S. 1132 (2009) (same). 
+Cite as: 584 U. S. 148 (2018) 175 
+Opinion of Gorsuch, J. 
+any real difference. So just like ACCA's residual clause, 
+§ 16(b) “produces more unpredictability and arbitrariness 
+than the Due Process Clause tolerates.” Id., at 598. We 
+accordingly affrm the judgment of the Court of Appeals. 
+It is so ordered. 
+Justice Gorsuch, concurring in part and concurring in 
+the judgment. 
+Vague laws invite arbitrary power. Before the Revolu-
+tion, the crime of treason in English law was so capaciously 
+construed that the mere expression of disfavored opinions 
+could invite transportation or death. The founders cited the 
+crown's abuse of “pretended” crimes like this as one of their 
+reasons for revolution. See Declaration of Independence 
+¶21. Today's vague laws may not be as invidious, but they 
+can invite the exercise of arbitrary power all the same—by 
+leaving the people in the dark about what the law demands 
+and allowing prosecutors and courts to make it up. 
+The law before us today is such a law. Before holding a 
+lawful permanent resident alien like James Dimaya subject 
+to removal for having committed a crime, the Immigration 
+and Nationality Act requires a judge to determine that the 
+ordinary case of the alien's crime of conviction involves a 
+substantial risk that physical force may be used. But what 
+does that mean? Just take the crime at issue in this case, 
+California burglary, which applies to everyone from armed 
+home intruders to door-to-door salesmen peddling shady 
+products. How, on that vast spectrum, is anyone supposed 
+to locate the ordinary case and say whether it includes a 
+substantial risk of physical force? The truth is, no one 
+knows. The law's silence leaves judges to their intuitions 
+and the people to their fate. In my judgment, the Constitu-
+tion demands more. 
+* * * 
+I begin with a foundational question. Writing for the 
+Court in Johnson v. United States, 576 U. S. 591 (2015), Jus-
+176 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+tice Scalia held the residual clause of the Armed Career 
+Criminal Act void for vagueness because it invited “more 
+unpredictability and arbitrariness” than the Constitution 
+allows. Id., at 598. Because the residual clause in the stat-
+ute now before us uses almost exactly the same language as 
+the residual clause in Johnson, respect for precedent alone 
+would seem to suggest that both clauses should suffer the 
+same judgment. 
+But frst in Johnson and now again today Justice Thomas 
+has questioned whether our vagueness doctrine can fairly 
+claim roots in the Constitution as originally understood. 
+See, e. g., post, at 206–210 (dissenting opinion); Johnson, 
+supra, at 611–624 (opinion concurring in judgment). For its 
+part, the Court has yet to offer a reply. I believe our col-
+league's challenge is a serious and thoughtful one that merits 
+careful attention. At day's end, though, it is a challenge to 
+which I fnd myself unable to subscribe. Respectfully, I am 
+persuaded instead that void for vagueness doctrine, at least 
+properly conceived, serves as a faithful expression of ancient 
+due process and separation of powers principles the framers 
+recognized as vital to ordered liberty under our Constitution. 
+Consider frst the doctrine's due process underpinnings. 
+The Fifth and Fourteenth Amendments guarantee that “life, 
+liberty, or property” may not be taken “without due process 
+of law.” That means the government generally may not de-
+prive a person of those rights without affording him the ben-
+eft of (at least) those “customary procedures to which free-
+men were entitled by the old law of England.” Pacifc Mut. 
+Life Ins. Co. v. Haslip, 499 U. S. 1, 28 (1991) (Scalia, J., con-
+curring in judgment) (internal quotation marks omitted). 
+Admittedly, some have suggested that the Due Process 
+Clause does less work than this, allowing the government to 
+deprive people of their liberty through whatever procedures 
+(or lack of them) the government's current laws may tolerate. 
+Post, at 207, n. 1 (opinion of Thomas, J.) (collecting authori-
+ties). But in my view the weight of the historical evidence 
+shows that the Clause sought to ensure that the people's 
+Cite as: 584 U. S. 148 (2018) 177 
+Opinion of Gorsuch, J. 
+rights are never any less secure against governmental inva-
+sion than they were at common law. Lord Coke took this 
+view of the English due process guarantee. 1 E. Coke, The 
+Second Part of the Institutes of the Laws of England 50 
+(1797). John Rutledge, our second Chief Justice, explained 
+that Coke's teachings were carefully studied and widely 
+adopted by the framers, becoming “ `almost the foundations 
+of our law.' ” Klopfer v. North Carolina, 386 U. S. 213, 225 
+(1967). And many more students of the Constitution be-
+sides—from Justice Story to Justice Scalia—have agreed 
+that this view best represents the original understanding of 
+our own Due Process Clause. See, e. g., Murray's Lessee v. 
+Hoboken Land & Improvement Co., 18 How. 272, 277 (1856); 
+3 J. Story, Commentaries on the Constitution of the United 
+States § 1783, p. 661 (1833); Pacifc Mut., supra, at 28–29 
+(opinion of Scalia, J.); Eberle, Procedural Due Process: The 
+Original Understanding, 4 Const. Comment. 339, 341 (1987). 
+Perhaps the most basic of due process's customary protec-
+tions is the demand of fair notice. See Connally v. General 
+Constr. Co., 269 U. S. 385, 391 (1926); see also Note, Textual-
+ism as Fair Notice, 123 Harv. L. Rev. 542, 543 (2009) (“From 
+the inception of Western culture, fair notice has been recog-
+nized as an essential element of the rule of law”). Criminal 
+indictments at common law had to provide “precise and suf-
+fcient certainty” about the charges involved. 4 W. Black-
+stone, Commentaries on the Laws of England 301 (1769) 
+(Blackstone). Unless an “offence [was] set forth with clear-
+ness and certainty,” the indictment risked being held void in 
+court. Id., at 302 (emphasis deleted); 2 W. Hawkins, Pleas 
+of the Crown, ch. 25, §§ 99, 100, pp. 244–245 (2d ed. 1726) 
+(“[I]t seems to have been anciently the common Practice, 
+where an Indictment appeared to be [in]suffcient, either for 
+its Uncertainty or the Want of proper legal words, not to put 
+the defendant to answer it”). 
+The same held true in civil cases affecting a person's life, 
+liberty, or property. A civil suit began by obtaining a 
+writ—a detailed and specifc form of action asking for partic-
+178 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+ular relief. Bellia, Article III and the Cause of Action, 89 
+Iowa L. Rev. 777, 784–786 (2004); Subrin, How Equity Con-
+quered Common Law: The Federal Rules of Civil Procedure 
+in Historical Perspective, 135 U. Pa. L. Rev. 909, 914–915 
+(1987). Because the various civil writs were clearly defned, 
+English subjects served with one would know with particu-
+larity what legal requirement they were alleged to have vio-
+lated and, accordingly, what would be at issue in court. Id., 
+at 917; Mofftt, Pleadings in the Age of Settlement, 80 Ind. 
+L. J. 727, 731 (2005). And a writ risked being held defective 
+if it didn't provide fair notice. Goldington v. Bassingburn, 
+Y. B. Trin. 3 Edw. II, f. 27b, 196 (1310) (explaining that it was 
+“the law of the land” that “no one [could] be taken by sur-
+prise” by having to “answer in court for what [one] has not 
+been warned to answer”). 
+The requirement of fair notice applied to statutes too. 
+Blackstone illustrated the point with a case involving a stat-
+ute that made “stealing sheep, or other cattle,” a felony. 1 
+Blackstone 88 (emphasis deleted). Because the term “cat-
+tle” embraced a good deal more then than it does now (in-
+cluding wild animals, no less), the court held the statute 
+failed to provide adequate notice about what it did and did 
+not cover—and so the court treated the term “cattle” as a 
+nullity. Ibid. All of which, Blackstone added, had the salu-
+tary effect of inducing the legislature to reenter the feld and 
+make itself clear by passing a new law extending the statute 
+to “bulls, cows, oxen,” and more “by name.” Ibid. 
+This tradition of courts refusing to apply vague statutes 
+fnds parallels in early American practice as well. In The 
+Enterprise, 8 F. Cas. 732 (No. 4,499) (CC NY 1810), for exam-
+ple, Justice Livingston found that a statute setting the cir-
+cumstances in which a ship may enter a port during an em-
+bargo was too vague to be applied, concluding that “the court 
+had better pass” the statutory terms by “as unintelligible 
+and useless” rather than “put on them, at great uncertainty, 
+a very harsh signifcation, and one which the legislature may 
+Cite as: 584 U. S. 148 (2018) 179 
+Opinion of Gorsuch, J. 
+never have designed.” Id., at 735. In United States v. 
+Sharp, 27 F. Cas. 1041 (No. 16,264) (CC Pa. 1815), Justice 
+Washington confronted a statute which prohibited seamen 
+from making a “revolt.” Id., at 1043. But he was unable 
+to determine the meaning of this provision “by any authority 
+. . . either in the common, admiralty, or civil law.” Ibid. As 
+a result, he declined to “recommend to the jury, to fnd the 
+prisoners guilty of making, or endeavouring to make a revolt, 
+however strong the evidence may be.” Ibid.1 
+Nor was the concern with vague laws confned to the most 
+serious offenses like capital crimes. Courts refused to apply 
+vague laws in criminal cases involving relatively modest pen-
+1 Many state courts also held vague laws ineffectual. See, e. g., State v. 
+Mann, 2 Ore. 238, 240–241 (1867) (holding statute that prohibited “gam-
+bling devices” was “void” because “the term has no settled and defnite 
+meaning”); Drake v. Drake, 15 N. C. 110, 115 (1833) (explaining that “if 
+the terms in which [a statute] is couched be so vague as to convey no 
+defnite meaning to those whose duty it is to execute it . . . it is necessarily 
+inoperative”); McConvill v. Mayor and Aldermen of Jersey City, 39 N. J. 
+L. 38, 44 (1876) (holding that an ordinance was “bad for vagueness and 
+uncertainty in the thing forbidden”); State v. Boon, 1 N. C. 103, 105 (1801) 
+(refusing to apply a statute because “no punishment whatever can be in-
+ficted; without using a discretion and indulging a latitude, which in crimi-
+nal cases ought never to be allowed a Judge”); Ex parte Jackson, 45 Ark. 
+158, 164 (1885) (declaring a statutory prohibition on acts “injurious to the 
+public morals” to be “vague” and “simply null” (emphasis deleted)); Mc-
+Junkins v. State, 10 Ind. 140, 145 (1858) (“It would therefore appear that 
+the term public indecency has no fxed legal meaning—is vague and in-
+defnite, and cannot in itself imply a defnite offense”); Jennings v. State, 
+16 Ind. 335, 336 (1861) (“We are of opinion that for want of a proper defni-
+tion, no act is made criminal by the terms `public indecency,' employed in 
+the statute”); Commonwealth v. Bank of Pennsylvania, 3 Watts & Serg. 
+173, 177 (Pa. 1842) (holding “the language of [shareholder election] legisla-
+tion so devoid of certainty” that “no valid election [could have] been held, 
+and that none can be held without further legislation”); Cheezem v. State, 
+2 Ind. 149, 150 (1850) (fnding statute to “contai[n] no prohibition of any 
+kind whatever” and thus declaring it “a nullity”); see also Note, Statutory 
+Standards of Personal Conduct: Indefniteness and Uncertainty as Viola-
+tions of Due Process, 38 Harv. L. Rev. 963, 964, n. 4 (1925) (collecting 
+cases). 
+180 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+alties. See, e. g., McJunkins v. State, 10 Ind. 140, 145 (1858). 
+They applied the doctrine in civil cases too. See, e. g., Drake 
+v. Drake, 15 N. C. 110, 115 (1833); Commonwealth v. Bank of 
+Pennsylvania, 3 Watts & Serg. 173, 177 (Pa. 1842). As one 
+court put it, “all laws” “ought to be expressed in such a man-
+ner as that its meaning may be unambiguous, and in such 
+language as may be readily understood by those upon whom 
+it is to operate.” McConvill v. Mayor and Aldermen of Jer-
+sey City, 39 N. J. L. 38, 42 (1876). “ `It is impossible . . . to 
+dissent from the doctrine of Lord Coke, that acts of parlia-
+ment ought to be plainly and clearly, and not cunningly and 
+darkly penned, especially in penal matters.' ” Id., at 42–43. 
+These early cases, admittedly, often spoke in terms of con-
+struing vague laws strictly rather than declaring them void. 
+See, e. g., post, at 208–209 (opinion of Thomas, J.); Johnson, 
+576 U. S., at 613–616 (opinion of Thomas, J.). But in sub-
+stance void the law is often exactly what these courts did: 
+rather than try to construe or interpret the statute before 
+them, judges frequently held the law simply too vague to 
+apply. Blackstone, for example, did not suggest the court in 
+his illustration should have given a narrowing construction 
+to the term “cattle,” but argued against giving it any effect 
+at all. 1 Blackstone 88; see also Scalia, Assorted Canards 
+of Contemporary Legal Analysis, 40 Case W. Res. L. Rev. 
+581, 582 (1989) (“I doubt . . . that any modern court would 
+go to the lengths described by Blackstone in its application 
+of the rule that penal statutes are to be strictly construed”); 
+Note, Indefnite Criteria of Defniteness in Statutes, 45 Harv. 
+L. Rev. 160, n. 3 (1931) (explaining that “since strict construc-
+tion, in effect, nullifed ambiguous provisions, it was but a 
+short step to declaring them void ab initio”); n. 1, supra 
+(state courts holding vague statutory terms “void” or “null”). 
+What history suggests, the structure of the Constitution 
+confrms. Many of the Constitution's other provisions pre-
+suppose and depend on the existence of reasonably clear 
+laws. Take the Fourth Amendment's requirement that ar-
+Cite as: 584 U. S. 148 (2018) 181 
+Opinion of Gorsuch, J. 
+rest warrants must be supported by probable cause, and con-
+sider what would be left of that requirement if the alleged 
+crime had no meaningful boundaries. Or take the Sixth 
+Amendment's mandate that a defendant must be informed of 
+the accusations against him and allowed to bring witnesses 
+in his defense, and consider what use those rights would be 
+if the charged crime was so vague the defendant couldn't tell 
+what he's alleged to have done and what sort of witnesses 
+he might need to rebut that charge. Without an assurance 
+that the laws supply fair notice, so much else of the Constitu-
+tion risks becoming only a “parchment barrie[r]” against ar-
+bitrary power. The Federalist No. 48, p. 308 (C. Rossiter ed. 
+1961) (J. Madison). 
+Although today's vagueness doctrine owes much to the 
+guarantee of fair notice embodied in the Due Process Clause, 
+it would be a mistake to overlook the doctrine's equal debt 
+to the separation of powers. The Constitution assigns “[a]ll 
+legislative Powers” in our federal government to Congress. 
+Art. I, § 1. It is for the people, through their elected repre-
+sentatives, to choose the rules that will govern their future 
+conduct. See The Federalist No. 78, at 465 (A. Hamilton) 
+(“The legislature . . . prescribes the rules by which the duties 
+and rights of every citizen are to be regulated”). Mean-
+while, the Constitution assigns to judges the “judicial 
+Power” to decide “Cases” and “Controversies.” Art. III, 
+§ 2. That power does not license judges to craft new laws 
+to govern future conduct, but only to “discer[n] the course 
+prescribed by law” as it currently exists and to “follow it” 
+in resolving disputes between the people over past events. 
+Osborn v. Bank of United States, 9 Wheat. 738, 866 (1824). 
+From this division of duties, it comes clear that legislators 
+may not “abdicate their responsibilities for setting the stand-
+ards of the criminal law,” Smith v. Goguen, 415 U. S. 566, 575 
+(1974), by leaving to judges the power to decide “the various 
+crimes includable in [a] vague phrase,” Jordan v. De George, 
+341 U. S. 223, 242 (1951) (Jackson, J., dissenting). For “if the 
+182 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+legislature could set a net large enough to catch all possible 
+offenders, and leave it to the courts to step inside and say 
+who could be rightfully detained, and who should be set at 
+large[, t]his would, to some extent, substitute the judicial for 
+the legislative department of government.” Kolender v. 
+Lawson, 461 U. S. 352, 358, n. 7 (1983) (internal quotation 
+marks omitted). Nor is the worry only that vague laws risk 
+allowing judges to assume legislative power. Vague laws 
+also threaten to transfer legislative power to police and 
+prosecutors, leaving to them the job of shaping a vague stat-
+ute's contours through their enforcement decisions. See 
+Grayned v. City of Rockford, 408 U. S. 104, 108–109 (1972) 
+(“A vague law impermissibly delegates basic policy matters 
+to policemen, judges, and juries for resolution on an ad hoc 
+and subjective basis”). 
+These structural worries are more than just formal ones. 
+Under the Constitution, the adoption of new laws restricting 
+liberty is supposed to be a hard business, the product of an 
+open and public debate among a large and diverse number of 
+elected representatives. Allowing the legislature to hand 
+off the job of lawmaking risks substituting this design for 
+one where legislation is made easy, with a mere handful of 
+unelected judges and prosecutors free to “condem[n] all that 
+[they] personally disapprove and for no better reason than 
+[they] disapprove it.” Jordan, supra, at 242 (Jackson, J., dis-
+senting). Nor do judges and prosecutors act in the open and 
+accountable forum of a legislature, but in the comparatively 
+obscure confnes of cases and controversies. See, e. g., A. 
+Bickel, The Least Dangerous Branch: The Supreme Court at 
+the Bar of Politics 151 (1962) (“A vague statute delegates to 
+administrators, prosecutors, juries, and judges the authority 
+of ad hoc decision, which is in its nature diffcult if not impos-
+sible to hold to account, because of its narrow impact”). For 
+just these reasons, Hamilton warned, while “liberty can have 
+nothing to fear from the judiciary alone,” it has “every thing 
+to fear from” the union of the judicial and legislative powers. 
+Cite as: 584 U. S. 148 (2018) 183 
+Opinion of Gorsuch, J. 
+The Federalist No. 78, at 466. No doubt, too, for reasons 
+like these this Court has held “that the more important as-
+pect of vagueness doctrine `is not actual notice, but . . . the 
+requirement that a legislature establish minimal guidelines 
+to govern law enforcement' ” and keep the separate branches 
+within their proper spheres. Kolender, supra, at 358 (quot-
+ing Goguen, supra, at 574 (emphasis added)). 
+* * * 
+Persuaded that vagueness doctrine enjoys a secure footing 
+in the original understanding of the Constitution, the next 
+question I confront concerns the standard of review. What 
+degree of imprecision should this Court tolerate in a statute 
+before declaring it unconstitutionally vague? For its part, 
+the government argues that where (as here) a person faces 
+only civil, not criminal, consequences from a statute's opera-
+tion, we should declare the law unconstitutional only if it is 
+“unintelligible.” But in the criminal context this Court has 
+generally insisted that the law must afford “ordinary people 
+fair notice of the conduct it punishes.” Johnson, 576 U. S., 
+at 595. And I cannot see how the Due Process Clause might 
+often require any less than that in the civil context either. 
+Fair notice of the law's demands, as we've seen, is “the frst 
+essential of due process.” Connally, 269 U. S., at 391. And 
+as we've seen, too, the Constitution sought to preserve a 
+common law tradition that usually aimed to ensure fair notice 
+before any deprivation of life, liberty, or property could take 
+place, whether under the banner of the criminal or the civil 
+law. See supra, at 176–180. 
+First principles aside, the government suggests that at 
+least this Court's precedents support adopting a less-than-
+fair-notice standard for civil cases. But even that much I 
+do not see. This Court has already expressly held that a 
+“stringent vagueness test” should apply to at least some civil 
+laws—those abridging basic First Amendment freedoms. 
+Hoffman Estates v. Flipside, Hoffman Estates, Inc., 455 
+184 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+U. S. 489, 499 (1982). This Court has made clear, too, that 
+due process protections against vague laws are “not to be 
+avoided by the simple label a State chooses to fasten upon 
+its conduct or its statute.” Giaccio v. Pennsylvania, 382 
+U. S. 399, 402 (1966). So the happenstance that a law is 
+found in the civil or criminal part of the statute books cannot 
+be dispositive. To be sure, this Court has also said that 
+what qualifes as fair notice depends “in part on the nature 
+of the enactment.” Hoffman Estates, 455 U. S., at 498. 
+And the Court has sometimes “expressed greater tolerance 
+of enactments with civil rather than criminal penalties be-
+cause the consequences of imprecision are qualitatively less 
+severe.” Id., at 498–499. But to acknowledge these tru-
+isms does nothing to prove that civil laws must always be 
+subject to the government's emaciated form of review. 
+In fact, if the severity of the consequences counts when 
+deciding the standard of review, shouldn't we also take ac-
+count of the fact that today's civil laws regularly impose pen-
+alties far more severe than those found in many criminal 
+statutes? Ours is a world flled with more and more civil 
+laws bearing more and more extravagant punishments. To-
+day's “civil” penalties include confscatory rather than com-
+pensatory fnes, forfeiture provisions that allow homes to be 
+taken, remedies that strip persons of their professional li-
+censes and livelihoods, and the power to commit persons 
+against their will indefnitely. Some of these penalties are 
+routinely imposed and are routinely graver than those associ-
+ated with misdemeanor crimes—and often harsher than the 
+punishment for felonies. And not only are “punitive civil 
+sanctions . . . rapidly expanding,” they are “sometimes more 
+severely punitive than the parallel criminal sanctions for the 
+same conduct.” Mann, Punitive Civil Sanctions: The Mid-
+dleground Between Criminal and Civil Law, 101 Yale L. J. 
+1795, 1798 (1992) (emphasis added). Given all this, any sug-
+gestion that criminal cases warrant a heightened standard of 
+review does more to persuade me that the criminal standard 
+Cite as: 584 U. S. 148 (2018) 185 
+Opinion of Gorsuch, J. 
+should be set above our precedent's current threshold than 
+to suggest the civil standard should be buried below it. 
+Retreating to a more modest line of argument, the govern-
+ment emphasizes that this case arises in the immigration 
+context and so implicates matters of foreign relations where 
+the Executive enjoys considerable constitutional authority. 
+But to acknowledge that the President has broad authority 
+to act in this general area supplies no justifcation for allow-
+ing judges to give content to an impermissibly vague law. 
+Alternatively still, Justice Thomas suggests that, at least 
+at the time of the founding, aliens present in this country 
+may not have been understood as possessing any rights 
+under the Due Process Clause. For support, he points to 
+the Alien Friends Act of 1798. An Act Concerning Aliens 
+§ 1, 1 Stat. 571; post, at 210–215 (opinion of Thomas, J.). But 
+the Alien Friends Act—better known as the “Alien” part of 
+the Alien and Sedition Acts—is one of the most notorious 
+laws in our country's history. It was understood as a tem-
+porary war measure, not one that the legislature would en-
+dorse in a time of tranquility. See, e. g., Fehlings, Storm 
+on the Constitution: The First Deportation Law, 10 Tulsa J. 
+Comp. & Int'l L. 63, 70–71 (2002). Yet even then it was 
+widely condemned as unconstitutional by Madison and many 
+others. It also went unenforced, may have cost the Federal-
+ist Party its existence, and lapsed a mere two years after its 
+enactment. With this fuller view, it seems doubtful the Act 
+tells us a great deal about aliens' due process rights at the 
+founding.2 
+2 See, e. g., Virginia Resolutions, in 4 Debates on the Federal Constitu-
+tion 528 (J. Elliot ed. 1836) (explaining that the Act, “by uniting legislative 
+and judicial powers to those of executive, subverts . . . the particular orga-
+nization, and positive provisions of the federal constitution” (emphasis de-
+leted)); Madison's Report on the Virginia Resolutions (Jan. 7, 1800), in 17 
+Papers of James Madison 318 (D. Mattern ed. 1991) (Madison's Report) 
+(contending that the Act violated “the only preventive justice known to 
+American jurisprudence,” because “[t]he ground of suspicion is to be 
+judged of, not by any judicial authority, but by the executive magistrate 
+186 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+Besides, none of this much matters. Whether Madison or 
+his adversaries had the better of the debate over the consti-
+tutionality of the Alien Friends Act, Congress is surely free 
+to extend existing forms of liberty to new classes of per-
+sons—liberty that the government may then take only after 
+affording due process. See, e. g., Sandin v. Conner, 515 U. S. 
+472, 477–478 (1995); Easterbrook, Substance and Due Proc-
+ess, 1982 S. Ct. Rev. 85, 88 (“If . . . the constitution, statute, 
+or regulation creates a liberty or property interest, then the 
+second step—determining `what process is due'—comes into 
+play”). Madison made this very point, suggesting an alien's 
+admission in this country could in some circumstances be 
+analogous to the “grant of land to an individual,” which “may 
+be of favor not of right; but the moment the grant is made, 
+the favor becomes a right, and must be forfeited before it 
+can be taken away.” Madison's Report 319. And, of course, 
+that's exactly what Congress eventually chose to do here. 
+alone”); L. Canfeld & H. Wilder, The Making of Modern America 158 (H. 
+Anderson et al. eds. 1952) (“People all over the country protested against 
+the Alien and Sedition Acts”); M. Baseler, “Asylum for Mankind”: America, 
+1607–1800, p. 287 (1998) (“The election of 1800 was a referendum on—and a 
+repudiation of—the Federalist `doctrines' enunciated in the debates” over, 
+among other things, the Alien Friends Act); Moore, Aliens and the Consti-
+tution, 88 N. Y. U. L. Rev. 801, 865, n. 300 (2013) (“The Aliens Act and 
+Sedition Act were met with widespread criticism”); Lindsay, Immigration, 
+Sovereignty, and the Constitution of Foreignness, 45 Conn. L. Rev. 743, 
+759 (2013) (“[T]he [Alien Friends] Act proved wildly unpopular among the 
+American public, and contributed to the Republican electoral triumph in 
+1800 and the subsequent demise of the Federalist Party”). Whether the 
+law was unenforced or, at most, enforced only once, the literature is 
+not quite clear. Compare Sidak, War, Liberty, and Enemy Aliens, 67 
+N. Y. U. L. Rev. 1402, 1406 (1992) (explaining the Act was never enforced); 
+Cole, Enemy Aliens, 54 Stan. L. Rev. 953, 989 (2002) (same); Klein & Wit-
+tes, Preventative Detention in American Theory and Practice, 2 Harv. Nat. 
+Sec. J. 85, 102, n. 71 (2011) (same); Rosenfeld, Deportation Proceedings and 
+Due Process of Law, 26 Colum. Hum. Rts. L. Rev. 713, 726, 733 (1995) 
+(same), with Fehlings, Storm on the Constitution: The First Deportation 
+Law, 10 Tulsa J. Comp. & Int'l L. 63, 109 (2002) (stating that the Act was 
+enforced once, on someone who was planning on leaving the country in a 
+few months anyway). 
+Cite as: 584 U. S. 148 (2018) 187 
+Opinion of Gorsuch, J. 
+Decades ago, it enacted a law affording Mr. Dimaya lawful 
+permanent residency in this country, extending to him a stat-
+utory liberty interest others traditionally have enjoyed to 
+remain in and move about the country free from physical 
+imprisonment and restraint. See Dimaya v. Lynch, 803 
+F. 3d 1110, 1111 (CA9 2015); 8 U. S. C. §§ 1101(a)(20), 1255. 
+No one suggests Congress had to enact statutes of this sort. 
+And exactly what processes must attend the deprivation of 
+a statutorily afforded liberty interest like this may pose seri-
+ous and debatable questions. Cf. Murray's Lessee, 18 How., 
+at 277 (approving summary procedures in another context). 
+But however summary those procedures might be, it's hard 
+to fathom why fair notice of the law—the most venerable 
+of due process's requirements—would not be among them. 
+Connally, 269 U. S., at 391.3 
+3 This Court already and long ago held that due process requires afford-
+ing aliens the “opportunity, at some time, to be heard” before some lawful 
+authority in advance of removal—and it's unclear how that opportunity 
+might be meaningful without fair notice of the law's demands. The Japa-
+nese Immigrant Case, 189 U. S. 86, 101 (1903). Nor do the cases Justice 
+Thomas cites hold that a statutory right to lawful permanent residency in 
+this country can be withdrawn without due process. Post, at 214–215 
+(dissenting opinion). Rather, each merely holds that the particular statu-
+tory removal procedures under attack comported with due process. See 
+Harisiades v. Shaughnessy, 342 U. S. 580, 585 (1952) (rejecting argument 
+that an “alien is entitled to constitutional [due process] protection . . . to 
+the same extent as the citizen” before removal (emphasis added)); United 
+States ex rel. Turner v. Williams, 194 U. S. 279, 289–290 (1904) (deporting 
+an alien found to be in violation of a constitutionally valid law doesn't 
+violate due process); Fong Yue Ting v. United States, 149 U. S. 698, 730 
+(1893) (deporting an alien who hasn't “complied with the conditions” re-
+quired to stay in the country doesn't violate due process). Even when it 
+came to judicially unenforceable privileges in the past, “executive offcials 
+had to respect statutory privileges that had been granted to private indi-
+viduals and that Congress had not authorized the offcials to abrogate.” 
+Nelson, Adjudication in the Political Branches, 107 Colum. L. Rev. 559, 581 
+(2007) (emphasis deleted). So in a case like ours it would've been incum-
+bent on any executive offcial to determine that the alien committed a 
+qualifying crime, and statutory vagueness could pose a disabling problem 
+even there. 
+188 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+Today, a plurality of the Court agrees that we should re-
+ject the government's plea for a feeble standard of review, 
+but for a different reason. Ante, at 156. My colleagues 
+suggest the law before us should be assessed under the fair 
+notice standard because of the special gravity of its civil de-
+portation penalty. But, grave as that penalty may be, I can-
+not see why we would single it out for special treatment 
+when (again) so many civil laws today impose so many simi-
+larly severe sanctions. Why, for example, would due proc-
+ess require Congress to speak more clearly when it seeks to 
+deport a lawfully resident alien than when it wishes to sub-
+ject a citizen to indefnite civil commitment, strip him of a 
+business license essential to his family's living, or confscate 
+his home? I can think of no good answer. 
+* * * 
+With the fair notice standard now in hand, all that remains 
+is to ask how it applies to the case before us. And here at 
+least the answer comes readily for me: to the extent it re-
+quires an “ordinary case” analysis, the portion of the Immi-
+gration and Nationality Act before us fails the fair notice test 
+for the reasons Justice Scalia identifed in Johnson and the 
+Court recounts today. 
+Just like the statute in Johnson, the statute here instructs 
+courts to impose special penalties on individuals pre-
+viously “convicted of ” a “crime of violence.” 8 U. S. C. 
+§§ 1227(a)(2)(A)(iii), 1101(a)(43)(F). Just like the statute in 
+Johnson, the statute here fails to specify which crimes qual-
+ify for that label. Instead, and again like the statute in 
+Johnson, the statute here seems to require a judge to guess 
+about the ordinary case of the crime of conviction and then 
+guess whether a “substantial risk” of “physical force” at-
+tends its commission. 18 U. S. C. § 16(b); Johnson, 576 U. S., 
+at 597–598. Johnson held that a law that asks so much of 
+courts while offering them so little by way of guidance is 
+unconstitutionally vague. And I do not see how we might 
+reach a different judgment here. 
+Cite as: 584 U. S. 148 (2018) 189 
+Opinion of Gorsuch, J. 
+Any lingering doubt is resolved for me by taking account 
+of just some of the questions judges trying to apply the stat-
+ute using an ordinary case analysis would have to confront. 
+Does a conviction for witness tampering ordinarily involve a 
+threat to the kneecaps or just the promise of a bribe? Does 
+a conviction for kidnapping ordinarily involve throwing 
+someone into a car trunk or a noncustodial parent picking up 
+a child from daycare? These questions do not suggest ob-
+vious answers. Is the court supposed to hold evidentiary 
+hearings to sort them out, entertaining experts with compet-
+ing narratives and statistics, before deciding what the ordi-
+nary case of a given crime looks like and how much risk of 
+violence it poses? What is the judge to do if there aren't 
+any reliable statistics available? Should (or must) the judge 
+predict the effects of new technology on what qualifes as the 
+ordinary case? After all, surely the risk of injury calculus 
+for crimes like larceny can be expected to change as more 
+thefts are committed by computer rather than by gunpoint. 
+Or instead of requiring real evidence, does the statute mean 
+to just leave it all to a judicial hunch? And on top of all 
+that may be the most diffcult question yet: at what level of 
+generality is the inquiry supposed to take place? Is a court 
+supposed to pass on the ordinary case of burglary in the rele-
+vant neighborhood or county, or should it focus on statewide 
+or even national experience? How is a judge to know? 
+How are the people to know? 
+The implacable fact is that this isn't your everyday ambig-
+uous statute. It leaves the people to guess about what the 
+law demands—and leaves judges to make it up. You cannot 
+discern answers to any of the questions this law begets by 
+resorting to the traditional canons of statutory interpreta-
+tion. No amount of staring at the statute's text, structure, 
+or history will yield a clue. Nor does the statute call for the 
+application of some preexisting body of law familiar to the 
+judicial power. The statute doesn't even ask for application 
+of common experience. Choice, pure and raw, is required. 
+Will, not judgment, dictates the result. 
+190 SESSIONS v. DIMAYA 
+Opinion of Gorsuch, J. 
+* * * 
+Having said this much, it is important to acknowledge 
+some limits on today's holding too. I have proceeded on the 
+premise that the Immigration and Nationality Act, as it in-
+corporates § 16(b) of the criminal code, commands courts to 
+determine the risk of violence attending the ordinary case of 
+conviction for a particular crime. I have done so because no 
+party before us has argued for a different way to read these 
+statutes in combination; because our precedent seemingly re-
+quires this approach; and because the government itself has 
+conceded (repeatedly) that the law compels it. Johnson, 
+supra, at 604; Taylor v. United States, 495 U. S. 575, 600 
+(1990); Brief for Petitioner 11, 30, 32, 36, 40, 47 (conceding 
+that an ordinary case analysis is required). 
+But any more than that I would not venture. In response 
+to the problems engendered by the ordinary case analysis, 
+Justice Thomas suggests that we should overlook the gov-
+ernment's concession about the propriety of that approach; 
+reconsider our precedents endorsing it; and read the statute 
+as requiring us to focus on the facts of the alien's crime as 
+committed rather than as the facts appear in the ordinary 
+case of conviction. Post, at 223–235. But normally courts 
+do not rescue parties from their concessions, maybe least of 
+all concessions from a party as able to protect its interests 
+as the federal government. And normally, too, the crucible 
+of adversarial testing is crucial to sound judicial decision-
+making. We rely on it to “yield insights (or reveal pitfalls) 
+we cannot muster guided only by our own lights.” Maslen-
+jak v. United States, 582 U. S. 335, 354 (2017) (Gorsuch, 
+J., concurring in part and concurring in judgment). 
+While sometimes we may or even must forgo the adversar-
+ial process, I do not see the case for doing so today. Maybe 
+especially because I am not sure Justice Thomas's is the 
+only available alternative reading of the statute we would 
+have to consider, even if we did reject the government's con-
+cession and wipe the precedential slate clean. We might 
+Cite as: 584 U. S. 148 (2018) 191 
+Opinion of Gorsuch, J. 
+also have to consider an interpretation that would have 
+courts ask not whether the alien's crime of conviction ordi-
+narily involves a risk of physical force, or whether the de-
+fendant's particular crime involved such a risk, but whether 
+the defendant's crime of conviction always does so. After 
+all, the language before us requires a conviction for an “of-
+fense . . . that, by its nature, involves a substantial risk of 
+physical force.” 18 U. S. C. § 16(b) (emphasis added). Plau-
+sibly, anyway, the word “nature” might refer to an inevitable 
+characteristic of the offense; one that would present itself 
+automatically, whenever the statute is violated. See 10 Ox-
+ford English Dictionary 247 (2d ed. 1989). While I remain 
+open to different arguments about our precedent and the 
+proper reading of language like this, I would address them 
+in another case, whether involving the INA or a different 
+statute, where the parties have a chance to be heard and we 
+might beneft from their learning. 
+It's important to note the narrowness of our decision today 
+in another respect too. Vagueness doctrine represents a 
+procedural, not a substantive, demand. It does not forbid 
+the legislature from acting toward any end it wishes, but 
+only requires it to act with enough clarity that reasonable 
+people can know what is required of them and judges can 
+apply the law consistent with their limited offce. Our his-
+tory surely bears examples of the judicial misuse of the so-
+called “substantive component” of due process to dictate pol-
+icy on matters that belonged to the people to decide. But 
+concerns with substantive due process should not lead us to 
+react by withdrawing an ancient procedural protection com-
+pelled by the original meaning of the Constitution. 
+Today's decision sweeps narrowly in yet one more way. 
+By any fair estimate, Congress has largely satisfed the pro-
+cedural demand of fair notice even in the INA provision 
+before us. The statute lists a number of specifc crimes 
+that can lead to a lawful resident's removal—for example, 
+murder, rape, and sexual abuse of a minor. 8 U. S. C. 
+192 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+§ 1101(a)(43)(A). Our ruling today does not touch this list. 
+We address only the statute's “residual clause” where Con-
+gress ended its own list and asked us to begin writing our 
+own. Just as Blackstone's legislature passed a revised stat-
+ute clarifying that “cattle” covers bulls and oxen, Congress 
+remains free at any time to add more crimes to its list. It 
+remains free, as well, to write a new residual clause that 
+affords the fair notice lacking here. Congress might, for ex-
+ample, say that a conviction for any felony carrying a prison 
+sentence of a specifed length opens an alien to removal. 
+Congress has done almost exactly this in other laws. See, 
+e. g., 18 U. S. C. § 922(g). What was done there could be 
+done here. 
+But those laws are not this law. And while the statute 
+before us doesn't rise to the level of threatening death for 
+“pretended offences” of treason, no one should be surprised 
+that the Constitution looks unkindly on any law so vague 
+that reasonable people cannot understand its terms and 
+judges do not know where to begin in applying it. A gov-
+ernment of laws and not of men can never tolerate that arbi-
+trary power. And, in my judgment, that foundational prin-
+ciple dictates today's result. Because I understand them to 
+be consistent with what I have said here, I join Parts I, 
+III, IV–B, and V of the Court's opinion and concur in the 
+judgment. 
+Chief Justice Roberts, with whom Justice Kennedy, 
+Justice Thomas, and Justice Alito join, dissenting. 
+In Johnson v. United States, we concluded that the resid-
+ual clause of the Armed Career Criminal Act was unconstitu-
+tionally vague, given the “indeterminacy of the wide-ranging 
+inquiry” it required. 576 U. S. 591, 597 (2015). Today, the 
+Court relies wholly on Johnson—but only some of Johnson— 
+to strike down another provision, 18 U. S. C. § 16(b). Be-
+cause § 16(b) does not give rise to the concerns that drove 
+the Court's decision in Johnson, I respectfully dissent. 
+Cite as: 584 U. S. 148 (2018) 193 
+Roberts, C. J., dissenting 
+I 
+The term “crime of violence” appears repeatedly through-
+out the Federal Criminal Code. Section 16 of Title 18 de-
+fnes it to mean: 
+“(a) an offense that has as an element the use, at-
+tempted use, or threatened use of physical force against 
+the person or property of another, or 
+“(b) any other offense that is a felony and that, by 
+its nature, involves a substantial risk that physical force 
+against the person or property of another may be used 
+in the course of committing the offense.” 
+This defnition of “crime of violence” is also incorporated in 
+the defnition of “aggravated felony” in the Immigration and 
+Nationality Act. 8 U. S. C. § 1101(a)(43)(F) (“aggravated fel-
+ony” includes “a crime of violence (as defned in section 16 
+of title 18, but not including a purely political offense) for 
+which the term of imprisonment [is] at least one year” (foot-
+note omitted)). A conviction for an aggravated felony car-
+ries serious consequences under the immigration laws. It 
+can serve as the basis for an alien's removal from the United 
+States, and can preclude cancellation of removal by the At-
+torney General. §§ 1227(a)(2)(A)(iii), 1229b(a)(3). 
+Those consequences came to pass in respondent James Di-
+maya's case. An Immigration Judge and the Board of Immi-
+gration Appeals interpreted § 16(b) to cover Dimaya's two 
+prior convictions for frst-degree residential burglary under 
+California law, subjecting him to removal. To stave off that 
+result, Dimaya argued that the language of § 16(b) was void 
+for vagueness under the Due Process Clause of the Fifth 
+Amendment. 
+The parties begin by disputing whether a criminal or more 
+relaxed civil vagueness standard should apply in resolving 
+Dimaya's challenge. A plurality of the Court rejects the 
+Government's argument in favor of a civil standard, because 
+of the “grave nature of deportation,” Jordan v. De George, 
+194 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+341 U. S. 223, 231 (1951); see ante, at 157 (plurality opinion); 
+Justice Gorsuch does so for broader reasons, see ante, at 
+183–188 (opinion concurring in part and concurring in judg-
+ment). I see no need to resolve which standard applies, be-
+cause I would hold that § 16(b) is not unconstitutionally 
+vague even under the standard applicable to criminal laws. 
+II 
+This is not our frst encounter with § 16(b). In Leocal v. 
+Ashcroft, 543 U. S. 1 (2004), we were asked to decide whether 
+either subsection of § 16 covers a particular category of state 
+crimes, specifcally driving under the infuence (DUI) of-
+fenses involving no more than negligent conduct. Id., at 6. 
+Far from fnding § 16(b) “hopeless[ly] indetermina[te],” John-
+son, 576 U. S., at 598, we considered the provision clear and 
+unremarkable: “while § 16(b) is broader than § 16(a) in the 
+sense that physical force need not actually be applied,” the 
+provision “simply covers offenses that naturally involve a 
+person acting in disregard of the risk that physical force 
+might be used against another in committing an offense,” 
+Leocal, 543 U. S., at 10–11. Applying that standard to the 
+state offense at issue, we concluded—unanimously—that 
+§ 16(b) “cannot be read to include [a] conviction for DUI caus-
+ing serious bodily injury under Florida law.” Id., at 11. 
+Leocal thus provides a model for how courts should assess 
+whether a particular crime “by its nature” involves a risk of 
+the use of physical force. At the outset, our opinion set 
+forth the elements of the Florida DUI statute, which made 
+it a felony “for a person to operate a vehicle while under the 
+infuence and, `by reason of such operation, caus[e] . . . [s]eri-
+ous bodily injury to another.' ” Id., at 7. Our § 16(b) analy-
+sis, in turn, focused on those specifc elements in concluding 
+that a Florida offender's acts would not naturally give rise 
+to the requisite risk of force “in the course of committing the 
+offense.” Id., at 11. “In no `ordinary or natural' sense,” we 
+explained, “can it be said that a person risks having to `use' 
+Cite as: 584 U. S. 148 (2018) 195 
+Roberts, C. J., dissenting 
+physical force against another person in the course of operat-
+ing a vehicle while intoxicated and causing injury.” Ibid. 
+The Court holds that the same provision we had no trouble 
+applying in Leocal is in fact incapable of reasoned applica-
+tion. The sole justifcation for this turnabout is the resem-
+blance between the language of § 16(b) and the language 
+of the residual clause of the Armed Career Criminal Act 
+(ACCA) that was at issue in Johnson. The latter provision 
+defned a “violent felony” to include “any crime punishable 
+by imprisonment for a term exceeding one year . . . that . . . 
+is burglary, arson, or extortion, involves use of explosives, 
+or otherwise involves conduct that presents a serious 
+potential risk of physical injury to another.” 18 U. S. C. 
+§ 924(e)(2)(B)(ii) (emphasis added). 
+In Johnson, we concluded that the ACCA residual clause 
+(the “or otherwise” language) gave rise to two forms of in-
+tractable uncertainty, which “conspire[d]” to render the pro-
+vision unconstitutionally vague. 576 U. S., at 597. First, 
+the residual clause asked courts to gauge the “potential risk” 
+of “physical injury” posed by the conduct involved in the 
+crime. Ibid. That inquiry, we determined, entailed not 
+only an evaluation of the “criminal's behavior,” but also re-
+quired courts to consider “how the idealized ordinary case of 
+the crime subsequently plays out.” Ibid. Second, the re-
+sidual clause obligated courts to compare that risk to an in-
+determinate standard—one that was inextricably linked to 
+the provision's four enumerated crimes, which presented dif-
+fering kinds and degrees of risk. Id., at 598. This murky 
+confuence of features, each of which “may [have been] tolera-
+ble in isolation,” together “ma[de] a task for us which at best 
+could be only guesswork.” Id., at 602. 
+Section 16(b) does not present the same ambiguities. The 
+two provisions do correspond to some extent. Under our 
+decisions, both ask the sentencing court to consider whether 
+a particular offense, defned without regard to the facts of 
+the conviction, poses a specifed risk. And, relevant to both 
+196 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+statutes, we have explained that in deciding whether statu-
+tory elements inherently produce a risk, a court must take 
+into account how those elements will ordinarily be fulflled. 
+See James v. United States, 550 U. S. 192, 208 (2007) (this 
+categorical inquiry asks “whether the conduct encompassed 
+by the elements of the offense, in the ordinary case, pre-
+sents” the requisite risk).1 In the Court's view, that effec-
+tively resolves this case. But the Court too readily dis-
+misses the signifcant textual distinctions between § 16(b) 
+and the ACCA residual clause. See also ante, at 175–176 
+(opinion of Gorsuch, J.). Those differences undermine the 
+conclusion that § 16(b) shares each of the “dual faws” of that 
+clause. Ante, at 171 (majority opinion). 
+To begin, § 16(b) yields far less uncertainty “about how to 
+estimate the risk posed by a crime.” Johnson, 576 U. S., at 
+597. There are three material differences between § 16(b) 
+and the ACCA residual clause in this respect. First, the 
+ACCA clause directed the reader to consider whether the 
+offender's conduct presented a “potential risk” of injury. 
+Forced to give meaning to that befuddling choice of phrase— 
+which layered one indeterminate term on top of another—we 
+understood the word “potential” to signify that “Congress 
+intended to encompass possibilities even more contingent or 
+remote than a simple `risk.' ” James, 550 U. S., at 207–208. 
+As we explained in Johnson, that made for a “speculative” 
+1 All this “ordinary case” caveat means is that while “[o]ne can always 
+hypothesize unusual cases in which even a prototypically violent crime 
+might not present a genuine risk,” courts should exclude those atypical 
+cases in assessing whether the offense qualifes. James, 550 U. S., at 208. 
+As we have explained, under that approach, it is not the case that “every 
+conceivable factual offense covered by a statute” must pose the requisite 
+risk “before the offense can be deemed” a crime of violence. Ibid. But 
+the same is true of the categorical approach generally. See ibid. (using 
+the terms just quoted to characterize both the ordinary case approach and 
+the categorical approach for enumerated offenses set forth in Taylor v. 
+United States, 495 U. S. 575 (1990)); Moncrieffe v. Holder, 569 U. S. 184, 
+191 (2013); Gonzales v. Duenas-Alvarez, 549 U. S. 183, 193 (2007). 
+Cite as: 584 U. S. 148 (2018) 197 
+Roberts, C. J., dissenting 
+inquiry “detached from statutory elements.” 576 U. S., at 
+597. In other words, the offense elements could not con-
+strain the risk inquiry in the manner they do here. See Leo-
+cal, 543 U. S., at 11. The “serious potential risk” standard 
+also forced courts to assess in an expansive way the “collat-
+eral consequences” of the perpetrator's acts. For example, 
+courts had to take into account the concern that others might 
+cause injury in attempting to apprehend the offender. See 
+Sykes v. United States, 564 U. S. 1, 8–9 (2011). Section 
+16(b), on the other hand, asks about “risk” alone, a familiar 
+concept of everyday life. It therefore calls for a common-
+sense inquiry that does not compel a court to venture beyond 
+the offense elements to consider contingent and remote 
+possibilities. 
+Second, § 16(b) focuses exclusively on the risk that the of-
+fender will “use[ ]” “physical force” “against” another person 
+or another person's property. Thus, unlike the ACCA resid-
+ual clause, “§ 16(b) plainly does not encompass all offenses 
+which create a `substantial risk' that injury will result from 
+a person's conduct.” Leocal, 543 U. S., at 10, n. 7 (emphasis 
+added). The point is not that an inquiry into the risk of 
+“physical force” is markedly more determinate than an in-
+quiry into the risk of “physical injury.” But see ante, at 
+169–170. The difference is that § 16(b) asks about the risk 
+that the offender himself will actively employ force against 
+person or property. That language does not sweep in all 
+instances in which the offender's acts, or another person's 
+reaction, might result in unintended or negligent harm. 
+Third, § 16(b) has a temporal limit that the ACCA residual 
+clause lacked: The “substantial risk” of force must arise 
+“in the course of committing the offense.” Properly inter-
+preted, this means the statute requires a substantial risk 
+that the perpetrator will use force while carrying out the 
+crime. See Leocal, 543 U. S., at 10 (“The reckless disregard 
+in § 16 relates . . . to the risk that the use of physical force 
+against another might be required in committing a crime.”). 
+198 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+The provision thereby excludes more attenuated harms that 
+might arise following the completion of the crime. The 
+ACCA residual clause, by contrast, contained no similar lan-
+guage restricting its scope. And the absence of such a limit, 
+coupled with the reference to “potential” risks, gave courts 
+free rein to classify an offense as a violent felony based on 
+injuries that might occur after the offense was over and 
+done. See, e. g., United States v. Benton, 639 F. 3d 723, 732 
+(CA6 2011) (fnding that “solicitation to commit aggravated 
+assault” qualifed under the ACCA residual clause on the 
+theory that the solicited individual might subsequently carry 
+out the requested act). 
+Why does any of this matter? Because it mattered in 
+Johnson. More precisely, the expansive language in the 
+ACCA residual clause contributed to our determination that 
+the clause gave rise to “grave uncertainty about how to esti-
+mate the risk posed by a crime.” 576 U. S., at 597. “Criti-
+cally,” we said—a word that tends to mean something— 
+“picturing the criminal's behavior is not enough.” Ibid. 
+(emphasis added). Instead, measuring “potential risk” 
+“seemingly require[d] the judge to imagine how the idealized 
+ordinary case of the crime subsequently plays out.” Ibid. 
+(emphasis added). Not so here. In applying § 16(b), consid-
+ering “the criminal's behavior” is enough. 
+Those three distinctions—the unadorned reference to 
+“risk,” the focus on the offender's own active employment of 
+force, and the “in the course of committing” limitation—also 
+mean that many hard cases under ACCA are easier under 
+§ 16(b). Take the frearm possession crime from Johnson it-
+self, which had as its constituent elements (1) unlawfully 
+(2) possessing (3) a short-barreled shotgun. None of those 
+elements, “by its nature,” carries “a substantial risk” that 
+the possessor will use force against another “in the course 
+of committing the offense.” Nothing inherent in the act of 
+frearm possession, even when it is unlawful, gives rise to a 
+substantial risk that the owner will then shoot someone. 
+Cite as: 584 U. S. 148 (2018) 199 
+Roberts, C. J., dissenting 
+See United States v. Serafn, 562 F. 3d 1105, 1113 (CA10 
+2009) (recognizing that “Leocal instructs [a court] to focus 
+not on whether possession will likely result in violence, but 
+instead whether one possessing an unregistered weapon nec-
+essarily risks the need to employ force to commit posses-
+sion”).2 Yet short-barreled shotgun possession presented a 
+closer question under the ACCA residual clause, because the 
+“serious potential risk” language seemingly directed us to 
+consider “the circumstances and conduct that ordinarily at-
+tend the offense,” in addition to the offense itself. Johnson, 
+576 U. S., at 639 (Alito, J., dissenting); see id., at 642 (rea-
+soning that the crime must qualify because “a person who 
+chooses to break the law and risk the heavy criminal penalty 
+incurred by possessing a notoriously dangerous weapon is 
+[likely] to use that weapon in violent ways”). 
+Failure to report to a penal institution, the subject of 
+Chambers v. United States, 555 U. S. 122 (2009), is another 
+crime “whose treatment becomes more obvious under § 16(b) 
+than under ACCA,” ante, at 169. In Chambers, the Govern-
+ment argued that the requisite risk of injury arises not nec-
+essarily at the time the offender fails to report to prison, 
+but instead later, when an offcer attempts to recapture the 
+2 The Court protests that this straightforward analysis fails to take ac-
+count of the crime's ordinary case. Ante, at 169, n. 6. But the fact that 
+the element of “possession” may “take[ ] place in a variety of ways”—for 
+instance, one may possess a frearm “in a closet, in a storeroom, in a car, 
+in a pocket,” “unloaded, disassembled, or locked away,” Johnson, 576 U. S., 
+at 610 (Thomas, J., concurring in judgment)—matters very little. That is 
+because none of the alternative ways of satisfying that element produce a 
+substantial risk that the possessor will use physical force against the per-
+son or property of another. And no one would say that a person “pos-
+sesses” a gun by fring it or threatening someone with it. Cf. id., at 611 
+(“[T]he risk that the Government identifes arises not from the act of pos-
+sessing the weapon, but from the act of using it.”). The Court's insistence 
+that this offense is nonetheless “diffcult to classify” under § 16(b), ante, at 
+169, n. 6, is surprising in light of our assessment, just two Terms ago, that 
+§ 16 does not cover “felon-in-possession laws and other frearms offenses,” 
+Luna Torres v. Lynch, 578 U. S. 452, 466 (2016). 
+200 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+fugitive. 555 U. S., at 128. The majority is correct that we 
+ultimately “reject[ed]” the Government's contention. Ante, 
+at 168. But we did so after “assum[ing] for argument's 
+sake” its premise—that is, “the relevance of violence that 
+may occur long after an offender fails to report.” 555 U. S., 
+at 128; see id., at 129 (looking at 160 cases of “failure to 
+report” and observing that “none at all involved violence . . . 
+during the commission of the offense itself, [nor] during the 
+offender's later apprehension”). The “in the course of com-
+mitting the offense” language in § 16(b) helpfully forecloses 
+that debate. 
+DUI offenses are yet another example. Because § 16(b) 
+asks about the risk that the offender will “use[ ]” “physical 
+force,” we readily concluded in Leocal that the subsection 
+does not cover offenses where the danger arises from the 
+offender's negligent or accidental conduct, including drunk 
+driving. 543 U. S., at 11. Applying the ACCA residual 
+clause proved more trying. When asked to decide whether 
+the clause covered drunk driving offenses, a majority of the 
+Court concluded that the answer was no. Begay v. United 
+States, 553 U. S. 137 (2008). Our decision was based, how-
+ever, on the inference that the clause must cover only “pur-
+poseful, `violent,' and `aggressive' conduct”—a test derived 
+not from the “conduct that presents a serious potential risk 
+of physical injury” language, but instead by reference to 
+(what we guessed to be) the unifying characteristics of the 
+enumerated offenses. Id., at 144–145. Four Members of 
+the Court criticized that test, see id., at 150–153 (Scalia, J., 
+concurring in judgment); id., at 158–160, 162–163 (Alito, J., 
+dissenting), though they themselves disagreed about 
+whether DUIs were covered, see id., at 153–154 (opinion of 
+Scalia, J.); id., at 156–158 (opinion of Alito, J.). And the 
+Court distanced itself from the Begay requirement only a 
+few years later when confronting the crime of vehicular 
+fight. See Sykes, 564 U. S., at 12–13; Johnson, 576 U. S., at 
+600–601. 
+Cite as: 584 U. S. 148 (2018) 201 
+Roberts, C. J., dissenting 
+Which brings me to the second part of the Court's analysis: 
+its objection that § 16(b), like the ACCA residual clause, 
+leaves “uncertainty about the level of risk that makes a 
+crime `violent.' ” Ante, at 161. The “substantial risk” 
+standard in § 16(b) is signifcantly less confusing because it is 
+not tied to a disjointed list of paradigm offenses. Recall that 
+the ACCA provision defned a “violent felony” to include a 
+crime that “is burglary, arson, or extortion, involves use 
+of explosives, or otherwise involves conduct that presents a 
+serious potential risk of physical injury to another.” 18 
+U. S. C. § 924(e)(2)(B)(ii) (emphasis added). As our Court 
+recognized early on, that “otherwise” told the reader to un-
+derstand the “serious potential risk of physical injury” 
+standard by way of the four enumerated crimes. James, 550 
+U. S., at 203. But how, exactly? That question dogged our 
+residual clause cases for years, until we said no más in 
+Johnson. 
+In our frst foray, James, we resolved the case by asking 
+whether the risk posed by the crime of attempted burglary 
+was “comparable to that posed by its closest analog among 
+the enumerated offenses,” which was completed burglary. 
+550 U. S., at 203. While that rule “[took] care of attempted 
+burglary,” it “offer[ed] no help at all with respect to the vast 
+majority of offenses, which have no apparent analog among 
+the enumerated crimes.” Johnson, 576 U. S., at 599. The 
+James dissent, for its part, would have determined the requi-
+site degree of risk from the least dangerous of the enumer-
+ated crimes, and compared the offense to that. 550 U. S., 
+at 218–219 (opinion of Scalia, J.). But that approach also 
+proved to be harder than it sounded. See id., at 219–227. 
+After James came Begay, in which we concluded that the 
+enumerated offenses served as an independent limitation on 
+the kind of crime that could qualify. 553 U. S., at 142; see 
+Chambers, 555 U. S., at 128 (applying the Begay standard). 
+As discussed, that test was short lived (though we did not 
+purport to wholly repudiate it). See Sykes, 564 U. S., at 13. 
+202 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+Finally, in Sykes—our penultimate residual clause case—we 
+acknowledged the prior use of the closest-analog test in 
+James, but instead focused on whether the risk posed by 
+vehicular fight was “similar in degree of danger” to the 
+listed offenses of arson and burglary. 564 U. S., at 8–10. 
+As a result, Justice Scalia's dissent characterized the Sykes 
+majority as applying the test from his prior dissent in James, 
+not James itself. See 564 U. S., at 29–30, 33. This series of 
+precedents laid bare our “repeated inability to craft a princi-
+pled test out of the statutory text,” id., at 34 (opinion of 
+Scalia, J.), as the Court ultimately acknowledged in Johnson, 
+576 U. S., at 599. 
+The enumerated offenses, and our Court's failed attempts 
+to make sense of them, were essential to Johnson's conclu-
+sion that the residual clause “leaves uncertainty about how 
+much risk it takes for a crime to qualify as a violent felony.” 
+Id., at 598. As Johnson explained, the issue was not that 
+the statute employed a fuzzy standard. That kind of thing 
+appears in the statute books all the time. Id., at 598, 603. 
+In the majority's retelling today, the diffculty inhered solely 
+in the fact that the statute paired such a standard with the 
+ordinary case inquiry. See ante, at 159, 161, 171. But that 
+account sidesteps much of Johnson's reasoning. See 576 
+U. S., at 596–597, 598, 599–601, 603. Our opinion empha-
+sized that the word “otherwise” “force[d]” courts to inter-
+pret the amorphous standard “in light of” the four enumer-
+ated crimes, which are “not much more similar to one 
+another in kind than in degree of risk posed.” Id., at 
+598, 600. Or, as Johnson put it more vividly, “[t]he phrase 
+`shades of red,' standing alone, does not generate confusion 
+or unpredictability; but the phrase `fre-engine red, light 
+pink, maroon, navy blue, or colors that otherwise involve 
+shades of red' assuredly does so.” Id., at 603. Indeed, the 
+author of Johnson had previously, and repeatedly, described 
+this feature of the residual clause as the “crucial . . . respect” 
+in which the law was problematic. See James, 550 U. S., at 
+Cite as: 584 U. S. 148 (2018) 203 
+Roberts, C. J., dissenting 
+230, n. 7 (opinion of Scalia, J.); Sykes, 564 U. S., at 35 (opinion 
+of Scalia, J.). 
+With § 16(b), by contrast, a court need simply consider the 
+meaning of the word “substantial”—a word our Court has 
+interpreted and applied innumerable times across a wide va-
+riety of contexts.3 The court does not need to give that fa-
+miliar word content by reference to four different offenses 
+with varying amounts and kinds of risk. 
+In its effort to recast a considerable portion of Johnson as 
+dicta, the majority speculates that if the enumerated of-
+fenses had truly mattered to the outcome, the Court would 
+have told lower courts to “give up on trying to interpret the 
+clause by reference to” those offenses, rather than striking 
+down the provision entirely. Ante, at 171. No litigant in 
+Johnson suggested that solution, which is not surprising. 
+Such judicial redrafting could have expanded the reach of 
+the criminal provision—surely a job for Congress alone. 
+In any event, I doubt the majority's proposal would have 
+done the trick. And that is because the result in Johnson 
+did not follow from the presence of one frustrating textual 
+feature or another. Quite the opposite: The decision empha-
+sized that it was the “sum” of the “uncertainties” in the 
+ACCA residual clause, confrmed by years of experience, that 
+“convince[d]” us the provision was beyond salvage. John-
+son, 576 U. S., at 601–602. Those failings do not character-
+ize the provision at issue here. 
+3 To name a round dozen: Ayestas v. Davis, ante, at 45; Life Technologies 
+Corp. v. Promega Corp., 580 U. S. 140, 146–149 (2017); Virginia v. Hicks, 
+539 U. S. 113, 119–120, 122–124 (2003); Toyota Motor Mfg., Ky., Inc. v. 
+Williams, 534 U. S. 184, 196–198 (2002); Slack v. McDaniel, 529 U. S. 473, 
+483–484 (2000); Gentile v. State Bar of Nev., 501 U. S. 1030, 1075–1076 
+(1991); Cage v. Louisiana, 498 U. S. 39, 41 (1990) (per curiam); Steadman 
+v. SEC, 450 U. S. 91, 98 (1981); Palermo v. United States, 360 U. S. 343, 
+351–353 (1959); United States v. E. I. du Pont de Nemours & Co., 353 U. S. 
+586, 593–596 (1957); Levinson v. Spector Motor Service, 330 U. S. 649, 670– 
+671 (1947); Consolidated Edison Co. v. NLRB, 305 U. S. 197, 229 (1938). 
+204 SESSIONS v. DIMAYA 
+Roberts, C. J., dissenting 
+III 
+The more constrained inquiry required under § 16(b)— 
+which asks only whether the offense elements naturally 
+carry with them a risk that the offender will use force in 
+committing the offense—does not itself engender “grave un-
+certainty about how to estimate the risk posed by a crime.” 
+And the provision's use of a commonplace substantial risk 
+standard—one not tied to a list of crimes that lack a unifying 
+feature—does not give rise to intolerable “uncertainty about 
+how much risk it takes for a crime to qualify.” That should 
+be enough to reject Dimaya's facial vagueness challenge.4 
+Because I would rely on those distinctions to uphold 
+§ 16(b), the Court reproaches me for not giving suffcient 
+weight to a “core insight” of Johnson. Ante, at 161, n. 4; see 
+ante, at 188 (opinion of Gorsuch, J.) (arguing that § 16(b) runs 
+afoul of Johnson “to the extent [§ 16(b)] requires an `ordinary 
+case' analysis”). But the fact that the ACCA residual clause 
+required the ordinary case approach was not itself suffcient 
+to doom the law. We instead took pains to clarify that our 
+opinion should not be read to impart such an absolute rule. 
+See Johnson, 576 U. S., at 602. I would adhere to that care-
+ful holding and not refexively extend the decision to a differ-
+ent statute whose reach is, on the whole, far more clear. 
+4 The Court also fnds it probative that “a host of issues” respecting 
+§ 16(b) “divide” the lower courts. Ante, at 172. Yet the Court does little 
+to explain how those alleged conficts vindicate its particular concern 
+about the provision (namely, the ordinary case inquiry). And as the Gov-
+ernment illustrates, many of those divergent results likely can be chalked 
+up to material differences in the state offense statutes at issue. Compare 
+Escudero-Arciniega v. Holder, 702 F. 3d 781, 783–785 (CA5 2012) (per cu-
+riam) (reasoning that New Mexico car burglary “requires that the crimi-
+nal lack authorization to enter the vehicle—a requirement alone which will 
+most often ensure some force [against property] is used”), with Sareang 
+Ye v. INS, 214 F. 3d 1128, 1134 (CA9 2000) (fnding it relevant that Califor-
+nia car burglary does not require unlawful or unprivileged entry); see 
+Reply Brief 17–20, and nn. 5–6.

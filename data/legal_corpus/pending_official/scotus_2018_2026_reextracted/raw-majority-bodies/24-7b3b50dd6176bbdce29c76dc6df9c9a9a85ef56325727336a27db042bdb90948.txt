@@ -1,0 +1,1040 @@
+Opinion of the Court 
+NOTICE: This opinion is subject to formal revision before publication in the 
+United States Reports. Readers are requested to notify the Reporter of 
+Decisions, Supreme Court of the United States, Washington, D. C. 20543, 
+pio@supremecourt.gov, of any typographical or other formal errors. 
+SUPREME COURT OF THE UNITED STATES 
+TONY R. HEWITT, PETITIONER 
+23–1002 v. 
+UNITED STATES 
+COREY DEYON DUFFEY, ET AL., PETITIONERS 
+23–1150 v. 
+UNITED STATES 
+ON PETITIONS FOR WRITS OF CERTIORARI TO THE UNITED 
+STATES COURT OF APPEALS FOR THE FIFTH CIRCUIT 
+Nos. 23–1002 and 23–1150. Decided June 26, 2025
+ JUSTICE JACKSON delivered the opinion of the Court, ex-
+cept as to Parts IV and V.* 
+Before the First Step Act was enacted in 2018, federal
+judges were required to sentence certain first-time offend-
+ers convicted of violating 18 U. S. C. §924(c)—a law that
+criminalizes the possession of a firearm while committing
+other crimes—to “stacked” 25-year periods of incarceration.
+The First Step Act, 132 Stat. 5194, eliminated this harsh 
+mandatory minimum penalty.  Congress also made the 
+Act’s more lenient penalties partially retroactive.  Section 
+403(b) specifies that the Act applies if a sentence “has not 
+been imposed” upon an eligible §924(c) offender as of the
+date of the First Step Act’s enactment.  Id., at 5222. 
+The question presented here concerns an edge case: What
+penalties apply when a §924(c) offender had been sentenced 
+as of the Act’s enactment, but that sentence was subse-
+quently vacated, such that the offender must face a post-
+—————— 
+*THE CHIEF JUSTICE and JUSTICE GORSUCH join all but Parts IV and V 
+of this opinion. 
+ 
+  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+  
+2 HEWITT v. UNITED STATES 
+Opinion of the Court 
+Act resentencing?  We hold that, under that circumstance, 
+a sentence “has not been imposed” for purposes of §403(b).
+Thus, the First Step Act’s more lenient penalties apply. 
+I 
+Title 18 U. S. C. §924(c) criminalizes the use or posses-
+sion of a firearm during and in relation to a crime of vio-
+lence or drug-trafficking offense. The statute prescribes a
+5-year mandatory minimum penalty for any first-time of-
+fense, which must run consecutively to any other term of 
+imprisonment. §§924(c)(1)(A)(i), (c)(1)(D)(ii). Before the 
+First Step Act, §924(c) also contained a recidivism enhance-
+ment that required imposition of an additional 25 years of 
+imprisonment (on top of the 5-year mandatory minimum) 
+for any “second or subsequent conviction under this subsec-
+tion.” §924(c)(1)(C)(i) (2006 ed.). 
+In Deal v. United States, 508 U. S. 129 (1993), this Court 
+interpreted that recidivism-related language to require an
+enhanced penalty for each and every §924(c) count of con-
+viction beyond a defendant’s first—even if those convictions 
+were part of the same criminal prosecution.  Id., at 132– 
+137. As a result, a first-time offender convicted of two 
+§924(c) counts would receive a mandatory 25-year sentence
+on the second count, “stacked” upon (i.e., running consecu-
+tively to) the first count’s mandatory 5-year sentence, for a
+total of 30 years of imprisonment.1  And each additional 
+§924(c) count would add another 25 years to that defend-
+ant’s total term of incarceration.  See id., at 131–132.  Un-
+der this “stacking” interpretation of §924(c)’s recidivism en-
+hancement, sentences for §924(c) offenses ballooned rapidly 
+to span decades or even centuries. 
+—————— 
+1 When this Court decided Deal in 1993, the enhanced mandatory min-
+imum penalty under §924(c) was 20 years.  See 18 U. S. C. §924(c) (1988 
+ed.). Congress increased the mandatory minimum to 25 years in 1998.
+See §924(c) (1994 ed., Supp. IV); 112 Stat. 3469. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3 Cite as: 606 U. S. ____ (2025) 
+Opinion of the Court 
+On December 21, 2018, a supermajority of Congress en-
+acted the First Step Act, a landmark piece of legislation 
+that changed the federal criminal-sentencing system in nu-
+merous respects.  See 132 Stat. 5194.  Among other things,
+§403(a) of the First Step Act “clarif[ied]” that district court 
+judges are not required to impose stacked 25-year sentences 
+when sentencing first-time §924(c) offenders.  Id., at 5221– 
+5222 (capitalization deleted). Abrogating this Court’s deci-
+sion in Deal, the statute established instead that, for first-
+time offenders, 5-year mandatory minimums apply to each
+count of conviction. 
+The First Step Act also addressed the potential for retro-
+active application of this penalty reduction, by specifically 
+identifying the §924(c) offenders to whom the Act applied.
+Ordinarily, because judges impose sentences based on the 
+statutory penalties that exist at the time defendants com-
+mit their offenses, 1 U. S. C. §109, statutory changes to fed-
+eral penalties only benefit future offenders. But Congress
+altered this default no-retroactivity rule in the Act itself. 
+Section 403(b)—titled “APPLICABILITY TO PENDING 
+CASES”—made §403(a)’s reduced penalties applicable to 
+certain existing §924(c) offenders, as follows: 
+“This section, and the amendments made by this sec-
+tion, shall apply to any offense that was committed be-
+fore the date of enactment of this Act, if a sentence for 
+the offense has not been imposed as of such date of en-
+actment.” §403(b), 132 Stat. 5222. 
+II 
+In 2009, petitioners Tony Hewitt, Corey Duffey, and Jar-
+vis Ross were convicted of multiple counts of bank robbery 
+and conspiracy to commit bank robbery, along with corre-
+sponding §924(c) offenses for use of a firearm during a crime
+of violence.  Each petitioner received a mandatory 5-year 
+sentence as to their first §924(c) count of conviction.  And, 
+despite being first-time offenders, each received 25-year 
+ 
+  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+  
+ 
+   
+4 HEWITT v. UNITED STATES 
+Opinion of the Court 
+mandatory sentences on every §924(c) count beyond their 
+first. Thus, in total, each petitioner’s sentence exceeded 325 
+years. Roughly 25 of those years were due to the robbery 
+offenses themselves, while the rest were attributable to 
+stacked §924(c) counts.
+Petitioners successfully challenged some of their convic-
+tions on direct appeal, and the Fifth Circuit accordingly va-
+cated petitioners’ sentences.2  In 2012, the District Court 
+resentenced each petitioner to between 285 and 305 years
+on the counts that remained—sentences that the Fifth Cir-
+cuit affirmed on direct review. Petitioners also filed post-
+conviction motions under 28 U. S. C. §2255, which were
+each denied. 
+After Congress passed the First Step Act in 2018, this
+Court held that the “crime of violence” definition the Gov-
+ernment routinely used to support some §924(c) convictions 
+was unconstitutionally vague. See United States v. Davis, 
+588 U. S. 445, 470 (2019).  Because that holding potentially 
+affected some of petitioners’ remaining convictions, the 
+Fifth Circuit granted petitioners authorization to file a sec-
+ond or successive postconviction motion under 28 U. S. C. 
+§2255. The District Court then vacated the impacted
+§924(c) convictions, as well as petitioners’ sentences. 
+When the District Court held resentencings for the re-
+maining convictions, petitioners argued that the First Step
+Act’s 5-year—not 25-year—mandatory minimum penalties 
+applied. Petitioners argued that they were entitled to ret-
+roactive application of the First Step Act’s more lenient 
+penalties because a vacated prior sentence is not a sentence 
+that “has . . . been imposed” for purposes of §403(b).3  The 
+—————— 
+2 Petitioners were initially convicted of attempted bank robbery, too. 
+Those convictions—along with the corresponding §924(c) counts—were 
+vacated following petitioners’ successful challenges on direct appeal.  See 
+United States v. Duffey, 456 Fed. Appx. 434, 444–445 (CA5 2012). 
+3 During Duffey’s and Ross’s resentencings before the District Court, 
+the Government maintained that petitioners were ineligible for First 
+  
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+  
+ 
+  
+ 
+5 Cite as: 606 U. S. ____ (2025) 
+Opinion of the Court 
+District Court disagreed and resentenced petitioners under 
+the pre-Act sentencing scheme, giving them stacked 25-
+year mandatory minimum sentences for each §924(c) count 
+of conviction beyond their first.  Petitioners thus each re-
+ceived sentences of 130 years or more—105 years of which 
+were attributable to stacked §924(c) penalties. 
+On appeal, petitioners and the Government agreed that 
+the First Step Act should have applied at petitioners’ resen-
+tencings. The parties thus jointly requested vacatur of pe-
+titioners’ sentences, which the Fifth Circuit denied. 92 
+F. 4th 304, 310 (2024) (case below).  In that court’s view, 
+§403(b) applies only “to defendants for whom ‘a sentence . . . 
+ha[d] not been imposed’ as of the enactment date.” Ibid. 
+(alteration in original). Because each petitioner had been
+sentenced (twice) prior to the Act’s enactment, the panel 
+concluded that petitioners were not eligible for the First 
+Step Act’s more lenient mandatory minimums.
+We granted certiorari to decide whether §403(b) of the
+First Step Act confers the benefit of the Act’s more lenient 
+penalties to defendants facing post-Act resentencing follow-
+ing vacatur of their pre-Act sentence.  603 U. S. ___ (2024).4 
+Because the United States agrees with petitioners on the 
+—————— 
+Step Act relief.  But, by the time of Hewitt’s resentencing, the Govern-
+ment had changed its position; it supported Hewitt’s request for resen-
+tencing under the Act. 
+4 The Courts of Appeals have divided over whether offenders who were 
+sentenced pre-Act, but whose sentences were later vacated, are eligible 
+to receive First Step Act benefits at their post-Act resentencing.  Com-
+pare United States v. Merrell, 37 F. 4th 571, 577–578 (CA9 2022) (hold-
+ing that, under §403(b), such an offender benefits from the Act at resen-
+tencing), and United States v. Mitchell, 38 F. 4th 382, 386–389 (CA3 
+2022) (same), with United States v. Jackson, 995 F. 3d 522, 525–526 
+(CA6 2021) (holding that such an offender does not benefit from the Act 
+at resentencing, if the prior sentence was vacated after the Act’s enact-
+ment); see also United States v. Uriarte, 975 F. 3d 596, 601–602, and n. 3 
+(CA7 2020) (en banc) (holding that such an offender benefits from the Act 
+if his sentence was vacated prior to the Act’s enactment date, but reserv-
+ing judgment as to postenactment vacatur). 
+ 
+  
+   
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+ 
+ 
+ 
+  
+ 
+  
+ 
+6 HEWITT v. UNITED STATES 
+Opinion of the Court 
+merits of their appeals, the Court appointed Michael H. 
+McGinley as amicus curiae to defend the judgment below.
+603 U. S. ___ (2024).  He has ably discharged his responsi-
+bilities. 
+III 
+The Fifth Circuit held, and amicus and the dissent con-
+tend, that §403(b) excludes any defendant who was sen-
+tenced prior to the enactment date of the First Step Act—
+even if his sentence was later vacated.  That is so, in their 
+view, because the Act applies only “if a sentence for the of-
+fense has not been imposed as of ” the Act’s enactment date, 
+and a sentence “has . . . been imposed” upon that defendant 
+as a matter of historical fact. 132 Stat. 5222 (emphasis 
+added). But based on the text of §403(b) and the nature of 
+vacatur, we conclude that a sentence has been imposed for 
+purposes of that provision if, and only if, the sentence is ex-
+tant—i.e., has not been vacated. 
+A 
+To understand why this is so, focus first on the language
+Congress used. Most notably, the operative phrase is not 
+written in the past-perfect tense, excluding anyone upon
+whom a sentence “had” been imposed.  Rather, Congress
+employed the present-perfect tense—thereby requiring 
+evaluation of whether “a sentence . . . has . . . been imposed” 
+upon the defendant.  §403(b), 132 Stat. 5222 (emphasis 
+added). In this context, that distinction makes a difference. 
+See United States v. Wilson, 503 U. S. 329, 333 (1992) 
+(“Congress’ use of a verb tense is significant in construing 
+statutes”).
+The present-perfect tense can refer to either (1) “an act,
+state, or condition that is now completed” or (2) “a past ac-
+tion that comes up to and touches the present.” The Chicago 
+Manual of Style §5.132, p. 268 (17th ed. 2017) (emphasis 
+  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+ 
+ 
+  
+ 
+7 Cite as: 606 U. S. ____ (2025) 
+Opinion of the Court 
+added). But when used in either sense, the tense simulta-
+neously “involves reference to both past and present.”  R. 
+Huddleston & G. Pullum, The Cambridge Grammar of the 
+English Language 143 (2002). That is, while “the primary 
+focus is on the present,” the past maintains “‘current rele-
+vance.’”  Ibid. (confirming that the present-perfect tense ad-
+dresses “a time-span beginning in the past and extending 
+up to now”).5  Thus, one might employ the present-perfect 
+tense to describe situations “involv[ing] a specific change of
+state” that produces a “continuing result.”  Id., at 145 (bold-
+face deleted).
+Here is an example.  Suppose the U. S. Olympic Commit-
+tee enacted a rule stating that athletes may call themselves 
+Olympic champions if a gold medal “has been awarded” to 
+them. Pursuant to that rule, a U. S. sprinter who took first 
+place in the 2016 Summer Olympics’ 100-meter finals could
+validly proclaim—today—that she is “an Olympic cham-
+pion.” The existence of her win as a historical event triggers
+the rule’s proper application, because it gives rise to the in-
+ference that the athlete remains an Olympic gold medalist 
+at present, thereby justifying her continued use of the 
+“Olympic champion” title.  See ibid. (explaining that the rel-
+evant “connection with the present” here would be “that the 
+resultant state still obtains now”). 
+But now imagine that the Olympic Committee stripped
+this sprinter of her medal after discovering that she used 
+—————— 
+5 A primary flaw of the dissent’s textual argument is its failure to ap-
+preciate that, under either meaning of the present perfect, the event in
+question must relate to now. In other words, while the dissent accurately 
+observes that the present-perfect tense can be used in one of two ways, 
+see post, at 4 (opinion of ALITO, J.), it ignores that neither refers to cir-
+cumstances that are wholly in the past.  What makes this the present-
+perfect tense is that, in each of its manifestations, there exists a connec-
+tion to the present. See Huddleston, Cambridge Grammar of the English 
+Language, at 143 (confirming that references “to times wholly before 
+now”—when the present “is explicitly or implicitly excluded”—are
+largely “incompatible with the present perfect”). 
+ 
+  
+ 
+ 
+  
+ 
+ 
+  
+ 
+ 
+  
+  
+ 
+ 
+  
+ 
+ 
+ 
+8 HEWITT v. UNITED STATES 
+Opinion of the Court 
+performance-enhancing drugs during the competition.  Can 
+that athlete, under the rule, still call herself an Olympic 
+champion? The answer is no.  Yes, she had been awarded 
+such a medal, but it was revoked; the fact that she stood on 
+the podium and was declared the winner in 2016 is inappo-
+site for purposes of establishing whether she qualifies for 
+Olympic-champion bragging rights under the rule today.6 
+When used in this way, the present-perfect tense conveys
+to a listener that the event in question continues to be true 
+or valid. The dissent counters that, for purposes of the First 
+Step Act, the relevant moment of analysis should not be the 
+present, but rather the statute’s date of enactment.  See 
+post, at 4–5. But that reframing is inconsistent with nor-
+mal understandings of the present-perfect tense, which by
+definition focuses on the present.7  Today, if an event is
+merely a relic of history because it was voided by a subse-
+quent action, the past-perfect (not the present-perfect)
+tense would usually be the more appropriate verb choice. 
+See B. Garner, Modern English Usage 1082 (5th ed. 2022) 
+—————— 
+6 The dissent does not dispute that a sprinter who is divested of her
+gold medal no longer qualifies as an “Olympic champion” under the hy-
+pothetical rule.  Nor does the dissent contest that, if the Committee 
+wanted such a disqualified sprinter to be able to still claim the title, it
+could phrase the rule in the past-perfect tense to accomplish that result 
+(i.e., bestowing the honorific if a gold medal “had been awarded” to the 
+athlete).  The dissent’s primary response to this hypothetical is, instead, 
+to zero in on “[t]he obvious purpose of the hypothetical rule” and to ex-
+plain that “the meaning of language is heavily dependent on context.” 
+Post, at 10, n. 3.  Part IV of this opinion fully addresses the context of
+§403(b)’s language and Congress’s primary objectives for enacting that 
+provision—both of which support the Court’s conclusion in this case. 
+7 And, notably, there is a relevant connection to the present in the op-
+eration of §403(b) despite that statute’s express reference to the date of
+the Act’s enactment: the current occasion of the sentencing of the defend-
+ant in question.  Sentencing courts read statutes at the moment of their
+application—which, here, would be the moment of resentencing, not the 
+moment of enactment.  From that proper vantage point, petitioners were
+not subject to a sentence, as any previous sentence had been vacated. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+9 Cite as: 606 U. S. ____ (2025) 
+Opinion of the Court 
+(explaining that the past-perfect tense “represents an ac-
+tion as completed at some definite time in the past—that is, 
+before some other past time referred to”); Chicago Manual
+of Style §5.133, at 268 (confirming that the past perfect “re-
+fers to an act, state, or condition that was completed before 
+another specified or implicit past time or past action”).  Our 
+disqualified sprinter could thus still boast of her Olympic-
+champion status if the rule were, instead, that any athlete
+who “had been awarded” a gold medal was entitled to use
+that honorific. 
+The fact that adjacent provisions of §403 contain past-
+tense verbs only strengthens the conclusion that §403(b)’s
+use of the present-perfect tense is meaningful.  Cf. Barrett 
+v. United States, 423 U. S. 212, 217 (1976) (emphasizing 
+when Congress “used the present perfect tense . . . in con-
+trast to its use of the present tense” elsewhere in the stat-
+ute). Section 404(c), for example, utilizes the simple past 
+tense to address a defendant’s prior sentencing. See 132 
+Stat. 5222 (“No court shall entertain a motion made under 
+this section to reduce a sentence if the sentence was previ-
+ously imposed or previously reduced in accordance with”
+the relevant amendments (emphasis added)). The past
+tense also features earlier in §403(b) itself.  See ibid. (cov-
+ering “any offense that was committed before the date of 
+enactment of [the] Act” (emphasis added)). But the verb 
+tense at issue here (“has been”) is conspicuously different—
+making only clearer that a past sentence must have a rele-
+vant connection to the present for purposes of the retroac-
+tivity provision. 
+Indeed, amicus and the dissent’s historical-fact reading 
+of §403(b) calls so naturally for the past-perfect tense that 
+jurists who share this view often employ that tense by de-
+fault. The Fifth Circuit below, for instance, stated that “the 
+First Step Act applies to defendants for whom ‘a sentence 
+. . . ha[d] not been imposed’ as of the enactment date.”  92 
+F. 4th, at 310 (alteration in original).  Other courts have 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+10 HEWITT v. UNITED STATES 
+Opinion of the Court 
+construed §403(b) similarly.  See, e.g., United States v. 
+Jackson, 995 F. 3d 522, 525 (CA6 2021) (noting that “as of 
+December 21, 2018, a sentence had been imposed” upon the 
+defendant, even though it was later vacated).  Congress of
+course “could have phrased its requirement in language
+that looked to the past . . . , but it did not choose this readily
+available option.” Gwaltney of Smithfield, Ltd. v. Chesa-
+peake Bay Foundation, Inc., 484 U. S. 49, 57 (1987).  The 
+natural inference, then, is that Congress meant what it
+said, and, thus, that §403(b) covers only past sentences with
+continued legal validity, not those that have been vacated. 
+B 
+Background principles regarding the legal effect of vaca-
+tur confirm that a sentence has been imposed for §403(b) 
+purposes only so long as it remains valid.  When interpret-
+ing statutes, we “recogniz[e] that ‘Congress legislates 
+against the backdrop,’ of certain unexpressed presump-
+tions.” Bond v. United States, 572 U. S. 844, 857 (2014) 
+(quoting EEOC v. Arabian American Oil Co., 499 U. S. 244, 
+248 (1991)). One such presumption is that vacated court 
+orders are void ab initio and thus lack any prospective legal
+effect. See United States v. Ayres, 9 Wall. 608, 610 (1870) 
+(“[V]acating the former judgment . . . render[s] it null and
+void, and the parties are left in the same situation as if no 
+trial had ever taken place in the cause”).  By operation of 
+legal fiction, the law acts as though the vacated order never 
+occurred. 
+A criminal defendant whose judgment of conviction has
+been vacated, for example, is to be treated going forward as
+though he were never convicted. See Fiswick v. United 
+States, 329 U. S. 211, 223 (1946) (confirming that one whose 
+conviction is vacated “stand[s] in the position of any [per-
+son] who has been accused of a crime but not yet shown to
+have committed it”). Thus, if Congress were to pass a stim-
+ulus provision that gives checks to any small-business 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+  
+ 
+11 Cite as: 606 U. S. ____ (2025) 
+Opinion of the Court 
+owner who “has not been convicted of fraud,” an owner 
+would not be rendered ineligible on the basis of a fraud con-
+viction that was overturned on appeal. While the owner 
+had been convicted of fraud, that judgment was invalidated
+and therefore became legally inoperable.  In other words, 
+that vacated conviction is subsequently treated as no con-
+viction at all. See North Carolina v. Pearce, 395 U. S. 711, 
+721 (1969) (verifying that vacatur causes a conviction to be
+“wholly nullified and the slate wiped clean”).8 
+Section 403(b) reflects this “common-sense” understand-
+ing of background vacatur principles.  Lewis v. United 
+States, 445 U. S. 55, 61, n. 5 (1980).  Just as defendants 
+with vacated prior felony convictions are not precluded from 
+possessing weapons under the federal felon-in-possession 
+ban, §403(b) retroactivity does not exclude from its ambit 
+those whose prior sentences have been vacated.  See ibid.; 
+18 U. S. C. §922(g)(1); see also Pepper v. United States, 562 
+U. S. 476, 507 (2011) (explaining that vacatur of a criminal
+sentence “wipe[s] the slate clean”). 
+By authorizing retroactive application of the First Step 
+—————— 
+8 The dissent erroneously suggests that, under our precedents, a va-
+cated sentence continues to exist as a historical fact and thus retains 
+prospective legal effect. See post, at 12–14.  But the cases it cites do not 
+support that contention. In Lewis v. United States, 445 U. S. 55 (1980), 
+for example, we considered whether the invalidity of one’s predicate fel-
+ony conviction precludes conviction as a felon in possession of a weapon
+under federal law.  Id., at 58.  We concluded the federal conviction could 
+stand when the defendant’s prior felony conviction had “never been over-
+turned”—i.e., vacated—at the time he possessed the weapon.  Id., at 57. 
+But we dismissed as “extreme” arguments suggesting that a vacated con-
+viction could have such prospective legal effect. Id., at 61, n. 5 (confirm-
+ing the “common-sense” notion that “a disability based upon one’s status 
+as a convicted felon” ceases as a matter of law as soon as “the conviction 
+upon which that status depends has been vacated”).  Bravo-Fernandez v. 
+United States, 580 U. S. 5 (2016), is similarly unhelpful.  That case con-
+cerned issue preclusion and jury findings and does not stand for the prop-
+osition that a vacated order itself retains continuing legal effect in the 
+relevant sense. 
+ 
+  
+    
+ 
+ 
+  
+ 
+ 
+   
+ 
+ 
+   
+ 
+ 
+  
+ 
+12 HEWITT v. UNITED STATES 
+Opinion of JACKSON, J. 
+Act’s more lenient penalties on any eligible offender upon 
+whom “a sentence . . . has not been imposed,” the text of 
+§403(b) indicates that only past sentences with continued 
+validity preclude application of the Act’s new penalties.  A 
+judge would thus correctly conclude at resentencing that, if 
+an offender’s past sentence has been vacated, a sentence
+“has not been imposed” upon that offender for purposes of
+the First Step Act; hence, the court can impose a new sen-
+tence today. 
+IV 
+A 
+The context and enactment history of the First Step Act
+and §403(b) further demonstrate that Congress’s choice of 
+the present-perfect tense was not accidental.  Rather, Con-
+gress was reacting to sustained criticism of the prior sen-
+tencing scheme, and with §403(b), it intended to execute a
+clean break from the controversial and heavily contested
+“stacking” practice.
+Sentencing judges had been among the harshest critics.
+Before the First Step Act was enacted, more than one vet-
+eran District Court Judge decried how the “stacking” pun-
+ishment for first-time §924(c) offenders was “grossly dispro-
+portionate” and “shockingly harsh given the nature” of the 
+offenses and a defendant’s “lack of criminal history.” 
+United States v. Washington, 301 F. Supp. 2d 1306, 1309 
+(MD Ala. 2004) (lamenting the requirement of a 40-year 
+term of imprisonment for a 22-year-old first-time offender, 
+and remarking that it was “the worst and most unconscion-
+able sentence [the judge] ha[d] given in his 23 years on the 
+federal bench”).9  Judges on the Federal Courts of Appeals 
+—————— 
+9 See also, e.g., United States v. Holloway, 68 F. Supp. 3d 310, 312 
+(EDNY 2014) (noting that §924(c) stacking “produce[d] sentences that 
+would be laughable if only there weren’t real people on the receiving end
+of them”); United States v. Angelos, 345 F. Supp. 2d 1227, 1244–1245,
+1248 (Utah 2004) (assailing being required to give a 24-year-old who had 
+   
+ 
+    
+ 
+   
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+13 Cite as: 606 U. S. ____ (2025) 
+Opinion of JACKSON, J. 
+also “join[ed] in the litany of criticisms directed towards”
+§924(c)’s penalty regime for requiring the imposition of sen-
+tences that were “‘out of this world.’” United States v. 
+Hunter, 770 F. 3d 740, 746–747 (CA8 2014) (Bright, J., con-
+curring); see also United States v. Hungerford, 465 F. 3d 
+1113, 1118–1119 (CA9 2006) (Reinhardt, J., concurring in 
+judgment) (deeming “irrational, inhumane, and absurd” the 
+mandatory 159-year sentence imposed upon “a 52 year-old
+mentally disturbed woman with no prior criminal record”
+who had otherwise “led a spotless, law-abiding existence”); 
+United States v. Smith, 756 F. 3d 1179, 1181 (CA10 2014) 
+(Gorsuch, J.) (observing that it was “no fanciful possibility” 
+that §924(c) stacking would lead to “prison term[s] of many 
+decades” that were “certain to outlast the defendant’s life 
+and the lives of every person now walking the planet”). 
+Meanwhile, other institutional stakeholders raised simi-
+larly pointed objections to Deal’s stacking system.  In its 
+annual report to Congress, the United States Sentencing
+Commission criticized how §924(c) stacking had “result[ed] 
+in excessively severe and unjust sentences,” particularly in
+cases in which “the offense did not involve any physical 
+harm or threat of physical harm to a person.”  U. S. Sen-
+tencing Commission, Report to the Congress: Mandatory
+Minimum Penalties in the Federal Criminal Justice System
+359 (Oct. 2011).  The United States Judicial Conference ex-
+pressed similar concerns.10 
+—————— 
+possessed weapons while dealing small amounts of marijuana “more
+than doubl[e]” the sentence recommended for crimes resulting in “actual 
+violence to victims,” such as “hijack[ing]” an airplane, “detonat[ing] a 
+bomb in a public place,” or committing “rap[e]” or “second-degree 
+murde[r]”). 
+10 See, e.g., Hearing before the Over-Criminalization Task Force of 
+2014 of the House Committee on the Judiciary, 113th Cong., 2d Sess., 41
+(2014) (testimony of the Hon. Irene Keeley, U. S. District Judge, Judicial
+Conference of the U. S.) (explaining that §924(c) stacking produced “par-
+ticularly egregious” sentences for first-time offenders that ran “contrary 
+ 
+  
+    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+   
+  
+ 
+  
+ 
+14 HEWITT v. UNITED STATES 
+Opinion of JACKSON, J. 
+The problem, as all seemed to recognize, was not that fed-
+eral law permitted judges to impose lengthy sentences with
+respect to first-time §924(c) offenders—it was that the stat-
+ute, as Deal had interpreted it, required it. District judges
+could not adhere to the statutory command that they give
+sentences that are “sufficient, but not greater than neces-
+sary, to comply with the purposes” of punishment, 18 
+U. S. C. §3553(a), if they were also required to sentence
+first-time offenders to §924(c)’s unduly harsh mandatory 
+minimum penalties. Additionally problematic was the fact
+that, while federal law requires sentencing judges to “avoid
+unwarranted sentence disparities among defendants,” 
+§3553(a)(6), the variation among prosecutors’ charging
+practices meant that §924(c) stacking was a reality for only 
+some first-time offenders.11 
+With sentencing judges routinely imposing what 
+amounted to mandatory life sentences on first-time §924(c)
+offenders, in 2018, Congress eventually heeded the public 
+—————— 
+to the interests of justice” and “undermine[d] confidence” in its admin-
+istration). 
+11 The policies of U. S. Attorney’s Offices diverged as to when—or 
+whether—they would bring multiple §924(c) counts, a decision over 
+which judges lack any control.  See id., at 45 (testimony of the Hon. Patti 
+Saris, Chair, U. S. Sentencing Commission).  This produced disparate
+sentencing outcomes for similarly situated offenders across judicial dis-
+tricts.  See U. S. Sentencing Commission, Report to the Congress: Man-
+datory Minimum Penalties in the Federal Criminal Justice System 361–
+362 (Oct. 2011) (attributing the “geographic concentration” associated 
+with §924(c) sentencing “to inconsistencies in the charging of multiple 
+violations of section 924(c)”); see also In re Hernandez, 857 F. 3d 1162, 
+1169 (CA11 2017) (Martin, J., concurring in result) (finding “troubling”
+that the defendant “might never have received this [stacked] sentence if
+he had been sentenced in another part of the country”).  In one case in 
+which prosecutors stacked additional §924(c) counts after the defendant 
+refused a plea offer, the District Judge specifically lamented the “risk of
+massive sentencing disparity between identically-situated offenders 
+within the federal system,” because other U. S. Attorney’s Offices might 
+not have proceeded in that same fashion.  United States v. Angelos, 345 
+F. Supp. 2d 1227, 1253–1254 (Utah 2004). 
+   
+ 
+    
+ 
+ 
+  
+ 
+  
+  
+   
+ 
+ 
+    
+ 
+ 
+  
+ 
+ 
+ 
+15 Cite as: 606 U. S. ____ (2025) 
+Opinion of JACKSON, J. 
+outcry. An “extraordinary political coalition” formed, as
+members of Congress worked together to develop “a bipar-
+tisan sentencing and prison reform bill” to address §924(c) 
+stacking. 164 Cong. Rec. S7645 (Dec. 17, 2018) (statement 
+of Sen. Durbin); see also Brief for Sen. Richard J. Durbin
+et al. as Amici Curiae 5–8 (Senators Brief ).  The First Step
+Act was the much-anticipated, much-heralded fruit of their
+labor—and one that many in Congress hoped would yield 
+immediate benefits.  See id., at 17.12 
+B 
+It is noteworthy for present purposes that the statute
+Congress crafted to depart from the much-maligned “stack-
+ing” sentencing regime did so in a two-part fashion.  First, 
+§403(a) eliminated 25-year stacked sentences for first-time 
+§924(c) offenders. Second, §403(b) addressed the retroac-
+tivity of the §403(a) benefit in a “‘targeted way,’” so as to
+ensure that judges were no longer constrained to impose 25-
+year stacked sentences on first-time §924(c) offenders mov-
+ing forward. Id., at 15 (quoting 164 Cong. Rec., at S7645 
+(statement of Sen. Durbin)).
+That second part of Congress’s response—the focus of the 
+cases before us today—was highly consequential.  By dis-
+placing the background rule that changes to sentencing
+statutes apply only prospectively (to defendants who com-
+mit their offenses after the law’s effective date), Congress
+made clear that the First Step Act’s more lenient penalties
+were to apply to some “‘pending’” cases, too—i.e., the new 
+penalties would be applicable to certain defendants who 
+had committed their offenses before the First Step Act. 
+—————— 
+12 The dissent agrees that our job is to “interpret what Congress meant” 
+by the words in §403(b).  Post, at 4.  Here, Congress’s desire to change 
+the derided, draconian sentencing stacking scheme Deal had created 
+could not be clearer.  Thus, far from “march[ing] in the parade of sen-
+tencing reform,” post, at 2, we are merely observing the events and cir-
+cumstances that led Congress to take up the banner of sentencing reform
+itself. 
+ 
+  
+    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+16 HEWITT v. UNITED STATES 
+Opinion of JACKSON, J. 
+Senators Brief 15 (quoting §403(b), 132 Stat. 5222).  Per 
+§403(b), any defendant who still needed to be sentenced as 
+of the First Step Act’s effective date would receive the Act’s 
+more lenient penalties.  Thus, as a practical matter, judges
+would no longer have to impose harsh “stacked” sentences
+upon first-time §924(c) offenders.
+Notably, because §403(b) retroactivity was only partial, it 
+differed substantially from the full retroactivity Congress
+employed with respect to other kinds of penalty changes it
+instituted in the First Step Act. See, e.g., §404(b), 132 Stat. 
+5222; Terry v. United States, 593 U. S. 486, 491 (2021) (ex-
+plaining that Congress made the First Step Act’s statutory 
+changes to the crack-cocaine minimums fully retroactive,
+and thus “gave courts authority to reduce the sentences” of 
+previously sentenced crack offenders, where applicable). 
+Congress certainly had the full-retroactivity option before
+it when it crafted §403; indeed, earlier versions of the Act 
+would have extended §403(a) benefits to at least some
+§924(c) offenders who were already sentenced.  See, e.g., 
+Sentencing Reform Act of 2015, H. R. 3713, 114th Cong., 2d 
+Sess., §5(b)(2), pp. 14–16 (2016) (providing for reduced 
+terms of imprisonment in “certain past cases” (capitaliza-
+tion and italics deleted)); Sentencing Reform and Correc-
+tions Act of 2017, S. 1917, 115th Cong., 1st Sess., §104(b)(2), 
+pp. 13–15 (2017) (permitting “sentence reduction” for cer-
+tain “past cases” (capitalization deleted)). But authorizing
+the reopening of closed cases upends finality and can also 
+be administratively burdensome.  See Senators Brief 15 
+(noting that Congress forwent full retroactivity to serve “ju-
+dicial economy” and “preserv[e] sentences that were actu-
+ally valid and final”). Section 403’s partial retroactivity
+avoided these problems, while still advancing Congress’s
+aim of changing how first-time §924(c) defendants are sen-
+tenced. 
+In short, §403(b)—a middle-ground solution to the prob-
+   
+ 
+    
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+17 Cite as: 606 U. S. ____ (2025) 
+Opinion of JACKSON, J. 
+lem of harsh “stacked” sentences for first-time §924(c) of-
+fenders—reflected a balance of Congress’s policy objectives. 
+By leaving intact §924(c) sentences that judges had already 
+imposed, Congress reinforced its interest in finality and
+avoided burdening district courts with additional litigation.
+But it also substantially advanced its goal of returning a
+significant amount of sentencing discretion to district court
+judges moving forward, by giving retroactive effect to the 
+Act’s more lenient penalties for those first-time §924(c) of-
+fenders who had yet to be sentenced. 
+V 
+The reading of §403(b) that petitioners and the Govern-
+ment promote thus coheres with the text, context, and his-
+tory of that provision.  Under this view, First Step Act sen-
+tencing benefits apply to all first-time §924(c) offenders
+sentenced after the Act’s enactment date (whether it is an
+initial sentencing or a resentencing).  This means that 
+§403(b)’s retroactivity line falls between those past §924(c) 
+offenders with final sentences that are still in effect, on the 
+one hand, and those who still need to be sentenced for their 
+§924(c) offense, on the other.  The former are stuck with 
+their old sentences, for finality reasons, while the latter are 
+eligible for First Step Act benefits at resentencing, since 
+they have to be sentenced regardless. 
+Under amicus and the dissent’s reading, however, there
+exists a further line of division within the group of offenders
+who currently lack a sentence—separating those who have
+been sentenced previously for the §924(c) offense at issue
+from those who have not.  For individuals in the former 
+camp, per amicus and the dissent, a judge must return to 
+the superseded sentencing scheme and impose stacked 25-
+year sentences when such defendants are resentenced.
+Carving up the yet-to-be-sentenced group of offenders in 
+this way does not reflect Congress’s intent.  See Senators 
+Brief 17 (a bipartisan group of Senators, explaining that 
+ 
+  
+    
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+18 HEWITT v. UNITED STATES 
+Opinion of JACKSON, J. 
+“[t]he considerations animating the First Step Act’s enact-
+ment undermine any suggestion that Congress intention-
+ally excluded from Section 403’s reach pre-Act offenders
+whose sentences are invalid as a matter of law”).  Nor does 
+it comport with the statutory scheme that Congress en-
+acted, for two primary reasons. 
+First, the text and context of §403(b) do not support dif-
+ferentiating between §924(c) offenders on the mere basis of 
+the historical fact of a past sentencing (as we explained in
+Part III, supra), and, frankly, it is not clear what distin-
+guishing between previously sentenced and never-before-
+sentenced offenders would accomplish.  The prior imposi-
+tion of a sentence does not bear on finality; if the offender 
+currently lacks a sentence, then a court will have to resen-
+tence the defendant in any event.  And though it would 
+make sense to draw the line as amicus and the dissent do if 
+the prior imposition of a sentence helped judges to more ac-
+curately identify serious first-time §924(c) offenders—po-
+tentially justifying the harsh and outdated stacked penal-
+ties that the First Step Act supplanted—nothing in the
+legislative record suggests this is so. Stated simply: The
+distinction between previously sentenced defendants and 
+those who have never been sentenced before seems to make 
+no difference in terms of the retroactivity aims of the stat-
+ute. 
+By contrast, requiring judges to impose Deal-era stacked 
+§924(c) sentences at resentencings runs headlong into the 
+animating aims of the First Step Act.  See Miller v. French, 
+530 U. S. 327, 341 (2000) (rejecting an interpretation that 
+would undermine the statute and run “plainly contrary to
+Congress’ intent in enacting” it). Neither amicus nor the 
+dissent can explain why Congress would have wanted sen-
+tencing judges, who are presently working to dole out pro-
+portionate plenary sentences under the new regime, to have 
+to return to the draconian, pre-Act scheme for offenders 
+who just happen to be facing resentencing, as opposed to 
+   
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+19 Cite as: 606 U. S. ____ (2025) 
+Opinion of the Court 
+first sentencing. Requiring that kind of reversion prevents
+judges from uniformly moving past Deal, which was the pri-
+mary point of Congress’s enactment of §403.
+Second, the reading of §403(b) that we adopt today is 
+plainly more administrable than the one amicus and the 
+dissent offer. Amicus argues that his interpretation is easy
+to apply, because a district judge only needs to know
+whether a prior sentence had ever been imposed upon the 
+defendant for the relevant offense.  But that knowledge is
+not enough—the sentencing judge would still need to refer-
+ence, recall, and apply the superseded “stacking” regime, if 
+applicable. And there is a much more straightforward way
+to administer §403(b): From the Act’s enactment date on-
+ward, sentencing judges impose the First Step Act’s less-
+ened mandatory minimums for any first-time §924(c) of-
+fender—full stop. This reading of §403(b) requires no 
+additional effort on the part of the judge to track down a 
+defendant’s sentencing history or to confirm what manda-
+tory minimums previously governed.  And it allows district 
+judges to treat all first-time §924(c) defendants who appear 
+before them for sentencing in an equitable manner that 
+minimizes sentencing disparities, consistent with Con-
+gress’s sentencing directives. 
+* * * 
+Under the interpretation of §403(b) we adopt today, all
+first-time §924(c) offenders who appear for sentencing after 
+the First Step Act’s enactment date—including those whose 
+previous §924(c) sentences have been vacated and who thus
+need to be resentenced—are subject to the Act’s revised 
+penalties. The Fifth Circuit’s contrary reading of §403(b) is
+reversed, and its judgment in these cases is remanded for
+further proceedings. 
+It is so ordered.

@@ -1,0 +1,492 @@
+{
+  "method": "standalone SQLite FTS5; OR terms; BM25 weights citation=4, heading=2, body=1",
+  "not_searchservice_score": true,
+  "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+  "gold_rows": 200,
+  "as_of": "2026-12-08",
+  "scores": {
+    "frozen_parent": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.565
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.54
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.53125
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.6875
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.375
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.59
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    },
+    "parent_plus_existing_scotus": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.53
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.53
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.484375
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.6458333333333334
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.5
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.53
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    },
+    "parent_plus_existing_and_recovered_scotus": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.525
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.53
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.484375
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.625
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.5
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.52
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    }
+  },
+  "parent_to_final": {
+    "old_recall_at_5": 0.565,
+    "new_recall_at_5": 0.525,
+    "delta": -0.039999999999999925,
+    "improved_query_ids": [
+      "ny-exp-054",
+      "ny-exp-098",
+      "ny-exp-144"
+    ],
+    "regressed_query_ids": [
+      "ny-exp-017",
+      "ny-exp-063",
+      "ny-exp-075",
+      "ny-exp-117",
+      "ny-exp-133",
+      "ny-exp-159",
+      "ny-exp-166",
+      "ny-exp-171",
+      "ny-exp-185",
+      "ny-exp-188",
+      "ny-exp-191"
+    ],
+    "top5_changed_count": 149,
+    "top5_changed_query_ids": [
+      "ny-exp-002",
+      "ny-exp-007",
+      "ny-exp-008",
+      "ny-exp-009",
+      "ny-exp-011",
+      "ny-exp-012",
+      "ny-exp-013",
+      "ny-exp-014",
+      "ny-exp-015",
+      "ny-exp-017",
+      "ny-exp-018",
+      "ny-exp-020",
+      "ny-exp-021",
+      "ny-exp-022",
+      "ny-exp-023",
+      "ny-exp-024",
+      "ny-exp-025",
+      "ny-exp-026",
+      "ny-exp-027",
+      "ny-exp-028",
+      "ny-exp-030",
+      "ny-exp-031",
+      "ny-exp-032",
+      "ny-exp-033",
+      "ny-exp-034",
+      "ny-exp-037",
+      "ny-exp-039",
+      "ny-exp-040",
+      "ny-exp-041",
+      "ny-exp-042",
+      "ny-exp-043",
+      "ny-exp-047",
+      "ny-exp-048",
+      "ny-exp-051",
+      "ny-exp-054",
+      "ny-exp-055",
+      "ny-exp-056",
+      "ny-exp-057",
+      "ny-exp-058",
+      "ny-exp-059",
+      "ny-exp-060",
+      "ny-exp-061",
+      "ny-exp-063",
+      "ny-exp-064",
+      "ny-exp-065",
+      "ny-exp-066",
+      "ny-exp-067",
+      "ny-exp-068",
+      "ny-exp-069",
+      "ny-exp-070",
+      "ny-exp-071",
+      "ny-exp-074",
+      "ny-exp-075",
+      "ny-exp-079",
+      "ny-exp-080",
+      "ny-exp-081",
+      "ny-exp-084",
+      "ny-exp-085",
+      "ny-exp-089",
+      "ny-exp-090",
+      "ny-exp-092",
+      "ny-exp-096",
+      "ny-exp-097",
+      "ny-exp-098",
+      "ny-exp-100",
+      "ny-exp-101",
+      "ny-exp-103",
+      "ny-exp-104",
+      "ny-exp-106",
+      "ny-exp-107",
+      "ny-exp-109",
+      "ny-exp-110",
+      "ny-exp-111",
+      "ny-exp-112",
+      "ny-exp-113",
+      "ny-exp-114",
+      "ny-exp-115",
+      "ny-exp-116",
+      "ny-exp-117",
+      "ny-exp-118",
+      "ny-exp-119",
+      "ny-exp-120",
+      "ny-exp-121",
+      "ny-exp-122",
+      "ny-exp-123",
+      "ny-exp-124",
+      "ny-exp-126",
+      "ny-exp-127",
+      "ny-exp-128",
+      "ny-exp-129",
+      "ny-exp-131",
+      "ny-exp-133",
+      "ny-exp-135",
+      "ny-exp-136",
+      "ny-exp-137",
+      "ny-exp-138",
+      "ny-exp-139",
+      "ny-exp-140",
+      "ny-exp-141",
+      "ny-exp-142",
+      "ny-exp-143",
+      "ny-exp-144",
+      "ny-exp-145",
+      "ny-exp-147",
+      "ny-exp-150",
+      "ny-exp-151",
+      "ny-exp-152",
+      "ny-exp-153",
+      "ny-exp-154",
+      "ny-exp-155",
+      "ny-exp-156",
+      "ny-exp-157",
+      "ny-exp-158",
+      "ny-exp-159",
+      "ny-exp-160",
+      "ny-exp-161",
+      "ny-exp-162",
+      "ny-exp-163",
+      "ny-exp-164",
+      "ny-exp-165",
+      "ny-exp-166",
+      "ny-exp-167",
+      "ny-exp-168",
+      "ny-exp-171",
+      "ny-exp-172",
+      "ny-exp-174",
+      "ny-exp-175",
+      "ny-exp-176",
+      "ny-exp-177",
+      "ny-exp-178",
+      "ny-exp-179",
+      "ny-exp-180",
+      "ny-exp-181",
+      "ny-exp-183",
+      "ny-exp-184",
+      "ny-exp-185",
+      "ny-exp-186",
+      "ny-exp-188",
+      "ny-exp-190",
+      "ny-exp-191",
+      "ny-exp-192",
+      "ny-exp-193",
+      "ny-exp-194",
+      "ny-exp-195",
+      "ny-exp-196",
+      "ny-exp-197",
+      "ny-exp-198",
+      "ny-exp-199",
+      "ny-exp-200"
+    ],
+    "new_alternate_citations_in_top5": {
+      "ny-exp-110": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-116": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-122": [
+        "584 U.S. 1"
+      ],
+      "ny-exp-127": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-136": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-141": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-147": [
+        "585 U.S. 296"
+      ],
+      "ny-exp-150": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-156": [
+        "584 U.S. 381"
+      ],
+      "ny-exp-165": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-172": [
+        "584 U.S. 675"
+      ],
+      "ny-exp-177": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-179": [
+        "585 U.S. 129"
+      ],
+      "ny-exp-185": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-197": [
+        "584 U.S. 675"
+      ],
+      "ny-exp-198": [
+        "584 U.S. 700",
+        "585 U.S. 109"
+      ]
+    },
+    "new_alternate_citation_query_count": 16
+  },
+  "existing_scotus_to_recovered_final": {
+    "old_recall_at_5": 0.53,
+    "new_recall_at_5": 0.525,
+    "delta": -0.0050000000000000044,
+    "improved_query_ids": [],
+    "regressed_query_ids": [
+      "ny-exp-185"
+    ],
+    "top5_changed_count": 45,
+    "top5_changed_query_ids": [
+      "ny-exp-012",
+      "ny-exp-017",
+      "ny-exp-018",
+      "ny-exp-022",
+      "ny-exp-028",
+      "ny-exp-032",
+      "ny-exp-037",
+      "ny-exp-044",
+      "ny-exp-047",
+      "ny-exp-051",
+      "ny-exp-065",
+      "ny-exp-067",
+      "ny-exp-070",
+      "ny-exp-084",
+      "ny-exp-089",
+      "ny-exp-096",
+      "ny-exp-098",
+      "ny-exp-110",
+      "ny-exp-113",
+      "ny-exp-114",
+      "ny-exp-116",
+      "ny-exp-117",
+      "ny-exp-122",
+      "ny-exp-127",
+      "ny-exp-131",
+      "ny-exp-136",
+      "ny-exp-141",
+      "ny-exp-147",
+      "ny-exp-150",
+      "ny-exp-155",
+      "ny-exp-156",
+      "ny-exp-158",
+      "ny-exp-165",
+      "ny-exp-168",
+      "ny-exp-171",
+      "ny-exp-172",
+      "ny-exp-174",
+      "ny-exp-175",
+      "ny-exp-177",
+      "ny-exp-179",
+      "ny-exp-185",
+      "ny-exp-195",
+      "ny-exp-197",
+      "ny-exp-198",
+      "ny-exp-200"
+    ],
+    "new_alternate_citations_in_top5": {
+      "ny-exp-110": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-116": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-122": [
+        "584 U.S. 1"
+      ],
+      "ny-exp-127": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-136": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-141": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-147": [
+        "585 U.S. 296"
+      ],
+      "ny-exp-150": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-156": [
+        "584 U.S. 381"
+      ],
+      "ny-exp-165": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-172": [
+        "584 U.S. 675"
+      ],
+      "ny-exp-177": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-179": [
+        "585 U.S. 129"
+      ],
+      "ny-exp-185": [
+        "584 U.S. 148"
+      ],
+      "ny-exp-197": [
+        "584 U.S. 675"
+      ],
+      "ny-exp-198": [
+        "584 U.S. 700",
+        "585 U.S. 109"
+      ]
+    },
+    "new_alternate_citation_query_count": 16
+  },
+  "corpus_hashes": {
+    "parent": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+    "existing_scotus_candidate": "d17e4846fd435d2122240677c1e85635a0a70df6c93b87a93dbe8d39ab41442b",
+    "recovered_candidate": "e3919194ce36e269b233715caa3d62a1201ed88f92a71c9adea346add3972c8b"
+  },
+  "alternate_citations": [
+    "584 U.S. 1",
+    "584 U.S. 148",
+    "584 U.S. 28",
+    "584 U.S. 381",
+    "584 U.S. 395",
+    "584 U.S. 577",
+    "584 U.S. 675",
+    "584 U.S. 700",
+    "585 U.S. 109",
+    "585 U.S. 129",
+    "585 U.S. 296",
+    "585 U.S. 427"
+  ],
+  "diagnostic_only": true,
+  "activated": false
+}

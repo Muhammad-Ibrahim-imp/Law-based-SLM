@@ -1,0 +1,4726 @@
+{
+  "by_term": {
+    "18": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/18",
+      "index_sha256": "137d73a2f01d91f234ed0649c4902226d8c8fe3e02c53f27b022db1b81aa722e",
+      "index_rows_in_date_window": 73,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 5,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "18-6210",
+          "case": "Mitchell v. Wisconsin",
+          "citation": "588 U.S. 840",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=502",
+          "pages": {
+            "start": 502,
+            "end_exclusive": 588
+          }
+        },
+        {
+          "docket": "17-1672",
+          "case": "United States v. Haymond",
+          "citation": "588 U.S. 634",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=296",
+          "pages": {
+            "start": 296,
+            "end_exclusive": 346
+          }
+        },
+        {
+          "docket": "18-15",
+          "case": "Kisor v. Wilkie",
+          "citation": "588 U.S. 558",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=220",
+          "pages": {
+            "start": 220,
+            "end_exclusive": 296
+          }
+        },
+        {
+          "docket": "18-431",
+          "case": "United States v. Davis",
+          "citation": "588 U.S. 445",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=107",
+          "pages": {
+            "start": 107,
+            "end_exclusive": 166
+          }
+        },
+        {
+          "docket": "17-9572",
+          "case": "Flowers v. Mississippi",
+          "citation": "588 U.S. 284",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=292",
+          "pages": {
+            "start": 292,
+            "end_exclusive": 369
+          }
+        },
+        {
+          "docket": "17-6086",
+          "case": "Gundy v. United States",
+          "citation": "588 U.S. 128",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=136",
+          "pages": {
+            "start": 136,
+            "end_exclusive": 188
+          }
+        },
+        {
+          "docket": "16-1275",
+          "case": "Virginia Uranium, Inc. v. Warren",
+          "citation": "587 U.S. 761",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=783",
+          "pages": {
+            "start": 783,
+            "end_exclusive": 824
+          }
+        },
+        {
+          "docket": "18-281",
+          "case": "Virginia House of Delegates v. Bethune-Hill",
+          "citation": "587 U.S. 658",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=680",
+          "pages": {
+            "start": 680,
+            "end_exclusive": 700
+          }
+        },
+        {
+          "docket": "17-1484",
+          "case": "Azar v. Allina Health Services",
+          "citation": "587 U.S. 566",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=588",
+          "pages": {
+            "start": 588,
+            "end_exclusive": 623
+          }
+        },
+        {
+          "docket": "18-315",
+          "case": "Cochise Consultancy, Inc. v. United States ex rel. Hunt",
+          "citation": "587 U.S. 262",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=284",
+          "pages": {
+            "start": 284,
+            "end_exclusive": 295
+          }
+        },
+        {
+          "docket": "17-1201",
+          "case": "Thacker v. TVA",
+          "citation": "587 U.S. 218",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=240",
+          "pages": {
+            "start": 240,
+            "end_exclusive": 252
+          }
+        },
+        {
+          "docket": "17-988",
+          "case": "Lamps Plus, Inc. v. Varela",
+          "citation": "587 U.S. 176",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=198",
+          "pages": {
+            "start": 198,
+            "end_exclusive": 240
+          }
+        },
+        {
+          "docket": "17-1184",
+          "case": "Biestek v. Berryhill",
+          "citation": "587 U.S. 97",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=119",
+          "pages": {
+            "start": 119,
+            "end_exclusive": 141
+          }
+        },
+        {
+          "docket": "17-1077",
+          "case": "Lorenzo v. SEC",
+          "citation": "587 U.S. 71",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=93",
+          "pages": {
+            "start": 93,
+            "end_exclusive": 119
+          }
+        },
+        {
+          "docket": "17-949",
+          "case": "Sturgeon v. Frost",
+          "citation": "587 U.S. 28",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=50",
+          "pages": {
+            "start": 50,
+            "end_exclusive": 93
+          }
+        },
+        {
+          "docket": "16-1363",
+          "case": "Nielsen v. Preap",
+          "citation": "586 U.S. 392",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=591",
+          "pages": {
+            "start": 591,
+            "end_exclusive": 645
+          }
+        },
+        {
+          "docket": "16-1498",
+          "case": "Washington State Dept. of Licensing v. Cougar Den, Inc.",
+          "citation": "586 U.S. 347",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=546",
+          "pages": {
+            "start": 546,
+            "end_exclusive": 591
+          }
+        },
+        {
+          "docket": "17-1042",
+          "case": "BNSF R. Co. v. Loos",
+          "citation": "586 U.S. 310",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=509",
+          "pages": {
+            "start": 509,
+            "end_exclusive": 533
+          }
+        },
+        {
+          "docket": "17-1094",
+          "case": "Nutraceutical Corp. v. Lambert",
+          "citation": "586 U.S. 188",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=387",
+          "pages": {
+            "start": 387,
+            "end_exclusive": 398
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "18-966",
+          "case": "Department of Commerce v. New York",
+          "citation": "588 U.S. 752",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=414"
+        },
+        {
+          "docket": "18-422",
+          "case": "Rucho v. Common Cause",
+          "citation": "588 U.S. 684",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=346"
+        },
+        {
+          "docket": "18-96",
+          "case": "Tennessee Wine and Spirits Retailers Assn. v. Thomas",
+          "citation": "588 U.S. 504",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=166"
+        },
+        {
+          "docket": "18-481",
+          "case": "Food Marketing Institute v. Argus Leader Media",
+          "citation": "588 U.S. 427",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=89"
+        },
+        {
+          "docket": "18-302",
+          "case": "Iancu v. Brunetti",
+          "citation": "588 U.S. 388",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=50"
+        },
+        {
+          "docket": "18-266",
+          "case": "Dutra Group v. Batterton",
+          "citation": "588 U.S. 358",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=20"
+        },
+        {
+          "docket": "18-457",
+          "case": "North Carolina Dept. of Revenue v. Kimberley Rice Kaestner 1992 Family Trust",
+          "citation": "588 U.S. 262",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=270"
+        },
+        {
+          "docket": "17-9560",
+          "case": "Rehaif v. United States",
+          "citation": "588 U.S. 225",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=233"
+        },
+        {
+          "docket": "17-647",
+          "case": "Knick v. Township of Scott",
+          "citation": "588 U.S. 180",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=188"
+        },
+        {
+          "docket": "17-1717",
+          "case": "American Legion v. American Humanist Assn.",
+          "citation": "588 U.S. 29",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=37"
+        },
+        {
+          "docket": "17-1705",
+          "case": "PDR Network, LLC v. Carlton Harris Chiropractic, Inc.",
+          "citation": "588 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_final.pdf#page=9"
+        },
+        {
+          "docket": "18-485",
+          "case": "McDonough v. Smith",
+          "citation": "588 U.S. 109",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/588US1PP_web.pdf#page=117"
+        },
+        {
+          "docket": "17-1702",
+          "case": "Manhattan Community Access Corp. v. Halleck",
+          "citation": "587 U.S. 802",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=824"
+        },
+        {
+          "docket": "17-646",
+          "case": "Gamble v. United States",
+          "citation": "587 U.S. 678",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=700"
+        },
+        {
+          "docket": "17-778",
+          "case": "Quarles v. United States",
+          "citation": "587 U.S. 645",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=667"
+        },
+        {
+          "docket": "17-1594",
+          "case": "Return Mail, Inc. v. Postal Service",
+          "citation": "587 U.S. 618",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=640"
+        },
+        {
+          "docket": "18-389",
+          "case": "Parker Drilling Management Services, Ltd. v. Newton",
+          "citation": "587 U.S. 601",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=623"
+        },
+        {
+          "docket": "18-489",
+          "case": "Taggart v. Lorenzen",
+          "citation": "587 U.S. 554",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=576"
+        },
+        {
+          "docket": "18-525",
+          "case": "Fort Bend County v. Davis",
+          "citation": "587 U.S. 541",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=563"
+        },
+        {
+          "docket": "17-8995",
+          "case": "Mont v. United States",
+          "citation": "587 U.S. 514",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=536"
+        },
+        {
+          "docket": "18-483",
+          "case": "Box v. Planned Parenthood of Indiana and Kentucky, Inc.",
+          "citation": "587 U.S. 490",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=512"
+        },
+        {
+          "docket": "17-1606",
+          "case": "Smith v. Berryhill",
+          "citation": "587 U.S. 471",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=493"
+        },
+        {
+          "docket": "17-1471",
+          "case": "Home Depot U. S. A., Inc. v. Jackson",
+          "citation": "587 U.S. 435",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=457"
+        },
+        {
+          "docket": "17-1174",
+          "case": "Nieves v. Bartlett",
+          "citation": "587 U.S. 391",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=413"
+        },
+        {
+          "docket": "17-1657",
+          "case": "Mission Product Holdings, Inc. v. Tempnology, LLC",
+          "citation": "587 U.S. 370",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=392"
+        },
+        {
+          "docket": "17-532",
+          "case": "Herrera v. Wyoming",
+          "citation": "587 U.S. 329",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=351"
+        },
+        {
+          "docket": "17-290",
+          "case": "Merck Sharp & Dohme Corp. v. Albrecht",
+          "citation": "587 U.S. 299",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=321"
+        },
+        {
+          "docket": "17-204",
+          "case": "Apple Inc. v. Pepper",
+          "citation": "587 U.S. 273",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=295"
+        },
+        {
+          "docket": "17-1299",
+          "case": "Franchise Tax Bd. of Cal. v. Hyatt",
+          "citation": "587 U.S. 230",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=252"
+        },
+        {
+          "docket": "18-459",
+          "case": "Emulex Corp. v. Varjabedian",
+          "citation": "587 U.S. 175",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=197"
+        },
+        {
+          "docket": "17-8151",
+          "case": "Bucklew v. Precythe",
+          "citation": "587 U.S. 119",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=141"
+        },
+        {
+          "docket": "16-1094",
+          "case": "Republic of Sudan v. Harrison",
+          "citation": "587 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/587BV.pdf#page=23"
+        },
+        {
+          "docket": "17-961",
+          "case": "Frank v. Gaos",
+          "citation": "586 U.S. 485",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=684"
+        },
+        {
+          "docket": "17-1307",
+          "case": "Obduskey v. McCarthy & Holthus LLP",
+          "citation": "586 U.S. 466",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=665"
+        },
+        {
+          "docket": "17-1104",
+          "case": "Air & Liquid Systems Corp. v. DeVries",
+          "citation": "586 U.S. 446",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=645"
+        },
+        {
+          "docket": "17-1625",
+          "case": "Rimini Street, Inc. v. Oracle USA, Inc.",
+          "citation": "586 U.S. 334",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=533"
+        },
+        {
+          "docket": "17-571",
+          "case": "Fourth Estate Pub. Benefit Corp. v. Wall-Street.com",
+          "citation": "586 U.S. 296",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=495"
+        },
+        {
+          "docket": "17-7505",
+          "case": "Madison v. Alabama",
+          "citation": "586 U.S. 265",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=464"
+        },
+        {
+          "docket": "17-1026",
+          "case": "Garza v. Idaho",
+          "citation": "586 U.S. 232",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=431"
+        },
+        {
+          "docket": "17-1011",
+          "case": "Jam v. International Finance Corp.",
+          "citation": "586 U.S. 199",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=398"
+        },
+        {
+          "docket": "18-272",
+          "case": "Yovino v. Rizo",
+          "citation": "586 U.S. 181",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=380"
+        },
+        {
+          "docket": "17-419",
+          "case": "Dawson v. Steager",
+          "citation": "586 U.S. 171",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=370"
+        },
+        {
+          "docket": "17-1091",
+          "case": "Timbs v. Indiana",
+          "citation": "586 U.S. 146",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=345"
+        },
+        {
+          "docket": "18-443",
+          "case": "Moore v. Texas",
+          "citation": "586 U.S. 133",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=332"
+        },
+        {
+          "docket": "17-1229",
+          "case": "Helsinn Healthcare S. A. v. Teva Pharmaceuticals USA, Inc.",
+          "citation": "586 U.S. 123",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=322"
+        },
+        {
+          "docket": "17-340",
+          "case": "New Prime Inc. v. Oliveira",
+          "citation": "586 U.S. 105",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=304"
+        },
+        {
+          "docket": "17-5554",
+          "case": "Stokeling v. United States",
+          "citation": "586 U.S. 73",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=272"
+        },
+        {
+          "docket": "17-1272",
+          "case": "Henry Schein, Inc. v. Archer & White Sales, Inc.",
+          "citation": "586 U.S. 63",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=262"
+        },
+        {
+          "docket": "17-773",
+          "case": "Culbertson v. Berryhill",
+          "citation": "586 U.S. 53",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=252"
+        },
+        {
+          "docket": "18-56",
+          "case": "Shoop v. Hill",
+          "citation": "586 U.S. 45",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=244"
+        },
+        {
+          "docket": "17-1660",
+          "case": "Escondido v. Emmons",
+          "citation": "586 U.S. 38",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=237"
+        },
+        {
+          "docket": "17-71",
+          "case": "Weyerhaeuser Co. v. United States Fish and Wildlife Serv.",
+          "citation": "586 U.S. 9",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=208"
+        },
+        {
+          "docket": "17-587",
+          "case": "Mount Lemmon Fire Dist. v. Guido",
+          "citation": "586 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/boundvolumes/586BV.pdf#page=200"
+        }
+      ],
+      "usable_cases": 1,
+      "chunks": 3,
+      "majority_extracted": 54
+    },
+    "19": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/19",
+      "index_sha256": "5b185ad98801be3c8e08c12859323181fdf66567d7a4a4c0b83a9eb44ce2ad01",
+      "index_rows_in_date_window": 63,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 6,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "19-631",
+          "case": "Barr v. American Assn. of Political Consultants, Inc.",
+          "citation": "591 U.S. 610",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=169",
+          "pages": {
+            "start": 169,
+            "end_exclusive": 214
+          }
+        },
+        {
+          "docket": "19-177",
+          "case": "Agency for Int’l Development v. Alliance for Open Society",
+          "citation": "591 U.S. 430",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US1PP_web.pdf#page=440",
+          "pages": {
+            "start": 440,
+            "end_exclusive": 498
+          }
+        },
+        {
+          "docket": "18-1323",
+          "case": "June Medical Services L. L. C. v. Russo",
+          "citation": "591 U.S. 299",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US1PP_web.pdf#page=309",
+          "pages": {
+            "start": 309,
+            "end_exclusive": 440
+          }
+        },
+        {
+          "docket": "19-7",
+          "case": "Seila Law LLC v. Consumer Financial Protection Bureau",
+          "citation": "591 U.S. 197",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US1PP_web.pdf#page=207",
+          "pages": {
+            "start": 207,
+            "end_exclusive": 309
+          }
+        },
+        {
+          "docket": "18-1432",
+          "case": "Nasrallah v. Barr",
+          "citation": "590 U.S. 573",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=161",
+          "pages": {
+            "start": 161,
+            "end_exclusive": 183
+          }
+        },
+        {
+          "docket": "18-725",
+          "case": "Barton v. Barr",
+          "citation": "590 U.S. 222",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=238",
+          "pages": {
+            "start": 238,
+            "end_exclusive": 271
+          }
+        },
+        {
+          "docket": "18-1233",
+          "case": "Romag Fasteners, Inc. v. Fossil Group, Inc.",
+          "citation": "590 U.S. 212",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=228",
+          "pages": {
+            "start": 228,
+            "end_exclusive": 238
+          }
+        },
+        {
+          "docket": "18-5924",
+          "case": "Ramos v. Louisiana",
+          "citation": "590 U.S. 83",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=99",
+          "pages": {
+            "start": 99,
+            "end_exclusive": 181
+          }
+        },
+        {
+          "docket": "18-916",
+          "case": "Thryv, Inc. v. Click-To-Call Technologies, LP",
+          "citation": "590 U.S. 45",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=61",
+          "pages": {
+            "start": 61,
+            "end_exclusive": 99
+          }
+        },
+        {
+          "docket": "18-1171",
+          "case": "Comcast Corp. v. National Assn. of African-American Owned Media",
+          "citation": "589 U.S. 327",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=219",
+          "pages": {
+            "start": 219,
+            "end_exclusive": 237
+          }
+        },
+        {
+          "docket": "18-776",
+          "case": "Guerrero-Lasprilla v. Barr",
+          "citation": "589 U.S. 221",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=113",
+          "pages": {
+            "start": 113,
+            "end_exclusive": 140
+          }
+        },
+        {
+          "docket": "18-7739",
+          "case": "Holguin-Hernandez v. United States",
+          "citation": "589 U.S. 169",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=61",
+          "pages": {
+            "start": 61,
+            "end_exclusive": 70
+          }
+        },
+        {
+          "docket": "18-1269",
+          "case": "Rodriguez v. FDIC",
+          "citation": "589 U.S. 132",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=173",
+          "pages": {
+            "start": 173,
+            "end_exclusive": 180
+          }
+        },
+        {
+          "docket": "18-935",
+          "case": "Monasky v. Taglieri",
+          "citation": "589 U.S. 68",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=109",
+          "pages": {
+            "start": 109,
+            "end_exclusive": 134
+          }
+        },
+        {
+          "docket": "18-328",
+          "case": "Rotkiske v. Klemm",
+          "citation": "589 U.S. 8",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=49",
+          "pages": {
+            "start": 49,
+            "end_exclusive": 64
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "20A8",
+          "case": "Barr v. Lee",
+          "citation": "591 U.S. 979",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=538"
+        },
+        {
+          "docket": "17-1107",
+          "case": "Sharp v. Murphy",
+          "citation": "591 U.S. 977",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=536"
+        },
+        {
+          "docket": "18-9526",
+          "case": "McGirt v. Oklahoma",
+          "citation": "591 U. S. 894",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=453"
+        },
+        {
+          "docket": "19-715",
+          "case": "Trump v. Mazars USA, LLP",
+          "citation": "591 U.S. 848",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=407"
+        },
+        {
+          "docket": "19-635",
+          "case": "Trump v. Vance",
+          "citation": "591 U.S. 786",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=345"
+        },
+        {
+          "docket": "19-267",
+          "case": "Our Lady of Guadalupe School v. Morrissey-Berru",
+          "citation": "591 U.S. 732",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=291"
+        },
+        {
+          "docket": "19-431",
+          "case": "Little Sisters of the Poor Saints Peter and Paul Home v. Pennsylvania",
+          "citation": "591 U.S. 657",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=216"
+        },
+        {
+          "docket": "19-518",
+          "case": "Colorado Dept. of State v. Baca",
+          "citation": "591 U.S. 655",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=214"
+        },
+        {
+          "docket": "19-465",
+          "case": "Chiafalo v. Washington",
+          "citation": "591 U.S. 578",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=137"
+        },
+        {
+          "docket": "19-46",
+          "case": "Patent and Trademark Office v. Booking.com B. V.",
+          "citation": "591 U.S. 549",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=108"
+        },
+        {
+          "docket": "18-1195",
+          "case": "Espinoza v. Montana Dept. of Revenue",
+          "citation": "591 U.S. 464",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US2PP_web.pdf#page=23"
+        },
+        {
+          "docket": "19-161",
+          "case": "Department of Homeland Security v. Thuraissigiam",
+          "citation": "591 U.S. 103",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US1PP_web.pdf#page=113"
+        },
+        {
+          "docket": "18-1501",
+          "case": "Liu v. SEC",
+          "citation": "591 U.S. 71",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US1PP_web.pdf#page=81"
+        },
+        {
+          "docket": "18-587",
+          "case": "Department of Homeland Security v. Regents of Univ. of Cal.",
+          "citation": "591 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/591US1PP_web.pdf#page=11"
+        },
+        {
+          "docket": "18-9674",
+          "case": "Andrus v. Texas",
+          "citation": "590 U.S. 806",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=394"
+        },
+        {
+          "docket": "17-1618",
+          "case": "Bostock v. Clayton County",
+          "citation": "590 U.S. 644",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=232"
+        },
+        {
+          "docket": "18-1584",
+          "case": "United States Forest Service v. Cowpasture River Preservation Assn.",
+          "citation": "590 U.S. 604",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=192"
+        },
+        {
+          "docket": "18-8369",
+          "case": "Lomax v. Ortiz-Marquez",
+          "citation": "590 U.S. 595",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=183"
+        },
+        {
+          "docket": "17-1712",
+          "case": "Thole v. U. S. Bank N. A.",
+          "citation": "590 U.S. 538",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=126"
+        },
+        {
+          "docket": "18-6943",
+          "case": "Banister v. Davis",
+          "citation": "590 U.S. 504",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=92"
+        },
+        {
+          "docket": "18-1334",
+          "case": "Financial Oversight and Management Bd. for Puerto Rico v. Aurelius Investment, LLC",
+          "citation": "590 U.S. 448",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=36"
+        },
+        {
+          "docket": "18-1048",
+          "case": "GE Energy Power Conversion France SAS v. Outokumpu Stainless USA, LLC",
+          "citation": "590 U.S. 432",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US2PP_web.pdf#page=20"
+        },
+        {
+          "docket": "17-1268",
+          "case": "Opati v. Republic of Sudan",
+          "citation": "590 U.S. 418",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=434"
+        },
+        {
+          "docket": "18-1086",
+          "case": "Lucky Brand Dungarees, Inc. v. Marcel Fashions Group, Inc.",
+          "citation": "590 U.S. 405",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=421"
+        },
+        {
+          "docket": "18-1059",
+          "case": "Kelly v. United States",
+          "citation": "590 U.S. 391",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=407"
+        },
+        {
+          "docket": "18-280",
+          "case": "New York State Rifle & Pistol Assn., Inc. v. City of New York",
+          "citation": "590 U.S. 336",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=352"
+        },
+        {
+          "docket": "18-1023",
+          "case": "Maine Community Health Options v. United States",
+          "citation": "590 U.S. 296",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=312"
+        },
+        {
+          "docket": "18-1150",
+          "case": "Georgia v. Public Resource.Org, Inc.",
+          "citation": "590 U.S. 255",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=271"
+        },
+        {
+          "docket": "18-260",
+          "case": "County of Maui v. Hawaii Wildlife Fund",
+          "citation": "590 U.S. 165",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=181"
+        },
+        {
+          "docket": "17-1498",
+          "case": "Atlantic Richfield Co. v. Christian",
+          "citation": "590 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/590US1PP_web.pdf#page=17"
+        },
+        {
+          "docket": "19A1016",
+          "case": "Republican National Committee v. Democratic National Committee",
+          "citation": "589 U.S. 423",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=315"
+        },
+        {
+          "docket": "18-882",
+          "case": "Babb v. Wilkie",
+          "citation": "589 U.S. 399",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=291"
+        },
+        {
+          "docket": "18-556",
+          "case": "Kansas v. Glover",
+          "citation": "589 U.S. 376",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=268"
+        },
+        {
+          "docket": "18-565",
+          "case": "CITGO Asphalt Refining Co. v. Frescati Shipping Co.",
+          "citation": "589 U.S. 348",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=240"
+        },
+        {
+          "docket": "19-5421",
+          "case": "Davis v. United States",
+          "citation": "589 U.S. 345",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=237"
+        },
+        {
+          "docket": "18-6135",
+          "case": "Kahler v. Kansas",
+          "citation": "589 U.S. 271",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=163"
+        },
+        {
+          "docket": "18-877",
+          "case": "Allen v. Cooper",
+          "citation": "589 U.S. 248",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=140"
+        },
+        {
+          "docket": "17-834",
+          "case": "Kansas v. Garcia",
+          "citation": "589 U.S. 191",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=83"
+        },
+        {
+          "docket": "18-1116",
+          "case": "Intel Corp. Investment Policy Comm. v. Sulyma",
+          "citation": "589 U.S. 178",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=70"
+        },
+        {
+          "docket": "18-6662",
+          "case": "Shular v. United States",
+          "citation": "589 U.S. 154",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US2PP_final.pdf#page=46"
+        },
+        {
+          "docket": "18-1109",
+          "case": "McKinney v. Arizona",
+          "citation": "589 U.S. 139",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=180"
+        },
+        {
+          "docket": "17-1678",
+          "case": "Hernández v. Mesa",
+          "citation": "589 U.S. 93",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=134"
+        },
+        {
+          "docket": "18-921",
+          "case": "Roman Catholic Archdiocese of San Juan v. Acevedo Feliciano",
+          "citation": "589 U.S. 57",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=98"
+        },
+        {
+          "docket": "18-1165",
+          "case": "Retirement Plans Comm. of IBM v. Jander",
+          "citation": "589 U.S. 49",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=90"
+        },
+        {
+          "docket": "18-938",
+          "case": "Ritzen Group, Inc. v. Jackson Masonry, LLC",
+          "citation": "589 U.S. 35",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=76"
+        },
+        {
+          "docket": "18-801",
+          "case": "Peter v. NantKwest, Inc.",
+          "citation": "589 U.S. 23",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=64"
+        },
+        {
+          "docket": "19-122",
+          "case": "Thompson v. Hebdon",
+          "citation": "589 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/589US1PP_Web.pdf#page=42"
+        }
+      ],
+      "usable_cases": 1,
+      "chunks": 3,
+      "majority_extracted": 48
+    },
+    "23": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/23",
+      "index_sha256": "57474a54d2f1d8b25bad26c5b7d3f78abecceae3c8e8e2245785ed21b83852ac",
+      "index_rows_in_date_window": 60,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 60,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "23-939",
+          "case": "Trump v. United States",
+          "citation": "603 U.S. 593",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-939_e2pg.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 120
+          }
+        },
+        {
+          "docket": "23-175",
+          "case": "City of Grants Pass v. Johnson",
+          "citation": "603 U.S. 520",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-175_19m2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 75
+          }
+        },
+        {
+          "docket": "23-5572",
+          "case": "Fischer v. United States",
+          "citation": "603 U.S. 480",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-5572_l6hn.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 44
+          }
+        },
+        {
+          "docket": "22-451",
+          "case": "Loper Bright Enterprises v. Raimondo",
+          "citation": "603 U.S. 369",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 115
+          }
+        },
+        {
+          "docket": "23A349",
+          "case": "Ohio v. Environmental Protection Agency",
+          "citation": "603 U.S. 279",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23a349new_h3ci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 47
+          }
+        },
+        {
+          "docket": "23-124",
+          "case": "Harrington v. Purdue Pharma L.P.",
+          "citation": "603 U.S. 204",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-124new_nkp1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 79
+          }
+        },
+        {
+          "docket": "22-859",
+          "case": "SEC v. Jarkesy",
+          "citation": "603 U.S. 109",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-859new_kjfm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 99
+          }
+        },
+        {
+          "docket": "23-411",
+          "case": "Murthy v. Missouri",
+          "citation": "603 U.S. 43",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-411new_197d.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 69
+          }
+        },
+        {
+          "docket": "23-334",
+          "case": "Department of State v. Munoz",
+          "citation": "602 U.S. 899",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-334new_hfci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 48
+          }
+        },
+        {
+          "docket": "22-1238",
+          "case": "United States Trustee v. John Q. Hammons Fall 2006, LLC",
+          "citation": "602 U.S. 487",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1238_i426.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 42
+          }
+        },
+        {
+          "docket": "22-674",
+          "case": "Campos-Chaves v. Garland",
+          "citation": "602 U.S. 447",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-674_bq7d.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 44
+          }
+        },
+        {
+          "docket": "22-976",
+          "case": "Garland v. Cargill",
+          "citation": "602 U.S. 406",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-976new_i4dk.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 43
+          }
+        },
+        {
+          "docket": "23-235",
+          "case": "FDA v. Alliance for Hippocratic Medicine",
+          "citation": "602 U.S. 367",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-235_n7ip.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 39
+          }
+        },
+        {
+          "docket": "23-367",
+          "case": "Starbucks Corp. v. McKinney",
+          "citation": "602 U.S. 339",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-367_f3b7.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 31
+          }
+        },
+        {
+          "docket": "22-704",
+          "case": "Vidal v. Elster",
+          "citation": "602 U.S. 286",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-704_4246.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 58
+          }
+        },
+        {
+          "docket": "22-1079",
+          "case": "Truck Insurance Exchange v. Kaiser Gypsum Co.",
+          "citation": "602 U.S. 268",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1079new_6536.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "23-146",
+          "case": "Connelly v. United States",
+          "citation": "602 U.S. 257",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-146_i42j.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 13
+          }
+        },
+        {
+          "docket": "23-250",
+          "case": "Becerra v. San Carlos Apache Tribe",
+          "citation": "602 U.S. 222",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-250_2dp3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 38
+          }
+        },
+        {
+          "docket": "22-529",
+          "case": "Cantero v. Bank of America, N. A.",
+          "citation": "602 U.S. 205",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-529_1b7d.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "22-842",
+          "case": "National Rifle Association of America v. Vullo",
+          "citation": "602 U.S. 175",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-842new_e29f.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 32
+          }
+        },
+        {
+          "docket": "22-982",
+          "case": "Thornell v. Jones",
+          "citation": "602 U.S. 154",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-982_bq7d.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 25
+          }
+        },
+        {
+          "docket": "22-6389",
+          "case": "Brown v. United States",
+          "citation": "602 U.S. 101",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-6389_8759.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 45
+          }
+        },
+        {
+          "docket": "22-807",
+          "case": "Alexander v. South Carolina State Conference of the NAACP",
+          "citation": "602 U.S. 1",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-807_3e04.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 105
+          }
+        },
+        {
+          "docket": "22-1218",
+          "case": "Smith v. Spizzirri",
+          "citation": "601 U.S. 472",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1218_5357.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 9
+          }
+        },
+        {
+          "docket": "22-448",
+          "case": "Consumer Financial Protection Bureau v. Community Financial Services Assn. of America, Ltd.",
+          "citation": "601 U.S. 416",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-448_o7jp.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 60
+          }
+        },
+        {
+          "docket": "22-585",
+          "case": "Culley v. Marshall",
+          "citation": "601 U.S. 377",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-585_k5fm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 43
+          }
+        },
+        {
+          "docket": "22-1078",
+          "case": "Warner Chappell Music, Inc. v. Nealy",
+          "citation": "601 U.S. 366",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1078_4gci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 13
+          }
+        },
+        {
+          "docket": "22-193",
+          "case": "Muldrow v. City of St. Louis",
+          "citation": "601 U.S. 346",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-193_q86b.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 23
+          }
+        },
+        {
+          "docket": "22-7386",
+          "case": "McIntosh v. United States",
+          "citation": "601 U.S. 330",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-7386_10n2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 17
+          }
+        },
+        {
+          "docket": "22-888",
+          "case": "Rudisill v. McDonough",
+          "citation": "601 U.S. 294",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-888_1b8e.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 40
+          }
+        },
+        {
+          "docket": "22-1074",
+          "case": "Sheetz v. El Dorado County",
+          "citation": "601 U.S. 267",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1074_bqmd.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 21
+          }
+        },
+        {
+          "docket": "22-1165",
+          "case": "Macquarie Infrastructure Corp. v. Moab Partners, L. P.",
+          "citation": "601 U.S. 257",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1165_10n2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 12
+          }
+        },
+        {
+          "docket": "23-51",
+          "case": "Bissonnette v. LePage Bakeries Park St., LLC",
+          "citation": "601 U.S. 246",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-51_6647.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 13
+          }
+        },
+        {
+          "docket": "22-1178",
+          "case": "FBI v. Fikre",
+          "citation": "601 U.S. 234",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-1178_p8k0.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 14
+          }
+        },
+        {
+          "docket": "22-666",
+          "case": "Wilkinson v. Garland",
+          "citation": "601 U.S. 209",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-666_new_7758.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 29
+          }
+        },
+        {
+          "docket": "22-500",
+          "case": "Great Lakes Ins. SE v. Raiders Retreat Realty Co.",
+          "citation": "601 U.S. 65",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-500_7k47.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 24
+          }
+        },
+        {
+          "docket": "22-846",
+          "case": "Department of Agriculture Rural Development Rural Housing Service v. Kirtz",
+          "citation": "601 U.S. 42",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-846_2co3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 25
+          }
+        },
+        {
+          "docket": "22-660",
+          "case": "Murray v. UBS Securities, LLC",
+          "citation": "601 U.S. 23",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-660_7648.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 22
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "24A78",
+          "case": "Department of Education v. Louisiana",
+          "citation": "603 U.S. 866",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/603us1r60_32q3.pdf"
+        },
+        {
+          "docket": "22-1008",
+          "case": "Corner Post, Inc. v. Board of Governors",
+          "citation": "603 U.S. 799",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/603us1r59_4fci.pdf"
+        },
+        {
+          "docket": "22-277",
+          "case": "Moody v. NetChoice, LLC",
+          "citation": "603 U.S. 707",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/603us1r58_8mj9.pdf"
+        },
+        {
+          "docket": "23-726",
+          "case": "Moyle v. United States",
+          "citation": "603 U.S. 324",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-726_6jgm.pdf"
+        },
+        {
+          "docket": "23-108",
+          "case": "Snyder v. United States",
+          "citation": "603 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-108_8n5a.pdf"
+        },
+        {
+          "docket": "141, Orig.",
+          "case": "Texas v. New Mexico",
+          "citation": "602 U.S. 943",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/141orig_d18f.pdf"
+        },
+        {
+          "docket": "23-370",
+          "case": "Erlinger v. United States",
+          "citation": "602 U.S. 821",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-370_8n59.pdf"
+        },
+        {
+          "docket": "22-899",
+          "case": "Smith v. Arizona",
+          "citation": "602 U.S. 779",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-899_97be.pdf"
+        },
+        {
+          "docket": "22-1025",
+          "case": "Gonzalez v. Trevino",
+          "citation": "602 U.S. 653",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/602us1r42_l5gm.pdf"
+        },
+        {
+          "docket": "22-800",
+          "case": "Moore v. United States",
+          "citation": "602 U.S. 572",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/602us1r41_h3dj.pdf"
+        },
+        {
+          "docket": "23-50",
+          "case": "Chiaverini v. City of Napoleon",
+          "citation": "602 U.S. 556",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/602us1r40_f20g.pdf"
+        },
+        {
+          "docket": "23-14",
+          "case": "Diaz v. United States",
+          "citation": "602 U.S. 526",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/602us1r39_2b8e.pdf"
+        },
+        {
+          "docket": "23-3",
+          "case": "Coinbase v. Suski",
+          "citation": "602 U.S. 143",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-3_879d.pdf"
+        },
+        {
+          "docket": "23-21",
+          "case": "Harrow v. Department of Defense",
+          "citation": "601 U.S. 480",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-21_3e04.pdf"
+        },
+        {
+          "docket": "22-913",
+          "case": "DeVillier v. Texas",
+          "citation": "601 U.S. 285",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-913_3204.pdf"
+        },
+        {
+          "docket": "22-324",
+          "case": "O’Connor-Ratcliff v. Garnier",
+          "citation": "601 U.S. 205",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-324_09m1.pdf"
+        },
+        {
+          "docket": "22-611",
+          "case": "Lindke v. Freed",
+          "citation": "601 U.S. 187",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-611_ap6c.pdf"
+        },
+        {
+          "docket": "22-340",
+          "case": "Pulsifer v. United States",
+          "citation": "601 U.S. 124",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-340_p86a.pdf"
+        },
+        {
+          "docket": "23-719",
+          "case": "Trump v. Anderson",
+          "citation": "601 U.S. 100",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/23-719_19m2.pdf"
+        },
+        {
+          "docket": "22-721",
+          "case": "McElrath v. Georgia",
+          "citation": "601 U.S. 87",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-721_kjfl.pdf"
+        },
+        {
+          "docket": "22-429",
+          "case": "Acheson Hotels, LLC v. Laufer",
+          "citation": "601 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-429_h315.pdf"
+        }
+      ],
+      "usable_cases": 1,
+      "chunks": 6,
+      "majority_extracted": 22
+    },
+    "24": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
+      "index_sha256": "318e1f71a0e7af7856358c7a2e617a010484e752507b3d08c39875799b575ac2",
+      "index_rows_in_date_window": 67,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 67,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "24-316",
+          "case": "Kennedy v. Braidwood Management, Inc.",
+          "citation": "606 U.S. 748",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-316_869d.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 87
+          }
+        },
+        {
+          "docket": "24-354",
+          "case": "FCC v. Consumers’ Research",
+          "citation": "606 U.S. 656",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-354_0861.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 97
+          }
+        },
+        {
+          "docket": "24-297",
+          "case": "Mahmoud v. Taylor",
+          "citation": "606 U.S. 522",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-297_4f14.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 136
+          }
+        },
+        {
+          "docket": "23-1122",
+          "case": "Free Speech Coalition, Inc. v. Paxton",
+          "citation": "606 U.S. 461",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1122_3e04.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 64
+          }
+        },
+        {
+          "docket": "23-1002",
+          "case": "Hewitt v. United States",
+          "citation": "606 U.S. 419",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1002_1p24.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 44
+          }
+        },
+        {
+          "docket": "23-1275",
+          "case": "Medina v. Planned Parenthood South Atlantic",
+          "citation": "606 U.S. 357",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1275_e2pg.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 65
+          }
+        },
+        {
+          "docket": "23-7809",
+          "case": "Gutierrez v. Saenz",
+          "citation": "606 U.S. 305",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-7809_3e04.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 56
+          }
+        },
+        {
+          "docket": "23-1270",
+          "case": "Riley v. Bondi",
+          "citation": "606 U.S. 259",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1270_new_3dq3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 50
+          }
+        },
+        {
+          "docket": "23-1187",
+          "case": "FDA v. R. J. Reynolds Vapor Co.",
+          "citation": "606 U.S. 226",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1187_olp1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 36
+          }
+        },
+        {
+          "docket": "23-7483",
+          "case": "Esteras v. United States",
+          "citation": "606 U.S. 185",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-7483_6k4c.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 46
+          }
+        },
+        {
+          "docket": "23-1226",
+          "case": "McLaughlin Chiropractic Associates, Inc. v. McKesson Corp.",
+          "citation": "606 U.S. 146",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1226_1a72.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 42
+          }
+        },
+        {
+          "docket": "24-7",
+          "case": "Diamond Alternative Energy, LLC v. EPA",
+          "citation": "606 U.S. 100",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-7_8m58.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 49
+          }
+        },
+        {
+          "docket": "23-997",
+          "case": "Stanley v. City of Sanford",
+          "citation": "606 U.S. 46",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-997_6579.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 58
+          }
+        },
+        {
+          "docket": "24-20",
+          "case": "Fuld v. Palestine Liberation Organization",
+          "citation": "606 U.S. 1",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-20_f2bh.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 47
+          }
+        },
+        {
+          "docket": "23-1300",
+          "case": "NRC v. Texas",
+          "citation": "605 U.S. 665",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1300_b97c.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 52
+          }
+        },
+        {
+          "docket": "23-1229",
+          "case": "EPA v. Calumet Shreveport Refining, L.L.C.",
+          "citation": "605 U.S. 627",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1229_c0ne.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 41
+          }
+        },
+        {
+          "docket": "23-1067",
+          "case": "Oklahoma v. EPA",
+          "citation": "605 U.S. 609",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1067_6j36.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "23-477",
+          "case": "United States v. Skrmetti",
+          "citation": "605 U.S. 495",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 119
+          }
+        },
+        {
+          "docket": "23-1345",
+          "case": "Rivers v. Guerrero",
+          "citation": "605 U.S. 443",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1345_g3bh.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 18
+          }
+        },
+        {
+          "docket": "24-416",
+          "case": "Commissioner v. Zuch",
+          "citation": "605 U.S. 422",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-416_l5gm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 24
+          }
+        },
+        {
+          "docket": "24-362",
+          "case": "Martin v. United States",
+          "citation": "605 U.S. 395",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-362_mjn0.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 29
+          }
+        },
+        {
+          "docket": "24-320",
+          "case": "Soto v. United States",
+          "citation": "605 U.S. 360",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-320_m648.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "24-249",
+          "case": "A. J. T. v. Osseo Area Schools, Independent School Dist. No. 279",
+          "citation": "605 U.S. 335",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-249_a86c.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 29
+          }
+        },
+        {
+          "docket": "23-1039",
+          "case": "Ames v. Ohio Department of Youth Services",
+          "citation": "605 U.S. 303",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 26
+          }
+        },
+        {
+          "docket": "23-1141",
+          "case": "Smith & Wesson Brands, Inc. v. Estados Unidos Mexicanos",
+          "citation": "605 U.S. 280",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1141_lkgn.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 25
+          }
+        },
+        {
+          "docket": "24-154",
+          "case": "Catholic Charities Bureau, Inc. v. Wisconsin Labor and Industry Review Comm’n.",
+          "citation": "605 U.S. 238",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-154new2_4gdj.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 45
+          }
+        },
+        {
+          "docket": "23-1201",
+          "case": "CC/Devas (Mauritius) Ltd. v. Antrix Corp.",
+          "citation": "605 U.S. 223",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1201_8759.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 17
+          }
+        },
+        {
+          "docket": "23-975",
+          "case": "Seven County Infrastructure Coalition v. Eagle County",
+          "citation": "605 U.S. 168",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-975_m648.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 37
+          }
+        },
+        {
+          "docket": "23-1239",
+          "case": "Barnes v. Felix",
+          "citation": "605 U.S. 73",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1239_onjq.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 18
+          }
+        },
+        {
+          "docket": "23-861",
+          "case": "Feliciano v. Department Of Transportation",
+          "citation": "605 U.S. 38",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-861_7lh8.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 37
+          }
+        },
+        {
+          "docket": "23-715",
+          "case": "Advocate Christ Medical Center v. Kennedy",
+          "citation": "605 U.S. 1",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-715_5426.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 39
+          }
+        },
+        {
+          "docket": "23-929",
+          "case": "Monsalvo Velazquez v. Bondi",
+          "citation": "604 U.S. 712",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-929_h3ci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 54
+          }
+        },
+        {
+          "docket": "23-1007",
+          "case": "Cunningham v. Cornell Univ.",
+          "citation": "604 U.S. 693",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1007_h3ci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 22
+          }
+        },
+        {
+          "docket": "23-365",
+          "case": "Medical Marijuana, Inc. v. Horn",
+          "citation": "604 U.S. 593",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-365_6k47.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 62
+          }
+        },
+        {
+          "docket": "23-1038",
+          "case": "FDA v. Wages and White Lion Investments, LLC",
+          "citation": "604 U.S. 542",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1038_2d93.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 53
+          }
+        },
+        {
+          "docket": "23-852",
+          "case": "Bondi v. Vanderstok",
+          "citation": "604 U.S. 458",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-852_o7jp.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 64
+          }
+        },
+        {
+          "docket": "23-713",
+          "case": "Bufkin v. Collins",
+          "citation": "604 U.S. 369",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-713_jifl.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 41
+          }
+        },
+        {
+          "docket": "23-753",
+          "case": "City and County of San Francisco v. EPA",
+          "citation": "604 U.S. 334",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-753_f2bh.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 38
+          }
+        },
+        {
+          "docket": "23-900",
+          "case": "Dewberry Group, Inc. v. Dewberry Engineers Inc.",
+          "citation": "604 U.S. 321",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-900_19m1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 16
+          }
+        },
+        {
+          "docket": "23-971",
+          "case": "Waetzig v. Halliburton Energy Services, Inc.",
+          "citation": "604 U.S. 305",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-971_l6gn.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 18
+          }
+        },
+        {
+          "docket": "22-7466",
+          "case": "Glossip v. Oklahoma",
+          "citation": "604 U.S. 226",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/22-7466new_6479.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 83
+          }
+        },
+        {
+          "docket": "23-621",
+          "case": "Lackey v. Stinnie",
+          "citation": "604 U.S. 192",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-621_5ifl.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 36
+          }
+        },
+        {
+          "docket": "23-191",
+          "case": "Williams v. Reed",
+          "citation": "604 U.S. 168",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-191_q8l1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 27
+          }
+        },
+        {
+          "docket": "23-1127",
+          "case": "Wisconsin Bell, Inc. v. United States ex rel. Heath",
+          "citation": "604 U.S. 140",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1127_k53l.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 31
+          }
+        },
+        {
+          "docket": "23-867",
+          "case": "Hungary v. Simon",
+          "citation": "604 U.S. 115",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-867_5h26.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 27
+          }
+        },
+        {
+          "docket": "23-217",
+          "case": "E.M.D. Sales, Inc. v. Carrera",
+          "citation": "604 U.S. 45",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 12
+          }
+        },
+        {
+          "docket": "23-677",
+          "case": "Royal Canin U. S. A. v. Wullschleger",
+          "citation": "604 U.S. 22",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-677_6jgm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 24
+          }
+        },
+        {
+          "docket": "23-583",
+          "case": "Bouarfa v. Mayorkas",
+          "citation": "604 U.S. 6",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-583_onjq.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 16
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "24-809",
+          "case": "Goldey v. Fields",
+          "citation": "606 U.S. 942",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-809_9o6b.pdf"
+        },
+        {
+          "docket": "24A884",
+          "case": "Trump v. CASA, Inc.",
+          "citation": "606 U.S. 831",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a884_new2_0pl1.pdf"
+        },
+        {
+          "docket": "23-1324",
+          "case": "Perttu v. Richards",
+          "citation": "605 U.S. 460",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1324_2c83.pdf"
+        },
+        {
+          "docket": "24-275",
+          "case": "Parrish v. United States",
+          "citation": "605 U.S. 376",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-275_k6gc.pdf"
+        },
+        {
+          "docket": "24-304",
+          "case": "Laboratory Corp. of America Holdings v. Davis",
+          "citation": "605 U.S. 327",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-304_3e04.pdf"
+        },
+        {
+          "docket": "23-1259",
+          "case": "BLOM Bank SAL v. Honickman",
+          "citation": "605 U.S. 204",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1259_9p6b.pdf"
+        },
+        {
+          "docket": "24-394",
+          "case": "OK Charter School Board v. Drummond",
+          "citation": "605 U.S. 165",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-394_9p6b.pdf"
+        },
+        {
+          "docket": "23-909",
+          "case": "Kousisis v. United States",
+          "citation": "605 U.S. 114",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-909_f2q3.pdf"
+        },
+        {
+          "docket": "24A1007",
+          "case": "A.A.R.P. v. Trump",
+          "citation": "605 U.S. 91",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a1007_g2bh.pdf"
+        },
+        {
+          "docket": "24A931",
+          "case": "Trump v. J. G. G.",
+          "citation": "604 U.S. 670",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a931_2c83.pdf"
+        },
+        {
+          "docket": "24A910",
+          "case": "Department of Education v. California",
+          "citation": "604 U.S. 650",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a910_f2bh.pdf"
+        },
+        {
+          "docket": "23-824",
+          "case": "United States v. Miller",
+          "citation": "604 U.S. 518",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-824_2d93.pdf"
+        },
+        {
+          "docket": "23-825",
+          "case": "Delligatti v. United States",
+          "citation": "604 U.S. 423",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-825_q713.pdf"
+        },
+        {
+          "docket": "23-1095",
+          "case": "Thompson v. United States",
+          "citation": "604 U.S. 408",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1095_8mjp.pdf"
+        },
+        {
+          "docket": "23-6573",
+          "case": "Andrew v. White",
+          "citation": "604 U.S. 86",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-6573new_e1p3.pdf"
+        },
+        {
+          "docket": "24-656",
+          "case": "TikTok Inc. v. Garland",
+          "citation": "604 U.S. 56",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-656_new_3dq3.pdf"
+        },
+        {
+          "docket": "23-970",
+          "case": "NVIDIA v. E. Ohman J:or Fonder AB",
+          "citation": "604 U.S. 20",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-970_2dq3.pdf"
+        },
+        {
+          "docket": "23-980",
+          "case": "Facebook, Inc. v. Amalgamated Bank",
+          "citation": "604 U.S. 4",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-980_4f14.pdf"
+        },
+        {
+          "docket": "23-167",
+          "case": "Hamm v. Smith",
+          "citation": "604 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-167_heim.pdf"
+        }
+      ],
+      "usable_cases": 0,
+      "chunks": 0,
+      "majority_extracted": 19
+    },
+    "25": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/25",
+      "index_sha256": "03f7c96e85c74395ef1ecd49129d9c1ea01fade0c20b0776f20fe6bcf024374b",
+      "index_rows_in_date_window": 74,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 74,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "25-1083",
+          "case": "Mullin v. Doe",
+          "citation": "609 U.S. 324",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r60_7mip.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 50
+          }
+        },
+        {
+          "docket": "24-1063",
+          "case": "Hunter v. United States",
+          "citation": "608 U.S. 713",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r50_lkgn.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 62
+          }
+        },
+        {
+          "docket": "25-6",
+          "case": "Keathley v. Buddy Ayers Construction, Inc.",
+          "citation": "608 U.S. 647",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r48_k53m.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 24
+          }
+        },
+        {
+          "docket": "25-5146",
+          "case": "Abouammo v. United States",
+          "citation": "608 U.S. 597",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r46_2c8f.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 14
+          }
+        },
+        {
+          "docket": "25-466",
+          "case": "Sripetch v. SEC",
+          "citation": "608 U.S. 555",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r44_j42l.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 28
+          }
+        },
+        {
+          "docket": "25-406",
+          "case": "FCC v. AT&T",
+          "citation": "608 U.S. 531",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r43_m648.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 27
+          }
+        },
+        {
+          "docket": "141, Orig.",
+          "case": "Texas v. New Mexico",
+          "citation": "608 U.S. 346",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_21o3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 37
+          }
+        },
+        {
+          "docket": "24-983",
+          "case": "Havana Docks Corp. v. Royal Caribbean Cruises, Ltd.",
+          "citation": "608 U.S. 235",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r33_fcgj.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 32
+          }
+        },
+        {
+          "docket": "25-83",
+          "case": "Jules v. Andre Balazs Properties",
+          "citation": "608 U.S. 200",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r31_8759.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 22
+          }
+        },
+        {
+          "docket": "24-1056",
+          "case": "Rico v. United States",
+          "citation": "607 U.S. 609",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r23_4g15.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 21
+          }
+        },
+        {
+          "docket": "24-993",
+          "case": "Olivier v. City of Brandon",
+          "citation": "607 U.S. 552",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r20_h315.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "24-557",
+          "case": "Villarreal v. Texas",
+          "citation": "607 U.S. 465",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r16_869c.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 30
+          }
+        },
+        {
+          "docket": "24-1287",
+          "case": "Learning Resources, Inc. v. Trump",
+          "citation": "607 U.S. 229",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r12_8nj9.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 165
+          }
+        },
+        {
+          "docket": "24-482",
+          "case": "Ellingburg v. United States",
+          "citation": "607 U.S. 163",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r09_4fb4.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 27
+          }
+        },
+        {
+          "docket": "24-5438",
+          "case": "Bowe v. United States",
+          "citation": "607 U.S. 13",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r04_n7ip.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 61
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "26A388",
+          "case": "People Not Politicians v. Onder",
+          "citation": "609 U.S. 1106",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r73_k5fm.pdf"
+        },
+        {
+          "docket": "26A308",
+          "case": "Department of Homeland Security v. League of Women Voters",
+          "citation": "609 U.S. 1087",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r72_1bn2.pdf"
+        },
+        {
+          "docket": "26A274",
+          "case": "National Republican Congressional Committee v. Brown",
+          "citation": "609 U.S. 1082",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r71_4h25.pdf"
+        },
+        {
+          "docket": "26A203",
+          "case": "National Park Service v. National Trust for Historic Preservation in the United States",
+          "citation": "609 U.S. 1068",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r70_3e04.pdf"
+        },
+        {
+          "docket": "26A124",
+          "case": "Trump v. California",
+          "citation": "609 U.S. 1032",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r69_11o2.pdf"
+        },
+        {
+          "docket": "24-43",
+          "case": "West Virginia v. B. P. J.",
+          "citation": "609 U.S. 958",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r68_hgci.pdf"
+        },
+        {
+          "docket": "24-621",
+          "case": "National Republican Senatorial Committee v. Federal Election Comm’n",
+          "citation": "609 U.S. 908",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r67_g3bi.pdf"
+        },
+        {
+          "docket": "25-365",
+          "case": "Trump v. Barbara",
+          "citation": "609 U.S. 719",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf"
+        },
+        {
+          "docket": "24-1260",
+          "case": "Watson v. Republican National Committee",
+          "citation": "609 U.S. 672",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r65_g314.pdf"
+        },
+        {
+          "docket": "25-112",
+          "case": "Chatrie v. United States",
+          "citation": "609 U.S. 605",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r64_7mio.pdf"
+        },
+        {
+          "docket": "25A312",
+          "case": "Trump v. Cook",
+          "citation": "609 U.S. 528",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r63_e2pg.pdf"
+        },
+        {
+          "docket": "25-332",
+          "case": "Trump v. Slaughter",
+          "citation": "609 U.S. 422",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r62_g314.pdf"
+        },
+        {
+          "docket": "24-1068",
+          "case": "Monsanto v. Durnell",
+          "citation": "609 U.S. 371",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r61_3314.pdf"
+        },
+        {
+          "docket": "25-5",
+          "case": "Mullin v. Al Otro Lado",
+          "citation": "609 U.S. 258",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r59_kjfl.pdf"
+        },
+        {
+          "docket": "24-1046",
+          "case": "Wolford v. Lopez",
+          "citation": "609 U.S. 185",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r58_a8cf.pdf"
+        },
+        {
+          "docket": "24-856",
+          "case": "Cisco Systems, Inc. v. Doe",
+          "citation": "609 U.S. 141",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r57_db8e.pdf"
+        },
+        {
+          "docket": "24-699",
+          "case": "Exxon Mobil Corp. v. Corporación Cimex, S. A. (Cuba)",
+          "citation": "609 U.S. 108",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r56_3e04.pdf"
+        },
+        {
+          "docket": "23-1197",
+          "case": "Landor v. Louisiana Dept of Corrections and Public Safety",
+          "citation": "609 U.S. 59",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r55_h315.pdf"
+        },
+        {
+          "docket": "25-95",
+          "case": "Pung v. Isabella County",
+          "citation": "609 U.S. 30",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r54_d18e.pdf"
+        },
+        {
+          "docket": "25-429",
+          "case": "Blanche v. Lau",
+          "citation": "609 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r53_i4dk.pdf"
+        },
+        {
+          "docket": "25-748",
+          "case": "McCarthy v. Hernandez",
+          "citation": "608 U.S. 809",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r52_k5fm.pdf"
+        },
+        {
+          "docket": "25-197",
+          "case": "T. M. v. University of Md. Medical System Corporation",
+          "citation": "608 U.S. 668",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r49_mlho.pdf"
+        },
+        {
+          "docket": "24-345",
+          "case": "FS Credit Opportunities Corp. v. Saba Capital Master Fund, Ltd.",
+          "citation": "608 U.S. 608",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r47_m64o.pdf"
+        },
+        {
+          "docket": "24-889",
+          "case": "Hikma Pharmaceuticals USA Inc. v. Amarin Pharma, Inc.",
+          "citation": "608 U.S. 580",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r45_i4dk.pdf"
+        },
+        {
+          "docket": "25A1314",
+          "case": "Allen v. Milligan",
+          "citation": "608 U.S. 511",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r42_q8l1.pdf"
+        },
+        {
+          "docket": "25-580",
+          "case": "Whitton v. Dixon",
+          "citation": "608 U.S. 493",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r41_4gc5.pdf"
+        },
+        {
+          "docket": "24-820",
+          "case": "Rutherford v. United States",
+          "citation": "608 U.S. 454",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r40_o7kq.pdf"
+        },
+        {
+          "docket": "24-556",
+          "case": "Fernandez v. United States",
+          "citation": "608 U.S. 411",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r39_5iek.pdf"
+        },
+        {
+          "docket": "24-7351",
+          "case": "Pitchford v. Cain",
+          "citation": "608 U.S. 391",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r38_l53m.pdf"
+        },
+        {
+          "docket": "24-935",
+          "case": "Flowers Foods, Inc. v. Brock",
+          "citation": "608 U.S. 380",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r37_i425.pdf"
+        },
+        {
+          "docket": "25-767",
+          "case": "Margolin v. NAIJ",
+          "citation": "608 U.S. 339",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r36_n758.pdf"
+        },
+        {
+          "docket": "24-872",
+          "case": "Hamm v. Smith",
+          "citation": "608 U.S 278",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r35_j4el.pdf"
+        },
+        {
+          "docket": "23-1209",
+          "case": "M & K Employee Solutions, Inc. v. Trustees of IAM Nat. Pension",
+          "citation": "608 U.S. 264",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r34_f2bh.pdf"
+        },
+        {
+          "docket": "24-1238",
+          "case": "Montgomery v. Caribe Transport II, LLC",
+          "citation": "608 U.S. 219",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r32_g3bi.pdf"
+        },
+        {
+          "docket": "24-781",
+          "case": "First Choice Women’s Resource Centers, Inc. v. Davenport",
+          "citation": "608 U.S. 174",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r30_3f14.pdf"
+        },
+        {
+          "docket": "24-109",
+          "case": "Louisiana v. Callais",
+          "citation": "608 U.S. 85",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r29_n648.pdf"
+        },
+        {
+          "docket": "24-783",
+          "case": "Enbridge Energy, LP v. Nessel",
+          "citation": "608 U.S. 67",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r28_i4dk.pdf"
+        },
+        {
+          "docket": "24-924",
+          "case": "Hencely v. Fluor Corp.",
+          "citation": "608 U.S. 31",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r27_bq7c.pdf"
+        },
+        {
+          "docket": "25-248",
+          "case": "District of Columbia v. R.W.",
+          "citation": "608 U.S. 22",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r26_ppl4.pdf"
+        },
+        {
+          "docket": "24-813",
+          "case": "Chevron USA Inc. v. Plaquemines Parish",
+          "citation": "608 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r25_2q24.pdf"
+        },
+        {
+          "docket": "24-539",
+          "case": "Chiles v. Salazar",
+          "citation": "607 U.S. 627",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r24_4315.pdf"
+        },
+        {
+          "docket": "24-171",
+          "case": "Cox Communications, Inc. v. Sony Music Entertainment",
+          "citation": "607 U.S. 583",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r22_k4lo.pdf"
+        },
+        {
+          "docket": "25-297",
+          "case": "Zorn v. Linton",
+          "citation": "607 U.S. 568",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r21_2bo2.pdf"
+        },
+        {
+          "docket": "24-777",
+          "case": "Urias-Orellana v. Bondi",
+          "citation": "607 U.S. 537",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r19_3e04.pdf"
+        },
+        {
+          "docket": "24-1021",
+          "case": "Galette v. New Jersey Transit Corp.",
+          "citation": "607 U.S. 509",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r18_d18f.pdf"
+        },
+        {
+          "docket": "25A810",
+          "case": "Mirabelli v. Bonta",
+          "citation": "607 U.S. 492",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r17_bqmc.pdf"
+        },
+        {
+          "docket": "24-758",
+          "case": "Geo Group, Inc. v. Menocal",
+          "citation": "607 U.S. 438",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r15_bqmc.pdf"
+        },
+        {
+          "docket": "24-724",
+          "case": "Hain Celestial Group, Inc. v. Palmquist",
+          "citation": "607 U.S. 421",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r14_1a72.pdf"
+        },
+        {
+          "docket": "24-351",
+          "case": "Postal Service v. Konan",
+          "citation": "607 U.S. 391",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r13_m64n.pdf"
+        },
+        {
+          "docket": "25-51",
+          "case": "Klein v. Martin",
+          "citation": "607 U.S. 213",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r11_7l48.pdf"
+        },
+        {
+          "docket": "24-440",
+          "case": "Berk v. Choy",
+          "citation": "607 U.S. 187",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r10_5hek.pdf"
+        },
+        {
+          "docket": "24-808",
+          "case": "Coney Island Auto Parts Unlimited, Inc. v. Burton",
+          "citation": "607 U.S. 155",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r08_f2q3.pdf"
+        },
+        {
+          "docket": "24-5774",
+          "case": "Barrett v. United States",
+          "citation": "607 U.S. 128",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r07_7647.pdf"
+        },
+        {
+          "docket": "24-624",
+          "case": "Case v. Montana",
+          "citation": "607 U.S. 107",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r06_19m1.pdf"
+        },
+        {
+          "docket": "24-568",
+          "case": "Bost v. Illinois Bd. of Elections",
+          "citation": "607 U.S. 71",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r05_e2q3.pdf"
+        },
+        {
+          "docket": "25-180",
+          "case": "Doe v. Dynamic Physical Therapy, LLC",
+          "citation": "607 U.S. 11",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r03_1o23.pdf"
+        },
+        {
+          "docket": "25-52",
+          "case": "Clark v. Sweeney",
+          "citation": "607 U.S. 7",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r02_5426.pdf"
+        },
+        {
+          "docket": "24-1159",
+          "case": "Pitts v. Mississippi",
+          "citation": "607 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/25pdf/607us1r01_kjfm.pdf"
+        }
+      ],
+      "usable_cases": 1,
+      "chunks": 6,
+      "majority_extracted": 59
+    },
+    "26": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/26",
+      "index_sha256": "2c31b91ffa9a073523982b824163744dfa56bb02c7ed6e206f1e89b4104f8eed",
+      "index_rows_in_date_window": 2,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 2,
+      "download_failures": [],
+      "missing_majority_marker": [],
+      "unclassified": [
+        {
+          "docket": "26A560",
+          "case": "Mullin v. Friends of the Ruidosa Church",
+          "citation": "610 U.S. 7",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/26pdf/610us1r02_g3bi.pdf"
+        },
+        {
+          "docket": "26A476",
+          "case": "FCC v. Brown",
+          "citation": "610 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/26pdf/610us1r01_gebh.pdf"
+        }
+      ],
+      "usable_cases": 0,
+      "chunks": 0,
+      "majority_extracted": 2
+    },
+    "20": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/20",
+      "index_sha256": "bf3030585a216ea076d1c6aca6ce3c0dd796938702a40d5fce394156054a4d40",
+      "index_rows_in_date_window": 68,
+      "skipped_existing_cold_or_base": 1,
+      "pdf_groups": 54,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "19-416",
+          "case": "Nestlé USA, Inc. v. Doe",
+          "citation": "593 U.S. 628",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r48_p8k0.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 33
+          }
+        },
+        {
+          "docket": "19-8709",
+          "case": "Greer v. United States",
+          "citation": "593 U.S. 503",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r46_1qm2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 21
+          }
+        },
+        {
+          "docket": "19-5410",
+          "case": "Borden v. United States",
+          "citation": "593 U.S. 420",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r44_3eah.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 68
+          }
+        },
+        {
+          "docket": "19-1155",
+          "case": "Garland v. Ming Dai",
+          "citation": "593 U.S. 357",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r41_9o6b.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "19-863",
+          "case": "Niz-Chavez v. Garland",
+          "citation": "593 U.S. 155",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r32_21o3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 41
+          }
+        },
+        {
+          "docket": "19-547",
+          "case": "United States Fish and Wildlife Serv. v. Sierra Club, Inc.",
+          "citation": "592 U.S. 261",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r18_7l48.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 20
+          }
+        },
+        {
+          "docket": "19-546",
+          "case": "Brownback v. King",
+          "citation": "592 U.S. 209",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r16_1971.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 17
+          }
+        },
+        {
+          "docket": "18-1447",
+          "case": "Republic of Hungary v. Simon",
+          "citation": "592 U.S. 207",
+          "reason": "majority_text_too_short_or_extraction_failure",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=247",
+          "pages": {
+            "start": 247,
+            "end_exclusive": 650
+          }
+        },
+        {
+          "docket": "65, Orig.",
+          "case": "Texas v. New Mexico",
+          "citation": "592 U.S. 98",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=138",
+          "pages": {
+            "start": 138,
+            "end_exclusive": 151
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "21A23",
+          "case": "Alabama Assn. of Realtors v. Department of Health and Human Servs.",
+          "citation": "594 U.S. 758",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r68_b97d.pdf"
+        },
+        {
+          "docket": "20-1084",
+          "case": "Dunn v. Reeves",
+          "citation": "594 U.S. 731",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r67_k537.pdf"
+        },
+        {
+          "docket": "19-1257",
+          "case": "Brnovich v. Democratic National Committee",
+          "citation": "594 U.S. 647",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r66_5468.pdf"
+        },
+        {
+          "docket": "19-251",
+          "case": "Americans for Prosperity Foundation v. Bonta",
+          "citation": "594 U.S. 595",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r65_2co3.pdf"
+        },
+        {
+          "docket": "20-440",
+          "case": "Minerva Surgical, Inc. v. Hologic, Inc.",
+          "citation": "594 U.S. 559",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r64_anbf.pdf"
+        },
+        {
+          "docket": "19-897",
+          "case": "Johnson v. Guzman Chavez",
+          "citation": "594 U.S. 523",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r63_4f15.pdf"
+        },
+        {
+          "docket": "19-1039",
+          "case": "PennEast Pipeline Co. v. New Jersey",
+          "citation": "594 U.S. 482",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r62_19m1.pdf"
+        },
+        {
+          "docket": "20-1212",
+          "case": "Pakdel v. City and County of San Francisco",
+          "citation": "594 U.S. 474",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r61_7m58.pdf"
+        },
+        {
+          "docket": "20-391",
+          "case": "Lombardo v. St. Louis",
+          "citation": "594 U.S. 464",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r60_2c83.pdf"
+        },
+        {
+          "docket": "20-297",
+          "case": "TransUnion LLC v. Ramirez",
+          "citation": "594 U.S. 413",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r59_197d.pdf"
+        },
+        {
+          "docket": "20-472",
+          "case": "HollyFrontier Cheyenne Refining, LLC v. Renewable Fuels Assn.",
+          "citation": "594 U.S. 382",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r58_6537.pdf"
+        },
+        {
+          "docket": "20-543",
+          "case": "Yellen v. Confederated Tribes of Chehalis Reservation",
+          "citation": "594 U.S. 338",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us2r57_4357.pdf"
+        },
+        {
+          "docket": "20-18",
+          "case": "Lange v. California",
+          "citation": "594 U.S. 295",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r56_7k47.pdf"
+        },
+        {
+          "docket": "19-422",
+          "case": "Collins v. Yellen",
+          "citation": "594 U.S. 220",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r55_5468.pdf"
+        },
+        {
+          "docket": "20-255",
+          "case": "Mahanoy Area School Dist. v. B. L.",
+          "citation": "594 U.S. 180",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r54_k5gm.pdf"
+        },
+        {
+          "docket": "20-107",
+          "case": "Cedar Point Nursery v. Hassid",
+          "citation": "594 U.S. 139",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r53_0pm1.pdf"
+        },
+        {
+          "docket": "20-222",
+          "case": "Goldman Sachs Group, Inc. v. Arkansas Teacher Retirement System",
+          "citation": "594 U.S. 113",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r52_3e04.pdf"
+        },
+        {
+          "docket": "20-512",
+          "case": "National Collegiate Athletic Assn. v. Alston",
+          "citation": "594 U.S. 69",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r51_7k47.pdf"
+        },
+        {
+          "docket": "19-1434",
+          "case": "United States v. Arthrex, Inc.",
+          "citation": "594 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/594us1r50_m6io.pdf"
+        },
+        {
+          "docket": "19-840",
+          "case": "California v. Texas",
+          "citation": "593 U.S. 659",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r49_c0nd.pdf"
+        },
+        {
+          "docket": "19-123",
+          "case": "Fulton v. Philadelphia",
+          "citation": "593 U.S. 522",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r47_8m59.pdf"
+        },
+        {
+          "docket": "20-5904",
+          "case": "Terry v. United States",
+          "citation": "593 U.S. 486",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r45_5ifl.pdf"
+        },
+        {
+          "docket": "20-315",
+          "case": "Sanchez v. Mayorkas",
+          "citation": "593 U.S. 409",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r43_22p3.pdf"
+        },
+        {
+          "docket": "19-783",
+          "case": "Van Buren v. United States",
+          "citation": "593 U.S. 374",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r42_n7ip.pdf"
+        },
+        {
+          "docket": "20-334",
+          "case": "San Antonio v. Hotels.com, L. P.",
+          "citation": "593 U.S. 330",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r39_j4el.pdf"
+        },
+        {
+          "docket": "20-382",
+          "case": "Guam v. United States",
+          "citation": "593 U.S. 310",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us2r37_1an2.pdf"
+        },
+        {
+          "docket": "19-5807",
+          "case": "Edwards v. Vannoy",
+          "citation": "593 U.S. 255",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r36_j4ek.pdf"
+        },
+        {
+          "docket": "19-1189",
+          "case": "BP p.l.c. v. Mayor and City Council of Baltimore",
+          "citation": "593 U.S. 230",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r35_i425.pdf"
+        },
+        {
+          "docket": "19-930",
+          "case": "CIC Servs., LLC v. IRS",
+          "citation": "593 U.S. 209",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r34_mlho.pdf"
+        },
+        {
+          "docket": "20-157",
+          "case": "Caniglia v. Strom",
+          "citation": "593 U.S. 194",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r33_4i29.pdf"
+        },
+        {
+          "docket": "20-940",
+          "case": "Alaska v. Wright",
+          "citation": "593 U.S. 152",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r31_g314.pdf"
+        },
+        {
+          "docket": "18-1259",
+          "case": "Jones v. Mississippi",
+          "citation": "593 U.S. 98",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r30_4315.pdf"
+        },
+        {
+          "docket": "19-1442",
+          "case": "Carr v. Saul",
+          "citation": "593 U.S. 83",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r29_b97c.pdf"
+        },
+        {
+          "docket": "19-508",
+          "case": "AMG Capital Management, LLC v. FTC",
+          "citation": "593 U.S. 67",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r28_758b.pdf"
+        },
+        {
+          "docket": "20A151",
+          "case": "Tandon v. Newsom",
+          "citation": "593 U.S. 61",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r27_o759.pdf"
+        },
+        {
+          "docket": "18-956",
+          "case": "Google LLC v. Oracle America, Inc.",
+          "citation": "593 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/593us1r26_f29g.pdf"
+        },
+        {
+          "docket": "142, Orig.",
+          "case": "Florida v. Georgia",
+          "citation": "592 U.S. 433",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r25_086c.pdf"
+        },
+        {
+          "docket": "19-1231",
+          "case": "FCC v. Prometheus Radio Project",
+          "citation": "592 U.S. 414",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r24_19m2.pdf"
+        },
+        {
+          "docket": "19-511",
+          "case": "Facebook, Inc. v. Duguid",
+          "citation": "592 U.S. 395",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r23_1bn2.pdf"
+        },
+        {
+          "docket": "20-507",
+          "case": "Mays v. Hines",
+          "citation": "592 U.S. 385",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r22_jgkn.pdf"
+        },
+        {
+          "docket": "19-368",
+          "case": "Ford Motor Co. v. Montana Eighth Judicial Dist.",
+          "citation": "592 U.S. 351",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r21_p86a.pdf"
+        },
+        {
+          "docket": "19-292",
+          "case": "Torres v. Madrid",
+          "citation": "592 U.S. 306",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r20_o759.pdf"
+        },
+        {
+          "docket": "19-968",
+          "case": "Uzuegbunam v. Preczewski",
+          "citation": "592 U.S. 279",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r19_8mjp.pdf"
+        },
+        {
+          "docket": "19-438",
+          "case": "Pereida v. Wilkinson",
+          "citation": "592 U.S. 224",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/20pdf/592us2r17_l537.pdf"
+        },
+        {
+          "docket": "19-199",
+          "case": "Salinas v. Railroad Retirement Bd.",
+          "citation": "592 U.S. 188",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=228"
+        },
+        {
+          "docket": "19-351",
+          "case": "Federal Republic of Germany v. Philipp",
+          "citation": "592 U.S. 169",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=209"
+        },
+        {
+          "docket": "19-963",
+          "case": "Henry Schein, Inc. v. Archer & White Sales, Inc.",
+          "citation": "592 U.S. 168",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=208"
+        },
+        {
+          "docket": "19-357",
+          "case": "Chicago v. Fulton",
+          "citation": "592 U.S. 154",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=194"
+        },
+        {
+          "docket": "20-366",
+          "case": "Trump v. New York",
+          "citation": "592 U.S. 125",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=165"
+        },
+        {
+          "docket": "19-1302",
+          "case": "Shinn v. Kayer",
+          "citation": "592 U.S. 111",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=151"
+        },
+        {
+          "docket": "18-540",
+          "case": "Rutledge v. Pharmaceutical Care Management Assn.",
+          "citation": "592 U.S. 80",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=120"
+        },
+        {
+          "docket": "19-309",
+          "case": "Carney v. Adams",
+          "citation": "592 U.S. 53",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=93"
+        },
+        {
+          "docket": "19-71",
+          "case": "Tanzin v. Tanvir",
+          "citation": "592 U.S. 43",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=83"
+        },
+        {
+          "docket": "20A87",
+          "case": "Roman Catholic Diocese of Brooklyn v. Cuomo",
+          "citation": "592 U.S. 14",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=54"
+        },
+        {
+          "docket": "19-1261",
+          "case": "Taylor v. Riojas",
+          "citation": "592 U.S. 7",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=47"
+        },
+        {
+          "docket": "19-1108",
+          "case": "Mckesson v. Doe",
+          "citation": "592 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/preliminaryprint/592US1PP_web.pdf#page=41"
+        }
+      ],
+      "usable_cases": 2,
+      "chunks": 5,
+      "majority_extracted": 58
+    },
+    "21": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/21",
+      "index_sha256": "3cf84f4753d7c6e9e47fc1d18951097bfaeda48c8e262f3c5074f1da9d56cd17",
+      "index_rows_in_date_window": 66,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 66,
+      "download_failures": [
+        {
+          "pdf_url": "https://www.supremecourt.gov/opinions/21pdf/20-1530_new_6khn.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "missing_majority_marker": [
+        {
+          "docket": "21-954",
+          "case": "Biden v. Texas",
+          "citation": "597 U.S. 785",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-954_7l48.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 59
+          }
+        },
+        {
+          "docket": "21-429",
+          "case": "Oklahoma v. Castro-Huerta",
+          "citation": "597 U.S. 629",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-429_8o6a.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 71
+          }
+        },
+        {
+          "docket": "20-603",
+          "case": "Torres v. Texas Department of Public Safety",
+          "citation": "597 U.S. 580",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-603_o758.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 52
+          }
+        },
+        {
+          "docket": "21-418",
+          "case": "Kennedy v. Bremerton School Dist.",
+          "citation": "597 U.S. 507",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-418_new_onkq.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 76
+          }
+        },
+        {
+          "docket": "20-1650",
+          "case": "Concepcion v. United States",
+          "citation": "597 U.S. 481",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1650_new_4gci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 29
+          }
+        },
+        {
+          "docket": "20-1410",
+          "case": "Xiulu Ruan v. United States",
+          "citation": "597 U.S. 450",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1410_1an2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 34
+          }
+        },
+        {
+          "docket": "20-1312",
+          "case": "Becerra v. Empire Health Foundation, For Valley Hospital Medical Center",
+          "citation": "597 U.S. 424",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1312_j42l.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 28
+          }
+        },
+        {
+          "docket": "19-1392",
+          "case": "Dobbs v. Jackson Women’s Health Organization",
+          "citation": "597 U.S. 215",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/19-1392_6j37.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 214
+          }
+        },
+        {
+          "docket": "21-248",
+          "case": "Berger v. North Carolina State Conference of the NAACP",
+          "citation": "597 U.S. 179",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-248_4fc5.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 38
+          }
+        },
+        {
+          "docket": "21-439",
+          "case": "Nance v. Ward",
+          "citation": "597 U.S. 159",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-439_bp7c.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 23
+          }
+        },
+        {
+          "docket": "21-499",
+          "case": "Vega v. Tekoh",
+          "citation": "597 U.S. 134",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-499_gfbh.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 27
+          }
+        },
+        {
+          "docket": "20-843",
+          "case": "New York State Rifle & Pistol Assn., Inc. v. Bruen",
+          "citation": "597 U.S. 1",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-843_new_m648.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 136
+          }
+        },
+        {
+          "docket": "20-1641",
+          "case": "Marietta Memorial Hospital Employee Health Benefit Plan v. DaVita Inc.",
+          "citation": "596 U.S. 880",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1641_3314.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 13
+          }
+        },
+        {
+          "docket": "20-1459",
+          "case": "United States v. Taylor",
+          "citation": "596 U.S. 845",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1459_n7ip.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 39
+          }
+        },
+        {
+          "docket": "21-404",
+          "case": "United States v. Washington",
+          "citation": "596 U.S. 832",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-404_i5ea.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 15
+          }
+        },
+        {
+          "docket": "21-511",
+          "case": "Shoop v. Twyford",
+          "citation": "596 U.S. 811",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-511_o75p.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 24
+          }
+        },
+        {
+          "docket": "20-1088",
+          "case": "Carson v. Makin",
+          "citation": "596 U.S. 767",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1088_dbfi.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 46
+          }
+        },
+        {
+          "docket": "21-234",
+          "case": "George v. McDonough",
+          "citation": "596 U.S. 740",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-234_2b8e.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 27
+          }
+        },
+        {
+          "docket": "20-1114",
+          "case": "American Hospital Assn. v. Becerra",
+          "citation": "596 U.S. 724",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1114_09m1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 18
+          }
+        },
+        {
+          "docket": "20-493",
+          "case": "Ysleta del Sur Pueblo v. Texas",
+          "citation": "596 U.S. 685",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-493_jgko.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 42
+          }
+        },
+        {
+          "docket": "20-1034",
+          "case": "Golan v. Saada",
+          "citation": "596 U.S. 666",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1034_b8dg.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 20
+          }
+        },
+        {
+          "docket": "20-1573",
+          "case": "Viking River Cruises, Inc. v. Moriana",
+          "citation": "596 U.S. 639",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1573_8p6h.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 31
+          }
+        },
+        {
+          "docket": "21-401",
+          "case": "ZF Automotive U. S., Inc. v. Luxshare, Ltd.",
+          "citation": "596 U.S. 619",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-401_2cp3.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 22
+          }
+        },
+        {
+          "docket": "20-7622",
+          "case": "Denezpi v. United States",
+          "citation": "596 U.S. 591",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-7622_ljgm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 31
+          }
+        },
+        {
+          "docket": "19-896",
+          "case": "Johnson v. Arteaga-Martinez",
+          "citation": "596 U.S. 573",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/19-896_2135.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 21
+          }
+        },
+        {
+          "docket": "20-322",
+          "case": "Garland v. Gonzalez",
+          "citation": "596 U.S. 543",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-322_new_986b.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 33
+          }
+        },
+        {
+          "docket": "21-5726",
+          "case": "Kemp v. United States",
+          "citation": "596 U.S. 528",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-5726_5iel.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 18
+          }
+        },
+        {
+          "docket": "21-147",
+          "case": "Egbert v. Boule",
+          "citation": "596 U.S. 482",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-147_g31h.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 49
+          }
+        },
+        {
+          "docket": "21-441",
+          "case": "Siegel v. Fitzgerald",
+          "citation": "596 U.S. 464",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-441_3204.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 20
+          }
+        },
+        {
+          "docket": "21-309",
+          "case": "Southwest Airlines Co. v. Saxon",
+          "citation": "596 U.S. 450",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-309_o758.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 15
+          }
+        },
+        {
+          "docket": "20-1263",
+          "case": "Gallardo v. Marstiller",
+          "citation": "596 U.S. 420",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1263_new_hfci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 32
+          }
+        },
+        {
+          "docket": "21-328",
+          "case": "Morgan v. Sundance, Inc.",
+          "citation": "596 U.S. 411",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-328_m6ho.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 10
+          }
+        },
+        {
+          "docket": "20-1009",
+          "case": "Shinn v. Martinez Ramirez",
+          "citation": "596 U.S. 366",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1009_19m2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 48
+          }
+        },
+        {
+          "docket": "20-979",
+          "case": "Patel v. Garland",
+          "citation": "596 U.S. 328",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-979_h3ci.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 41
+          }
+        },
+        {
+          "docket": "21-12",
+          "case": "Federal Election Comm’n v. Ted Cruz",
+          "citation": "596 U.S. 289",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-12_new_k5fm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 43
+          }
+        },
+        {
+          "docket": "20-1800",
+          "case": "Shurtleff v. Boston",
+          "citation": "596 U.S. 243",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1800_7lho.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 50
+          }
+        },
+        {
+          "docket": "20-219",
+          "case": "Cummings v. Premier Rehab Keller",
+          "citation": "596 U.S. 212",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-219_1b82.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 33
+          }
+        },
+        {
+          "docket": "20-1472",
+          "case": "Boechler v. Commissioner",
+          "citation": "596 U.S. 199",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1472_6j37.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 15
+          }
+        },
+        {
+          "docket": "20-303",
+          "case": "United States v. Vaello Madero",
+          "citation": "596 U.S. 159",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-303_new_21o2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 44
+          }
+        },
+        {
+          "docket": "20-826",
+          "case": "Brown v. Davenport",
+          "citation": "596 U.S. 118",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-826_p702.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 44
+          }
+        },
+        {
+          "docket": "20-1566",
+          "case": "Cassirer v. Thyssen-Bornemisza Collection Foundation",
+          "citation": "596 U.S. 107",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1566_l5gm.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 15
+          }
+        },
+        {
+          "docket": "20-1029",
+          "case": "City of Austin v. Reagan National Advertising of Austin, LLC",
+          "citation": "596 U.S. 61",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1029_i42k.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 50
+          }
+        },
+        {
+          "docket": "20-659",
+          "case": "Thompson v. Clark",
+          "citation": "596 U.S. 36",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-659_3ea4.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 28
+          }
+        },
+        {
+          "docket": "20-1143",
+          "case": "Badgerow v. Walters",
+          "citation": "596 U.S. 1",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1143_m6hn.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 38
+          }
+        },
+        {
+          "docket": "20-804",
+          "case": "Houston Community College System v. Wilson",
+          "citation": "595 U.S. 468",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-804_j426.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 17
+          }
+        },
+        {
+          "docket": "21-5592",
+          "case": "Ramirez v. Collier",
+          "citation": "595 U.S. 411",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-5592_feah.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 61
+          }
+        },
+        {
+          "docket": "20-5279",
+          "case": "Wooden v. United States",
+          "citation": "595 U.S. 360",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-5279_new_h315.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 44
+          }
+        },
+        {
+          "docket": "20-828",
+          "case": "FBI v. Fazaga",
+          "citation": "595 U.S. 344",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-828_5ie6.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 17
+          }
+        },
+        {
+          "docket": "20-443",
+          "case": "United States v. Tsarnaev",
+          "citation": "595 U.S. 302",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-443_new_2d8f.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 45
+          }
+        },
+        {
+          "docket": "20-601",
+          "case": "Cameron v. EMW Women’s Surgical Center, P. S. C.",
+          "citation": "595 U.S. 267",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-601_new_g20h.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 39
+          }
+        },
+        {
+          "docket": "20-827",
+          "case": "United States v. Zubaydah",
+          "citation": "595 U.S. 195",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-827_new2_feah.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 78
+          }
+        },
+        {
+          "docket": "20-915",
+          "case": "Unicolors, Inc. v. H&M Hennes & Mauritz, L. P.",
+          "citation": "595 U.S. 178",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-915_pol1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 19
+          }
+        },
+        {
+          "docket": "19-1401",
+          "case": "Hughes v. Northwestern Univ.",
+          "citation": "595 U.S. 170",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/19-1401_m6io.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 9
+          }
+        },
+        {
+          "docket": "20-637",
+          "case": "Hemphill v. New York",
+          "citation": "595 U.S. 140",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-637_new_6khn.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 33
+          }
+        },
+        {
+          "docket": "20-480",
+          "case": "Babcock v. Kijakazi",
+          "citation": "595 U.S. 77",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-480_b97c.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 13
+          }
+        },
+        {
+          "docket": "21-463",
+          "case": "Whole Woman’s Health v. Jackson",
+          "citation": "595 U.S. 30",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-463_new_8o6b.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 49
+          }
+        },
+        {
+          "docket": "143, Orig.",
+          "case": "Mississippi v. Tennessee",
+          "citation": "595 U.S. 15",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/143orig_1qm1.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 16
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "20-1775",
+          "case": "Arizona v. City and County of San Francisco",
+          "citation": "596 U.S. 763",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1775_4425.pdf"
+        },
+        {
+          "docket": "20-807",
+          "case": "LeDure v. Union Pacific Railroad Co.",
+          "citation": "596 U.S. 242",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-807_3f14.pdf"
+        },
+        {
+          "docket": "21A471",
+          "case": "Wisconsin Legislature v. Wisconsin Elections Commission",
+          "citation": "595 U.S. 398",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21a471_097c.pdf"
+        },
+        {
+          "docket": "21A244",
+          "case": "NFIB v. OSHA",
+          "citation": "595 U.S. 109",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21a244_hgci.pdf"
+        },
+        {
+          "docket": "21A240",
+          "case": "Biden v. Missouri",
+          "citation": "595 U.S. 87",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21a240_d18e.pdf"
+        },
+        {
+          "docket": "21-588 (21A85)",
+          "case": "United States v. Texas",
+          "citation": "595 U.S. 74",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/21-588_c07d.pdf"
+        },
+        {
+          "docket": "20-1668",
+          "case": "City of Tahlequah v. Bond",
+          "citation": "595 U.S. 9",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1668_new_n7io.pdf"
+        },
+        {
+          "docket": "20-1539",
+          "case": "Rivas-Villegas v. Cortesluna",
+          "citation": "595 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/21pdf/20-1539_09m1.pdf"
+        }
+      ],
+      "usable_cases": 0,
+      "chunks": 0,
+      "majority_extracted": 8
+    },
+    "22": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/22",
+      "index_sha256": "6da7ae09d969576d80ba6cf73be3d4a233879eb983945e5bcc1b8e7863edb6b2",
+      "index_rows_in_date_window": 58,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 58,
+      "download_failures": [],
+      "missing_majority_marker": [
+        {
+          "docket": "21-1168",
+          "case": "Mallory v. Norfolk Southern R. Co",
+          "citation": "600 U.S. 122",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r52_7l48.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 62
+          }
+        },
+        {
+          "docket": "22-381",
+          "case": "Yegiazaryan v. Smagin",
+          "citation": "599 U.S. 533",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r43_jhek.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 25
+          }
+        },
+        {
+          "docket": "21-1576",
+          "case": "Smith v. United States",
+          "citation": "599 U.S. 236",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r37_8m59.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 22
+          }
+        },
+        {
+          "docket": "22-10",
+          "case": "Dubin v. United States",
+          "citation": "599 U.S. 110",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r34_p86b.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 33
+          }
+        },
+        {
+          "docket": "21-1436",
+          "case": "Santos-Zacaria v. Garland",
+          "citation": "598 U.S. 411",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r19_dc8f.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 24
+          }
+        },
+        {
+          "docket": "21-468",
+          "case": "National Pork Producers Council v. Ross",
+          "citation": "598 U.S. 356",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r18_g2bh.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 58
+          }
+        },
+        {
+          "docket": "21-1170",
+          "case": "Ciminelli v. United States",
+          "citation": "598 U.S. 306",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r15_d1o2.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 16
+          }
+        },
+        {
+          "docket": "21-1270",
+          "case": "MOAC Mall Holdings LLC v. Transform Holdco LLC",
+          "citation": "598 U.S. 288",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r14_3e04.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 21
+          }
+        },
+        {
+          "docket": "156, Orig.",
+          "case": "New York v. New Jersey",
+          "citation": "598 U.S. 218",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r11_ca7d.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 15
+          }
+        },
+        {
+          "docket": "145, Orig.",
+          "case": "Delaware v. Pennsylvania",
+          "citation": "598 U.S. 115",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r7_3dq4.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 30
+          }
+        },
+        {
+          "docket": "21-1195",
+          "case": "Bittner v. United States",
+          "citation": "598 U.S. 85",
+          "reason": "majority_marker_not_found",
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r6_0813.pdf",
+          "pages": {
+            "start": 1,
+            "end_exclusive": 33
+          }
+        }
+      ],
+      "unclassified": [
+        {
+          "docket": "21-476",
+          "case": "303 Creative LLC v. Elenis",
+          "citation": "600 U.S. 570",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r58_7khn.pdf"
+        },
+        {
+          "docket": "22-535",
+          "case": "Department of Education v. Brown",
+          "citation": "600 U.S. 551",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r57_o7kq.pdf"
+        },
+        {
+          "docket": "22-506",
+          "case": "Biden v. Nebraska",
+          "citation": "600 U.S. 477",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r56_1o13.pdf"
+        },
+        {
+          "docket": "22-174",
+          "case": "Groff v. DeJoy",
+          "citation": "600 U.S. 447",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r55_3dq4.pdf"
+        },
+        {
+          "docket": "21-1043",
+          "case": "Abitron Austria GmbH v. Hetronic Int’l, Inc.",
+          "citation": "600 U.S. 412",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r54_g3bi.pdf"
+        },
+        {
+          "docket": "20-1199",
+          "case": "Students for Fair Admissions, Inc. v. President and Fellows of Harvard College",
+          "citation": "600 U.S. 181",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r53_4g15.pdf"
+        },
+        {
+          "docket": "22-138",
+          "case": "Counterman v. Colorado",
+          "citation": "600 U.S. 66",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r51_g3bi.pdf"
+        },
+        {
+          "docket": "21-1271",
+          "case": "Moore v. Harper",
+          "citation": "600 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/600us1r50_h3ci.pdf"
+        },
+        {
+          "docket": "22-179",
+          "case": "United States v. Hansen",
+          "citation": "599 U.S. 762",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r49_jgkn.pdf"
+        },
+        {
+          "docket": "22-105",
+          "case": "Coinbase, Inc. v. Bielski",
+          "citation": "599 U.S. 736",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r48_986b.pdf"
+        },
+        {
+          "docket": "22-58",
+          "case": "United States v. Texas",
+          "citation": "599 U.S. 670",
+          "reason": [
+            "manual_scope_review_non_target",
+            "United States v. Texas is a civil standing dispute over immigration-enforcement priorities; it is outside the criminal/family acquisition scope despite classifier keyword overlap."
+          ],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r47_8m58.pdf"
+        },
+        {
+          "docket": "22-196",
+          "case": "Samia v. United States",
+          "citation": "599 U.S. 635",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r46_dc8f.pdf"
+        },
+        {
+          "docket": "22-23",
+          "case": "Pugin v. Garland",
+          "citation": "599 U.S. 600",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r45_6537.pdf"
+        },
+        {
+          "docket": "21-1484",
+          "case": "Arizona v. Navajo Nation",
+          "citation": "599 U.S. 555",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r44_54l8.pdf"
+        },
+        {
+          "docket": "21-857",
+          "case": "Jones v. Hendrix",
+          "citation": "599 U.S. 465",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r42_2b35.pdf"
+        },
+        {
+          "docket": "22-49",
+          "case": "Lora v. United States",
+          "citation": "599 U.S. 453",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r41_2bo2.pdf"
+        },
+        {
+          "docket": "21-1052",
+          "case": "United States ex rel. Polansky v. Executive Health Resources, Inc.",
+          "citation": "599 U.S. 419",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r40_q8l1.pdf"
+        },
+        {
+          "docket": "22-227",
+          "case": "Lac du Flambeau Band of Lake Superior Chippewa Indians v. Coughlin",
+          "citation": "599 U.S. 382",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r39_3204.pdf"
+        },
+        {
+          "docket": "21-806",
+          "case": "Health and Hospital Corporation of Marion Cty. v. Talevski",
+          "citation": "599 U.S. 166",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r36_feah.pdf"
+        },
+        {
+          "docket": "22-148",
+          "case": "Jack Daniel’s Properties, Inc. v. VIP Products LLC",
+          "citation": "599 U.S. 140",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r35_3f14.pdf"
+        },
+        {
+          "docket": "21-1086",
+          "case": "Allen v. Milligan",
+          "citation": "599 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/599us1r33_dc8f.pdf"
+        },
+        {
+          "docket": "21-1449",
+          "case": "Glacier Northwest, Inc. v. Teamsters",
+          "citation": "598 U.S. 771",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r32_ca7d.pdf"
+        },
+        {
+          "docket": "22-200",
+          "case": "Slack Technologies, LLC v. Pirani",
+          "citation": "598 U.S. 759",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r31_5h26.pdf"
+        },
+        {
+          "docket": "21-1326",
+          "case": "United States ex rel. Schutte v. Supervalu Inc.",
+          "citation": "598 U.S. 739",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r30_g2bh.pdf"
+        },
+        {
+          "docket": "22-210",
+          "case": "Dupree v. Younger",
+          "citation": "598 U.S. 729",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r29_k5fm.pdf"
+        },
+        {
+          "docket": "21-454",
+          "case": "Sackett v. EPA",
+          "citation": "598 U.S. 651",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r28_hgcj.pdf"
+        },
+        {
+          "docket": "22-166",
+          "case": "Tyler v. Hennepin County",
+          "citation": "598 U.S. 631",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r27_aplc.pdf"
+        },
+        {
+          "docket": "22-714",
+          "case": "Calcutt v. FDIC",
+          "citation": "598 U.S. 623",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r26_feag.pdf"
+        },
+        {
+          "docket": "21-1333",
+          "case": "Gonzalez v. Google LLC",
+          "citation": "598 U.S. 617",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r25_i32j.pdf"
+        },
+        {
+          "docket": "21-757",
+          "case": "Amgen Inc. v. Sanofi",
+          "citation": "598 U.S. 594",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r24_m6hn.pdf"
+        },
+        {
+          "docket": "21-869",
+          "case": "Andy Warhol Foundation for Visual Arts, Inc. v. Goldsmith",
+          "citation": "598 U.S. 508",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r23_c0n2.pdf"
+        },
+        {
+          "docket": "21-1496",
+          "case": "Twitter, Inc. v. Taamneh",
+          "citation": "598 U.S. 471",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r22_hejm.pdf"
+        },
+        {
+          "docket": "21-1454",
+          "case": "Ohio Adjutant General’s Dept. v. FLRA",
+          "citation": "598 U.S. 449",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r21_5425.pdf"
+        },
+        {
+          "docket": "21-1599",
+          "case": "Polselli v. IRS",
+          "citation": "598 U.S. 432",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r20_b07d.pdf"
+        },
+        {
+          "docket": "22-96",
+          "case": "Financial Oversight and Management Bd. for P. R. v. Centro De Periodismo Investigativo, Inc.",
+          "citation": "598 U.S. 339",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r17_c0nd.pdf"
+        },
+        {
+          "docket": "21-1158",
+          "case": "Percoco v. United States",
+          "citation": "598 U.S. 319",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us2r16_4gdj.pdf"
+        },
+        {
+          "docket": "21-1450",
+          "case": "Turkiye Halk Bankasi A.S. v. United States",
+          "citation": "598 U.S. 264",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r13_3e04.pdf"
+        },
+        {
+          "docket": "21-442",
+          "case": "Reed v. Goertz",
+          "citation": "598 U.S. 230",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r12_l5gm.pdf"
+        },
+        {
+          "docket": "21-86",
+          "case": "Axon Enterprise, Inc. v. FTC",
+          "citation": "598 U.S. 175",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r10_febh.pdf"
+        },
+        {
+          "docket": "21-1164",
+          "case": "Wilkins v. United States",
+          "citation": "598 U.S. 152",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r9_8mjp.pdf"
+        },
+        {
+          "docket": "21-887",
+          "case": "Luna Perez v. Sturgis Public Schools",
+          "citation": "598 U.S. 142",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r8_limq.pdf"
+        },
+        {
+          "docket": "21-908",
+          "case": "Bartenwerfer v. Buckley",
+          "citation": "598 U.S. 69",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r5_1b72.pdf"
+        },
+        {
+          "docket": "21-984",
+          "case": "Helix Energy Solutions Group, Inc. v. Hewitt",
+          "citation": "598 U.S. 39",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r4_1a7d.pdf"
+        },
+        {
+          "docket": "21-846",
+          "case": "Cruz v. Arizona",
+          "citation": "598 U.S. 17",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r3_j4ek.pdf"
+        },
+        {
+          "docket": "21-1397",
+          "case": "In re Grand Jury",
+          "citation": "598 U.S. 15",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r2_d18e.pdf"
+        },
+        {
+          "docket": "21-432",
+          "case": "Arellano v. McDonough",
+          "citation": "598 U.S. 1",
+          "reason": [],
+          "source_url": "https://www.supremecourt.gov/opinions/22pdf/598us1r1_3e04.pdf"
+        }
+      ],
+      "usable_cases": 1,
+      "chunks": 11,
+      "majority_extracted": 47
+    },
+    "17": {
+      "index_url": "https://www.supremecourt.gov/opinions/slipopinion/17",
+      "index_sha256": "ab5f8d224c9fbf6e523613b259a5285072bbd63b3acf8163b491755adba146b4",
+      "index_rows_in_date_window": 56,
+      "skipped_existing_cold_or_base": 0,
+      "pdf_groups": 4,
+      "download_failures": [
+        {
+          "pdf_url": "https://www.supremecourt.gov/opinions/preliminaryprint/585US2PP_final.pdf",
+          "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+        },
+        {
+          "pdf_url": "https://www.supremecourt.gov/opinions/preliminaryprint/585US1PP_final.pdf",
+          "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+        },
+        {
+          "pdf_url": "https://www.supremecourt.gov/opinions/preliminaryprint/584US2PP_final.pdf",
+          "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+        },
+        {
+          "pdf_url": "https://www.supremecourt.gov/opinions/preliminaryprint/584US1PP_final.pdf",
+          "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+        }
+      ],
+      "missing_majority_marker": [],
+      "unclassified": [],
+      "usable_cases": 0,
+      "chunks": 0
+    }
+  },
+  "duplicate_existing": 1,
+  "cases_parsed": 0,
+  "majority_extracted": 0,
+  "majority_marker_missing": 212,
+  "domain_usable": 7,
+  "unclassified": 310,
+  "chunks": 34,
+  "domain": {
+    "criminal": 23,
+    "family": 11,
+    "both": 0
+  },
+  "retrieved_at": "2026-12-09T11:40:18.767085+00:00",
+  "robots_check": {
+    "url": "https://www.supremecourt.gov/robots.txt",
+    "sha256": "c7fde595e2d892d1d6e05ba9273c97e84b837a2259675baa7ce449c7e6ba2a22",
+    "matched_agent_groups": [
+      [
+        "*"
+      ]
+    ],
+    "matched_disallow_paths": [
+      "/images/",
+      "/rss/",
+      "/cdn/"
+    ],
+    "crawl_delay_seconds": 1.0,
+    "retrieved_at": "2026-12-09T11:40:18.767085+00:00",
+    "requested_paths_checked": [
+      "https://www.supremecourt.gov/opinions/slipopinion/17",
+      "https://www.supremecourt.gov/opinions/preliminaryprint/585US2PP_final.pdf",
+      "https://www.supremecourt.gov/opinions/preliminaryprint/585US1PP_final.pdf",
+      "https://www.supremecourt.gov/opinions/preliminaryprint/584US2PP_final.pdf",
+      "https://www.supremecourt.gov/opinions/preliminaryprint/584US1PP_final.pdf"
+    ]
+  },
+  "source": "Supreme Court of the United States",
+  "source_terms_url": "https://www.supremecourt.gov/robots.txt",
+  "requested_decision_window": {
+    "from": "2018-01-01",
+    "through": "2026-12-31"
+  },
+  "term_range": [
+    2017,
+    2017
+  ],
+  "output": "data/legal_corpus/pending_official/scotus_2018_2026/scotus-2018-2026-domain-majorities.jsonl",
+  "rights_check": "No separate website license located. The official Court Reporter note says the syllabus is prepared for convenience and constitutes no part of the opinion; only opinion-of-the-Court text is staged. Federal judicial opinions are treated as public-domain texts.",
+  "robots_note": "robots.txt allows wildcard access to /opinions/; its only wildcard-disallowed paths are /images/, /rss/, /cdn/ and it specifies crawl-delay: 1 second."
+}

@@ -1,0 +1,1151 @@
+Opinion of the Court 
+Justice Kennedy announced the judgment of the Court 
+and delivered the opinion of the Court with respect to Parts 
+I, II–B–1, and II–C, and an opinion with respect to Parts II– 
+A, II–B–2, II–B–3, and III, in which The Chief Justice 
+and Justice Thomas join. 
+Petitioners in this case, or the persons on whose behalf 
+petitioners now assert claims, allegedly were injured or 
+killed by terrorist acts committed abroad. Those terrorist 
+acts, it is contended, were in part caused or facilitated by a 
+foreign corporation. Petitioners now seek to impose liabil-
+ity on the foreign corporation for the conduct of its human 
+agents, including its then-chairman and other high-ranking 
+management offcials. The suits were fled in a United 
+States District Court under the Alien Tort Statute, com-
+monly referred to as the ATS. See 28 U. S. C. § 1350. 
+The foreign corporation charged with liability in these 
+ATS suits is Arab Bank, PLC; and it is respondent here. 
+Some of Arab Bank's offcials, it is alleged, allowed the bank 
+to be used to transfer funds to terrorist groups in the Middle 
+East, which in turn enabled or facilitated criminal acts of 
+terrorism, causing the deaths or injuries for which petition-
+ers now seek compensation. Petitioners seek to prove Arab 
+Bank helped the terrorists receive the moneys in part by 
+means of currency clearances and bank transactions passing 
+through its New York City offces, all by means of elec-
+tronic transfers. 
+It is assumed here that those individuals who inficted 
+death or injury by terrorism committed crimes in violation 
+of well-settled, fundamental precepts of international law, 
+precepts essential for basic human-rights protections. It is 
+assumed as well that individuals who knowingly and pur-
+posefully facilitated banking transactions to aid, enable, or 
+facilitate the terrorist acts would themselves be committing 
+crimes under the same international-law prohibitions. 
+and for the Chamber of Commerce of the United States of America et al. 
+by Jonathan D. Hacker and Anton Metlitsky. 
+Cite as: 584 U. S. 241 (2018) 249 
+Opinion of the Court 
+Petitioners contend that international and domestic laws 
+impose responsibility and liability on a corporation if its 
+human agents use the corporation to commit crimes in viola-
+tion of international laws that protect human rights. The 
+question here is whether the Judiciary has the authority, in 
+an ATS action, to make that determination and then to en-
+force that liability in ATS suits, all without any explicit 
+authorization from Congress to do so. 
+The answer turns upon the proper interpretation and im-
+plementation of the ATS. The statute provides: “The dis-
+trict courts shall have original jurisdiction of any civil action 
+by an alien for a tort only, committed in violation of the law 
+of nations or a treaty of the United States.” § 1350. The 
+Court must frst ask whether the law of nations imposes lia-
+bility on corporations for human-rights violations committed 
+by its employees. The Court must also ask whether it has 
+authority and discretion in an ATS suit to impose liability on 
+a corporation without a specifc direction from Congress to 
+do so. 
+I 
+A 
+Petitioners are plaintiffs in fve ATS lawsuits fled against 
+Arab Bank in the United States District Court for the East-
+ern District of New York. The suits were fled between 
+2004 and 2010. 
+A signifcant majority of the plaintiffs in these lawsuits— 
+about 6,000 of them—are foreign nationals whose claims 
+arise under the ATS. These foreign nationals are petition-
+ers here. They allege that they or their family members 
+were injured by terrorist attacks in the Middle East over 
+a 10-year period. Two of the fve lawsuits also included 
+claims brought by American nationals under the Anti-
+terrorism Act of 1990, 18 U. S. C. § 2333(a), but those claims 
+are not at issue. 
+Arab Bank is a major Jordanian fnancial institution with 
+branches throughout the world, including in New York. Ac-
+250 JESNER v. ARAB BANK, PLC 
+Opinion of the Court 
+cording to the Kingdom of Jordan, Arab Bank “accounts for 
+between one-ffth and one-third of the total market capital-
+ization of the Amman Stock Exchange.” Brief for Hashem-
+ite Kingdom of Jordan as Amicus Curiae 2. Petitioners al-
+lege that Arab Bank helped fnance attacks by Hamas 
+andother terrorist groups. Among other claims, petitioners 
+allege that Arab Bank maintained bank accounts for terror-
+ists and their front groups and allowed the accounts to be 
+used to pay the families of suicide bombers. 
+Most of petitioners' allegations involve conduct that oc-
+curred in the Middle East. Yet petitioners allege as well 
+that Arab Bank used its New York branch to clear dollar-
+denominated transactions through the Clearing House Inter-
+bank Payments System. That elaborate system is com-
+monly referred to as CHIPS. It is alleged that some of 
+these CHIPS transactions benefted terrorists. 
+Foreign banks often use dollar-clearing transactions to fa-
+cilitate currency exchanges or to make payments in dollars 
+from one foreign bank account to another. Arab Bank and 
+certain amici point out that CHIPS transactions are enor-
+mous both in volume and in dollar amounts. The transac-
+tions occur predominantly in the United States but are used 
+by major banks both in the United States and abroad. The 
+CHIPS system is used for dollar-denominated transactions 
+and for transactions where the dollar is used as an intermedi-
+ate currency to facilitate a currency exchange. Brief for In-
+stitute of International Bankers as Amicus Curiae 12–13, 
+and n. 8. In New York each day, on average, about 440,000 
+of these transfers occur, in dollar amounts totaling about $1.5 
+trillion. Id., at 14. The “clearance activity is an entirely 
+mechanical function; it occurs without human intervention in 
+the proverbial `blink of an eye.' ” Ibid. There seems to be 
+no dispute that the speed and volume of these transactions 
+are such that individual supervision is simply not a systemic 
+reality. As noted below, substantial regulations govern 
+these transactions, both in the United States and in Jordan. 
+Cite as: 584 U. S. 241 (2018) 251 
+Opinion of the Court 
+In addition to the dollar-clearing transactions, petitioners 
+allege that Arab Bank's New York branch was used to laun-
+der money for the Holy Land Foundation for Relief and De-
+velopment (HLF), a Texas-based charity that petitioners 
+sayis affliated with Hamas. According to petitioners, Arab 
+Bank used its New York branch to facilitate the transfer of 
+funds from HLF to the bank accounts of terrorist-affliated 
+charities in the Middle East. 
+During the pendency of this litigation, there was an unre-
+lated case that also implicated the issue whether the ATS is 
+applicable to suits in this country against foreign corpora-
+tions. See Kiobel v. Royal Dutch Petroleum Co., 621 F. 3d 
+111 (CA2 2010). That suit worked its way through the trial 
+court and the Court of Appeals for the Second Circuit. The 
+Kiobel litigation did not involve banking transactions. Its 
+allegations were that holding companies incorporated in the 
+Netherlands and the United Kingdom had, through a Nige-
+rian subsidiary, aided and abetted the Nigerian Government 
+in human-rights abuses. Id., at 123. In Kiobel, the Court 
+of Appeals held that the ATS does not extend to suits against 
+corporations. Id., at 120. This Court granted certiorari. 
+Kiobel v. Royal Dutch Petroleum Co., 565 U. S. 961 (2011). 
+After additional briefng and reargument, this Court held 
+that, given all the circumstances, the suit could not be main-
+tained under the ATS. Kiobel v. Royal Dutch Petroleum 
+Co., 569 U. S. 108, 114, 124–125 (2013). The rationale of the 
+holding, however, was not that the ATS does not extend to 
+suits against foreign corporations. That question was left 
+unresolved. The Court ruled, instead, that “all the relevant 
+conduct took place outside the United States.” Id., at 124. 
+Dismissal of the action was required based on the presump-
+tion against extraterritorial application of statutes. 
+So while this Court in Kiobel affrmed the ruling that the 
+action there could not be maintained, it did not address the 
+broader holding of the Court of Appeals that dismissal was 
+required because corporations may not be sued under the 
+252 JESNER v. ARAB BANK, PLC 
+Opinion of the Court 
+ATS. Still, the courts of the Second Circuit deemed that 
+broader holding to be binding precedent. As a consequence, 
+in the instant case the District Court dismissed petitioners'-
+ATS claims based on the earlier Kiobel holding in the Court 
+of Appeals; and on review of the dismissal order the Court of 
+Appeals, also adhering to its earlier holding, affrmed. In re 
+Arab Bank, PLC Alien Tort Statute Litigation, 808 F. 3d 
+144 (2015). This Court granted certiorari in the instant 
+case. 581 U. S. 904 (2017). 
+Since the Court of Appeals relied on its Kiobel holding in 
+the instant case, it is instructive to begin with an analysis of 
+that decision. The majority opinion in Kiobel, written by 
+Judge Cabranes, held that the ATS does not apply to alleged 
+international-law violations by a corporation. 621 F. 3d, at 
+120. Judge Cabranes relied in large part on the fact that 
+international criminal tribunals have consistently limited 
+their jurisdiction to natural persons. Id., at 132–137. 
+Judge Leval fled a separate opinion. He concurred in the 
+judgment on other grounds but disagreed with the proposi-
+tion that the foreign corporation was not subject to suit 
+under the ATS. Id., at 196. Judge Leval conceded that “in-
+ternational law, of its own force, imposes no liabilities on cor-
+porations or other private juridical entities.” Id., at 186. 
+But he reasoned that corporate liability for violations of in-
+ternational law is an issue of “civil compensatory liability” 
+that international law leaves to individual nations. Ibid. 
+Later decisions in the Courts of Appeals for the Seventh, 
+Ninth, and District of Columbia Circuits agreed with Judge 
+Leval and held that corporations can be subject to suit under 
+the ATS. See Flomo v. Firestone Nat. Rubber Co., 643 F. 3d 
+1013, 1017–1021 (CA7 2011); Doe I v. Nestle USA, Inc., 766 
+F. 3d 1013, 1020–1022 (CA9 2014); Doe VIII v. Exxon Mobil 
+Corp., 654 F. 3d 11, 40–55 (CADC 2011), vacated on other 
+grounds, 527 Fed. Appx. 7 (CADC 2013). The respective 
+opinions by Judges Cabranes and Leval are scholarly and 
+extensive, providing signifcant guidance for this Court in 
+the case now before it. 
+Cite as: 584 U. S. 241 (2018) 253 
+Opinion of the Court 
+With this background, it is now proper to turn to the his-
+tory of the ATS and the decisions interpreting it. 
+B 
+Under the Articles of Confederation, the Continental Con-
+gress lacked authority to “ `cause infractions of treaties, or 
+of the law of nations to be punished.' ” Sosa v. Alvarez-
+Machain, 542 U. S. 692, 716 (2004) (quoting J. Madison, Jour-
+nal of the Constitutional Convention 60 (E. Scott ed. 1893)). 
+The Continental Congress urged the States to authorize 
+suits for damages sustained by foreign citizens as a result of 
+violations of international law; but the state courts' vindica-
+tion of the law of nations remained unsatisfactory. Con-
+cerns with the consequent international-relations tensions 
+“persisted through the time of the Constitutional Conven-
+tion.” 542 U. S., at 717. 
+Under the Articles of Confederation, the inability of the 
+central government to ensure adequate remedies for foreign 
+citizens caused substantial foreign-relations problems. In 
+1784, the French Minister lodged a protest with the Conti-
+nental Congress after a French adventurer, the Chevalier de 
+Longchamps, assaulted the Secretary of the French Legation 
+in Philadelphia. See Kiobel, 569 U. S., at 120. A few years 
+later, a New York constable caused an international incident 
+when he entered the house of the Dutch Ambassador and 
+arrested one of his servants. Ibid. Under the Articles of 
+Confederation, there was no national forum available to re-
+solve disputes like these under any binding laws that were 
+or could be enacted or enforced by a central government. 
+The Framers addressed these matters at the 1787 Phila-
+delphia Convention; and, as a result, Article III of the Con-
+stitution extends the federal judicial power to “all Cases af-
+fecting Ambassadors, other public ministers and Consuls,” 
+and “to controversies . . . between a State, or the Citizens 
+thereof, and foreign States, Citizens, or Subjects.” § 2. 
+The First Congress passed a statute to implement these pro-
+visions: The Judiciary Act of 1789 authorized federal jurisdic-
+254 JESNER v. ARAB BANK, PLC 
+Opinion of the Court 
+tion over suits involving disputes between aliens and United 
+States citizens and suits involving diplomats. §§ 9, 11, 1 
+Stat. 76–79. 
+The Judiciary Act also included what is now the statute 
+known as the ATS. § 9, id., at 76. As noted, the ATS is 
+central to this case and its brief text bears repeating. Its 
+full text is: “The district courts shall have original jurisdic-
+tion of any civil action by an alien for a tort only, committed 
+in violation of the law of nations or a treaty of the United 
+States.” 28 U. S. C. § 1350. 
+The ATS is “strictly jurisdictional” and does not by its own 
+terms provide or delineate the defnition of a cause of action 
+for violations of international law. Sosa, 542 U. S., at 713– 
+714. But the statute was not enacted to sit on a shelf 
+awaiting further legislation. Id., at 714. Rather, Congress 
+enacted it against the backdrop of the general common law, 
+which in 1789 recognized a limited category of “torts in vio-
+lation of the law of nations.” Ibid. 
+In the 18th century, international law primarily governed 
+relationships between and among nation-states, but in a few 
+instances it governed individual conduct occurring outside 
+national borders (for example, “disputes relating to prizes, 
+to shipwrecks, to hostages, and ransom bills”). Id., at 714– 
+715 (internal quotation marks omitted). There was, further-
+more, a narrow domain in which “rules binding individuals 
+for the beneft of other individuals overlapped with” the 
+rules governing the relationships between nation-states. 
+Id., at 715. As understood by Blackstone, this domain in-
+cluded “three specifc offenses against the law of nations ad-
+dressed by the criminal law of England: violation of safe 
+conducts, infringement of the rights of ambassadors, and pi-
+racy.” Ibid. (citing 4 W. Blackstone, Commentaries on the 
+Laws of England 68 (1769)). “It was this narrow set of vio-
+lations of the law of nations, admitting of a judicial remedy 
+and at the same time threatening serious consequences in 
+international affairs, that was probably on the minds of the 
+men who drafted the ATS.” 542 U. S., at 715. 
+Cite as: 584 U. S. 241 (2018) 255 
+Opinion of the Court 
+This history teaches that Congress drafted the ATS “to 
+furnish jurisdiction for a relatively modest set of actions al-
+leging violations of the law of nations.” Id., at 720. The 
+principal objective of the statute, when frst enacted, was to 
+avoid foreign entanglements by ensuring the availability of 
+a federal forum where the failure to provide one might cause 
+another nation to hold the United States responsible for an 
+injury to a foreign citizen. See id., at 715–719; Kiobel, 569 
+U. S., at 123–124. 
+Over the frst 190 years or so after its enactment, the ATS 
+was invoked but a few times. Yet with the evolving recog-
+nition—for instance, in the Nuremberg trials after World 
+War II—that certain acts constituting crimes against human-
+ity are in violation of basic precepts of international law, 
+courts began to give some redress for violations of interna-
+tional human-rights protections that are clear and unambigu-
+ous. In the modern era this began with the decision of the 
+Court of Appeals for the Second Circuit in Filartiga v. Pena-
+Irala, 630 F. 2d 876 (1980). 
+In Filartiga, it was alleged that a young man had been 
+tortured and murdered by Paraguayan police offcers, and 
+that an offcer named Pena-Irala was one of the supervisors 
+and perpetrators. Some members of the victim's family 
+were in the United States on visas. When they discovered 
+that Pena-Irala himself was living in New York, they fled 
+suit against him. The action, seeking damages for the suf-
+fering and death he allegedly had caused, was fled in the 
+United States District Court for the Eastern District of New 
+York. The Court of Appeals found that there was jurisdic-
+tion under the ATS. For this holding it relied upon the uni-
+versal acknowledgment that acts of offcial torture are con-
+trary to the law of nations. Id., at 890. This Court did not 
+review that decision. 
+In the midst of debates in the courts of appeals over 
+whether the court in Filartiga was correct in holding that 
+plaintiffs could bring ATS actions based on modern human-
+rights laws absent an express cause of action created by an 
+256 JESNER v. ARAB BANK, PLC 
+Opinion of the Court 
+additional statute, Congress enacted the Torture Victim Pro-
+tection Act of 1991 (TVPA), 106 Stat. 73, note following 28 
+U. S. C. § 1350. H. R. Rep. No. 102–367, pp. 3–4 (1991) (H. R. 
+Rep.) (citing Tel-Oren v. Libyan Arab Republic, 726 F. 2d 
+774 (CADC 1984)); S. Rep. No. 102–249, pp. 3–5 (1991) 
+(S. Rep.) (same). The TVPA—which is codifed as a note 
+following the ATS—creates an express cause of action for 
+victims of torture and extrajudicial killing in violation of in-
+ternational law. 
+After Filartiga and the TVPA, ATS lawsuits became more 
+frequent. Modern ATS litigation has the potential to in-
+volve large groups of foreign plaintiffs suing foreign corpora-
+tions in the United States for alleged human-rights viola-
+tions in other nations. For example, in Kiobel the plaintiffs 
+were Nigerian nationals who sued Dutch, British, and Nige-
+rian corporations for alleged crimes in Nigeria. 569 U. S., 
+at 111–112. The extent and scope of this litigation in United 
+States courts have resulted in criticism here and abroad. 
+See id., at 124 (noting objections to ATS litigation by Canada, 
+Germany, Indonesia, Papua New Guinea, South Africa, Swit-
+zerland, and the United Kingdom). 
+In Sosa, the Court considered the question whether courts 
+may recognize new, enforceable international norms in ATS 
+lawsuits. 542 U. S., at 730–731. The Sosa Court acknowl-
+edged the decisions made in Filartiga and similar cases; and 
+it held that in certain narrow circumstances courts may rec-
+ognize a common-law cause of action for claims based on 
+the present-day law of nations, in addition to the “historical 
+paradigms familiar when § 1350 was enacted.” 542 U. S., 
+at 732. The Court was quite explicit, however, in holding 
+that ATS litigation implicates serious separation-of-powers 
+and foreign-relations concerns. Id., at 727–728. Thus, 
+ATS claims must be “subject to vigilant doorkeeping.” Id., 
+at 729. 
+This Court next addressed the ATS in Kiobel, the case 
+already noted. There, this Court held that “the presump-
+tion against extraterritoriality applies to claims under the 
+Cite as: 584 U. S. 241 (2018) 257 
+Opinion of Kennedy, J. 
+ATS, and that nothing in the statute rebuts the presump-
+tion.” 569 U. S., at 124. The Court added that “even where 
+the claims touch and concern the territory of the United 
+States, they must do so with suffcient force to displace 
+the presumption against extraterritorial application.” Id., 
+at 124–125. 
+II 
+With these principles in mind, this Court now must decide 
+whether common-law liability under the ATS extends to a 
+foreign corporate defendant. It could be argued, under the 
+Court's holding in Kiobel, that even if, under accepted princi-
+ples of international law and federal common law, corpora-
+tions are subject to ATS liability for human-rights crimes 
+committed by their human agents, in this case the activities 
+of the defendant corporation and the alleged actions of its 
+employees have insuffcient connections to the United States 
+to subject it to jurisdiction under the ATS. Various amici 
+urge this as a rationale to affrm here, while the Government 
+argues that the Court should remand this case so the Court 
+of Appeals can address the issue in the frst instance. There 
+are substantial arguments on both sides of that question; but 
+it is not the question on which this Court granted certiorari, 
+nor is it the question that has divided the Courts of Appeals. 
+The question whether foreign corporations are subject to 
+liability under the ATS should be addressed; for, if there is 
+no liability for Arab Bank, the lengthy and costly litigation 
+concerning whether corporate contacts like those alleged 
+here suffce to impose liability would be pointless. In addi-
+tion, a remand to the Court of Appeals would require pro-
+longing litigation that already has caused signifcant diplo-
+matic tensions with Jordan for more than a decade. So it is 
+proper for this Court to decide whether corporations, or at 
+least foreign corporations, are subject to liability in an ATS 
+suit fled in a United States district court. 
+Before recognizing a common-law action under the ATS, 
+federal courts must apply the test announced in Sosa. An 
+initial, threshold question is whether a plaintiff can demon-
+258 JESNER v. ARAB BANK, PLC 
+Opinion of Kennedy, J. 
+strate that the alleged violation is “of a norm that is specifc, 
+universal, and obligatory.” 542 U. S., at 732 (internal quota-
+tion marks omitted). And even assuming that, under inter-
+national law, there is a specifc norm that can be controlling, 
+it must be determined further whether allowing this case to 
+proceed under the ATS is a proper exercise of judicial dis-
+cretion, or instead whether caution requires the political 
+branches to grant specifc authority before corporate liability 
+can be imposed. See id., at 732–733, and nn. 20–21. “[T]he 
+potential implications for the foreign relations of the United 
+States of recognizing such causes should make courts partic-
+ularly wary of impinging on the discretion of the Legislative 
+and Executive Branches in managing foreign affairs.” Id., 
+at 727. 
+It must be said that some of the considerations that per-
+tain to determining whether there is a specifc, universal, 
+and obligatory norm that is established under international 
+law are applicable as well in determining whether deference 
+must be given to the political branches. For instance, the 
+fact that the charters of some international tribunals and the 
+provisions of some congressional statutes addressing inter-
+national human-rights violations are specifcally limited to 
+individual wrongdoers, and thus foreclose corporate liability, 
+has signifcant bearing both on the content of the norm being 
+asserted and the question whether courts should defer to 
+Congress. The two inquiries inform each other and are, to 
+that extent, not altogether discrete. 
+With that introduction, it is proper now to turn frst to the 
+question whether there is an international-law norm impos-
+ing liability on corporations for acts of their employees that 
+contravene fundamental human rights. 
+A 
+Petitioners and Arab Bank disagree as to whether corpo-
+rate liability is a question of international law or only a ques-
+tion of judicial authority and discretion under domestic law. 
+Cite as: 584 U. S. 241 (2018) 259 
+Opinion of Kennedy, J. 
+The dispute centers on a footnote in Sosa. In the course of 
+holding that international norms must be “suffciently def-
+nite to support a cause of action,” the Court in Sosa noted 
+that a “related consideration is whether international law ex-
+tends the scope of liability for a violation of a given norm to 
+the perpetrator being sued, if the defendant is a private 
+actor such as a corporation or individual.” Id., at 732, and 
+n. 20. 
+In the Court of Appeals' decision in Kiobel, the majority 
+opinion by Judge Cabranes interpreted footnote 20 to mean 
+that corporate defendants may be held liable under the ATS 
+only if there is a specifc, universal, and obligatory norm that 
+corporations are liable for violations of international law. 
+621 F. 3d, at 127. In Judge Cabranes' view, “[i]nternational 
+law is not silent on the question of the subjects of interna-
+tional law—that is, those that, to varying extents, have legal 
+status, personality, rights, and duties under international 
+law,” “[n]or does international law leave to individual States 
+the responsibility of defning those subjects.” Id., at 126 
+(internal quotation marks omitted). There is considerable 
+force and weight to the position articulated by Judge Ca-
+branes. And, assuming the Court of Appeals was correct 
+that under Sosa corporate liability is a question of interna-
+tional law, there is an equally strong argument that petition-
+ers cannot satisfy the high bar of demonstrating a specifc, 
+universal, and obligatory norm of liability for corporations. 
+Indeed, Judge Leval agreed with the conclusion that interna-
+tional law does “not provide for any form of liability of corpo-
+rations.” Kiobel, 621 F. 3d, at 186. 
+1 
+In modern times, there is no doubt, of course, that “the 
+international community has come to recognize the common 
+danger posed by the fagrant disregard of basic human 
+rights,” leading “the nations of the world to recognize that 
+respect for fundamental human rights is in their individual 
+260 JESNER v. ARAB BANK, PLC 
+Opinion of Kennedy, J. 
+and collective interest.” Filartiga, 630 F. 2d, at 890. That 
+principle and commitment support the conclusion that 
+human-rights norms must bind the individual men and 
+women responsible for committing humanity's most terrible 
+crimes, not just nation-states in their interactions with one 
+another. “The singular achievement of international law 
+since the Second World War has come in the area of human 
+rights,” where international law now imposes duties on indi-
+viduals as well as nation-states. Kiobel, 621 F. 3d, at 118. 
+It does not follow, however, that current principles of 
+international law extend liability—civil or criminal—for 
+human-rights violations to corporations or other artifcial 
+entities. This is confrmed by the fact that the charters of 
+respective international criminal tribunals often exclude cor-
+porations from their jurisdictional reach. 
+The Charter for the Nuremberg Tribunal, created by the 
+Allies after World War II, provided that the Tribunal had 
+jurisdiction over natural persons only. See Agreement for 
+Prosecution and Punishment of Major War Criminals of the 
+European Axis, Art. 6, Aug. 8, 1945, 59 Stat. 1547, E. A. S. 
+No. 472. Later, a United States Military Tribunal prose-
+cuted 24 executives of the German corporation IG Farben. 
+7 Trials of War Criminals Before the Nuernberg Military 
+Tribunals Under Control Council Law No. 10, pp. 11–60 
+(1952) (The Farben Case). Among other crimes, Farben's 
+employees had operated a slave-labor camp at Auschwitz and 
+“knowingly and intentionally manufactured and provided” 
+the poison gas used in the Nazi death chambers. Kiobel, 621 
+F. 3d, at 135. Although the Military Tribunal “used the 
+term `Farben' as descriptive of the instrumentality of cohe-
+sion in the name of which” the crimes were committed, the 
+Tribunal noted that “corporations act through individuals.” 
+8 The Farben Case, at 1153. Farben itself was not held lia-
+ble. See ibid. 
+The jurisdictional reach of more recent international tribu-
+nals also has been limited to “natural persons.” See Statute 
+Cite as: 584 U. S. 241 (2018) 261 
+Opinion of Kennedy, J. 
+of the International Criminal Tribunal for the Former Yugo-
+slavia, S. C. Res. 827 (May 25, 1993), adopting U. N. 
+Secretary-General Rep. Pursuant to Paragraph 2 of Security 
+Council Resolution 808, Art. 6, U. N. Doc. S/25704 (May 3, 
+1993); Statute of the International Tribunal for Rwanda, Art. 
+5, S. C. Res. 955, Art. 5 (Nov. 8, 1994). The Rome Statute 
+of the International Criminal Court, for example, limits that 
+tribunal's jurisdiction to “natural persons.” See Rome Stat-
+ute of the International Criminal Court, Art. 25(1), July 17, 
+1998, 2187 U. N. T. S. 105. The drafters of the Rome Statute 
+considered, but rejected, a proposal to give the International 
+Criminal Court jurisdiction over corporations. Eser, Indi-
+vidual Criminal Responsibility, in 1 Rome Statute of the In-
+ternational Criminal Court 767, 778–779 (A. Cassese et al. 
+eds. 2002). 
+The international community's conscious decision to limit 
+the authority of these international tribunals to natural per-
+sons counsels against a broad holding that there is a specifc, 
+universal, and obligatory norm of corporate liability under 
+currently prevailing international law. 
+2 
+In light of the sources just discussed, the sources petition-
+ers rely on to support their contention that liability for cor-
+porations is well established as a matter of international law 
+lend weak support to their position. 
+Petitioners frst point to the International Convention for 
+the Suppression of the Financing of Terrorism. This Con-
+vention imposes an obligation on “Each State Party” “to en-
+able a legal entity located in its territory or organized under 
+its laws to be held liable when a person responsible for the 
+management or control of that legal entity has, in that capac-
+ity,” violated the Convention. International Convention for 
+the Suppression of the Financing of Terrorism, Dec. 9, 1999, 
+S. Treaty Doc. No. 106–49, 2178 U. N. T. S. 232. But by its 
+terms the Convention imposes its obligations only on nation-
+262 JESNER v. ARAB BANK, PLC 
+Opinion of Kennedy, J. 
+states “to enable” corporations to be held liable in certain 
+circumstances under domestic law. The United States and 
+other nations, including Jordan, may fulfll their obligations 
+under the Convention by adopting detailed regulatory re-
+gimes governing fnancial institutions. See, e. g., 18 U. S. C. 
+§ 2333(a) (private right of action under the Antiterrorism 
+Act); 31 U. S. C. § 5311 et seq. (Bank Secrecy Act); 31 CFR 
+pt. 595 (2017) (Terrorism Sanctions Regulations); Brief for 
+Central Bank of Jordan as Amicus Curiae 5 (describing Jor-
+dan's “comprehensive approach to preventing money laun-
+dering and terrorist fnancing”). The Convention neither 
+requires nor authorizes courts, without congressional au-
+thorization, to displace those detailed regulatory regimes by 
+allowing common-law actions under the ATS. And nothing 
+in the Convention's text requires signatories to hold corpora-
+tions liable in common-law tort actions raising claims under 
+international law. 
+In addition, petitioners and their amici cite a few cases 
+from other nations and the Special Tribunal for Lebanon 
+that, according to petitioners, are examples of corporations 
+being held liable for violations of international law. E. g., 
+Brief for Petitioners 50–51. Yet even assuming that these 
+cases are relevant examples, at most they demonstrate that 
+corporate liability might be permissible under international 
+law in some circumstances. That falls far short of establish-
+ing a specifc, universal, and obligatory norm of corporate 
+liability. 
+It must be remembered that international law is distinct 
+from domestic law in its domain as well as its objectives. 
+International human-rights norms prohibit acts repugnant 
+to all civilized peoples—crimes like genocide, torture, and 
+slavery, that make their perpetrators “enem[ies] of all man-
+kind.” Sosa, 542 U. S., at 732 (internal quotation marks 
+omitted). In the American legal system, of course, corpora-
+tions are often subject to liability for the conduct of their 
+human employees, and so it may seem necessary and natural 
+Cite as: 584 U. S. 241 (2018) 263 
+Opinion of Kennedy, J. 
+that corporate entities are liable for violations of interna-
+tional law under the ATS. It is true, furthermore, that the 
+enormity of the offenses that can be committed against per-
+sons in violation of international human-rights protections 
+can be cited to show that corporations should be subject to 
+liability for the crimes of their human agents. But the in-
+ternational community has not yet taken that step, at least 
+in the specifc, universal, and obligatory manner required by 
+Sosa. Indeed, there is precedent to the contrary in the 
+statement during the Nuremberg proceedings that “[c]rimes 
+against international law are committed by men, not by ab-
+stract entities, and only by punishing individuals who commit 
+such crimes can the provisions of international law be en-
+forced.” The Nurnberg Trial, 6 F. R. D. 69, 110 (1946). 
+Petitioners also contend that international law leaves 
+questions of remedies open for determination under domestic 
+law. As they see it, corporate liability is a remedial consid-
+eration, not a substantive principle that must be supported 
+by a universal and obligatory norm if it is to be implemented 
+under the ATS. According to petitioners, footnote 20 in 
+Sosa does no more than recognize the distinction in interna-
+tional law between state and private actors. But, as just 
+explained, there is a similar distinction in international law 
+between corporations and natural persons. And it is far 
+from obvious why the question whether corporations may be 
+held liable for the international crimes of their employees is 
+a mere question of remedy. 
+In any event, the Court need not resolve the questions 
+whether corporate liability is a question that is governed by 
+international law or, if so, whether international law imposes 
+liability on corporations. There is at least suffcient doubt 
+on the point to turn to Sosa's second question—whether the 
+Judiciary must defer to Congress, allowing it to determine 
+in the frst instance whether that universal norm has been 
+recognized and, if so, whether it is prudent and necessary to 
+direct its enforcement in suits under the ATS. 
+264 JESNER v. ARAB BANK, PLC 
+Opinion of the Court 
+B 
+1 
+Sosa is consistent with this Court's general reluctance to 
+extend judicially created private rights of action. The 
+Court's recent precedents cast doubt on the authority of 
+courts to extend or create private causes of action even in 
+the realm of domestic law, where this Court has “recently 
+and repeatedly said that a decision to create a private right 
+of action is one better left to legislative judgment in the 
+great majority of cases.” 542 U. S., at 727 (citing Correc-
+tional Services Corp. v. Malesko, 534 U. S. 61, 68 (2001); Al-
+exander v. Sandoval, 532 U. S. 275, 286–287 (2001)). That is 
+because “the Legislature is in the better position to consider 
+if the public interest would be served by imposing a new 
+substantive legal liability.” Ziglar v. Abbasi, 582 U. S. 
+120, 136 (2017) (internal quotation marks omitted). Thus, 
+“if there are sound reasons to think Congress might doubt 
+the effcacy or necessity of a damages remedy, . . . courts 
+must refrain from creating the remedy in order to respect 
+the role of Congress.” Id., at 137. 
+This caution extends to the question whether the courts 
+should exercise the judicial authority to mandate a rule that 
+imposes liability upon artifcial entities like corporations. 
+Thus, in Malesko the Court held that corporate defendants 
+may not be held liable in Bivens actions. See Bivens v. Six 
+Unknown Fed. Narcotics Agents, 403 U. S. 388 (1971). 
+Allowing corporate liability would have been a “marked ex-
+tension” of Bivens that was unnecessary to advance its pur-
+pose of holding individual offcers responsible for “engaging 
+in unconstitutional wrongdoing.” Malesko, 534 U. S., at 74. 
+Whether corporate defendants should be subject to suit was 
+“a question for Congress, not us, to decide.” Id., at 72. 
+Neither the language of the ATS nor the precedents inter-
+preting it support an exception to these general principles 
+in this context. In fact, the separation-of-powers concerns 
+Cite as: 584 U. S. 241 (2018) 265 
+Opinion of Kennedy, J. 
+that counsel against courts creating private rights of action 
+apply with particular force in the context of the ATS. See 
+infra, at 270–272. The political branches, not the Judiciary, 
+have the responsibility and institutional capacity to weigh 
+foreign-policy concerns. See Kiobel, 569 U. S., at 116–117. 
+That the ATS implicates foreign relations “is itself a reason 
+for a high bar to new private causes of action for violating 
+international law.” Sosa, supra, at 727. 
+In Sosa, the Court emphasized that federal courts must 
+exercise “great caution” before recognizing new forms of lia-
+bility under the ATS. 542 U. S., at 728. In light of the 
+foreign-policy and separation-of-powers concerns inherent in 
+ATS litigation, there is an argument that a proper applica-
+tion of Sosa would preclude courts from ever recognizing any 
+new causes of action under the ATS. But the Court need 
+not resolve that question in this case. Either way, absent 
+further action from Congress, it would be inappropriate for 
+courts to extend ATS liability to foreign corporations. 
+2 
+Even in areas less fraught with foreign-policy conse-
+quences, the Court looks to analogous statutes for guidance 
+on the appropriate boundaries of judge-made causes of ac-
+tion. See, e. g., Miles v. Apex Marine Corp., 498 U. S. 19, 24 
+(1990); Blue Chip Stamps v. Manor Drug Stores, 421 U. S. 
+723, 736 (1975). Doing so is even more important in the 
+realm of international law, where “the general practice has 
+been to look for legislative guidance before exercising inno-
+vative authority over substantive law.” Sosa, supra, at 726. 
+Here, the logical place to look for a statutory analogy to 
+an ATS common-law action is the TVPA—the only cause of 
+action under the ATS created by Congress rather than the 
+courts. As explained above, Congress drafted the TVPA to 
+“establish an unambiguous and modern basis for a cause of 
+action” under the ATS. H. R. Rep., at 3; S. Rep., at 4. Con-
+gress took care to delineate the TVPA's boundaries. In 
+266 JESNER v. ARAB BANK, PLC 
+Opinion of Kennedy, J. 
+doing so, it could weigh the foreign-policy implications of its 
+rule. Among other things, Congress specifed who may be 
+liable, created an exhaustion requirement, and established a 
+limitations period. Kiobel, 569 U. S., at 117. In Kiobel, the 
+Court recognized that “[e]ach of these decisions carries with 
+it signifcant foreign policy implications.” Ibid. The TVPA 
+refects Congress' considered judgment of the proper struc-
+ture for a right of action under the ATS. Absent a compel-
+ling justifcation, courts should not deviate from that model. 
+The key feature of the TVPA for this case is that it limits 
+liability to “individuals,” which, the Court has held, unam-
+biguously limits liability to natural persons. Mohamad v. 
+Palestinian Authority, 566 U. S. 449, 453–456 (2012). Con-
+gress' decision to exclude liability for corporations in actions 
+brought under the TVPA is all but dispositive of the present 
+case. That decision illustrates that signifcant foreign-policy 
+implications require the courts to draw a careful balance in 
+defning the scope of actions under the ATS. It would be 
+inconsistent with that balance to create a remedy broader 
+than the one created by Congress. Indeed, it “would be re-
+markable to take a more aggressive role in exercising a juris-
+diction that remained largely in shadow for much of the prior 
+two centuries.” Sosa, supra, at 726. 
+According to petitioners, the TVPA is not a useful guide-
+post because Congress limited liability under that statute to 
+“individuals” out of concern for the sovereign immunity of 
+foreign governmental entities, not out of general hesitation 
+about corporate liability under the ATS. The argument 
+seems to run as follows: The TVPA provides a right of action 
+to victims of torture and extrajudicial killing, and under in-
+ternational law those human-rights violations require state 
+action. For a corporation's employees to violate these 
+norms therefore would require the corporation to be an in-
+strumentality of a foreign state or other sovereign entity. 
+That concern is absent, petitioners insist, for crimes that lack 
+a state-action requirement—for example, genocide, slavery, 
+or, in the present case, the fnancing of terrorists. 
+Cite as: 584 U. S. 241 (2018) 267 
+Opinion of Kennedy, J. 
+At least two faws inhere in this argument. First, in Mo-
+hamad the Court unanimously rejected petitioners' account 
+of the TVPA's legislative history. 566 U. S., at 453, 458–460. 
+The Court instead read that history to demonstrate that 
+Congress acted to exclude all corporate entities, not just the 
+sovereign ones. Id., at 459–460 (citing Hearing and Markup 
+on H. R. 1417 before the House Committee on Foreign Af-
+fairs and Its Subcommittee on Human Rights and Interna-
+tional Organizations, 100th Cong., 2d Sess., 87–88 (1988)); see 
+also 566 U. S., at 461–462 (Breyer, J., concurring). Second, 
+even for international-law norms that do not require state 
+action, plaintiffs can still use corporations as surrogate de-
+fendants to challenge the conduct of foreign governments. 
+In Kiobel, for example, the plaintiffs sought to hold a corpo-
+rate defendant liable for “aiding and abetting the Nigerian 
+Government in committing,” among other things, “crimes 
+against humanity.” 569 U. S., at 114; see also, e. g., Sarei v. 
+Rio Tinto, PLC, 671 F. 3d 736, 761–763 (CA9 2011) (en banc) 
+(corporate defendant allegedly used Papua New Guinea's mil-
+itary to commit genocide), vacated and remanded, 569 U. S. 
+945 (2013). 
+Petitioners contend that, instead of the TVPA, the most 
+analogous statute here is the Antiterrorism Act. That Act 
+does permit suits against corporate entities. See 18 U. S. C. 
+§§ 2331(3), 2333(d)(2). In fact, in these suits some of the for-
+eign plaintiffs joined their claims to those of United States 
+nationals suing Arab Bank under the Antiterrorism Act. 
+But the Antiterrorism Act provides a cause of action only to 
+“national[s] of the United States” and their “estate, survi-
+vors, or heirs.” § 2333(a). In contrast, the ATS is available 
+only for claims brought by “an alien.” 28 U. S. C. § 1350. A 
+statute that excludes foreign nationals (with the possible ex-
+ception of foreign survivors or heirs) is an inapt analogy for 
+a common-law cause of action that provides a remedy for 
+foreign nationals only. 
+To the extent, furthermore, that the Antiterrorism Act is 
+relevant, it suggests that there should be no common-law 
+268 JESNER v. ARAB BANK, PLC 
+Opinion of Kennedy, J. 
+action under the ATS for allegations like petitioners'. Oth-
+erwise, foreign plaintiffs could bypass Congress' express lim-
+itations on liability under the Antiterrorism Act simply by 
+bringing an ATS lawsuit. The Antiterrorism Act, as men-
+tioned above, is part of a comprehensive statutory and regu-
+latory regime that prohibits terrorism and terrorism fnanc-
+ing. The detailed regulatory structures prescribed by 
+Congress and the federal agencies charged with oversight of 
+fnancial institutions refect the careful deliberation of the 
+political branches on when, and how, banks should be held 
+liable for the fnancing of terrorism. It would be inappropri-
+ate for courts to displace this considered statutory and reg-
+ulatory structure by holding banks subject to common-law 
+liability in actions fled under the ATS. 
+In any event, even if the Antiterrorism Act were a suitable 
+model for an ATS suit, Congress' decision in the TVPA to 
+limit liability to individuals still demonstrates that there are 
+two reasonable choices. In this area, that is dispositive— 
+Congress, not the Judiciary, must decide whether to expand 
+the scope of liability under the ATS to include foreign 
+corporations. 
+3 
+Other considerations relevant to the exercise of judicial 
+discretion also counsel against allowing liability under the 
+ATS for foreign corporations, absent instructions from Con-
+gress to do so. It has not been shown that corporate liabil-
+ity under the ATS is essential to serve the goals of the stat-
+ute. As to the question of adequate remedies, the ATS will 
+seldom be the only way for plaintiffs to hold the perpetrators 
+liable. See, e. g., 18 U. S. C. § 1091 (criminal prohibition on 
+genocide); § 1595 (civil remedy for victims of slavery). And 
+plaintiffs still can sue the individual corporate employees re-
+sponsible for a violation of international law under the ATS. 
+If the Court were to hold that foreign corporations have lia-
+Cite as: 584 U. S. 241 (2018) 269 
+Opinion of Kennedy, J. 
+bility for international-law violations, then plaintiffs may 
+well ignore the human perpetrators and concentrate instead 
+on multinational corporate entities. 
+As explained above, in the context of criminal tribunals 
+international law itself generally limits liability to natural 
+persons. Although the Court need not decide whether the 
+seeming absence of a specifc, universal, and obligatory norm 
+of corporate liability under international law by itself fore-
+closes petitioners' claims against Arab Bank, or whether this 
+is an issue governed by international law, the lack of a clear 
+and well-established international-law rule is of critical rele-
+vance in determining whether courts should extend ATS lia-
+bility to foreign corporations without specifc congressional 
+authorization to do so. That is especially so in light of the 
+TVPA's limitation of liability to natural persons, which paral-
+lels the distinction between corporations and individuals in 
+international law. 
+If, moreover, the Court were to hold that foreign corpora-
+tions may be held liable under the ATS, that precedent-
+setting principle “would imply that other nations, also apply-
+ing the law of nations, could hale our [corporations] into their 
+courts for alleged violations of the law of nations.” Kiobel, 
+569 U. S., at 124. This judicially mandated doctrine, in turn, 
+could subject American corporations to an immediate, con-
+stant risk of claims seeking to impose massive liability for 
+the alleged conduct of their employees and subsidiaries 
+around the world, all as determined in foreign courts, 
+thereby “hinder[ing] global investment in developing econo-
+mies, where it is most needed.” Brief for United States as 
+Amicus Curiae in American Isuzu Motors, Inc. v. Ntsebeza, 
+O. T. 2007, No. 07–919, p. 20 (internal quotation marks 
+omitted). 
+In other words, allowing plaintiffs to sue foreign corpora-
+tions under the ATS could establish a precedent that discour-
+ages American corporations from investing abroad, including 
+270 JESNER v. ARAB BANK, PLC 
+Opinion of the Court 
+in developing economies where the host government might 
+have a history of alleged human-rights violations or where 
+judicial systems might lack the safeguards of United States 
+courts. And, in consequence, that often might deter the ac-
+tive corporate investment that contributes to the economic 
+development that so often is an essential foundation for 
+human rights. 
+It is also true, of course, that natural persons can and do 
+use corporations for sinister purposes, including conduct that 
+violates international law. That the corporate form can be 
+an instrument for inficting grave harm and suffering poses 
+serious and complex questions both for the international 
+community and for Congress. So there are strong argu-
+ments for permitting the victims to seek relief from corpora-
+tions themselves. Yet the urgency and complexity of this 
+problem make it all the more important that Congress deter-
+mine whether victims of human-rights abuses may sue for-
+eign corporations in federal courts in the United States. 
+Congress, not the Judiciary, is the branch with “the facilities 
+necessary to make fairly such an important policy decision 
+where the possibilities of international discord are so evident 
+and retaliative action so certain.” Kiobel, 569 U. S., at 116 
+(internal quotation marks omitted). As noted further 
+below, there are many delicate and important considerations 
+that Congress is in a better position to examine in determin-
+ing whether and how best to impose corporate liability. 
+And, as the TVPA illustrates, Congress is well aware of the 
+necessity of clarifying the proper scope of liability under the 
+ATS in a timely way. 
+C 
+The ATS was intended to promote harmony in interna-
+tional relations by ensuring foreign plaintiffs a remedy for 
+international-law violations in circumstances where the ab-
+sence of such a remedy might provoke foreign nations to hold 
+the United States accountable. Brief for United States as 
+Amicus Curiae 7. But here, and in similar cases, the oppo-
+site is occurring. 
+Cite as: 584 U. S. 241 (2018) 271 
+Opinion of the Court 
+Petitioners are foreign nationals seeking hundreds of mil-
+lions of dollars in damages from a major Jordanian fnancial 
+institution for injuries suffered in attacks by foreign terror-
+ists in the Middle East. The only alleged connections to the 
+United States are the CHIPS transactions in Arab Bank's 
+New York branch and a brief allegation regarding a charity 
+in Texas. The Court of Appeals did not address, and the 
+Court need not now decide, whether these allegations are 
+suffcient to “touch and concern” the United States under 
+Kiobel. See 569 U. S., at 124–125. 
+At a minimum, the relatively minor connection between 
+the terrorist attacks at issue in this case and the alleged 
+conduct in the United States well illustrates the perils of 
+extending the scope of ATS liability to foreign multinational 
+corporations like Arab Bank. For 13 years, this litigation 
+has “caused signifcant diplomatic tensions” with Jordan, a 
+critical ally in one of the world's most sensitive regions. 
+Brief for United States as Amicus Curiae 30. “Jordan is a 
+key counterterrorism partner, especially in the global cam-
+paign to defeat the Islamic State in Iraq and Syria.” Id., at 
+31. The United States explains that Arab Bank itself is “a 
+constructive partner with the United States in working to 
+prevent terrorist fnancing.” Id., at 32 (internal quotation 
+marks omitted). Jordan considers the instant litigation to 
+be a “grave affront” to its sovereignty. See Brief for Ha-
+shemite Kingdom of Jordan as Amicus Curiae 3; see ibid. 
+(“By exposing Arab Bank to massive liability, this suit thus 
+threatens to destabilize Jordan's economy and undermine its 
+cooperation with the United States”). 
+This is not the frst time, furthermore, that a foreign sov-
+ereign has appeared in this Court to note its objections to 
+ATS litigation. Sosa, 542 U. S., at 733, n. 21 (noting objec-
+tions by the European Commission and South Africa); Brief 
+for the Federal Republic of Germany as Amicus Curiae in 
+Kiobel v. Royal Dutch Petroleum Co., O. T. 2012, No. 10– 
+1491, p. 1; Brief for the Government of the United Kingdom 
+of Great Britain and Northern Ireland et al. as Amici Curiae 
+272 JESNER v. ARAB BANK, PLC 
+Opinion of Kennedy, J. 
+in No. 10–1491, p. 3. These are the very foreign-relations 
+tensions the First Congress sought to avoid. 
+Petitioners insist that whatever the faults of this litiga-
+tion—for example, its tenuous connections to the United 
+States and the prolonged diplomatic disruptions it has 
+caused—the fact that Arab Bank is a foreign corporate en-
+tity, as distinct from a natural person, is not one of them. 
+That misses the point. As demonstrated by this litigation, 
+foreign corporate defendants create unique problems. And 
+courts are not well suited to make the required policy judg-
+ments that are implicated by corporate liability in cases like 
+this one. 
+Like the presumption against extraterritoriality, judicial 
+caution under Sosa “guards against our courts triggering . . . 
+serious foreign policy consequences, and instead defers such 
+decisions, quite appropriately, to the political branches.” 
+Kiobel, 569 U. S., at 124. If, in light of all the concerns that 
+must be weighed before imposing liability on foreign corpo-
+rations via ATS suits, the Court were to hold that it has the 
+discretion to make that determination, then the cautionary 
+language of Sosa would be little more than empty rhetoric. 
+Accordingly, the Court holds that foreign corporations may 
+not be defendants in suits brought under the ATS. 
+III 
+With the ATS, the First Congress provided a federal rem-
+edy for a narrow category of international-law violations 
+committed by individuals. Whether, more than two centu-
+ries on, a similar remedy should be available against foreign 
+corporations is similarly a decision that Congress must make. 
+The political branches can determine, referring to interna-
+tional law to the extent they deem proper, whether to impose 
+liability for human-rights violations upon foreign corpora-
+tions in this Nation's courts and, conversely, that courts in 
+other countries should be able to hold United States corpora-
+tions liable. Congress might determine that violations of in-
+Cite as: 584 U. S. 241 (2018) 273 
+Opinion of Kennedy, J. 
+ternational law do, or should, impose that liability to ensure 
+that corporations make every effort to deter human-rights 
+violations and so that, even when those efforts cannot be 
+faulted, compensation for injured persons will be a cost of 
+doing business. If Congress and the Executive were to de-
+termine that corporations should be liable for violations of 
+international law, that decision would have special power and 
+force because it would be made by the branches most imme-
+diately responsive to, and accountable to, the electorate. 
+It is still another possibility that, in the careful exercise of 
+its expertise in the feld of foreign affairs, Congress might 
+conclude that neutral judicial safeguards may not be ensured 
+in every country; and so, as a reciprocal matter, it could de-
+termine that liability of foreign corporations under the ATS 
+should be subject to some limitations or preconditions. 
+Congress might deem this more careful course to be the best 
+way to encourage American corporations to undertake the 
+extensive investments and foreign operations that can be an 
+important beginning point for creating the infrastructures 
+that allow human rights, as well as judicial safeguards, to 
+emerge. These delicate judgments, involving a balance that 
+it is the prerogative of the political branches to make, espe-
+cially in the feld of foreign affairs, would, once again, also be 
+entitled to special respect, especially because those careful 
+distinctions might themselves advance the Rule of Law. All 
+this underscores the important separation-of-powers con-
+cerns that require the Judiciary to refrain from making these 
+kinds of decisions under the ATS. The political branches, 
+moreover, surely are better positioned than the Judiciary 
+to determine if corporate liability would, or would not, cre-
+ate special risks of disrupting good relations with foreign 
+governments. 
+Finally, Congress might fnd that corporate liability should 
+be limited to cases where a corporation's management was 
+actively complicit in the crime. Cf. ALI, Model Penal Code 
+§ 2.07(1)(c) (1985) (a corporation may be held criminally liable 
+274 JESNER v. ARAB BANK, PLC 
+Opinion of Alito, J. 
+where “the commission of the offense was authorized, re-
+quested, commanded, performed or recklessly tolerated by 
+the board of directors or by a high managerial agent acting 
+on behalf of the corporation within the scope of his offce 
+or employment”). Again, the political branches are better 
+equipped to make the preliminary fndings and consequent 
+conclusions that should inform this determination. 
+These and other considerations that must shape and in-
+struct the formulation of principles of international and do-
+mestic law are matters that the political branches are in the 
+better position to defne and articulate. For these reasons, 
+judicial deference requires that any imposition of corporate 
+liability on foreign corporations for violations of interna-
+tional law must be determined in the frst instance by the 
+political branches of the Government. 
+The judgment of the Court of Appeals is affrmed. 
+It is so ordered. 
+Justice Thomas, concurring. 
+I join the Court's opinion in full because it correctly ap-
+plies our precedents. I also agree with the points raised 
+by my concurring colleagues. Courts should not be in the 
+business of creating new causes of action under the Alien 
+Tort Statute, see post, at 281–285 (Gorsuch, J., concurring 
+in part and concurring in judgment), especially when it risks 
+international strife, see post, at 276–280 (Alito, J., concur-
+ring in part and concurring in judgment). And the Alien 
+Tort Statute likely does not apply to suits between foreign 
+plaintiffs and foreign defendants. See post, at 285–292 
+(opinion of Gorsuch, J.). 
+Justice Alito, concurring in part and concurring in the 
+judgment. 
+Creating causes of action under the Alien Tort Statute 
+against foreign corporate defendants would precipitate ex-
+actly the sort of diplomatic strife that the law was enacted 
+to prevent. As a result, I agree with the Court that we 
+Cite as: 584 U. S. 241 (2018) 275 
+Opinion of Alito, J. 
+should not take that step, and I join Parts I, II–B–1, and II– 
+C of the opinion of the Court. I write separately to elabo-
+rate on why that outcome is compelled not only by “judicial 
+caution,” ante, at 272 (majority opinion), but also by the sep-
+aration of powers. 
+I 
+The ATS is a jurisdictional statute. It provides that “[t]he 
+district courts shall have original jurisdiction of any civil ac-
+tion by an alien for a tort only, committed in violation of the 
+law of nations or a treaty of the United States.” 28 U. S. C. 
+§ 1350. By its terms, the ATS does not create any causes 
+of action. 
+In Sosa v. Alvarez-Machain, 542 U. S. 692 (2004), however, 
+this Court nevertheless held that federal courts, exercising 
+their authority in limited circumstances to make federal com-
+mon law, may create causes of action that aliens may assert 
+under the ATS. That holding takes some explaining. 
+According to Sosa, when the First Congress enacted the 
+ATS in 1789, it assumed that the statute would “have practi-
+cal effect the moment it became law” because the general 
+common law “would provide a cause of action for [a] modest 
+number of international law violations.” Id., at 724. That 
+assumption, however, depended on the continued existence 
+of the general common law. And in 1938—a century and a 
+half after Congress enacted the ATS—this Court rejected 
+the “fallacy” underlying the general common law, declaring 
+defnitively that “[t]here is no federal general common law.” 
+Erie R. Co. v. Tompkins, 304 U. S. 64, 78, 79 (1938). That 
+left the ATS in an awkward spot: Congress had not created 
+any causes of action for the statute on the assumption that 
+litigants would use those provided by the general common 
+law, but now the general common law was no more. 
+In Sosa, this Court did its best to resolve that problem. 
+“[I]t would be unreasonable to assume,” the Court explained, 
+“that the First Congress would have expected federal courts 
+to lose all capacity to recognize enforceable international 
+norms simply because the [general] common law might lose 
+276 JESNER v. ARAB BANK, PLC 
+Opinion of Alito, J. 
+some metaphysical cachet on the road to modern realism.” 
+542 U. S., at 730. Although the general common law was 
+gone, the Court concluded, federal courts could still exercise 
+their authority to create so-called “federal common law” for 
+those “ `few and restricted' ” areas “in which Congress has 
+given the courts the power to develop substantive law.” 
+Texas Industries, Inc. v. Radcliff Materials, Inc., 451 U. S. 
+630, 640 (1981). Sosa interpreted the ATS as conferring 
+such authorization. 
+As a result, Sosa held that federal courts, subject to cer-
+tain conditions, may “recognize private causes of action 
+[under the ATS] for certain torts in violation of the law of 
+nations.” 542 U. S., at 724. But before doing so, Sosa 
+stressed, courts should follow a two-step process. First, 
+they should ensure that the contemplated cause of action re-
+fects an international law norm that is “ `specifc, universal 
+and obligatory.' ” Id., at 732. Second, if a suitable norm is 
+identifed, federal courts should decide whether there is any 
+other reason to limit “the availability of relief.” Id., at 
+733, n. 21. 
+II 
+For the reasons articulated by Justice Scalia in Sosa and 
+by Justice Gorsuch today, I am not certain that Sosa was 
+correctly decided. See id., at 739–751 (Scalia, J., dissenting); 
+post, at 282–285 (Gorsuch, J., concurring in part and concur-
+ring in judgment). But even taking that decision on its own 
+terms, this Court should not create causes of action under 
+the ATS against foreign corporate defendants. As part of 
+Sosa's second step, a court should decline to create a cause 
+of action as a matter of federal common law where the result 
+would be to further, not avoid, diplomatic strife. Properly 
+applied, that rule easily resolves the question presented by 
+this case.* 
+*Because this case involves a foreign corporation, we have no need to 
+reach the question whether an alien may sue a United States corporation 
+under the ATS. And since such a suit may generally be brought in fed-
+Cite as: 584 U. S. 241 (2018) 277 
+Opinion of Alito, J. 
+Sosa interpreted the ATS to authorize the federal courts 
+to create causes of action as a matter of federal common law. 
+We have repeatedly emphasized that “in fashioning federal 
+[common law] principles to govern areas left open by Con-
+gress, our function is to effectuate congressional policy.” 
+United States v. Kimbell Foods, Inc., 440 U. S. 715, 738 
+(1979). Fidelity to congressional policy is not only prudent 
+but necessary: Going beyond the bounds of Congress's au-
+thorization would mean unconstitutionally usurping part of 
+the “legislative Powers.” U. S. Const., Art. I, § 1. Accord-
+ingly, the objective for courts in every case requiring the 
+creation of federal common law must be “to fnd the rule that 
+will best effectuate the federal policy.” Textile Workers v. 
+Lincoln Mills of Ala., 353 U. S. 448, 457 (1957). 
+The ATS was meant to help the United States avoid diplo-
+matic friction. The First Congress enacted the law to pro-
+vide a forum for adjudicating that “narrow set of violations 
+of the law of nations” that, if left unaddressed, “threaten[ed] 
+serious consequences” for the United States. Sosa, 542 
+U. S., at 715; see also Brief for Professors of International 
+Law et al. as Amici Curiae 7–12. Specifcally, the First 
+Congress was concerned about offenses like piracy, violation 
+of safe conducts, and infringement of the rights of ambassa-
+dors, each of which “if not adequately redressed could rise 
+to an issue of war.” Sosa, supra, at 715. That threat was 
+existentially terrifying for the young Nation. See Kiobel v. 
+Royal Dutch Petroleum Co., 569 U. S. 108, 123–124 (2013). 
+To minimize the danger, the First Congress enacted the ATS, 
+“ensur[ing] that the United States could provide a forum for 
+adjudicating such incidents” and thus helping the Nation 
+avoid further diplomatic imbroglios. Id., at 124; see ante, at 
+270 (majority opinion). 
+Putting that objective together with the rules governing 
+federal common law generally, the following principle 
+eral court based on diversity jurisdiction, 28 U. S. C. § 1332(a)(2), it is un-
+clear why ATS jurisdiction would be needed in that situation. 
+278 JESNER v. ARAB BANK, PLC 
+Opinion of Alito, J. 
+emerges: Federal courts should decline to create federal 
+common law causes of action under Sosa's second step when-
+ever doing so would not materially advance the ATS's objec-
+tive of avoiding diplomatic strife. And applying that princi-
+ple here, it is clear that federal courts should not create 
+causes of action under the ATS against foreign corporate de-
+fendants. All parties agree that customary international 
+law does not require corporate liability as a general matter. 
+See Brief for Petitioners 30; Brief for Respondent 22; see 
+also ante, at 263 (plurality opinion); post, at 294–296 (Soto-

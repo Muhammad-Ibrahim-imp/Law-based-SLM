@@ -1,0 +1,188 @@
+{
+  "source": "data/legal_corpus/pending_official/scotus_2018_2026",
+  "network_requests": 0,
+  "cached_pdf_count": 391,
+  "requested_window": {
+    "from": "2018-01-01",
+    "through": "2026-12-31"
+  },
+  "term_stats": {
+    "17": {
+      "pdf_not_cached": 56
+    },
+    "18": {
+      "cached_index_rows": 73,
+      "majority_marker_missing": 5,
+      "ambiguous_role_boundary": 7,
+      "syllabus_boundary_failure": 3,
+      "majority_marker_confirmed": 58,
+      "out_of_domain_or_unconfirmed": 48,
+      "confirmed_cases": 10,
+      "domain_criminal": 10,
+      "reader_chunks": 138,
+      "reader_min_tokens": 550,
+      "reader_max_tokens": 589
+    },
+    "19": {
+      "cached_index_rows": 63,
+      "majority_marker_confirmed": 53,
+      "out_of_domain_or_unconfirmed": 43,
+      "confirmed_cases": 10,
+      "domain_criminal": 9,
+      "reader_chunks": 181,
+      "reader_min_tokens": 474,
+      "reader_max_tokens": 597,
+      "ambiguous_role_boundary": 7,
+      "majority_marker_missing": 2,
+      "syllabus_boundary_failure": 1,
+      "domain_family": 1
+    },
+    "20": {
+      "cached_index_rows": 68,
+      "majority_marker_confirmed": 57,
+      "out_of_domain_or_unconfirmed": 52,
+      "ambiguous_role_boundary": 7,
+      "syllabus_boundary_failure": 1,
+      "confirmed_cases": 5,
+      "domain_criminal": 5,
+      "reader_chunks": 60,
+      "reader_min_tokens": 462,
+      "reader_max_tokens": 588,
+      "majority_marker_missing": 2,
+      "duplicate_scoped_scotus": 1
+    },
+    "21": {
+      "cached_index_rows": 65,
+      "ambiguous_role_boundary": 7,
+      "pdf_not_cached": 1,
+      "majority_marker_confirmed": 56,
+      "confirmed_cases": 11,
+      "domain_criminal": 10,
+      "reader_chunks": 182,
+      "reader_min_tokens": 559,
+      "reader_max_tokens": 600,
+      "out_of_domain_or_unconfirmed": 45,
+      "domain_family": 1,
+      "syllabus_boundary_failure": 1,
+      "majority_marker_missing": 1
+    },
+    "22": {
+      "cached_index_rows": 58,
+      "majority_marker_confirmed": 49,
+      "out_of_domain_or_unconfirmed": 39,
+      "ambiguous_role_boundary": 6,
+      "majority_marker_missing": 2,
+      "confirmed_cases": 10,
+      "domain_criminal": 9,
+      "reader_chunks": 175,
+      "reader_min_tokens": 546,
+      "reader_max_tokens": 600,
+      "domain_family": 1,
+      "syllabus_boundary_failure": 1
+    },
+    "23": {
+      "cached_index_rows": 60,
+      "majority_marker_confirmed": 52,
+      "out_of_domain_or_unconfirmed": 43,
+      "ambiguous_role_boundary": 7,
+      "confirmed_cases": 9,
+      "domain_criminal": 9,
+      "reader_chunks": 174,
+      "reader_min_tokens": 566,
+      "reader_max_tokens": 600,
+      "majority_marker_missing": 1
+    },
+    "24": {
+      "cached_index_rows": 67,
+      "majority_marker_confirmed": 59,
+      "out_of_domain_or_unconfirmed": 53,
+      "syllabus_boundary_failure": 2,
+      "confirmed_cases": 6,
+      "domain_criminal": 6,
+      "reader_chunks": 101,
+      "reader_min_tokens": 563,
+      "reader_max_tokens": 599,
+      "ambiguous_role_boundary": 6
+    },
+    "25": {
+      "cached_index_rows": 74,
+      "majority_marker_confirmed": 66,
+      "out_of_domain_or_unconfirmed": 56,
+      "ambiguous_role_boundary": 5,
+      "majority_marker_missing": 3,
+      "confirmed_cases": 10,
+      "domain_criminal": 10,
+      "reader_chunks": 156,
+      "reader_min_tokens": 513,
+      "reader_max_tokens": 596
+    },
+    "26": {
+      "cached_index_rows": 2,
+      "majority_marker_confirmed": 2,
+      "out_of_domain_or_unconfirmed": 2
+    }
+  },
+  "reader_chunk_count": 1243,
+  "confirmed_case_count": 76,
+  "domain_counts": {
+    "criminal": 1175,
+    "family": 68
+  },
+  "quarantine_count": 10,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "reader_token_count_min": 462,
+  "reader_token_count_max": 600,
+  "chunks_path": "scotus-2018-2026-majority-reader-chunks.jsonl",
+  "quarantine_path": "quarantine.jsonl",
+  "raw_pdf_cache": "Relative raw_snapshot paths point to the original cached official PDF package; no redownloads were performed.",
+  "repair_attempts": {
+    "still_majority_marker_not_found": 9,
+    "no_in_scope_evidence": 62,
+    "repaired_cases": 5,
+    "repaired_criminal": 5,
+    "not_retried": 1
+  },
+  "repaired_case_count": 5,
+  "chunks_sha256": "5ef222f7bdbbe4b91f176fcf34cafb72f760bf702dd1c7b9526c127afac35ea9",
+  "quarantine_sha256": "41ac70ca700e343f0d6703233f0e799976acd2bcda58e3fad6ce3d2db6f74f22",
+  "source_manifest_sha256": "d1b87422100fbdf5d988f1ef0e1bbe6d076c2f1caed6512c9e19c04d3f0420f6",
+  "cached_index_rows_processed": 530,
+  "indexed_rows_without_cached_pdf": 57,
+  "domain_case_counts": {
+    "criminal": 73,
+    "family": 3
+  },
+  "domain_chunk_counts": {
+    "criminal": 1175,
+    "family": 68
+  },
+  "excluded_no_scope_evidence_count": 62,
+  "excluded_no_scope_evidence_path": "excluded_no_scope_evidence.jsonl",
+  "validation": {
+    "unique_cases": 76,
+    "majority_body_hashes_verified": 76,
+    "role_boundary_clean_cases": 76,
+    "syllabus_free_cases": 76,
+    "separate_opinion_free_cases": 76,
+    "reverse_united_states_caption_cases": 45,
+    "spaced_federal_citation_cases": 73,
+    "direct_charged_or_convicted_fact_cases": 76
+  },
+  "coverage_gaps": [
+    {
+      "term": 2017,
+      "indexed_rows_without_pdf": 56,
+      "note": "These rows are in the 2018-01-01 decision window but their official PDFs were absent from the existing cache."
+    },
+    {
+      "term": 2021,
+      "indexed_rows_without_pdf": 1,
+      "note": "One cached-source gap was recorded by the earlier collector; no network retry was made."
+    }
+  ],
+  "reproducible_commands": [
+    "python scripts/reextract_scotus_cached.py --source data/legal_corpus/pending_official/scotus_2018_2026 --stage data/legal_corpus/pending_official/scotus_2018_2026_reextracted",
+    "python scripts/repair_scotus_cached_quarantine.py --source data/legal_corpus/pending_official/scotus_2018_2026 --stage data/legal_corpus/pending_official/scotus_2018_2026_reextracted",
+    "python scripts/validate_scotus_cached_stage.py --source data/legal_corpus/pending_official/scotus_2018_2026 --stage data/legal_corpus/pending_official/scotus_2018_2026_reextracted"
+  ]
+}

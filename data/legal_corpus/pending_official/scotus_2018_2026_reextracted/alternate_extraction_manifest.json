@@ -1,0 +1,53 @@
+{
+  "source_manifest": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/alternate_source_manifest.json",
+  "output": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/scotus-2018-2026-alternate-majority-reader-chunks.jsonl",
+  "output_sha256": "bee3339b3dee8b90dd399db9d96b76d84d6677f095d9c46840fe9cfd9a0f3ddf",
+  "quarantine": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/alternate_extraction_quarantine.jsonl",
+  "scope_review_exclusions": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/alternate_scope_review_exclusions.jsonl",
+  "scope_review_exclusion_count": 2,
+  "quarantine_count": 2,
+  "stats": {
+    "input_rows": 56,
+    "validated_source_pdfs": 56,
+    "citation_date_caption_verified": 56,
+    "duplicates_scoped_scotus": 0,
+    "majority_marker_failures": 2,
+    "role_boundary_failures": 0,
+    "non_scope": 42,
+    "confirmed_cases": 12,
+    "reader_chunks": 193
+  },
+  "confirmed_domain_case_counts": {
+    "criminal": 12,
+    "family": 0,
+    "both": 0
+  },
+  "reader_token_bounds": [
+    519,
+    600
+  ],
+  "raw_majority_hashes_verified": 12,
+  "activated": false,
+  "validation": {
+    "chunks_path": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/scotus-2018-2026-alternate-majority-reader-chunks.jsonl",
+    "chunks_sha256": "bee3339b3dee8b90dd399db9d96b76d84d6677f095d9c46840fe9cfd9a0f3ddf",
+    "unique_chunk_ids": 193,
+    "reader_chunks": 193,
+    "confirmed_cases": 12,
+    "domain_case_counts": {
+      "criminal": 12
+    },
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "reader_token_min": 519,
+    "reader_token_max": 600,
+    "case_validation_counts": {
+      "source_pdf_hash_verified": 12,
+      "majority_body_hash_verified": 12,
+      "role_start_verified": 12,
+      "syllabus_free": 12,
+      "separate_opinion_free": 12,
+      "domain_evidence_present": 12
+    },
+    "activated": false
+  }
+}

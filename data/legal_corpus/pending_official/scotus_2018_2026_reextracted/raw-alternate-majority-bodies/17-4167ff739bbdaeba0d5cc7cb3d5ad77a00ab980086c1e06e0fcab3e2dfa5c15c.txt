@@ -1,0 +1,250 @@
+Opinion of the Court 
+joined. Thomas, J., fled a dissenting opinion, in which Alito, J., joined, 
+post, p. 145. 
+Kristin L. Davidson argued the cause for petitioner. 
+With her on the briefs were Maureen Scott Franco, Brad-
+ford W. Bogan, Jeffrey T. Green, Joshua J. Fougere, and Tim-
+othy Crooks. 
+Jonathan Y. Ellis argued the cause for the United States. 
+With him on the brief were Solicitor General Francisco, 
+Acting Assistant Attorney General Cronan, Deputy Solici-
+tor General Dreeben, Robert A. Parker, and Kirby A. 
+Heller.* 
+Justice Sotomayor delivered the opinion of the Court. 
+Federal Rule of Criminal Procedure 52(b) provides that a 
+court of appeals may consider errors that are plain and affect 
+substantial rights, even though they are raised for the frst 
+time on appeal. This case concerns the bounds of that dis-
+cretion, and whether a miscalculation of the United States 
+Sentencing Guidelines range, that has been determined to be 
+plain and to affect a defendant's substantial rights, calls for 
+a court of appeals to exercise its discretion under Rule 52(b) 
+to vacate the defendant's sentence. The Court holds that 
+such an error will in the ordinary case, as here, seriously 
+affect the fairness, integrity, or public reputation of judicial 
+proceedings, and thus will warrant relief. 
+I 
+A 
+Each year, thousands of individuals are sentenced to terms 
+of imprisonment for violations of federal law. District 
+courts must determine in each case what constitutes a sen-
+*A brief of amici curiae urging reversal was fled for the National Asso-
+ciation of Criminal Defense Lawyers et al. by John D. Cline, Barbara 
+E. Bergman, Mary Price, Peter Goldberger, Sarah Gannett, and Daniel 
+L. Kaplan. 
+Cite as: 585 U. S. 129 (2018) 133 
+Opinion of the Court 
+tence that is “suffcient, but not greater than necessary,” 18 
+U. S. C. § 3553(a), to achieve the overarching sentencing 
+purposes of “retribution, deterrence, incapacitation, and re-
+habilitation.” Tapia v. United States, 564 U. S. 319, 325 
+(2011); 18 U. S. C. §§ 3551(a), 3553(a)(2). Those decisions call 
+for the district court to exercise discretion. Yet, to ensure 
+“ `certainty and fairness' ” in sentencing, district courts must 
+operate within the framework established by Congress. 
+United States v. Booker, 543 U. S. 220, 264 (2005) (quoting 28 
+U. S. C. § 991(b)(1)(B)). 
+The Sentencing Guidelines serve an important role in that 
+framework. “ `[D]istrict courts must begin their analysis 
+with the Guidelines and remain cognizant of them through-
+out the sentencing process.' ” Peugh v. United States, 569 
+U. S. 530, 541 (2013) (quoting Gall v. United States, 552 U. S. 
+38, 50, n. 6 (2007); emphasis in Peugh). Courts are not 
+bound by the Guidelines, but even in an advisory capacity the 
+Guidelines serve as “a meaningful benchmark” in the initial 
+determination of a sentence and “through the process of ap-
+pellate review.” 569 U. S., at 541. 
+Of course, to consult the applicable Guidelines range, a 
+district court must frst determine what that range is. 
+This can be a “complex” undertaking. Molina-Martinez v. 
+United States, 578 U. S. 189, 193 (2016). The United States 
+Probation Offce, operating as an arm of the district court, 
+frst creates a presentence investigation report, “which in-
+cludes a calculation of the advisory Guidelines range it con-
+siders to be applicable.” Ibid.; see Fed. Rules Crim. Proc. 
+32(c)(1)(A), (d)(1); United States Sentencing Commission, 
+Guidelines Manual § 1B1.1(a) (Nov. 2016) (USSG). That cal-
+culation derives from an assessment of the “offense char-
+acteristics, offender characteristics, and other matters 
+that might be relevant to the sentence.” Rita v. United 
+States, 551 U. S. 338, 342 (2007) (internal quotation marks 
+omitted). Specifcally, an offense level is calculated by iden-
+tifying a base level for the offense of conviction and adjusting 
+134 ROSALES-MIRELES v. UNITED STATES 
+Opinion of the Court 
+that level to account for circumstances specifc to the defend-
+ant's case, such as how the crime was committed and 
+whether the defendant accepted responsibility. See USSG 
+§§ 1B1.1(a)(1)–(5). A numerical value is then attributed to 
+any prior offenses committed by the defendant, which are 
+added together to generate a criminal history score that 
+places the defendant within a particular criminal history cat-
+egory. §§ 1B1.1(a)(6), 4A1.1. Together, the offense level 
+and the criminal history category identify the applicable 
+Guidelines range. § 1B1.1(a)(7). 
+B 
+The district court has the ultimate responsibility to ensure 
+that the Guidelines range it considers is correct, and the 
+“[f]ailure to calculate the correct Guidelines range consti-
+tutes procedural error.” Peugh, 569 U. S., at 537. Given 
+the complexity of the calculation, however, district courts 
+sometimes make mistakes. It is unsurprising, then, that 
+“there will be instances when a district court's sentencing of 
+a defendant within the framework of an incorrect Guidelines 
+range goes unnoticed” by the parties as well, which may re-
+sult in a defendant raising the error for the frst time on 
+appeal. Molina-Martinez, 578 U. S., at 193–194. Those de-
+fendants are not entirely without recourse. 
+Federal Rule of Criminal Procedure 52(b) provides that 
+“[a] plain error that affects substantial rights may be consid-
+ered even though it was not brought to the [district] court's 
+attention.” In United States v. Olano, 507 U. S. 725 (1993), 
+the Court established three conditions that must be met be-
+fore a court may consider exercising its discretion to correct 
+the error. “First, there must be an error that has not been 
+intentionally relinquished or abandoned. Second, the error 
+must be plain—that is to say, clear or obvious. Third, the 
+error must have affected the defendant's substantial rights.” 
+Molina-Martinez, 578 U. S., at 194 (citations omitted). To 
+satisfy this third condition, the defendant ordinarily must 
+“ `show a reasonable probability that, but for the error,' the 
+Cite as: 585 U. S. 129 (2018) 135 
+Opinion of the Court 
+outcome of the proceeding would have been different.” 
+Ibid. (quoting United States v. Dominguez Benitez, 542 U. S. 
+74, 76, 83 (2004)). Once those three conditions have been 
+met, “the court of appeals should exercise its discretion to 
+correct the forfeited error if the error seriously affects the 
+fairness, integrity or public reputation of judicial proceed-
+ings.” Molina-Martinez, 578 U. S., at 194 (internal quota-
+tion marks omitted). It is this last consideration, often 
+called Olano's fourth prong, that we are asked to clarify and 
+apply in this case. 
+C 
+Petitioner Florencio Rosales-Mireles pleaded guilty to ille-
+gal reentry in violation of 8 U. S. C. §§ 1326(a), (b)(2). The 
+Probation Offce in its presentence investigation report mis-
+takenly counted a 2009 state conviction of misdemeanor 
+assault twice. This double counting resulted in a criminal 
+history score of 13, which placed Rosales-Mireles in criminal 
+history category VI. Combined with his offense level of 21, 
+that yielded a Guidelines range of 77 to 96 months. Had 
+the criminal history score been calculated correctly, Rosales-
+Mireles would have been in criminal history category V, and 
+the resulting Guidelines range would have been 70 to 87 
+months. See USSG ch. 5, pt. A (sentencing table). 
+Rosales-Mireles did not object to the double-counting 
+error before the District Court. Relying on the erroneous 
+presentence investigation report, and after denying Rosales-
+Mireles' request for a downward departure, the District 
+Court sentenced Rosales-Mireles to 78 months of imprison-
+ment, one month above the lower end of the Guidelines range 
+that everyone thought applied. 
+On appeal, Rosales-Mireles argued for the frst time that 
+his criminal history score and the resulting Guidelines range 
+were incorrect because of the double counting of his 2009 
+conviction. Because he had not objected in the District 
+Court, the Court of Appeals for the Fifth Circuit reviewed 
+for plain error. 850 F. 3d 246, 248 (2017). 
+136 ROSALES-MIRELES v. UNITED STATES 
+Opinion of the Court 
+Applying the Olano framework, the Fifth Circuit con-
+cluded that Rosales-Mireles had established that the Guide-
+lines miscalculation constituted an error that was plain, sat-
+isfying Olano's frst two conditions. It also held that the 
+error affected Rosales-Mireles' substantial rights, thus sat-
+isfying the third condition, because there was “a reasonable 
+probability that he would have been subject to a different 
+sentence but for the error.” 850 F. 3d, at 249. In reaching 
+that conclusion, the Fifth Circuit rejected the Government's 
+argument that Rosales-Mireles would have received the 
+same sentence regardless of the Guidelines error, because 
+the District Court had denied a downward departure “based, 
+in part, on Rosales-Mireles' criminal history,” which “errone-
+ously included an extra conviction.” Ibid. 
+The Fifth Circuit nevertheless declined to exercise its dis-
+cretion to vacate and remand the case for resentencing be-
+cause it concluded that Rosales-Mireles failed to establish 
+that the error would seriously affect the fairness, integrity, 
+or public reputation of judicial proceedings. In its view, 
+“the types of errors that warrant reversal are ones that 
+would shock the conscience of the common man, serve as a 
+powerful indictment against our system of justice, or seri-
+ously call into question the competence or integrity of the 
+district judge.” Id., at 250 (internal quotation marks and 
+alterations omitted). Because Rosales-Mireles' sentence of 
+78 months fell within the correct range of 70 to 87 months, 
+the Fifth Circuit held that neither the error nor the resulting 
+sentence “would shock the conscience.” Ibid. 
+The Fifth Circuit's articulation of Olano's fourth prong is 
+out of step with the practice of other Circuits.1 We granted 
+1 Compare 850 F. 3d 246, 250 (CA5 2017), with United States v. Dahl, 
+833 F. 3d 345, 357, 359 (CA3 2016); United States v. Figueroa-Ocasio, 805 
+F. 3d 360, 367–368, 373–374 (CA1 2015); United States v. Sabillon-Umana, 
+772 F. 3d 1328, 1333–1334 (CA10 2014) (Gorsuch, J.); United States v. 
+Joseph, 716 F. 3d 1273, 1281 (CA9 2013); United States v. Garrett, 528 F. 3d 
+525, 527, 529–530 (CA7 2008). 
+Cite as: 585 U. S. 129 (2018) 137 
+Opinion of the Court 
+certiorari to resolve that confict, 582 U. S. 967 (2017), and 
+now reverse. 
+II 
+A 
+Although “Rule 52(b) is permissive, not mandatory,” 
+Olano, 507 U. S., at 735, it is well established that courts 
+“should” correct a forfeited plain error that affects substan-
+tial rights “if the error `seriously affects the fairness, integ-
+rity or public reputation of judicial proceedings.' ” Id., at 
+736 (quoting United States v. Atkinson, 297 U. S. 157, 160 
+(1936); alteration omitted); see also Molina-Martinez, 578 
+U. S., at 194–195. The Court in Olano rejected a narrower 
+rule that would have called for relief only “ ` “in those circum-
+stances in which a miscarriage of justice would otherwise 
+result,” ' ” that is to say, where a defendant is actually inno-
+cent. 507 U. S., at 736 (quoting United States v. Young, 470 
+U. S. 1, 15 (1985)). By focusing instead on principles of fair-
+ness, integrity, and public reputation, the Court recognized 
+a broader category of errors that warrant correction on 
+plain-error review. See 507 U. S., at 736–737. 
+Like the miscarriage-of-justice rule that the Court re-
+jected in Olano, the Fifth Circuit's standard is unduly re-
+strictive. To be sure, a conclusion that an error “shock[s] 
+the conscience of the common man, serve[s] as a powerful 
+indictment against our system of justice, or seriously call[s] 
+into question the competence or integrity of the district 
+judge,” 850 F. 3d, at 250 (internal quotation marks omitted), 
+would demand an exercise of discretion to correct the error. 
+Limiting relief only to those circumstances, however, too 
+narrowly confnes the extent of a court of appeals' discretion. 
+The “shock the conscience” standard typically is employed 
+when determining whether governmental action violates due 
+process rights under the Fifth and Fourteenth Amendments. 
+See County of Sacramento v. Lewis, 523 U. S. 833, 848, n. 8 
+(1998) (“[I]n a due process challenge to executive action, the 
+138 ROSALES-MIRELES v. UNITED STATES 
+Opinion of the Court 
+threshold question is whether the behavior of the govern-
+mental offcer is so egregious, so outrageous, that it may 
+fairly be said to shock the contemporary conscience”). This 
+Court has said that the “shock the conscience” standard is 
+satisfed where the conduct was “intended to injure in some 
+way unjustifable by any government interest,” or in some 
+circumstances if it resulted from deliberate indifference. 
+Id., at 849–850. 
+That standard is not refected in Rule 52(b) itself, nor in 
+how this Court has applied the plain-error doctrine. The 
+Court repeatedly has reversed judgments for plain error on 
+the basis of inadvertent or unintentional errors of the court 
+or the parties below. See, e. g., Silber v. United States, 370 
+U. S. 717, 717–718 (1962) (per curiam) (reversing judgment 
+for plain error as a result of insuffcient indictment); Bras-
+feld v. United States, 272 U. S. 448, 449–450 (1926) (revers-
+ing judgment for plain error where the trial judge improp-
+erly inquired of a jury's numerical division); Clyatt v. United 
+States, 197 U. S. 207, 222 (1905) (reversing judgment for plain 
+error where the Government presented insuffcient evidence 
+to sustain conviction). The Court also “routinely remands” 
+cases involving inadvertent or unintentional errors, includ-
+ing sentencing errors, for consideration of Olano's fourth 
+prong with the understanding that such errors may qualify 
+for relief. Hicks v. United States, 582 U. S. 924 (2017) (Gor-

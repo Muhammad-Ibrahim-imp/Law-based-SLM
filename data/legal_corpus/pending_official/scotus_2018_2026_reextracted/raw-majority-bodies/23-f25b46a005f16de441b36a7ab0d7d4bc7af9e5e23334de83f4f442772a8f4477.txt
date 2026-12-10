@@ -1,0 +1,339 @@
+Opinion of the Court 
+NOTICE: This opinion is subject to formal revision before publication in the 
+United States Reports. Readers are requested to notify the Reporter of 
+Decisions, Supreme Court of the United States, Washington, D. C. 20543, 
+pio@supremecourt.gov, of any typographical or other formal errors. 
+SUPREME COURT OF THE UNITED STATES 
+No. 23–939 
+DONALD J. TRUMP, PETITIONER v. 
+UNITED STATES 
+ON WRIT OF CERTIORARI TO THE UNITED STATES COURT OF 
+APPEALS FOR THE DISTRICT OF COLUMBIA CIRCUIT 
+[July 1, 2024]
+ CHIEF JUSTICE ROBERTS delivered the opinion of the 
+Court. 
+This case concerns the federal indictment of a former 
+President of the United States for conduct alleged to involve 
+official acts during his tenure in office.  We consider the 
+scope of a President’s immunity from criminal prosecution. 
+I 
+From January 2017 until January 2021, Donald J. 
+Trump served as President of the United States.  On Au-
+gust 1, 2023, a federal grand jury indicted him on four 
+counts for conduct that occurred during his Presidency fol-
+lowing the November 2020 election.  The indictment alleged
+that after losing that election, Trump conspired to overturn 
+it by spreading knowingly false claims of election fraud to
+obstruct the collecting, counting, and certifying of the elec-
+tion results. 
+According to the indictment, Trump advanced his goal
+through five primary means.  First, he and his co-conspirators 
+“used knowingly false claims of election fraud to get state
+legislators and election officials to . . . change electoral 
+ 
+  
+ 
+ 
+ 
+  
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+2 TRUMP v. UNITED STATES 
+Opinion of the Court 
+votes for [Trump’s] opponent, Joseph R. Biden, Jr., to elec-
+toral votes for [Trump].”  App. 185, Indictment ¶10(a). Sec-
+ond, Trump and his co-conspirators “organized fraudulent 
+slates of electors in seven targeted states” and “caused 
+these fraudulent electors to transmit their false certificates 
+to the Vice President and other government officials to be 
+counted at the certification proceeding on January 6.”  Id., 
+at 186, ¶10(b).  Third, Trump and his co-conspirators at-
+tempted to use the Justice Department “to conduct sham 
+election crime investigations and to send a letter to the tar-
+geted states that falsely claimed that the Justice Depart-
+ment had identified significant concerns that may have im-
+pacted the election outcome.” Id., at 186–187, ¶10(c).
+Fourth, Trump and his co-conspirators attempted to per-
+suade “the Vice President to use his ceremonial role at the 
+January 6 certification proceeding to fraudulently alter the
+election results.” Id., at 187, ¶10(d). And when that failed, 
+on the morning of January 6, they “repeated knowingly 
+false claims of election fraud to gathered supporters, falsely 
+told them that the Vice President had the authority to and 
+might alter the election results, and directed them to the 
+Capitol to obstruct the certification proceeding.”  Ibid. 
+Fifth, when “a large and angry crowd . . . violently attacked
+the Capitol and halted the proceeding,” Trump and his co-
+conspirators “exploited the disruption by redoubling efforts 
+to levy false claims of election fraud and convince Members
+of Congress to further delay the certification.” Id., at 187– 
+188, ¶10(e).
+Based on this alleged conduct, the indictment charged
+Trump with (1) conspiracy to defraud the United States in 
+violation of 18 U. S. C. §371, (2) conspiracy to obstruct an
+official proceeding in violation of §1512(k), (3) obstruction
+of and attempt to obstruct an official proceeding in violation 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+  
+ 
+ 
+ 
+ 
+3 Cite as: 603 U. S. ____ (2024) 
+Opinion of the Court 
+of §1512(c)(2), §2, and (4) conspiracy against rights in vio-
+lation of §241.1 
+Trump moved to dismiss the indictment based on Presi-
+dential immunity.  In his view, the conduct alleged in the 
+indictment, properly characterized, was that while he was 
+President he (1) “made public statements about the admin-
+istration of the federal election”; (2) communicated with
+senior Justice Department officials “about investigating 
+election fraud and about choosing the leadership” of the De-
+partment; (3) “communicated with state officials about the 
+administration of the federal election and their exercise of 
+official duties with respect to it”; (4) “communicated with
+the Vice President” and with “Members of Congress about
+the exercise of their official duties regarding the election 
+certification”; and (5) “authorized or directed others to or-
+ganize contingent slates of electors in furtherance of his at-
+tempts to convince the Vice President to exercise his official 
+authority in a manner advocated for by President Trump.” 
+Motion To Dismiss Indictment Based on Presidential Im-
+munity in No. 1:23–cr–00257 (DC), ECF Doc. 74, p. 9. 
+Trump argued that all of the indictment’s allegations fell 
+within the core of his official duties.  Id., at 27.  And he con-
+tended that a President has absolute immunity from crimi-
+nal prosecution for actions performed within the outer pe-
+rimeter of his official responsibilities, to ensure that he can 
+undertake the especially sensitive duties of his office with 
+bold and unhesitating action. Id., at 14, 24. 
+The District Court denied the motion to dismiss, holding 
+—————— 
+1 Trump contends that the indictment stretches Section 1512(c)(2) “far
+beyond its natural meaning.” Brief for Petitioner 39, n. 4.  As we ex-
+plained in Fischer v. United States, Section 1512(c)(2) covers acts that 
+impair “the availability or integrity for use in an official proceeding of
+records, documents, objects, or . . . other things used in the proceeding.” 
+603 U. S. ___, ___ (2024) (slip op., at 16).  If necessary, the District Court
+should determine in the first instance whether the Section 1512(c)(2) 
+charges may proceed in light of our decision in Fischer. 
+ 
+  
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+4 TRUMP v. UNITED STATES 
+Opinion of the Court 
+that “former Presidents do not possess absolute federal 
+criminal immunity for any acts committed while in office.”
+2023 WL 8359833, *15 (DC, Dec. 1, 2023).  The District 
+Court recognized that the President is immune from dam-
+ages liability in civil cases, to protect against the chilling 
+effect such exposure might have on the carrying out of his
+responsibilities.  See Nixon v. Fitzgerald, 457 U. S. 731, 
+749–756 (1982).  But it reasoned that “the possibility of vex-
+atious post-Presidency litigation is much reduced in the 
+criminal context” in light of “[t]he robust procedural safe-
+guards attendant to federal criminal prosecutions.”  2023 
+WL 8359833, *9–*10. The District Court declined to decide 
+whether the indicted conduct involved official acts.  See id., 
+at *15. 
+The D. C. Circuit affirmed.  91 F. 4th 1173 (2024) (per cu-
+riam). Citing Marbury v. Madison, 1 Cranch 137 (1803),
+the court distinguished between two kinds of official acts: 
+discretionary and ministerial.  91 F. 4th, at 1189–1190.  It 
+observed that “although discretionary acts are ‘only politi-
+cally examinable,’ the judiciary has the power to hear cases” 
+involving ministerial acts that an officer is directed to per-
+form by the legislature. Ibid. (quoting Marbury, 1 Cranch, 
+at 166). From this distinction, the D. C. Circuit concluded 
+that the “separation of powers doctrine, as expounded in 
+Marbury and its progeny, necessarily permits the Judiciary 
+to oversee the federal criminal prosecution of a former Pres-
+ident for his official acts because the fact of the prosecution
+means that the former President has allegedly acted in de-
+fiance of the Congress’s laws.”  91 F. 4th, at 1191. In the 
+court’s view, the fact that Trump’s actions “allegedly vio-
+lated generally applicable criminal laws” meant that those
+actions “were not properly within the scope of his lawful 
+discretion.” Id., at 1192.  The D. C. Circuit thus concluded 
+that Trump had “no structural immunity from the charges 
+in the Indictment.”  Ibid.  Like the District Court, the D. C. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+5 Cite as: 603 U. S. ____ (2024) 
+Opinion of the Court 
+Circuit declined to analyze the actions described in the in-
+dictment to determine whether they involved official acts. 
+See id., at 1205, n. 14. 
+We granted certiorari to consider the following question: 
+“Whether and if so to what extent does a former President 
+enjoy presidential immunity from criminal prosecution for 
+conduct alleged to involve official acts during his tenure in
+office.” 601 U. S. ___ (2024). 
+II 
+This case is the first criminal prosecution in our Nation’s
+history of a former President for actions taken during his
+Presidency. We are called upon to consider whether and
+under what circumstances such a prosecution may pro-
+ceed.  Doing so requires careful assessment of the scope of 
+Presidential power under the Constitution.  We undertake 
+that responsibility conscious that we must not confuse “the
+issue of a power’s validity with the cause it is invoked to 
+promote,” but must instead focus on the “enduring conse-
+quences upon the balanced power structure of our Repub-
+lic.” Youngstown Sheet & Tube Co. v. Sawyer, 343 U. S. 579, 
+634 (1952) (Jackson, J., concurring).
+The parties before us do not dispute that a former Presi-
+dent can be subject to criminal prosecution for unofficial 
+acts committed while in office. See Tr. of Oral Arg. 28.
+They also agree that some of the conduct described in the 
+indictment includes actions taken by Trump in his unoffi-
+cial capacity.  See id., at 28–30, 36–37, 124. 
+They disagree, however, about whether a former Presi-
+dent can be prosecuted for his official actions.  Trump con-
+tends that just as a President is absolutely immune from
+civil damages liability for acts within the outer perimeter of 
+his official responsibilities, Fitzgerald, 457 U. S., at 756, he 
+must be absolutely immune from criminal prosecution for 
+such acts. Brief for Petitioner 10. And Trump argues that
+the bulk of the indictment’s allegations involve conduct in 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6 TRUMP v. UNITED STATES 
+Opinion of the Court 
+his official capacity as President. See Tr. of Oral Arg. 30– 
+32. Although the Government agrees that some official ac-
+tions are included in the indictment’s allegations, see id., at 
+125, it maintains that a former President does not enjoy im-
+munity from criminal prosecution for any actions, regard-
+less of how they are characterized.  See Brief for United 
+States 9. 
+We conclude that under our constitutional structure of 
+separated powers, the nature of Presidential power re-
+quires that a former President have some immunity from
+criminal prosecution for official acts during his tenure in 
+office. At least with respect to the President’s exercise of 
+his core constitutional powers, this immunity must be ab-
+solute. As for his remaining official actions, he is also enti-
+tled to immunity. At the current stage of proceedings in
+this case, however, we need not and do not decide whether 
+that immunity must be absolute, or instead whether a pre-
+sumptive immunity is sufficient. 
+A 
+Article II of the Constitution provides that “[t]he execu-
+tive Power shall be vested in a President of the United 
+States of America.” §1, cl. 1.  The President’s duties are of 
+“unrivaled gravity and breadth.”  Trump v. Vance, 591 U. S. 
+786, 800 (2020). They include, for instance, commanding 
+the Armed Forces of the United States; granting reprieves
+and pardons for offenses against the United States; and ap-
+pointing public ministers and consuls, the Justices of this
+Court, and Officers of the United States.  See §2. He also 
+has important foreign relations responsibilities: making
+treaties, appointing ambassadors, recognizing foreign gov-
+ernments, meeting foreign leaders, overseeing interna-
+tional diplomacy and intelligence gathering, and managing 
+matters related to terrorism, trade, and immigration.  See 
+§§2, 3. Domestically, he must “take Care that the Laws be 
+faithfully executed,” §3, and he bears responsibility for the 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+7 Cite as: 603 U. S. ____ (2024) 
+Opinion of the Court 
+actions of the many departments and agencies within the 
+Executive Branch.  He also plays a role in lawmaking by 
+recommending to Congress the measures he thinks wise
+and signing or vetoing the bills Congress passes. See Art. 
+I, §7, cl. 2; Art. II, §3. 
+No matter the context, the President’s authority to act
+necessarily “stem[s] either from an act of Congress or from
+the Constitution itself.” Youngstown, 343 U. S., at 585.  In 
+the latter case, the President’s authority is sometimes “con-
+clusive and preclusive.” Id., at 638 (Jackson, J., concur-
+ring). When the President exercises such authority, he may 
+act even when the measures he takes are “incompatible
+with the expressed or implied will of Congress.”  Id., at 637. 
+The exclusive constitutional authority of the President “dis-
+abl[es] the Congress from acting upon the subject.”  Id., at 
+637–638. And the courts have “no power to control [the 
+President’s] discretion” when he acts pursuant to the pow-
+ers invested exclusively in him by the Constitution. Mar-
+bury, 1 Cranch, at 166. 
+If the President claims authority to act but in fact exer-
+cises mere “individual will” and “authority without law,”
+the courts may say so. Youngstown, 343 U. S., at 655 (Jack-

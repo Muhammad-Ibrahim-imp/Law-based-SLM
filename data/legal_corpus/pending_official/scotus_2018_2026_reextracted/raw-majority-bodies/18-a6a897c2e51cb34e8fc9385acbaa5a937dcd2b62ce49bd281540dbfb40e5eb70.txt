@@ -1,0 +1,237 @@
+Justice Gorsuch delivered the opinion of the Court. 
+In our constitutional order, a vague law is no law at all. 
+Only the people's elected representatives in Congress have 
+*Briefs of amici curiae urging affrmance were fled for FAMM by David Debold, Kellam M. Conover, Mary Price, and Peter Goldberger; 
+for the National Association of Criminal Defense Lawyers by Jonathan L. Marcus and Barbara E. Bergman; and for the National Association of 
+Federal Defenders by Amy Baron-Evans, Daniel T. Hansmeier, Donna 
+F. Coltharp, and Daniel L. Kaplan. 
+448 UNITED STATES v. DAVIS 
+Opinion of the Court 
+the power to write new federal criminal laws. And when 
+Congress exercises that power, it has to write statutes that 
+give ordinary people fair warning about what the law de-
+mands of them. Vague laws transgress both of those con-
+stitutional requirements. They hand off the legislature's 
+responsibility for defning criminal behavior to unelected 
+prosecutors and judges, and they leave people with no sure 
+way to know what consequences will attach to their conduct. 
+When Congress passes a vague law, the role of courts under 
+our Constitution is not to fashion a new, clearer law to take 
+its place, but to treat the law as a nullity and invite Congress 
+to try again. 
+Today we apply these principles to 18 U. S. C. § 924(c). 
+That statute threatens long prison sentences for anyone who 
+uses a frearm in connection with certain other federal 
+crimes. But which other federal crimes? The statute's re-
+sidual clause points to those felonies “that by [their] nature, 
+involv[e] a substantial risk that physical force against the 
+person or property of another may be used in the course of 
+committing the offense.” § 924(c)(3)(B). Even the govern-
+ment admits that this language, read in the way nearly ev-
+eryone (including the government) has long understood it, 
+provides no reliable way to determine which offenses qualify 
+as crimes of violence and thus is unconstitutionally vague. 
+So today the government attempts a new and alternative 
+reading designed to save the residual clause. But this read-
+ing, it turns out, cannot be squared with the statute's text, 
+context, and history. Were we to adopt it, we would be ef-
+fectively stepping outside our role as judges and writing a 
+new law rather than applying the one Congress adopted. 
+I 
+After Maurice Davis and Andre Glover committed a string 
+of gas station robberies in Texas, a federal prosecutor 
+charged both men with multiple counts of robbery affecting 
+
+449 Cite as: 588 U. S. 445 (2019) 
+Opinion of the Court 
+interstate commerce in violation of the Hobbs Act, 18 U. S. C. 
+§ 1951(a), and one count of conspiracy to commit Hobbs Act 
+robbery. The prosecutor also charged Mr. Davis with being 
+a felon in possession of a frearm. In the end, a jury acquit-
+ted Mr. Davis of one robbery charge and otherwise found the 
+men guilty on all counts. And these convictions, none of 
+which are challenged here, authorized the court to impose 
+prison sentences of up to 70 years for Mr. Davis and up to 
+100 years for Mr. Glover. 
+But that was not all. This appeal concerns additional 
+charges the government pursued against the men under 
+§ 924(c). That statute authorizes heightened criminal pen-
+alties for using or carrying a frearm “during and in rela-
+tion to,” or possessing a frearm “in furtherance of,” any 
+federal “crime of violence or drug trafficking crime.” 
+§ 924(c)(1)(A). The statute proceeds to define the term 
+“crime of violence” in two subparts—the frst known as the 
+elements clause, and the second the residual clause. Accord-
+ing to § 924(c)(3), a crime of violence is “an offense that is a 
+felony” and 
+“(A) has as an element the use, attempted use, or 
+threatened use of physical force against the person or 
+property of another, or 
+“(B) that by its nature, involves a substantial risk that 
+physical force against the person or property of an-
+other may be used in the course of committing the 
+offense.” 
+Violators of § 924(c) face a mandatory minimum sentence of 
+fve years in prison, over and above any sentence they re-
+ceive for the underlying crime of violence or drug traffcking 
+crime. The minimum sentence rises to 7 years if the defend-
+ant brandishes the frearm and 10 years if he discharges it. 
+Certain types of weapons also trigger enhanced penalties— 
+for example, a defendant who uses a short-barreled shotgun 
+
+450 UNITED STATES v. DAVIS 
+Opinion of the Court 
+faces a minimum sentence of 10 years. And repeat viola-
+tions of § 924(c) carry a minimum sentence of 25 years.1 
+At trial, the government argued that Mr. Davis and 
+Mr. Glover had each committed two separate § 924(c) viola-
+tions by brandishing a short-barreled shotgun in connection 
+with their crimes. Here, too, the jury agreed. These con-
+victions yielded a mandatory minimum sentence for each 
+man of 35 years, which had to run consecutively to their 
+other sentences. Adding the § 924(c) mandatory minimums 
+to its discretionary sentences for their other crimes, the dis-
+trict court ultimately sentenced Mr. Glover to more than 41 
+years in prison and Mr. Davis to more than 50 years. 
+On appeal, both defendants argued that § 924(c)'s residual 
+clause is unconstitutionally vague. At frst, the Fifth Cir-
+cuit rejected the argument. United States v. Davis, 677 
+Fed. Appx. 933, 936 (2017) (per curiam). But after we va-
+cated its judgment and remanded for further consideration 
+in light of our decision in Sessions v. Dimaya, 584 U. S. 148 
+(2018), striking down a different, almost identically worded 
+statute, the court reversed course and held § 924(c)(3)(B) un-
+constitutional. 903 F. 3d 483, 486 (2018) (per curiam). It 
+then held that Mr. Davis's and Mr. Glover's convictions on 
+one of the two § 924(c) counts, the one that charged robbery 
+as a predicate crime of violence, could be sustained under 
+the elements clause. But it held that the other count, which 
+charged conspiracy as a predicate crime of violence, de-
+pended on the residual clause; and so it vacated the men's 
+convictions and sentences on that count. 
+Because the Fifth Circuit's ruling deepened a dispute 
+among the lower courts about the constitutionality of 
+1 When this case was tried, a defendant convicted of two § 924(c) viola-
+tions in a single prosecution faced a 25-year minimum for the second viola-
+tion. See Deal v. United States, 508 U. S. 129, 132 (1993); § 1(a)(1), 112 
+Stat. 3469. In 2018, Congress changed the law so that, going forward, 
+only a second § 924(c) violation committed “after a prior [§ 924(c)] convic-
+tion . . . has become fnal” will trigger the 25-year minimum. Pub. L. 115– 
+391, § 403(a), 132 Stat. 5221–5222. 
+
+451 Cite as: 588 U. S. 445 (2019) 
+Opinion of the Court 
+§ 924(c)'s residual clause, we granted certiorari to resolve the 
+question. 586 U. S. 1063 (2018).2 
+II 
+Our doctrine prohibiting the enforcement of vague laws 
+rests on the twin constitutional pillars of due process and 
+separation of powers. See Dimaya, 584 U. S., at 155–156 
+(plurality opinion); id., at 175–183 (Gorsuch, J., concurring 
+in part and concurring in judgment). Vague laws contra-
+vene the “frst essential of due process of law” that statutes 
+must give people “of common intelligence” fair notice of what 
+the law demands of them. Connally v. General Constr. Co., 
+269 U. S. 385, 391 (1926); see Collins v. Kentucky, 234 U. S. 
+634, 638 (1914). Vague laws also undermine the Consti-
+tution's separation of powers and the democratic self-
+governance it aims to protect. Only the people's elected 
+representatives in the legislature are authorized to “make an 
+act a crime.” United States v. Hudson, 7 Cranch 32, 34 
+(1812). Vague statutes threaten to hand responsibility for 
+defning crimes to relatively unaccountable police, prosecu-
+tors, and judges, eroding the people's ability to oversee the 
+creation of the laws they are expected to abide. See Ko-
+lender v. Lawson, 461 U. S. 352, 357–358, and n. 7 (1983); 
+United States v. L. Cohen Grocery Co., 255 U. S. 81, 89–91 
+(1921); United States v. Reese, 92 U. S. 214, 221 (1876). 
+In recent years, this Court has applied these principles to 
+two statutes that bear more than a passing resemblance to 
+§ 924(c)(3)(B)'s residual clause. In Johnson v. United States, 
+576 U. S. 591 (2015), the Court addressed the residual clause 
+of the Armed Career Criminal Act (ACCA), which defned 
+2 Compare United States v. Simms, 914 F. 3d 229, 236–246 (CA4 2019) 
+(en banc), United States v. Salas, 889 F. 3d 681, 685–686 (CA10 2018), and 
+United States v. Eshetu, 898 F. 3d 36, 37–38 (CADC 2018) (per curiam) 
+(holding that § 924(c)(3)(B) is vague), with United States v. Douglas, 907 
+F. 3d 1, 11–16 (CA1 2018), Ovalles v. United States, 905 F. 3d 1231, 1240– 
+1252 (CA11 2018) (en banc), and United States v. Barrett, 903 F. 3d 166, 
+178–184 (CA2 2018) (taking the opposite view). 
+
+452 UNITED STATES v. DAVIS 
+Opinion of the Court 
+a “violent felony” to include offenses that presented a 
+“serious potential risk of physical injury to another.” 
+§ 924(e)(2)(B)(ii). The ACCA's residual clause required-
+judges to use a form of what we've called the “categorical 
+approach” to determine whether an offense qualifed as a vio-
+lent felony. Following the categorical approach, judges had 
+to disregard how the defendant actually committed his 
+crime. Instead, they were required to imagine the idealized 
+“ `ordinary case' ” of the defendant's crime and then guess 
+whether a “ `serious potential risk of physical injury to an-
+other' ” would attend its commission. Id., at 596. Johnson 
+held this judicial inquiry produced “more unpredictability 
+and arbitrariness” when it comes to specifying unlawful con-
+duct than the Constitution allows. Id., at 598. 
+Next, in Sessions v. Dimaya, we considered the residual 
+clause of 18 U. S. C. § 16, which defnes a “crime of violence” 
+for purposes of many federal statutes. Like § 924(c)(3), § 16 
+contains an elements clause and a residual clause. The only 
+difference is that § 16's elements clause, unlike § 924(c)(3)'s 
+elements clause, isn't limited to felonies; but there's no mate-
+rial difference in the language or scope of the statutes' resid-
+ual clauses.3 As with the ACCA, our precedent under § 16's 
+residual clause required courts to use the categorical ap-
+proach to determine whether an offense qualifed as a 
+crime of violence. Dimaya, 584 U. S., at 153–154; see 
+Leocal v. Ashcroft, 543 U. S. 1, 7, 10 (2004). And, again as 
+with the ACCA, we held that § 16's residual clause was 
+unconstitutionally vague because it required courts “to 
+picture the kind of conduct that the crime involves in the 
+ordinary case, and to judge whether that abstraction pre-
+sents some not-well-specifed-yet-suffciently-large degree of 
+3 Section 16 provides that the term “crime of violence” means “(a) an 
+offense that has as an element the use, attempted use, or threatened use 
+of physical force against the person or property of another, or (b) any 
+other offense that is a felony and that, by its nature, involves a substantial 
+risk that physical force against the person or property of another may be 
+used in the course of committing the offense.” 
+
+453 Cite as: 588 U. S. 445 (2019) 
+Opinion of the Court 
+risk.” Dimaya, 584 U. S., at 162 (internal quotation marks 
+omitted). 
+What do Johnson and Dimaya have to say about the stat-
+ute before us? Those decisions teach that the imposition of 
+criminal punishment can't be made to depend on a judge's 
+estimation of the degree of risk posed by a crime's imagined 
+“ordinary case.” But does § 924(c)(3)(B) require that sort of 
+inquiry? The government and lower courts have long 
+thought so. For years, almost everyone understood § 924(c) 
+(3)(B) to require exactly the same categorical approach that 
+this Court found problematic in the residual clauses of the 
+ACCA and § 16.4 Today, the government acknowledges 
+that, if this understanding is correct, then § 924(c)(3)(B) must 
+be held unconstitutional too. 
+But the government thinks it has now found a way around 
+the problem. In the aftermath of our decisions holding the 
+residual clauses of the ACCA and § 16(b) unconstitutionally 
+vague, the government “abandon[ed] its longstanding posi-
+tion” that § 924(c)(3)(B) requires a categorical analysis and 
+began urging lower courts to “adopt a new `case specifc' 
+method” that would look to “the `defendant's actual conduct' 
+in the predicate offense.” 903 F. 3d, at 485. Now, the gov-
+ernment tries the same strategy in this Court, asking us to 
+abandon the traditional categorical approach and hold that 
+the statute actually commands the government's new case-
+4 See, e. g., United States v. Acosta, 470 F. 3d 132, 134–135 (CA2 2006); 
+United States v. Butler, 496 Fed. Appx. 158, 161 (CA3 2012); United States 
+v. Fuertes, 805 F. 3d 485, 498 (CA4 2015); United States v. Williams, 343 
+F. 3d 423, 431 (CA5 2003); Evans v. Zych, 644 F. 3d 447, 453 (CA6 2011); 
+United States v. Jackson, 865 F. 3d 946, 952 (CA7 2017), vacated and re-
+manded, 584 U. S. 973 (2018); United States v. Moore, 38 F. 3d 977, 979– 
+980 (CA8 1994); United States v. Amparo, 68 F. 3d 1222, 1225–1226 (CA9 
+1995); United States v. Munro, 394 F. 3d 865, 870 (CA10 2005); United 
+States v. McGuire, 706 F. 3d 1333, 1336–1337 (CA11 2013); United States 
+v. Kennedy, 133 F. 3d 53, 56 (CADC 1998); see also Ovalles, 905 F. 3d, at
