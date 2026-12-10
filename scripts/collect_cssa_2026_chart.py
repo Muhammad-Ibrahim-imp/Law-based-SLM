@@ -4,7 +4,6 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from datetime import datetime, timezone
 from pathlib import Path
 
 from pypdf import PdfReader
@@ -19,6 +18,9 @@ SOURCE_URL = "https://pseudo-childsupport.otda.ny.gov/pdfs/CSSA.pdf"
 MIRROR_URL = "https://www.nycourts.gov/LegacyPDFS/COURTS/8jd/erie/family/pdfs/CSSA2026.pdf"
 TOKENIZER_PATH = ROOT / "results/qwen-demo/tokenizer.json"
 TOKENIZER_SHA256 = "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+# Frozen source-capture timestamp for this exact PDF hash. Rebuilds of the same
+# bytes must preserve row bytes and hashes instead of pretending to redownload.
+SOURCE_CAPTURE_TIMESTAMP = "2026-12-10T01:31:36.902804+00:00"
 NUMBER = r"\d{1,3}(?:,\d{3})*"
 ROW_LINE = re.compile(rf"^\s*({NUMBER})\s+({NUMBER})\s+({NUMBER}(?:\s+{NUMBER}){{4}})\s+({NUMBER})\s+({NUMBER})\s+({NUMBER}(?:\s+{NUMBER}){{4}})\s*$")
 
@@ -234,7 +236,9 @@ def main() -> None:
     tokenizer.no_padding()
     records, validation = extract(tokenizer)
     reader_chunks = validation.pop("reader_chunks")
-    retrieved_at = datetime.now(timezone.utc).isoformat()
+    if sha256(PDF.read_bytes()) != "0b426e1df16f6b08c17451d754552ce6da4d1208f9d82585fd826fcf674091fd":
+        raise ValueError("unrecognized CSSA PDF; obtain a new capture timestamp and manifest deliberately")
+    retrieved_at = SOURCE_CAPTURE_TIMESTAMP
     reuse_note = "Official OTDA chart; no explicit reuse license identified. Reader text contains factual values and neutral calculation notes only; no chart prose/layout reproduced."
     for row in records + reader_chunks:
         row["retrieved_at"] = retrieved_at

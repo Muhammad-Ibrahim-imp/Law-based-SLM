@@ -1,0 +1,210 @@
+{
+  "dataset": "Cross-court case-law reference discovery corpus",
+  "purpose": "Research/reference-only discovery; not answer-serving; no precedential-status or subsequent-treatment verification.",
+  "built_at": "2026-12-09",
+  "tokenizer": {
+    "path": "results\\qwen-demo\\tokenizer.json",
+    "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "max_tokens": 600
+  },
+  "output": "production-data\\cross-court-reference\\case-chunks.jsonl",
+  "output_sha256": "009d1df9580ed6352f19de92b5d35925ba190080c36d0ffcfbb032ccb5b0fa90",
+  "chunks": 20505,
+  "unique_cases_by_court": {
+    "ca2": 34,
+    "nyappdiv": 9574,
+    "nycoa": 645,
+    "scotus": 88
+  },
+  "unique_citations_by_court": {
+    "ca2": 34,
+    "nyappdiv": 9574,
+    "nycoa": 645,
+    "scotus": 88
+  },
+  "cases_by_court_domain_year": {
+    "ca2": {
+      "criminal:2010": 6,
+      "criminal:2011": 9,
+      "family:2012": 1,
+      "criminal:2012": 3,
+      "criminal:2013": 4,
+      "family:2013": 1,
+      "criminal:2014": 2,
+      "criminal:2015": 1,
+      "criminal:2016": 1,
+      "criminal:2017": 1,
+      "criminal:2018": 2,
+      "family:2018": 1,
+      "criminal:2019": 2
+    },
+    "nyappdiv": {
+      "family:2012": 410,
+      "criminal:2012": 590,
+      "both:2012": 21,
+      "criminal:2013": 682,
+      "family:2013": 506,
+      "both:2013": 38,
+      "criminal:2014": 756,
+      "family:2014": 460,
+      "both:2014": 27,
+      "family:2015": 584,
+      "criminal:2015": 792,
+      "both:2015": 39,
+      "family:2016": 559,
+      "criminal:2016": 770,
+      "both:2016": 45,
+      "criminal:2017": 848,
+      "family:2017": 556,
+      "both:2017": 37,
+      "criminal:2018": 74,
+      "family:2018": 30,
+      "both:2018": 3,
+      "criminal:2010": 379,
+      "family:2010": 242,
+      "both:2010": 11,
+      "criminal:2011": 643,
+      "family:2011": 449,
+      "both:2011": 23
+    },
+    "nycoa": {
+      "criminal:2010": 68,
+      "family:2010": 8,
+      "both:2010": 2,
+      "criminal:2011": 86,
+      "both:2011": 3,
+      "family:2011": 3,
+      "criminal:2012": 75,
+      "family:2012": 3,
+      "criminal:2025": 13,
+      "family:2025": 1,
+      "criminal:2026": 12,
+      "criminal:2013": 94,
+      "family:2013": 2,
+      "both:2013": 1,
+      "criminal:2014": 80,
+      "both:2014": 2,
+      "family:2014": 1,
+      "criminal:2015": 71,
+      "both:2015": 2,
+      "criminal:2016": 78,
+      "family:2015": 2,
+      "both:2016": 2,
+      "family:2016": 4,
+      "criminal:2017": 32
+    },
+    "scotus": {
+      "criminal:2018": 13,
+      "criminal:2019": 10,
+      "criminal:2020": 9,
+      "family:2020": 1,
+      "criminal:2021": 5,
+      "criminal:2022": 10,
+      "family:2022": 1,
+      "criminal:2023": 9,
+      "family:2023": 1,
+      "criminal:2024": 11,
+      "criminal:2025": 8,
+      "criminal:2026": 10
+    }
+  },
+  "source_layer_counts": {
+    "nyappdiv_cap": {
+      "input_chunks": 9574,
+      "unique_case_citations_before_global_dedup": 9574
+    },
+    "nycoa_cap": {
+      "input_chunks": 1413,
+      "unique_case_citations_before_global_dedup": 619
+    },
+    "nycoa_recent": {
+      "input_chunks": 252,
+      "unique_case_citations_before_global_dedup": 26
+    },
+    "ca2_cold": {
+      "input_chunks": 213,
+      "unique_case_citations_before_global_dedup": 34
+    },
+    "scotus_official": {
+      "input_chunks": 1243,
+      "unique_case_citations_before_global_dedup": 76
+    },
+    "scotus_alternate": {
+      "input_chunks": 193,
+      "unique_case_citations_before_global_dedup": 12
+    }
+  },
+  "output_chunks_by_source_layer": {
+    "ca2_cold": 887,
+    "nyappdiv_cap": 12362,
+    "nycoa_cap": 4058,
+    "nycoa_recent": 374,
+    "scotus_alternate": 379,
+    "scotus_official": 2445
+  },
+  "output_cases_by_source_layer": {
+    "ca2_cold": 34,
+    "nyappdiv_cap": 9574,
+    "nycoa_cap": 619,
+    "nycoa_recent": 26,
+    "scotus_alternate": 12,
+    "scotus_official": 76
+  },
+  "unique_cases_by_court_domain": {
+    "ca2": {
+      "criminal": 31,
+      "family": 3
+    },
+    "nyappdiv": {
+      "family": 3796,
+      "criminal": 5534,
+      "both": 244
+    },
+    "nycoa": {
+      "criminal": 609,
+      "family": 24,
+      "both": 12
+    },
+    "scotus": {
+      "criminal": 85,
+      "family": 3
+    }
+  },
+  "cross_layer_case_dedup_dropped": {},
+  "exact_chunk_dedup_dropped": 0,
+  "ca2_source_filter": {
+    "input_cold_chunks": 3621,
+    "selected_cold_chunks_before_reader_resplitting": 213,
+    "selected_unique_case_ids": 34,
+    "output_reader_chunks_after_resplitting": 887,
+    "output_unique_case_citations": 34,
+    "dispositions": {
+      "no_reporter_citation": 312,
+      "non_combined_opinion_part": 129,
+      "combined_no_separate_heading_detected": 34,
+      "separate_opinion_heading_detected": 2
+    },
+    "rule": "COLD 010combined records only; require Federal Reporter citation; exclude a case if any chunk contains an explicit anchored Circuit Judge concurring/dissenting heading. Source-part boundary remains flagged unreviewed."
+  },
+  "source_sha256": {
+    "nyappdiv_cap": "191acfee74f246be803e9c66b0a57cc5189240d3111bc02e32bbc7392e50f37e",
+    "nycoa_cap": "89cd8c25037cfc0e72d7359902b33a9aa45a894e7e06474ff32d6695354a22a9",
+    "nycoa_recent": "0340211ffb944d8d312b840f1c1d394fe395e3e6f5d6935f8ad9e83bf90e0d42",
+    "ca2_cold": "616d9a0a1d8c14b69a4dc34321d63f439dde5bad560bc32684f0af09e38fc66d",
+    "scotus_official": "5ef222f7bdbbe4b91f176fcf34cafb72f760bf702dd1c7b9526c127afac35ea9",
+    "scotus_alternate": "bee3339b3dee8b90dd399db9d96b76d84d6677f095d9c46840fe9cfd9a0f3ddf"
+  },
+  "rights_and_limits": {
+    "CAP": "CC0-1.0; CAP attribution/share-alike norm requested where feasible.",
+    "NYCOA_recent": "CourtListener Public Domain Mark 1.0; DocketX CC0-1.0; court-authored extractive majority sections, unreviewed.",
+    "COLD_CA2": "Harvard COLD Cases dataset CC0-1.0; viewer-partial and non-exhaustive. Combined source records screened for separate-opinion headings; still unreviewed.",
+    "SCOTUS": "Official U.S. Supreme Court majority texts and verified GovInfo U.S. Reports majority granules; syllabus and separately authored opinions excluded by upstream validation."
+  },
+  "gaps": [
+    "Coverage is source-cohort bounded, not exhaustive.",
+    "NYCOA CAP covers 2010-2017; recent CourtListener/DocketX captured current 2025-2026 cases; 2018-2024 coverage is absent unless independently supplied by another staged layer.",
+    "CA2 is COLD's viewer-partial cohort only; no exhaustive Second Circuit claim.",
+    "Subsequent treatment, current precedential status, and all extracted opinions have not been human-reviewed."
+  ],
+  "retrieval": "Deterministic SQLite FTS5 search; query-only; no generation; no evaluation-set tuning."
+}

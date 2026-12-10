@@ -1,0 +1,48 @@
+{
+  "mode": "deterministic FTS5 smoke; no generation",
+  "passed": true,
+  "checks": [
+    {
+      "query": "157 A.D.3d 79",
+      "court": "nyappdiv",
+      "expected_citation": "157 A.D.3d 79 (2017)",
+      "pass": true,
+      "top_citations": [
+        "102 A.D.3d 876 (2013)",
+        "117 A.D.3d 1048 (2014)",
+        "121 A.D.3d 895 (2014)"
+      ]
+    },
+    {
+      "query": "13 N.Y.3d 914",
+      "court": "nycoa",
+      "expected_citation": "13 N.Y.3d 914",
+      "pass": true,
+      "top_citations": [
+        "13 N.Y.3d 914"
+      ]
+    },
+    {
+      "query": "752 F.3d 206",
+      "court": "ca2",
+      "expected_citation": "752 F.3d 206",
+      "pass": true,
+      "top_citations": [
+        "752 F.3d 206",
+        "752 F.3d 206",
+        "752 F.3d 206"
+      ]
+    },
+    {
+      "query": "586 U.S. 392",
+      "court": "scotus",
+      "expected_citation": "586 U.S. 392",
+      "pass": true,
+      "top_citations": [
+        "586 U.S. 392",
+        "586 U.S. 392",
+        "586 U.S. 392"
+      ]
+    }
+  ]
+}
