@@ -273,6 +273,9 @@ def main() -> None:
             raise ValueError("paired SearchService snapshots use different embedding model revisions")
         paired_evaluation = {
             "method": "real legal_rag.search.SearchService; paired 200-question evaluation; no alternate retrieval fallback",
+            "evaluation_use": "research-only; do not use as promotion evidence or a current-law ranking guarantee",
+            "known_limitation": "The original rules parent includes F.L. v. J.M., 173 AD3d 428 (2019), later recalled/vacated. Both scored snapshots are treated as research/inactive for this comparison until opinion-status and corpus eligibility are resolved.",
+            "snapshot_activation_changed": False,
             "as_of": measured["as_of"],
             "gold_sha256": measured["gold_sha256"],
             "gold_rows_each": 200,
@@ -303,6 +306,9 @@ def main() -> None:
         "paired_baseline": "reports/legal_rag/serving_parent_corrected_eligibility.json",
         "paired_evaluation": paired_evaluation,
         "opinion_policy": "No opinion-stage artifact is part of the CSSA release candidate or active serving snapshot. All opinion files below are separately inventoried with their own source policy and eligibility.",
+        "research_limitations": [
+            "F.L. v. J.M., 173 AD3d 428 (2019), an opinion in the original rules parent, was later recalled/vacated. Paired SearchService scores are research-only and do not establish current-law validity or support promotion."
+        ],
         "counts": {
             "artifact_files": len(records),
             "raw_archive_rollups": len(rollups),

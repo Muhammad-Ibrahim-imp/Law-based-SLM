@@ -1,9 +1,9 @@
 {
   "inventory_path": "reports/legal_rag/court_opinion_release_inventory.json.gz",
-  "inventory_sha256": "792423c20ad85af10eabd54a528de3346d6c7f1741ae522786097fd5d8ec0db9",
-  "uncompressed_inventory_sha256": "f2563208f6c6ba9259f1c6f5c274dd7bee5a347ad0533462405e5f869d97c3ef",
-  "uncompressed_bytes": 21258503,
-  "compressed_bytes": 1556931,
+  "inventory_sha256": "ff596118864bcca8c537d68911477c2fcdb04478c26f5d5d82f74a97ffe571ea",
+  "uncompressed_inventory_sha256": "ffb8af60565536a6981c76df1af46ca8b93816ed0f17a658de6c17fd09655f5a",
+  "uncompressed_bytes": 21259160,
+  "compressed_bytes": 1557270,
   "artifact_files": 28079,
   "raw_archive_rollups": 4,
   "files_by_production_eligibility": {
@@ -33,6 +33,9 @@
   },
   "paired_evaluation": {
     "method": "real legal_rag.search.SearchService; paired 200-question evaluation; no alternate retrieval fallback",
+    "evaluation_use": "research-only; do not use as promotion evidence or a current-law ranking guarantee",
+    "known_limitation": "The original rules parent includes F.L. v. J.M., 173 AD3d 428 (2019), later recalled/vacated. Both scored snapshots are treated as research/inactive for this comparison until opinion-status and corpus eligibility are resolved.",
+    "snapshot_activation_changed": false,
     "as_of": "2026-12-08",
     "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
     "gold_rows_each": 200,
