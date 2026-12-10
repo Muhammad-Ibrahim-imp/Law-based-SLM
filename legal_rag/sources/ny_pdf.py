@@ -22,6 +22,10 @@ _LAWS = {
     "PEN": ("N.Y. Penal Law", "Penal Law"),
     "CPL": ("N.Y. Crim. Proc. Law", "Criminal Procedure Law"),
     "CVP": ("N.Y. C.P.L.R.", "Civil Practice Law & Rules"),
+    "VAT": ("N.Y. Veh. & Traf. Law", "Vehicle and Traffic Law"),
+    "SOS": ("N.Y. Soc. Serv. Law", "Social Services Law"),
+    "JUD": ("N.Y. Judiciary Law", "Judiciary Law"),
+    "EXC": ("N.Y. Exec. Law", "Executive Law"),
 }
 
 

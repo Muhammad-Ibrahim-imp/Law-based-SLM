@@ -1,0 +1,68 @@
+{
+  "reviewed_at": "2026-12-09",
+  "collection_status": "official index/link inventory only; no CJI2d or Model Colloquy body text copied or indexed",
+  "official_source_pages": [
+    {
+      "name": "CJI2d[NY] Penal Law Offenses",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-offenses",
+      "scope": "Official article index (Penal Law articles 20\u2013496); article pages link individual Word/PDF model instructions."
+    },
+    {
+      "name": "CJI2d[NY] Vehicle & Traffic Law",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-vehicle-traffic-law",
+      "scope": "Official VTL offense index; current charges and a separate historical former-DWI section."
+    },
+    {
+      "name": "Model Colloquies",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/model-colloquies",
+      "scope": "Official category page linking a consolidated Word/PDF file and individual colloquy PDFs."
+    },
+    {
+      "name": "CJI2d & Model Colloquies methodology/history",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/structure-methodology-explained",
+      "scope": "Official status and caveats."
+    },
+    {
+      "name": "Representative VTL PDF (index sample only; no copy retained)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_509/VTL-509%281%29.pdf",
+      "scope": "A representative official VTL instruction; PDF text search found no copyright or reuse notice in the document."
+    }
+  ],
+  "official_source_descriptions": [
+    "New York Courts identifies CJI2d as model guidance, not a mandated instruction.",
+    "The methodology page says the internet publication is the only current and official publication of CJI2d and Model Colloquies.",
+    "Individual documents can have their own revision dates; the index's web page update date is not a universal version date."
+  ],
+  "reuse_review": {
+    "express_license_found": false,
+    "page_or_pdf_reuse_terms_found": false,
+    "official_courts_copyright_guidance": {
+      "url": "https://www.nycourts.gov/office-legal-information/library-services",
+      "finding": "NY Courts Library notice says reproduction, distribution, adaptation, public performance, and display of copyrighted materials are governed by 17 U.S.C.; the library-copy exception it describes is limited to private study, scholarship, or research and does not grant corpus ingestion/republication rights."
+    },
+    "site_access_issue": {
+      "urls": [
+        "https://www.nycourts.gov/robots.txt",
+        "https://www.nycourts.gov/copyright/index.shtml"
+      ],
+      "result": "Direct HTTPS requests previously returned 403; no site-specific robots/copyright page text was available in that route."
+    },
+    "decision": "No full model text included pending verified permission or an express applicable reuse license. This is an evidence-and-permission gap, not a claim that all CJI2d text is necessarily copyrighted."
+  },
+  "alternative_official_publishers": {
+    "NY_CJI2d_MC": "No alternative current official publisher found; NY Courts says its web edition is the only current official publication.",
+    "substitute_authorities": [
+      {
+        "name": "New York Penal Law and Vehicle & Traffic Law",
+        "url": "https://www.nysenate.gov/legislation/laws",
+        "note": "Official statutory text is an appropriate public-law substitute for retrieving governing elements; it is not CJI2d's model prose."
+      },
+      {
+        "name": "New York criminal procedure statutes and rules",
+        "url": "https://www.nycourts.gov/rules/",
+        "note": "Official procedure text is searchable as law; it does not replace model colloquies."
+      }
+    ],
+    "not_equivalent": "Federal district pattern instructions are jurisdiction-specific and are not an official substitute for New York CJI2d."
+  }
+}
