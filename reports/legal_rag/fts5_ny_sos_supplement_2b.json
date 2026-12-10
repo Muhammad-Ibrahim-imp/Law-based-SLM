@@ -1,0 +1,5024 @@
+{
+  "method": "Corrected standalone SQLite FTS5; fixed OR terms; BM25 citation/heading/body weights 4/2/1; same eligibility helper, filters, gold, and as-of date as corrected parent report.",
+  "not_searchservice_score": true,
+  "as_of": "2026-12-09",
+  "parent_path": "data/legal_corpus/expansion-rules/chunks.jsonl",
+  "parent_sha256": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+  "parent_rows": 7497,
+  "supplement_path": "data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_2b/reader_chunks.jsonl",
+  "supplement_sha256": "bb83a4aff0b82390a3537f80d70aa103216fbba4487520c9b081fb72a43b19d0",
+  "supplement_reader_chunks": 52,
+  "supplement_section_parents": 11,
+  "supplement_sections": [
+    "SOS/384-b",
+    "SOS/488",
+    "SOS/489",
+    "SOS/490",
+    "SOS/491",
+    "SOS/492",
+    "SOS/493",
+    "SOS/494",
+    "SOS/495",
+    "SOS/496",
+    "SOS/497"
+  ],
+  "gold_path": "evaluation/ny_expansion_200.jsonl",
+  "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+  "gold_rows": 200,
+  "baseline_report": "reports/legal_rag/fts5_parent_corrected_eligibility.json",
+  "baseline_report_as_of": "2026-12-08",
+  "baseline_report_scores": {
+    "overall": {
+      "n": 200,
+      "recall_at_5": 0.565
+    },
+    "family": {
+      "n": 100,
+      "recall_at_5": 0.54
+    },
+    "statutes": {
+      "n": 128,
+      "recall_at_5": 0.53125
+    },
+    "rules": {
+      "n": 48,
+      "recall_at_5": 0.6875
+    },
+    "opinions": {
+      "n": 8,
+      "recall_at_5": 0.75
+    },
+    "figures": {
+      "n": 2,
+      "recall_at_5": 1.0
+    },
+    "guides": {
+      "n": 8,
+      "recall_at_5": 0.375
+    },
+    "criminal": {
+      "n": 100,
+      "recall_at_5": 0.59
+    },
+    "jury_instructions": {
+      "n": 4,
+      "recall_at_5": 0.0
+    },
+    "sentencing_guidelines": {
+      "n": 2,
+      "recall_at_5": 0.5
+    }
+  },
+  "baseline": {
+    "overall": {
+      "n": 200,
+      "recall_at_5": 0.56
+    },
+    "family": {
+      "n": 100,
+      "recall_at_5": 0.53
+    },
+    "statutes": {
+      "n": 128,
+      "recall_at_5": 0.5234375
+    },
+    "rules": {
+      "n": 48,
+      "recall_at_5": 0.6875
+    },
+    "opinions": {
+      "n": 8,
+      "recall_at_5": 0.75
+    },
+    "figures": {
+      "n": 2,
+      "recall_at_5": 1.0
+    },
+    "guides": {
+      "n": 8,
+      "recall_at_5": 0.375
+    },
+    "criminal": {
+      "n": 100,
+      "recall_at_5": 0.59
+    },
+    "jury_instructions": {
+      "n": 4,
+      "recall_at_5": 0.0
+    },
+    "sentencing_guidelines": {
+      "n": 2,
+      "recall_at_5": 0.5
+    }
+  },
+  "parent_plus_supplement": {
+    "overall": {
+      "n": 200,
+      "recall_at_5": 0.56
+    },
+    "family": {
+      "n": 100,
+      "recall_at_5": 0.53
+    },
+    "statutes": {
+      "n": 128,
+      "recall_at_5": 0.5234375
+    },
+    "rules": {
+      "n": 48,
+      "recall_at_5": 0.6875
+    },
+    "opinions": {
+      "n": 8,
+      "recall_at_5": 0.75
+    },
+    "figures": {
+      "n": 2,
+      "recall_at_5": 1.0
+    },
+    "guides": {
+      "n": 8,
+      "recall_at_5": 0.375
+    },
+    "criminal": {
+      "n": 100,
+      "recall_at_5": 0.59
+    },
+    "jury_instructions": {
+      "n": 4,
+      "recall_at_5": 0.0
+    },
+    "sentencing_guidelines": {
+      "n": 2,
+      "recall_at_5": 0.5
+    }
+  },
+  "delta": {
+    "guides": 0.0,
+    "sentencing_guidelines": 0.0,
+    "opinions": 0.0,
+    "criminal": 0.0,
+    "rules": 0.0,
+    "family": 0.0,
+    "overall": 0.0,
+    "statutes": 0.0,
+    "jury_instructions": 0.0,
+    "figures": 0.0
+  },
+  "supplement_at_5": {
+    "query_count": 5,
+    "chunk_hits": 5,
+    "by_section": {
+      "SOS/384-b": 3,
+      "SOS/488": 2,
+      "SOS/489": 0,
+      "SOS/490": 0,
+      "SOS/491": 0,
+      "SOS/492": 0,
+      "SOS/493": 0,
+      "SOS/494": 0,
+      "SOS/495": 0,
+      "SOS/496": 0,
+      "SOS/497": 0
+    }
+  },
+  "parent_results": [
+    {
+      "id": "ny-exp-001",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-002",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Soc. Serv. Law § 111-d",
+        "N.Y. Fam. Ct. Act § 120",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-003",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 416",
+        "N.Y. Fam. Ct. Act § 416",
+        "N.Y. Fam. Ct. Act § 416",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-004",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-005",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 418",
+        "N.Y. Fam. Ct. Act § 532",
+        "N.Y. Fam. Ct. Act § 542",
+        "N.Y. Fam. Ct. Act § 519"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-006",
+      "returned": [
+        "42 U.S.C. § 666",
+        "N.Y. Fam. Ct. Act § 418",
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 532",
+        "N.Y. Fam. Ct. Act § 542"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-007",
+      "returned": [
+        "18 U.S.C. § 922",
+        "42 U.S.C. § 669a",
+        "N.Y. Fam. Ct. Act § 425",
+        "N.Y. Fam. Ct. Act § 1083",
+        "N.Y. Fam. Ct. Act § 413-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-008",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 438",
+        "N.Y. Fam. Ct. Act § 545",
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-009",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 439",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43",
+        "Fed. R. Civ. P. 72",
+        "Fed. R. Civ. P. 54"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-010",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43",
+        "22 NYCRR § 205.32",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-011",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 437-a",
+        "N.Y. Exec. Law § 532-d",
+        "42 U.S.C. § 664",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "N.Y. Fam. Ct. Act § 580-102"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-012",
+      "returned": [
+        "22 NYCRR § 205.20",
+        "22 NYCRR § 205.33",
+        "N.Y. Fam. Ct. Act § 581-203",
+        "22 NYCRR § 205.32",
+        "N.Y. Dom. Rel. Law § 11-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-013",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 580-205",
+        "N.Y. Fam. Ct. Act § 153-c",
+        "22 NYCRR § 205.7-b",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "N.Y. Dom. Rel. Law § 14"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-014",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1072",
+        "42 U.S.C. § 654b",
+        "42 U.S.C. § 665",
+        "N.Y. Soc. Serv. Law § 111-c",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-015",
+      "returned": [
+        "42 U.S.C. § 666",
+        "N.Y. Dom. Rel. Law § 124",
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 581-407",
+        "N.Y. Fam. Ct. Act § 581-204"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-016",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 516-a",
+        "N.Y. Fam. Ct. Act § 418",
+        "N.Y. Fam. Ct. Act § 516-a",
+        "N.Y. Fam. Ct. Act § 532"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-017",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "Fed. R. Evid. 611",
+        "N.Y. Fam. Ct. Act § 581-202",
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 759"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-018",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 821-a",
+        "N.Y. Fam. Ct. Act § 925",
+        "N.Y. Fam. Ct. Act § 926",
+        "N.Y. Dom. Rel. Law § 236"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-019",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 153-c",
+        "N.Y. Fam. Ct. Act § 821-a",
+        "N.Y. Fam. Ct. Act § 154-d"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-020",
+      "returned": [
+        "Fed. R. Civ. P. 62",
+        "N.Y. Dom. Rel. Law § 252",
+        "N.Y. Fam. Ct. Act § 812",
+        "22 NYCRR § 205.52",
+        "Fed. R. App. P. 8"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-021",
+      "returned": [
+        "18 U.S.C. § 2266",
+        "N.Y. Fam. Ct. Act § 551",
+        "N.Y. Fam. Ct. Act § 656",
+        "N.Y. Fam. Ct. Act § 1091-a",
+        "N.Y. Fam. Ct. Act § 759"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-022",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 126",
+        "N.Y. Dom. Rel. Law § 252",
+        "N.Y. Fam. Ct. Act § 847",
+        "N.Y. Dom. Rel. Law § 272",
+        "N.Y. Fam. Ct. Act § 254"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-023",
+      "returned": [
+        "22 NYCRR § 205.7",
+        "N.Y. Exec. Law § 837-e",
+        "N.Y. Fam. Ct. Act § 235",
+        "N.Y. Dom. Rel. Law § 110",
+        "22 NYCRR § 205.83"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-024",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 412",
+        "N.Y. Fam. Ct. Act § 1037",
+        "N.Y. Fam. Ct. Act § 1021",
+        "N.Y. Fam. Ct. Act § 1034",
+        "N.Y. Fam. Ct. Act § 1046"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-025",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 718",
+        "22 NYCRR § 202.16-b",
+        "N.Y. Fam. Ct. Act § 1024",
+        "N.Y. Dom. Rel. Law § 77-i",
+        "N.Y. Fam. Ct. Act § 812"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-026",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 417",
+        "N.Y. Fam. Ct. Act § 1024",
+        "N.Y. Fam. Ct. Act § 1024",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Soc. Serv. Law § 413"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-027",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1026",
+        "N.Y. Fam. Ct. Act § 1022",
+        "N.Y. Fam. Ct. Act § 1028",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 1022"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-028",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 756-a",
+        "N.Y. Soc. Serv. Law § 424",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 728",
+        "N.Y. Fam. Ct. Act § 1034"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-029",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1046",
+        "N.Y. Fam. Ct. Act § 1046",
+        "N.Y. Fam. Ct. Act § 1051",
+        "N.Y. Fam. Ct. Act § 1038",
+        "N.Y. Soc. Serv. Law § 422"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-030",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1095",
+        "N.Y. Fam. Ct. Act § 331.4",
+        "N.Y. Fam. Ct. Act § 330.1",
+        "22 NYCRR § 205.83",
+        "N.Y. Fam. Ct. Act § 622"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-031",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 581-402",
+        "N.Y. Dom. Rel. Law § 170",
+        "N.Y. Fam. Ct. Act § 581-402",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Fam. Ct. Act § 812"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-032",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Dom. Rel. Law § 243",
+        "22 NYCRR § 205.22",
+        "42 U.S.C. § 652",
+        "Fed. R. Civ. P. 23"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-033",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law § 20",
+        "N.Y. Fam. Ct. Act § 422",
+        "N.Y. Dom. Rel. Law § 237",
+        "N.Y. Dom. Rel. Law § 11"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-034",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 231",
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Fam. Ct. Act § 581-402",
+        "N.Y. Dom. Rel. Law § 50",
+        "N.Y. Fam. Ct. Act § 581-402"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-035",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 233",
+        "N.Y. Dom. Rel. Law § 50",
+        "N.Y. Dom. Rel. Law § 170-a",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 170"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-036",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 239"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-037",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Exec. Law § 990",
+        "22 NYCRR § 202.50",
+        "N.Y. Dom. Rel. Law § 170",
+        "N.Y. Fam. Ct. Act § 467"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-038",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 76-f",
+        "22 NYCRR § 202.16",
+        "N.Y. Exec. Law § 575",
+        "22 NYCRR § 202.16-d"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-039",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1081",
+        "N.Y. Dom. Rel. Law § 113-a",
+        "N.Y. Dom. Rel. Law § 115-e",
+        "N.Y. Dom. Rel. Law § 72",
+        "N.Y. Fam. Ct. Act § 1081"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-040",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 431",
+        "N.Y. Dom. Rel. Law § 72",
+        "N.Y. Fam. Ct. Act § 527",
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law § 124"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-041",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Fam. Ct. Act § 431",
+        "N.Y. Fam. Ct. Act § 118",
+        "22 NYCRR § 205.20",
+        "N.Y. Fam. Ct. Act § 527"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-042",
+      "returned": [
+        "22 NYCRR § 205.27",
+        "N.Y. Fam. Ct. Act § 340.2",
+        "N.Y. Fam. Ct. Act § 152",
+        "22 NYCRR § 205.43",
+        "N.Y. Dom. Rel. Law § 113"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-043",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Dom. Rel. Law § 114",
+        "N.Y. Dom. Rel. Law § 272",
+        "22 NYCRR § 205.7",
+        "N.Y. Fam. Ct. Act § 254"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-044",
+      "returned": [
+        "22 NYCRR § 205.5",
+        "N.Y. Dom. Rel. Law § 19",
+        "Fed. R. Civ. P. 79",
+        "N.Y. Dom. Rel. Law § 20",
+        "N.Y. Dom. Rel. Law § 19"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-045",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 651",
+        "N.Y. Fam. Ct. Act § 467",
+        "N.Y. Fam. Ct. Act § 652",
+        "N.Y. Fam. Ct. Act § 1030",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-046",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1121",
+        "N.Y. Dom. Rel. Law § 124",
+        "N.Y. Fam. Ct. Act § 1049",
+        "22 NYCRR § 205.17",
+        "Fed. R. Civ. P. 16"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-047",
+      "returned": [
+        "22 NYCRR § 205.62",
+        "22 NYCRR § 205.40",
+        "22 NYCRR § 205.22",
+        "22 NYCRR § 205.71",
+        "22 NYCRR § 205.72"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-048",
+      "returned": [
+        "22 NYCRR § 202.33",
+        "22 NYCRR § 205.12",
+        "22 NYCRR § 205.3",
+        "22 NYCRR § 202.16",
+        "N.Y. Fam. Ct. Act § 812"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-049",
+      "returned": [
+        "22 NYCRR § 205.37",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.32",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-050",
+      "returned": [
+        "22 NYCRR § 205.37",
+        "N.Y. Fam. Ct. Act § 1055-b",
+        "N.Y. Soc. Serv. Law § 111-n",
+        "N.Y. Fam. Ct. Act § 1089-a",
+        "42 U.S.C. § 659a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-051",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 454",
+        "42 U.S.C. § 665",
+        "N.Y. Fam. Ct. Act § 442",
+        "22 NYCRR § 205.43",
+        "N.Y. Soc. Serv. Law § 111-b"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-052",
+      "returned": [
+        "22 NYCRR § 205.43",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.32",
+        "N.Y. Fam. Ct. Act § 439",
+        "N.Y. Fam. Ct. Act § 439"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-053",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 433",
+        "N.Y. Fam. Ct. Act § 235",
+        "N.Y. Fam. Ct. Act § 531-a",
+        "N.Y. Fam. Ct. Act § 581-202",
+        "N.Y. Fam. Ct. Act § 581-203"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-054",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 435",
+        "N.Y. Fam. Ct. Act § 343.3",
+        "N.Y. Dom. Rel. Law § 172",
+        "42 U.S.C. § 666",
+        "N.Y. Fam. Ct. Act § 343.3"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-055",
+      "returned": [
+        "22 NYCRR § 205.51",
+        "N.Y. Dom. Rel. Law § 75-a",
+        "N.Y. Fam. Ct. Act § 115",
+        "22 NYCRR § 205.3",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-056",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "22 NYCRR § 205.21",
+        "22 NYCRR § 205.7",
+        "N.Y. Exec. Law § 837-e",
+        "22 NYCRR § 205.20"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-057",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 115-a",
+        "22 NYCRR § 205.53",
+        "N.Y. Dom. Rel. Law § 113",
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 14"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-058",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 113",
+        "22 NYCRR § 205.7",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 113"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-059",
+      "returned": [
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 113",
+        "Fed. R. Evid. 803",
+        "22 NYCRR § 205.59",
+        "N.Y. Dom. Rel. Law § 112"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-060",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 115",
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 115-a",
+        "N.Y. Dom. Rel. Law § 114",
+        "N.Y. Dom. Rel. Law § 115-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-061",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Fam. Ct. Act § 425",
+        "22 NYCRR § 202.50",
+        "N.Y. Fam. Ct. Act § 120",
+        "N.Y. Dom. Rel. Law § 238"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-062",
+      "returned": [
+        "22 NYCRR § 202.16",
+        "22 NYCRR § 202.12",
+        "22 NYCRR § 202.12",
+        "22 NYCRR § 202.16",
+        "22 NYCRR § 202.19"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-063",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "22 U.S.C. § 9003",
+        "22 U.S.C. § 9002"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-064",
+      "returned": [
+        "22 U.S.C. § 9001",
+        "22 U.S.C. § 9003",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "N.Y. Dom. Rel. Law § 77-a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-065",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77-n",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Fam. Ct. Act § 154-c",
+        "N.Y. Fam. Ct. Act § 1033"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-066",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77-n",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77-j",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-067",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "Fed. R. Evid. 902",
+        "N.Y. C.P.L.R. § 4541"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-068",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1028-a",
+        "N.Y. Dom. Rel. Law § 115-d",
+        "N.Y. Dom. Rel. Law § 115-d",
+        "N.Y. Dom. Rel. Law § 115-c",
+        "N.Y. Dom. Rel. Law § 20-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-069",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "22 U.S.C. § 9007",
+        "N.Y. Dom. Rel. Law § 77-k"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-070",
+      "returned": [
+        "18 U.S.C. § 922",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "42 U.S.C. § 663",
+        "Fed. R. Civ. P. 30"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-071",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Fam. Ct. Act § 431",
+        "N.Y. Fam. Ct. Act § 527",
+        "N.Y. Exec. Law § 837-e",
+        "N.Y. Dom. Rel. Law § 14"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-072",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 76-f",
+        "N.Y. Fam. Ct. Act § 1085",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 75-h",
+        "28 U.S.C. § 1738A"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-073",
+      "returned": [
+        "28 U.S.C. § 1738B",
+        "N.Y. Fam. Ct. Act § 580-609",
+        "N.Y. Fam. Ct. Act § 580-206",
+        "N.Y. Fam. Ct. Act § 580-207",
+        "N.Y. Fam. Ct. Act § 580-610"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-074",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 580-205",
+        "N.Y. Fam. Ct. Act § 580-711",
+        "N.Y. Fam. Ct. Act § 580-615",
+        "28 U.S.C. § 1738B",
+        "N.Y. Fam. Ct. Act § 580-611"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-075",
+      "returned": [
+        "42 U.S.C. § 663",
+        "42 U.S.C. § 663",
+        "42 U.S.C. § 652",
+        "42 U.S.C. § 654",
+        "N.Y. Exec. Law § 837-e"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-076",
+      "returned": [
+        "22 U.S.C. § 9008",
+        "42 U.S.C. § 654a",
+        "42 U.S.C. § 653",
+        "42 U.S.C. § 653",
+        "42 U.S.C. § 663"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-077",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 241",
+        "N.Y. Soc. Serv. Law § 111-j",
+        "N.Y. Fam. Ct. Act § 580-502",
+        "42 U.S.C. § 665",
+        "N.Y. Fam. Ct. Act § 424-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-078",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 111-h",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 546",
+        "N.Y. Soc. Serv. Law § 111-h",
+        "N.Y. Soc. Serv. Law § 111-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-079",
+      "returned": [
+        "42 U.S.C. § 666",
+        "42 U.S.C. § 664",
+        "42 U.S.C. § 666",
+        "42 U.S.C. § 659",
+        "42 U.S.C. § 664"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-080",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 424-a",
+        "N.Y. Dom. Rel. Law § 236",
+        "22 NYCRR § 202.16",
+        "42 U.S.C. § 659",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-081",
+      "returned": [
+        "42 U.S.C. § 666",
+        "42 U.S.C. § 664",
+        "42 U.S.C. § 664",
+        "42 U.S.C. § 666",
+        "N.Y. Fam. Ct. Act § 424-a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-082",
+      "returned": [
+        "42 U.S.C. § 664",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "42 U.S.C. § 664",
+        "N.Y. Soc. Serv. Law § 111-u",
+        "42 U.S.C. § 664"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-083",
+      "returned": [
+        "42 U.S.C. § 667",
+        "42 U.S.C. § 666",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-084",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 412",
+        "42 U.S.C. § 666",
+        "N.Y. Dom. Rel. Law § 236"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-085",
+      "returned": [
+        "42 U.S.C. § 669b",
+        "42 U.S.C. § 652",
+        "N.Y. Exec. Law § 527-f",
+        "N.Y. Fam. Ct. Act § 1030",
+        "N.Y. Fam. Ct. Act § 249-b"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-086",
+      "returned": [
+        "42 U.S.C. § 669b",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 1018",
+        "N.Y. Fam. Ct. Act § 447",
+        "N.Y. Fam. Ct. Act § 1081"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-087",
+      "returned": [
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-088",
+      "returned": [
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-089",
+      "returned": [
+        "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 1052",
+        "N.Y. Fam. Ct. Act § 1039-b",
+        "Fed. R. Civ. P. 62.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-090",
+      "returned": [
+        "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+        "N.Y. Dom. Rel. Law § 72",
+        "N.Y. Fam. Ct. Act § 1081",
+        "N.Y. Dom. Rel. Law § 71",
+        "N.Y. Fam. Ct. Act § 1089"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-091",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Exec. Law § 837-e",
+        "NY Courts: 11: Real & Demonstrative Evidence",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 5: Privileges"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-092",
+      "returned": [
+        "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+        "N.Y. Fam. Ct. Act § 581-202",
+        "N.Y. Fam. Ct. Act § 235",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-093",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Soc. Serv. Law § 111-i",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-094",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-095",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR § 202.21",
+        "22 NYCRR § 202.50",
+        "22 NYCRR § 202.6",
+        "22 NYCRR § 202.50"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-096",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR § 202.16",
+        "N.Y. Dom. Rel. Law § 13",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 14-a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-097",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "Fed. R. Evid. 803",
+        "22 NYCRR § 202.20-i",
+        "N.Y. C.P.L.R. § 4517",
+        "22 NYCRR § 205.71"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-098",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law § 14",
+        "Fed. R. Evid. 804",
+        "N.Y. Dom. Rel. Law § 115-a",
+        "N.Y. Dom. Rel. Law § 19"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-099",
+      "returned": [
+        "NY Courts: 5: Privileges",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "NY Courts: 10: Best Evidence Rules",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 11: Real & Demonstrative Evidence"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-100",
+      "returned": [
+        "42 U.S.C. § 654a",
+        "N.Y. Dom. Rel. Law § 115-a",
+        "N.Y. Exec. Law § 523-e",
+        "N.Y. Exec. Law § 528",
+        "Fed. R. Evid. 803"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-101",
+      "returned": [
+        "N.Y. Penal Law § 241.00",
+        "22 NYCRR § 200.7",
+        "22 NYCRR § 202.5-b",
+        "N.Y. Penal Law § 265.40",
+        "N.Y. Penal Law § 10.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-102",
+      "returned": [
+        "Fed. R. App. P. Form 4 (effective 2026-12-01)",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "22 NYCRR § 202.27-b",
+        "N.Y. Penal Law § 15.15"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-103",
+      "returned": [
+        "18 U.S.C. § 3600",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Penal Law § 25.00",
+        "N.Y. C.P.L.R. § 4502"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-104",
+      "returned": [
+        "N.Y. Penal Law § 25.00",
+        "N.Y. Crim. Proc. Law § 70.20",
+        "N.Y. C.P.L.R. § 4502",
+        "N.Y. Crim. Proc. Law § 200.63",
+        "N.Y. Penal Law § 480.10"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-105",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 60.55",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "N.Y. Penal Law § 400.00",
+        "N.Y. C.P.L.R. § 4519",
+        "N.Y. Crim. Proc. Law § 216.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-106",
+      "returned": [
+        "18 U.S.C. § 17",
+        "18 U.S.C. § 4241",
+        "18 U.S.C. § 4242",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. § 4241"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-107",
+      "returned": [
+        "N.Y. Penal Law § 35.30",
+        "N.Y. Penal Law § 35.15",
+        "N.Y. Penal Law § 35.30",
+        "N.Y. Crim. Proc. Law § 690.50",
+        "18 U.S.C. § 1659"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-108",
+      "returned": [
+        "N.Y. Penal Law § 35.15",
+        "N.Y. Penal Law § 35.30",
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Penal Law § 35.20",
+        "N.Y. Penal Law § 265.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-109",
+      "returned": [
+        "N.Y. Penal Law § 265.07",
+        "N.Y. Crim. Proc. Law § 270.25",
+        "18 U.S.C. § 3502",
+        "18 U.S.C. § 841",
+        "N.Y. Penal Law § 110.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-110",
+      "returned": [
+        "Fed. R. Crim. P. 50",
+        "18 U.S.C. § 1583",
+        "18 U.S.C. § 241",
+        "18 U.S.C. § 2194",
+        "18 U.S.C. § 3185"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-111",
+      "returned": [
+        "N.Y. Penal Law § 120.00",
+        "N.Y. Penal Law § 120.10",
+        "N.Y. Penal Law § 160.15",
+        "N.Y. Penal Law § 140.30",
+        "N.Y. Penal Law § 265.00"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-112",
+      "returned": [
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Crim. Proc. Law § 570.30",
+        "N.Y. Penal Law § 120.05",
+        "N.Y. Crim. Proc. Law § 160.57",
+        "N.Y. Crim. Proc. Law § 1.20"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-113",
+      "returned": [
+        "N.Y. Veh. & Traf. Law § 1192",
+        "N.Y. Veh. & Traf. Law § 1192",
+        "N.Y. Veh. & Traf. Law § 1193",
+        "N.Y. Penal Law § 60.21",
+        "N.Y. Veh. & Traf. Law § 1197"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-114",
+      "returned": [
+        "USSG §2D2.3",
+        "N.Y. Penal Law § 125.12",
+        "N.Y. Penal Law § 120.03",
+        "N.Y. Penal Law § 265.20",
+        "18 U.S.C. § 342"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-115",
+      "returned": [
+        "18 U.S.C. § 1793",
+        "18 U.S.C. § 1863",
+        "N.Y. Penal Law § 140.00",
+        "N.Y. Penal Law § 156.10",
+        "N.Y. Penal Law § 265.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-116",
+      "returned": [
+        "USSG §2K2.1",
+        "USSG §2A3.5",
+        "18 U.S.C. § 2241",
+        "22 NYCRR § 202.8-d",
+        "18 U.S.C. § 981"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-117",
+      "returned": [
+        "USSG §2B2.1",
+        "N.Y. Penal Law § 140.25",
+        "N.Y. Penal Law § 140.20",
+        "18 U.S.C. § 3185",
+        "N.Y. Penal Law § 35.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-118",
+      "returned": [
+        "N.Y. Penal Law § 140.20",
+        "N.Y. Penal Law § 485.05",
+        "N.Y. Penal Law § 240.75",
+        "N.Y. Penal Law § 140.30",
+        "N.Y. Penal Law § 130.91"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-119",
+      "returned": [
+        "N.Y. Penal Law § 155.25",
+        "18 U.S.C. § 1508",
+        "N.Y. Penal Law § 496.06",
+        "N.Y. Penal Law § 485.05",
+        "18 U.S.C. § 1504"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-120",
+      "returned": [
+        "N.Y. Penal Law § 450.10",
+        "N.Y. Crim. Proc. Law § 310.50",
+        "N.Y. Penal Law § 145.05",
+        "N.Y. Crim. Proc. Law § 400.27",
+        "Fed. R. Civ. P. 54"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-121",
+      "returned": [
+        "N.Y. Penal Law § 400.10",
+        "USSG §1B1.3",
+        "USSG §4A1.2",
+        "N.Y. Crim. Proc. Law § 20.40",
+        "18 U.S.C. § 1956"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-122",
+      "returned": [
+        "N.Y. Penal Law § 160.00",
+        "USSG §2L2",
+        "N.Y. Penal Law § 35.30",
+        "USSG §4B1.2",
+        "N.Y. Penal Law § 35.15"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-123",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 530.20",
+        "N.Y. Penal Law § 240.75",
+        "N.Y. Penal Law § 215.51",
+        "N.Y. Crim. Proc. Law § 510.10",
+        "Fed. R. Crim. P. 42"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-124",
+      "returned": [
+        "N.Y. Penal Law § 130.52",
+        "N.Y. Penal Law § 165.16",
+        "N.Y. Penal Law § 450.10",
+        "N.Y. Penal Law § 178.26",
+        "22 NYCRR § 202.20-h"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-125",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 30.30",
+        "22 NYCRR § 202.22",
+        "N.Y. Penal Law § 120.05",
+        "N.Y. Crim. Proc. Law § 440.10",
+        "N.Y. Penal Law § 120.05"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-126",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 30.30",
+        "22 NYCRR § 202.21",
+        "22 NYCRR § 202.22",
+        "22 NYCRR § 202.21",
+        "22 NYCRR § 202.21"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-127",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 140.50",
+        "N.Y. Penal Law § 270.25",
+        "USSG §5B1.3",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "USSG §2B3.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-128",
+      "returned": [
+        "USSG §2B3.1",
+        "N.Y. Penal Law § 400.00",
+        "N.Y. Penal Law § 265.01-a",
+        "N.Y. Penal Law § 120.05",
+        "N.Y. Penal Law § 400.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-129",
+      "returned": [
+        "N.Y. Penal Law § 265.10",
+        "N.Y. Crim. Proc. Law § 100.55",
+        "N.Y. Penal Law § 265.10",
+        "N.Y. Crim. Proc. Law § 530.60",
+        "N.Y. Penal Law § 265.25"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-130",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 170.55",
+        "N.Y. Crim. Proc. Law § 170.55",
+        "N.Y. Crim. Proc. Law § 170.56",
+        "N.Y. Crim. Proc. Law § 170.56",
+        "N.Y. Crim. Proc. Law § 215.30"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-131",
+      "returned": [
+        "NY Courts: 1: General Rules & Court's Role",
+        "N.Y. Crim. Proc. Law § 245.20",
+        "N.Y. Penal Law § 120.05",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "Fed. R. Evid. 704"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-132",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 245.20",
+        "N.Y. Crim. Proc. Law § 245.20",
+        "N.Y. Crim. Proc. Law § 245.20",
+        "18 U.S.C. app., Pub. L. 96-456, § 8",
+        "N.Y. Crim. Proc. Law § 245.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-133",
+      "returned": [
+        "Fed. R. Crim. P. 58",
+        "Fed. R. Crim. P. 32",
+        "N.Y. Crim. Proc. Law § 460.50",
+        "Fed. R. Crim. P. 29",
+        "N.Y. Crim. Proc. Law § 440.10"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-134",
+      "returned": [
+        "Fed. R. Crim. P. 33",
+        "N.Y. Crim. Proc. Law § 440.10",
+        "Fed. R. Civ. P. 60",
+        "N.Y. Crim. Proc. Law § 440.10",
+        "Fed. R. App. P. 4"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-135",
+      "returned": [
+        "18 U.S.C. § 521",
+        "N.Y. Penal Law § 195.15",
+        "18 U.S.C. § 1030",
+        "18 U.S.C. § 982",
+        "18 U.S.C. § 3592"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-136",
+      "returned": [
+        "USSG §2B3.1",
+        "USSG §2J1.2",
+        "18 U.S.C. § 1531",
+        "N.Y. Penal Law § 150.20",
+        "N.Y. Penal Law § 145.30"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-137",
+      "returned": [
+        "18 U.S.C. § 17",
+        "18 U.S.C. § 4243",
+        "18 U.S.C. § 4242",
+        "18 U.S.C. § 4243",
+        "Fed. R. Evid. 301"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-138",
+      "returned": [
+        "18 U.S.C. § 17",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. § 4242",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "N.Y. Crim. Proc. Law § 260.30"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-139",
+      "returned": [
+        "18 U.S.C. § 228",
+        "N.Y. Penal Law § 60.35",
+        "18 U.S.C. § 3613",
+        "N.Y. Penal Law § 260.06",
+        "N.Y. Crim. Proc. Law § 530.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-140",
+      "returned": [
+        "USSG §5D1.3",
+        "USSG §5B1.3",
+        "N.Y. Penal Law § 120.05",
+        "18 U.S.C. § 1073",
+        "18 U.S.C. § 1074"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-141",
+      "returned": [
+        "USSG §6B1.2",
+        "USSG §7C1.1",
+        "N.Y. Penal Law § 190.42",
+        "N.Y. Penal Law § 125.27",
+        "18 U.S.C. § 249"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-142",
+      "returned": [
+        "18 U.S.C. § 24",
+        "USSG §1B1.1",
+        "N.Y. Veh. & Traf. Law § 1192",
+        "Fed. R. Evid. 801",
+        "N.Y. Penal Law § 85.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-143",
+      "returned": [
+        "18 U.S.C. § 921",
+        "18 U.S.C. § 922",
+        "18 U.S.C. § 922",
+        "N.Y. Penal Law § 265.01-e",
+        "N.Y. Penal Law § 265.35"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-144",
+      "returned": [
+        "18 U.S.C. § 921",
+        "USSG §2K2.1",
+        "USSG §2K2.1",
+        "18 U.S.C. § 3563",
+        "18 U.S.C. § 921"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-145",
+      "returned": [
+        "18 U.S.C. § 1518",
+        "18 U.S.C. § 1510",
+        "N.Y. Crim. Proc. Law § 280.10",
+        "N.Y. Crim. Proc. Law § 65.30",
+        "18 U.S.C. § 3509"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-146",
+      "returned": [
+        "18 U.S.C. § 1035",
+        "18 U.S.C. § 1515",
+        "18 U.S.C. § 1040",
+        "18 U.S.C. § 1001",
+        "18 U.S.C. § 1028"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-147",
+      "returned": [
+        "18 U.S.C. § 1039",
+        "N.Y. Crim. Proc. Law § 140.20",
+        "18 U.S.C. § 2314",
+        "18 U.S.C. § 1030",
+        "18 U.S.C. § 2516"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-148",
+      "returned": [
+        "18 U.S.C. § 2703",
+        "18 U.S.C. § 2510",
+        "18 U.S.C. § 2512",
+        "18 U.S.C. § 2512",
+        "18 U.S.C. § 875"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-149",
+      "returned": [
+        "Fed. R. Crim. P. 38",
+        "18 U.S.C. § 2336",
+        "Fed. R. Civ. P. 62",
+        "USSG §3E1.1",
+        "18 U.S.C. § 1513"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-150",
+      "returned": [
+        "N.Y. Penal Law § 230.45",
+        "N.Y. Penal Law § 215.10",
+        "N.Y. Penal Law § 215.12",
+        "N.Y. Penal Law § 215.13",
+        "N.Y. Penal Law § 215.11"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-151",
+      "returned": [
+        "18 U.S.C. § 2261",
+        "18 U.S.C. § 113",
+        "21 U.S.C. § 864",
+        "18 U.S.C. § 922",
+        "18 U.S.C. § 922"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-152",
+      "returned": [
+        "18 U.S.C. § 2261",
+        "18 U.S.C. § 3561",
+        "18 U.S.C. § 2266",
+        "18 U.S.C. § 1992",
+        "18 U.S.C. § 117"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-153",
+      "returned": [
+        "18 U.S.C. § 2262",
+        "N.Y. Crim. Proc. Law § 530.12",
+        "18 U.S.C. app., Pub. L. 96-456, § 9",
+        "18 U.S.C. § 799",
+        "Fed. R. Evid. 502"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-154",
+      "returned": [
+        "USSG §2B3.2",
+        "USSG §2B4.1",
+        "USSG §6B1.4",
+        "18 U.S.C. § 1594",
+        "18 U.S.C. § 2262"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-155",
+      "returned": [
+        "18 U.S.C. § 3145",
+        "18 U.S.C. § 3142",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 3265",
+        "N.Y. Crim. Proc. Law § 530.40"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-156",
+      "returned": [
+        "18 U.S.C. § 3168",
+        "Fed. R. Crim. P. 12",
+        "Fed. R. Civ. P. 16",
+        "18 U.S.C. § 3154",
+        "18 U.S.C. § 3145"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-157",
+      "returned": [
+        "Fed. R. Crim. P. 26.1",
+        "Fed. R. Crim. P. 4.1",
+        "Fed. R. Crim. P. 12",
+        "Fed. R. Crim. P. 60",
+        "Fed. R. Crim. P. 59"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-158",
+      "returned": [
+        "USSG §2B3.1",
+        "USSG §1B1.4",
+        "USSG §8C2.8",
+        "18 U.S.C. § 3661",
+        "USSG §5G1.3"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-159",
+      "returned": [
+        "18 U.S.C. § 3583",
+        "Fed. R. Crim. P. 32.1",
+        "18 U.S.C. § 3626",
+        "Fed. R. Crim. P. 32.1",
+        "USSG §7B1.5"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-160",
+      "returned": [
+        "18 U.S.C. § 3583",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 4122"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-161",
+      "returned": [
+        "18 U.S.C. § 3664",
+        "USSG §8B1.1",
+        "N.Y. Penal Law § 60.27",
+        "18 U.S.C. § 3612",
+        "USSG §5B1.2"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-162",
+      "returned": [
+        "18 U.S.C. § 3663",
+        "N.Y. Crim. Proc. Law § 390.30",
+        "USSG §8C2.9",
+        "N.Y. Penal Law § 60.27",
+        "USSG §5E1.1"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-163",
+      "returned": [
+        "USSG §4B1.2",
+        "18 U.S.C. § 3632",
+        "USSG §2L1.2",
+        "21 U.S.C. § 843",
+        "N.Y. Penal Law § 220.25"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-164",
+      "returned": [
+        "21 U.S.C. § 861",
+        "21 U.S.C. § 856",
+        "21 U.S.C. § 841",
+        "21 U.S.C. § 852",
+        "21 U.S.C. § 844a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-165",
+      "returned": [
+        "N.Y. Penal Law § 490.00",
+        "18 U.S.C. § 3048",
+        "N.Y. Crim. Proc. Law § 170.20",
+        "18 U.S.C. § 3161",
+        "N.Y. Crim. Proc. Law § 725.05"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-166",
+      "returned": [
+        "USSG §2L1.2",
+        "USSG §2L1.2",
+        "18 U.S.C. § 3624",
+        "8 U.S.C. § 1326",
+        "8 U.S.C. § 1326"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-167",
+      "returned": [
+        "Fed. R. Crim. P. 4",
+        "N.Y. Penal Law § 190.72",
+        "18 U.S.C. § 3501",
+        "Fed. R. Crim. P. 5",
+        "N.Y. Crim. Proc. Law § 570.24"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-168",
+      "returned": [
+        "18 U.S.C. § 3048",
+        "Fed. R. Crim. P. 4",
+        "Fed. R. Crim. P. 5",
+        "18 U.S.C. § 3116",
+        "18 U.S.C. § 3102"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-169",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 190.25",
+        "N.Y. Crim. Proc. Law § 190.25",
+        "N.Y. Penal Law § 215.70",
+        "N.Y. Crim. Proc. Law § 190.50",
+        "Fed. R. Crim. P. 6"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-170",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 190.25",
+        "18 U.S.C. § 3321",
+        "N.Y. Crim. Proc. Law § 270.45",
+        "Fed. R. Crim. P. 6",
+        "N.Y. Crim. Proc. Law § 270.15"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-171",
+      "returned": [
+        "USSG §2B3.1",
+        "N.Y. Crim. Proc. Law § 220.15",
+        "N.Y. Crim. Proc. Law § 220.50",
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 11"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-172",
+      "returned": [
+        "Fed. R. Crim. P. 11",
+        "USSG §6B1.1",
+        "N.Y. Crim. Proc. Law § 216.05",
+        "Fed. R. Crim. P. 11",
+        "Fed. R. Crim. P. 11"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-173",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 245.20",
+        "Fed. R. Crim. P. 16",
+        "Fed. R. Crim. P. 16",
+        "18 U.S.C. § 4014",
+        "18 U.S.C. § 3600"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-174",
+      "returned": [
+        "Fed. R. Crim. P. 24",
+        "22 NYCRR § 202.33",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Civ. P. 33",
+        "Fed. R. Civ. P. 10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-175",
+      "returned": [
+        "18 U.S.C. § 1699",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Crim. P. 17",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Crim. P. 32.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-176",
+      "returned": [
+        "18 U.S.C. § 3484",
+        "Fed. R. Crim. P. 17",
+        "N.Y. Crim. Proc. Law § 610.10",
+        "18 U.S.C. § 986",
+        "Fed. R. Civ. P. 45"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-177",
+      "returned": [
+        "USSG §2B3.1",
+        "N.Y. Crim. Proc. Law § 190.70",
+        "18 U.S.C. § 2518",
+        "22 NYCRR § 202.21",
+        "N.Y. Penal Law § 480.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-178",
+      "returned": [
+        "Fed. R. Crim. P. 29",
+        "N.Y. Crim. Proc. Law § 310.50",
+        "Fed. R. Crim. P. 31",
+        "N.Y. Crim. Proc. Law § 310.70",
+        "N.Y. Crim. Proc. Law § 310.60"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-179",
+      "returned": [
+        "Fed. R. Crim. P. 32",
+        "18 U.S.C. § 3552",
+        "Fed. R. Crim. P. 32",
+        "USSG §6A1.2",
+        "USSG §6A1.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-180",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 530.11",
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 11",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "USSG §5G1.2"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-181",
+      "returned": [
+        "18 U.S.C. § 3102",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. § 3512",
+        "N.Y. Crim. Proc. Law § 690.05",
+        "N.Y. Crim. Proc. Law § 690.40"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-182",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 690.50",
+        "N.Y. Crim. Proc. Law § 690.35",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. § 2234",
+        "N.Y. Crim. Proc. Law § 690.45"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-183",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "18 U.S.C. § 3593",
+        "N.Y. Crim. Proc. Law § 245.80",
+        "18 U.S.C. § 3501",
+        "N.Y. Penal Law § 460.00"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-184",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "18 U.S.C. § 3116",
+        "Fed. R. Civ. P. 15",
+        "18 U.S.C. § 2291",
+        "Fed. R. Civ. P. 71.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-185",
+      "returned": [
+        "18 U.S.C. § 922",
+        "Fed. R. Evid. 404",
+        "18 U.S.C. § 1699",
+        "18 U.S.C. § 521",
+        "18 U.S.C. § 5032"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-186",
+      "returned": [
+        "Fed. R. Civ. P. 43",
+        "Fed. R. Evid. 404",
+        "N.Y. Crim. Proc. Law § 730.30",
+        "Fed. R. Evid. 104",
+        "N.Y. Crim. Proc. Law § 190.05"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-187",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "Fed. R. Evid. 610",
+        "Fed. R. Evid. 608",
+        "Fed. R. Evid. 609",
+        "Fed. R. Evid. 611"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-188",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Civ. P. 32",
+        "Fed. R. Evid. 609",
+        "Fed. R. App. P. 27"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-189",
+      "returned": [
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Evid. 702",
+        "N.Y. Crim. Proc. Law § 65.20",
+        "18 U.S.C. § 3509",
+        "Fed. R. Evid. 706"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-190",
+      "returned": [
+        "Fed. R. Evid. 702",
+        "Fed. R. Evid. 703",
+        "Fed. R. Evid. 901",
+        "Fed. R. Evid. 704",
+        "N.Y. C.P.L.R. § 4515"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-191",
+      "returned": [
+        "NY Courts: 8: Hearsay",
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 801",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "Fed. R. Evid. 802"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-192",
+      "returned": [
+        "Fed. R. Evid. 805",
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 804",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Evid. 802"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-193",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+        "USSG §6A1.1",
+        "N.Y. Crim. Proc. Law § 140.50",
+        "N.Y. Penal Law § 85.10",
+        "N.Y. Penal Law § 270.25"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-194",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+        "22 NYCRR § 202.13",
+        "N.Y. Crim. Proc. Law § 230.30",
+        "18 U.S.C. § 3771A",
+        "N.Y. Exec. Law § 214-i"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-195",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 2.10",
+        "N.Y. Crim. Proc. Law § 1.20",
+        "N.Y. Crim. Proc. Law § 2.10",
+        "N.Y. Crim. Proc. Law § 140.15",
+        "N.Y. Penal Law § 400.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-196",
+      "returned": [
+        "People v De Bour, 40 NY2d 210, 213 (1976)",
+        "N.Y. Penal Law § 400.00",
+        "N.Y. Crim. Proc. Law § 140.50",
+        "N.Y. Crim. Proc. Law § 2.10",
+        "N.Y. Penal Law § 400.00"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-197",
+      "returned": [
+        "USSG §3E1.1",
+        "USSG §5G1.3",
+        "USSG §3D1.1",
+        "USSG §3E1.1",
+        "USSG §1B1.3"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-198",
+      "returned": [
+        "USSG §2B3.1",
+        "USSG §1B1.10",
+        "USSG §8C2.5",
+        "USSG §1B1.10",
+        "USSG §1B1.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-199",
+      "returned": [
+        "Fed. R. Evid. 408",
+        "N.Y. C.P.L.R. § 4547",
+        "Fed. R. Evid. 405",
+        "Fed. R. Evid. 411",
+        "N.Y. C.P.L.R. § 4532-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-200",
+      "returned": [
+        "N.Y. C.P.L.R. § 4532-a",
+        "18 U.S.C. § 1699",
+        "Fed. R. Civ. P. 26",
+        "22 NYCRR § 200.3",
+        "N.Y. Crim. Proc. Law § 245.20"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    }
+  ],
+  "parent_plus_supplement_results": [
+    {
+      "id": "ny-exp-001",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-002",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Soc. Serv. Law § 111-d",
+        "N.Y. Fam. Ct. Act § 120",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-003",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 416",
+        "N.Y. Fam. Ct. Act § 416",
+        "N.Y. Fam. Ct. Act § 416",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-004",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-005",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 418",
+        "N.Y. Fam. Ct. Act § 532",
+        "N.Y. Fam. Ct. Act § 542",
+        "N.Y. Fam. Ct. Act § 519"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-006",
+      "returned": [
+        "42 U.S.C. § 666",
+        "N.Y. Fam. Ct. Act § 418",
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 532",
+        "N.Y. Fam. Ct. Act § 542"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-007",
+      "returned": [
+        "18 U.S.C. § 922",
+        "42 U.S.C. § 669a",
+        "N.Y. Fam. Ct. Act § 425",
+        "N.Y. Fam. Ct. Act § 1083",
+        "N.Y. Fam. Ct. Act § 413-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-008",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 438",
+        "N.Y. Fam. Ct. Act § 545",
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-009",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 439",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43",
+        "Fed. R. Civ. P. 72",
+        "Fed. R. Civ. P. 54"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-010",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43",
+        "22 NYCRR § 205.32",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-011",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 437-a",
+        "N.Y. Exec. Law § 532-d",
+        "42 U.S.C. § 664",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "N.Y. Fam. Ct. Act § 580-102"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-012",
+      "returned": [
+        "22 NYCRR § 205.20",
+        "22 NYCRR § 205.33",
+        "N.Y. Fam. Ct. Act § 581-203",
+        "22 NYCRR § 205.32",
+        "N.Y. Dom. Rel. Law § 11-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-013",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 580-205",
+        "N.Y. Fam. Ct. Act § 153-c",
+        "22 NYCRR § 205.7-b",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "N.Y. Dom. Rel. Law § 14"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-014",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1072",
+        "42 U.S.C. § 654b",
+        "42 U.S.C. § 665",
+        "N.Y. Soc. Serv. Law § 111-c",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-015",
+      "returned": [
+        "42 U.S.C. § 666",
+        "N.Y. Dom. Rel. Law § 124",
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 581-407",
+        "N.Y. Fam. Ct. Act § 580-401"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-016",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 111-k",
+        "N.Y. Fam. Ct. Act § 516-a",
+        "N.Y. Fam. Ct. Act § 418",
+        "N.Y. Fam. Ct. Act § 516-a",
+        "N.Y. Fam. Ct. Act § 532"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-017",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "Fed. R. Evid. 611",
+        "N.Y. Fam. Ct. Act § 581-202",
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 759"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-018",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 821-a",
+        "N.Y. Fam. Ct. Act § 925",
+        "N.Y. Fam. Ct. Act § 926",
+        "N.Y. Dom. Rel. Law § 236"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-019",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 812",
+        "N.Y. Fam. Ct. Act § 153-c",
+        "N.Y. Fam. Ct. Act § 821-a",
+        "N.Y. Fam. Ct. Act § 154-d"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-020",
+      "returned": [
+        "Fed. R. Civ. P. 62",
+        "N.Y. Dom. Rel. Law § 252",
+        "N.Y. Fam. Ct. Act § 812",
+        "22 NYCRR § 205.52",
+        "Fed. R. App. P. 8"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-021",
+      "returned": [
+        "18 U.S.C. § 2266",
+        "N.Y. Fam. Ct. Act § 551",
+        "N.Y. Fam. Ct. Act § 656",
+        "N.Y. Fam. Ct. Act § 1091-a",
+        "N.Y. Fam. Ct. Act § 759"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-022",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 126",
+        "N.Y. Dom. Rel. Law § 252",
+        "N.Y. Fam. Ct. Act § 847",
+        "N.Y. Dom. Rel. Law § 272",
+        "N.Y. Fam. Ct. Act § 254"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-023",
+      "returned": [
+        "22 NYCRR § 205.7",
+        "N.Y. Exec. Law § 837-e",
+        "N.Y. Fam. Ct. Act § 235",
+        "N.Y. Dom. Rel. Law § 110",
+        "N.Y. Dom. Rel. Law § 75-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-024",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1037",
+        "N.Y. Soc. Serv. Law § 412",
+        "N.Y. Soc. Serv. Law § 384-b",
+        "N.Y. Fam. Ct. Act § 1021",
+        "N.Y. Fam. Ct. Act § 1034"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": [
+        {
+          "rank": 3,
+          "section_id": "SOS/384-b",
+          "chunk_id": "4d9ddd94e04731556d3aa49fd0c7e19bbd64846d1b6e4f42a9e8a8c7fe2eee78"
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-025",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 718",
+        "22 NYCRR § 202.16-b",
+        "N.Y. Fam. Ct. Act § 1024",
+        "N.Y. Dom. Rel. Law § 77-i",
+        "N.Y. Fam. Ct. Act § 812"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-026",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 417",
+        "N.Y. Fam. Ct. Act § 1024",
+        "N.Y. Fam. Ct. Act § 1024",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Soc. Serv. Law § 413"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-027",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1026",
+        "N.Y. Fam. Ct. Act § 1022",
+        "N.Y. Fam. Ct. Act § 1028",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 1022"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-028",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 756-a",
+        "N.Y. Soc. Serv. Law § 424",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 728",
+        "N.Y. Fam. Ct. Act § 1034"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-029",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1046",
+        "N.Y. Fam. Ct. Act § 1046",
+        "N.Y. Fam. Ct. Act § 1051",
+        "N.Y. Fam. Ct. Act § 1038",
+        "N.Y. Soc. Serv. Law § 422"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-030",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1095",
+        "N.Y. Fam. Ct. Act § 331.4",
+        "N.Y. Fam. Ct. Act § 330.1",
+        "22 NYCRR § 205.83",
+        "N.Y. Fam. Ct. Act § 622"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-031",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 581-402",
+        "N.Y. Dom. Rel. Law § 170",
+        "N.Y. Fam. Ct. Act § 581-402",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Fam. Ct. Act § 812"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-032",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Dom. Rel. Law § 243",
+        "22 NYCRR § 205.22",
+        "42 U.S.C. § 652",
+        "Fed. R. Civ. P. 23"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-033",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law § 20",
+        "N.Y. Fam. Ct. Act § 422",
+        "N.Y. Dom. Rel. Law § 237",
+        "N.Y. Dom. Rel. Law § 11"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-034",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 231",
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Fam. Ct. Act § 581-402",
+        "N.Y. Dom. Rel. Law § 50",
+        "N.Y. Fam. Ct. Act § 581-402"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-035",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 233",
+        "N.Y. Dom. Rel. Law § 50",
+        "N.Y. Dom. Rel. Law § 170-a",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 170"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-036",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 239"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-037",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Exec. Law § 990",
+        "N.Y. Soc. Serv. Law § 384-b",
+        "22 NYCRR § 202.50",
+        "N.Y. Dom. Rel. Law § 170"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": [
+        {
+          "rank": 3,
+          "section_id": "SOS/384-b",
+          "chunk_id": "efcdd69c036f91625f817634101c0d5378933855030604c8cba22fc58ceb1c7d"
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-038",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 76-f",
+        "22 NYCRR § 202.16",
+        "N.Y. Exec. Law § 575",
+        "22 NYCRR § 202.16-d"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-039",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1081",
+        "N.Y. Dom. Rel. Law § 113-a",
+        "N.Y. Dom. Rel. Law § 115-e",
+        "N.Y. Dom. Rel. Law § 72",
+        "N.Y. Fam. Ct. Act § 1081"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-040",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 431",
+        "N.Y. Dom. Rel. Law § 72",
+        "N.Y. Fam. Ct. Act § 527",
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law § 124"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-041",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Fam. Ct. Act § 431",
+        "22 NYCRR § 205.20",
+        "N.Y. Fam. Ct. Act § 118",
+        "N.Y. Fam. Ct. Act § 527"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-042",
+      "returned": [
+        "22 NYCRR § 205.27",
+        "N.Y. Fam. Ct. Act § 340.2",
+        "N.Y. Fam. Ct. Act § 152",
+        "22 NYCRR § 205.43",
+        "N.Y. Dom. Rel. Law § 113"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-043",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Dom. Rel. Law § 114",
+        "N.Y. Dom. Rel. Law § 272",
+        "22 NYCRR § 205.7",
+        "N.Y. Fam. Ct. Act § 254"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-044",
+      "returned": [
+        "22 NYCRR § 205.5",
+        "N.Y. Dom. Rel. Law § 19",
+        "Fed. R. Civ. P. 79",
+        "N.Y. Dom. Rel. Law § 20",
+        "N.Y. Dom. Rel. Law § 19"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-045",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 651",
+        "N.Y. Fam. Ct. Act § 467",
+        "N.Y. Fam. Ct. Act § 652",
+        "N.Y. Fam. Ct. Act § 1030",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-046",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1121",
+        "N.Y. Dom. Rel. Law § 124",
+        "N.Y. Fam. Ct. Act § 1049",
+        "22 NYCRR § 205.17",
+        "Fed. R. Civ. P. 16"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-047",
+      "returned": [
+        "22 NYCRR § 205.62",
+        "22 NYCRR § 205.40",
+        "22 NYCRR § 205.22",
+        "22 NYCRR § 205.71",
+        "22 NYCRR § 205.72"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-048",
+      "returned": [
+        "22 NYCRR § 202.33",
+        "22 NYCRR § 205.12",
+        "22 NYCRR § 205.3",
+        "22 NYCRR § 202.16",
+        "N.Y. Fam. Ct. Act § 812"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-049",
+      "returned": [
+        "22 NYCRR § 205.37",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.32",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.43"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-050",
+      "returned": [
+        "22 NYCRR § 205.37",
+        "N.Y. Fam. Ct. Act § 1055-b",
+        "N.Y. Soc. Serv. Law § 111-n",
+        "N.Y. Fam. Ct. Act § 1089-a",
+        "42 U.S.C. § 659a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-051",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 454",
+        "42 U.S.C. § 665",
+        "N.Y. Fam. Ct. Act § 442",
+        "22 NYCRR § 205.43",
+        "N.Y. Soc. Serv. Law § 111-b"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-052",
+      "returned": [
+        "22 NYCRR § 205.43",
+        "N.Y. Fam. Ct. Act § 439",
+        "22 NYCRR § 205.32",
+        "N.Y. Fam. Ct. Act § 439",
+        "N.Y. Fam. Ct. Act § 439"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-053",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 433",
+        "N.Y. Fam. Ct. Act § 235",
+        "N.Y. Fam. Ct. Act § 531-a",
+        "N.Y. Fam. Ct. Act § 581-202",
+        "N.Y. Fam. Ct. Act § 581-203"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-054",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 435",
+        "N.Y. Fam. Ct. Act § 343.3",
+        "N.Y. Dom. Rel. Law § 172",
+        "42 U.S.C. § 666",
+        "N.Y. Fam. Ct. Act § 343.3"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-055",
+      "returned": [
+        "22 NYCRR § 205.51",
+        "N.Y. Dom. Rel. Law § 75-a",
+        "N.Y. Fam. Ct. Act § 115",
+        "22 NYCRR § 205.3",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-056",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "22 NYCRR § 205.21",
+        "22 NYCRR § 205.7",
+        "N.Y. Exec. Law § 837-e",
+        "22 NYCRR § 205.20"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-057",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 115-a",
+        "22 NYCRR § 205.53",
+        "N.Y. Dom. Rel. Law § 113",
+        "N.Y. Dom. Rel. Law § 14",
+        "22 NYCRR § 205.52"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-058",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 113",
+        "22 NYCRR § 205.7",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 113"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-059",
+      "returned": [
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 113",
+        "Fed. R. Evid. 803",
+        "22 NYCRR § 205.59",
+        "N.Y. Dom. Rel. Law § 112"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-060",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 115",
+        "22 NYCRR § 205.52",
+        "N.Y. Dom. Rel. Law § 115-a",
+        "N.Y. Dom. Rel. Law § 114",
+        "N.Y. Dom. Rel. Law § 115-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-061",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Fam. Ct. Act § 425",
+        "22 NYCRR § 202.50",
+        "N.Y. Fam. Ct. Act § 120",
+        "N.Y. Dom. Rel. Law § 238"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-062",
+      "returned": [
+        "22 NYCRR § 202.16",
+        "22 NYCRR § 202.12",
+        "22 NYCRR § 202.12",
+        "22 NYCRR § 202.16",
+        "22 NYCRR § 202.19"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-063",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "22 U.S.C. § 9003",
+        "N.Y. Soc. Serv. Law § 384-b"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": [
+        {
+          "rank": 5,
+          "section_id": "SOS/384-b",
+          "chunk_id": "413596cb4639a0e7d886938d2bb02f1eb3ddaff185c8c3723f59583e0f86bed3"
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-064",
+      "returned": [
+        "22 U.S.C. § 9001",
+        "22 U.S.C. § 9003",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "N.Y. Dom. Rel. Law § 77-a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-065",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77-n",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Fam. Ct. Act § 154-c",
+        "N.Y. Exec. Law § 990"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-066",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77-n",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77-j",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-067",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "Fed. R. Evid. 902",
+        "N.Y. C.P.L.R. § 4541"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-068",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 1028-a",
+        "N.Y. Dom. Rel. Law § 115-d",
+        "N.Y. Dom. Rel. Law § 115-d",
+        "N.Y. Dom. Rel. Law § 115-c",
+        "N.Y. Dom. Rel. Law § 20-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-069",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 77-a",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "22 U.S.C. § 9007",
+        "N.Y. Dom. Rel. Law § 77-k"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-070",
+      "returned": [
+        "18 U.S.C. § 922",
+        "N.Y. Dom. Rel. Law § 77",
+        "N.Y. Dom. Rel. Law § 77-n",
+        "42 U.S.C. § 663",
+        "Fed. R. Civ. P. 30"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-071",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Fam. Ct. Act § 431",
+        "N.Y. Fam. Ct. Act § 527",
+        "N.Y. Exec. Law § 837-e",
+        "N.Y. Dom. Rel. Law § 14"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-072",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 76-f",
+        "N.Y. Fam. Ct. Act § 1085",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Dom. Rel. Law § 75-h",
+        "28 U.S.C. § 1738A"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-073",
+      "returned": [
+        "28 U.S.C. § 1738B",
+        "N.Y. Fam. Ct. Act § 580-609",
+        "N.Y. Fam. Ct. Act § 580-206",
+        "N.Y. Fam. Ct. Act § 580-207",
+        "N.Y. Fam. Ct. Act § 580-610"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-074",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 580-205",
+        "N.Y. Fam. Ct. Act § 580-711",
+        "N.Y. Fam. Ct. Act § 580-615",
+        "28 U.S.C. § 1738B",
+        "N.Y. Fam. Ct. Act § 580-611"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-075",
+      "returned": [
+        "42 U.S.C. § 663",
+        "42 U.S.C. § 663",
+        "42 U.S.C. § 652",
+        "42 U.S.C. § 654",
+        "N.Y. Exec. Law § 837-e"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-076",
+      "returned": [
+        "22 U.S.C. § 9008",
+        "42 U.S.C. § 654a",
+        "42 U.S.C. § 653",
+        "42 U.S.C. § 653",
+        "42 U.S.C. § 663"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-077",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 241",
+        "N.Y. Soc. Serv. Law § 111-j",
+        "N.Y. Fam. Ct. Act § 580-502",
+        "42 U.S.C. § 665",
+        "N.Y. Fam. Ct. Act § 424-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-078",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 111-h",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 546",
+        "N.Y. Soc. Serv. Law § 111-h",
+        "N.Y. Soc. Serv. Law § 111-b"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-079",
+      "returned": [
+        "42 U.S.C. § 666",
+        "42 U.S.C. § 664",
+        "42 U.S.C. § 666",
+        "42 U.S.C. § 659",
+        "42 U.S.C. § 664"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-080",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 424-a",
+        "N.Y. Dom. Rel. Law § 236",
+        "22 NYCRR § 202.16",
+        "42 U.S.C. § 659",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-081",
+      "returned": [
+        "42 U.S.C. § 666",
+        "42 U.S.C. § 664",
+        "42 U.S.C. § 664",
+        "42 U.S.C. § 666",
+        "N.Y. Fam. Ct. Act § 424-a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-082",
+      "returned": [
+        "42 U.S.C. § 664",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "42 U.S.C. § 664",
+        "N.Y. Soc. Serv. Law § 111-u",
+        "42 U.S.C. § 664"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-083",
+      "returned": [
+        "42 U.S.C. § 667",
+        "42 U.S.C. § 666",
+        "N.Y. Soc. Serv. Law § 111-b",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-084",
+      "returned": [
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 412",
+        "42 U.S.C. § 666",
+        "N.Y. Dom. Rel. Law § 236"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-085",
+      "returned": [
+        "42 U.S.C. § 669b",
+        "42 U.S.C. § 652",
+        "N.Y. Exec. Law § 527-f",
+        "N.Y. Fam. Ct. Act § 1030",
+        "N.Y. Fam. Ct. Act § 249-b"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-086",
+      "returned": [
+        "42 U.S.C. § 669b",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 1018",
+        "N.Y. Fam. Ct. Act § 447",
+        "N.Y. Fam. Ct. Act § 1081"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-087",
+      "returned": [
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-088",
+      "returned": [
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408",
+        "10 U.S.C. § 1408"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-089",
+      "returned": [
+        "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+        "N.Y. Fam. Ct. Act § 1089",
+        "N.Y. Fam. Ct. Act § 1052",
+        "N.Y. Fam. Ct. Act § 1039-b",
+        "Fed. R. Civ. P. 62.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-090",
+      "returned": [
+        "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+        "N.Y. Dom. Rel. Law § 72",
+        "N.Y. Fam. Ct. Act § 1081",
+        "N.Y. Dom. Rel. Law § 71",
+        "N.Y. Fam. Ct. Act § 1089"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-091",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "N.Y. Exec. Law § 837-e",
+        "NY Courts: 11: Real & Demonstrative Evidence",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 5: Privileges"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-092",
+      "returned": [
+        "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+        "N.Y. Fam. Ct. Act § 581-202",
+        "N.Y. Fam. Ct. Act § 235",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-093",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Soc. Serv. Law § 111-i",
+        "N.Y. Dom. Rel. Law § 240",
+        "N.Y. Fam. Ct. Act § 413",
+        "N.Y. Dom. Rel. Law § 240"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-094",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 236"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-095",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR § 202.21",
+        "22 NYCRR § 202.50",
+        "22 NYCRR § 202.6",
+        "22 NYCRR § 202.50"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-096",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR § 202.16",
+        "N.Y. Dom. Rel. Law § 236",
+        "N.Y. Dom. Rel. Law § 13",
+        "N.Y. Dom. Rel. Law § 14-a"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-097",
+      "returned": [
+        "N.Y. Dom. Rel. Law § 14",
+        "Fed. R. Evid. 803",
+        "22 NYCRR § 202.20-i",
+        "N.Y. C.P.L.R. § 4517",
+        "22 NYCRR § 205.71"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-098",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law § 14",
+        "Fed. R. Evid. 804",
+        "N.Y. Dom. Rel. Law § 115-a",
+        "N.Y. Dom. Rel. Law § 19"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-099",
+      "returned": [
+        "NY Courts: 5: Privileges",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "NY Courts: 10: Best Evidence Rules",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 11: Real & Demonstrative Evidence"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-100",
+      "returned": [
+        "42 U.S.C. § 654a",
+        "N.Y. Dom. Rel. Law § 115-a",
+        "N.Y. Exec. Law § 523-e",
+        "N.Y. Exec. Law § 528",
+        "Fed. R. Evid. 803"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-101",
+      "returned": [
+        "N.Y. Penal Law § 241.00",
+        "22 NYCRR § 200.7",
+        "22 NYCRR § 202.5-b",
+        "N.Y. Penal Law § 265.40",
+        "N.Y. Soc. Serv. Law § 488"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": [
+        {
+          "rank": 5,
+          "section_id": "SOS/488",
+          "chunk_id": "e5972f2ef4a67dc762f67500e342039040c2288a668bd617ea016c1bd7a52909"
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-102",
+      "returned": [
+        "Fed. R. App. P. Form 4 (effective 2026-12-01)",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "22 NYCRR § 202.27-b",
+        "N.Y. Penal Law § 15.15"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-103",
+      "returned": [
+        "18 U.S.C. § 3600",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Penal Law § 25.00",
+        "N.Y. C.P.L.R. § 4502"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-104",
+      "returned": [
+        "N.Y. Penal Law § 25.00",
+        "N.Y. Crim. Proc. Law § 70.20",
+        "N.Y. C.P.L.R. § 4502",
+        "N.Y. Crim. Proc. Law § 200.63",
+        "N.Y. Penal Law § 480.10"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-105",
+      "returned": [
+        "N.Y. Soc. Serv. Law § 488",
+        "N.Y. Crim. Proc. Law § 60.55",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "N.Y. Penal Law § 400.00",
+        "N.Y. C.P.L.R. § 4519"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": [
+        {
+          "rank": 1,
+          "section_id": "SOS/488",
+          "chunk_id": "2fbea70a358da6504bb1c10155cd93f3d92732370329ca2c42508d851def7bf1"
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-106",
+      "returned": [
+        "18 U.S.C. § 17",
+        "18 U.S.C. § 4241",
+        "18 U.S.C. § 4242",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. § 4241"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-107",
+      "returned": [
+        "N.Y. Penal Law § 35.30",
+        "N.Y. Penal Law § 35.15",
+        "N.Y. Penal Law § 35.30",
+        "N.Y. Crim. Proc. Law § 690.50",
+        "18 U.S.C. § 1659"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-108",
+      "returned": [
+        "N.Y. Penal Law § 35.15",
+        "N.Y. Penal Law § 35.30",
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Penal Law § 35.20",
+        "N.Y. Penal Law § 265.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-109",
+      "returned": [
+        "N.Y. Penal Law § 265.07",
+        "N.Y. Crim. Proc. Law § 270.25",
+        "18 U.S.C. § 3502",
+        "18 U.S.C. § 841",
+        "N.Y. Penal Law § 110.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-110",
+      "returned": [
+        "Fed. R. Crim. P. 50",
+        "18 U.S.C. § 1583",
+        "18 U.S.C. § 241",
+        "18 U.S.C. § 2194",
+        "18 U.S.C. § 3185"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-111",
+      "returned": [
+        "N.Y. Penal Law § 120.00",
+        "N.Y. Penal Law § 120.10",
+        "N.Y. Penal Law § 160.15",
+        "N.Y. Penal Law § 140.30",
+        "N.Y. Penal Law § 265.00"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-112",
+      "returned": [
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Crim. Proc. Law § 570.30",
+        "N.Y. Penal Law § 120.05",
+        "N.Y. Crim. Proc. Law § 160.57",
+        "N.Y. Crim. Proc. Law § 1.20"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-113",
+      "returned": [
+        "N.Y. Veh. & Traf. Law § 1192",
+        "N.Y. Veh. & Traf. Law § 1192",
+        "N.Y. Veh. & Traf. Law § 1193",
+        "N.Y. Penal Law § 60.21",
+        "N.Y. Veh. & Traf. Law § 1197"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-114",
+      "returned": [
+        "USSG §2D2.3",
+        "N.Y. Penal Law § 265.20",
+        "N.Y. Penal Law § 125.12",
+        "N.Y. Penal Law § 120.03",
+        "18 U.S.C. § 342"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-115",
+      "returned": [
+        "18 U.S.C. § 1793",
+        "18 U.S.C. § 1863",
+        "N.Y. Penal Law § 140.00",
+        "N.Y. Penal Law § 156.10",
+        "N.Y. Penal Law § 265.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-116",
+      "returned": [
+        "USSG §2K2.1",
+        "USSG §2A3.5",
+        "18 U.S.C. § 2241",
+        "22 NYCRR § 202.8-d",
+        "18 U.S.C. § 981"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-117",
+      "returned": [
+        "USSG §2B2.1",
+        "N.Y. Penal Law § 140.25",
+        "N.Y. Penal Law § 140.20",
+        "18 U.S.C. § 3185",
+        "N.Y. Penal Law § 35.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-118",
+      "returned": [
+        "N.Y. Penal Law § 140.20",
+        "N.Y. Penal Law § 485.05",
+        "N.Y. Penal Law § 240.75",
+        "N.Y. Penal Law § 140.30",
+        "N.Y. Penal Law § 130.91"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-119",
+      "returned": [
+        "N.Y. Penal Law § 155.25",
+        "18 U.S.C. § 1508",
+        "N.Y. Penal Law § 496.06",
+        "N.Y. Penal Law § 485.05",
+        "18 U.S.C. § 1504"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-120",
+      "returned": [
+        "N.Y. Penal Law § 450.10",
+        "N.Y. Crim. Proc. Law § 310.50",
+        "N.Y. Penal Law § 145.05",
+        "N.Y. Crim. Proc. Law § 400.27",
+        "Fed. R. Civ. P. 54"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-121",
+      "returned": [
+        "N.Y. Penal Law § 400.10",
+        "USSG §1B1.3",
+        "USSG §4A1.2",
+        "N.Y. Crim. Proc. Law § 20.40",
+        "18 U.S.C. § 1956"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-122",
+      "returned": [
+        "N.Y. Penal Law § 160.00",
+        "USSG §2L2",
+        "N.Y. Penal Law § 35.30",
+        "USSG §4B1.2",
+        "N.Y. Penal Law § 35.15"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-123",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 530.20",
+        "N.Y. Penal Law § 240.75",
+        "N.Y. Penal Law § 215.51",
+        "N.Y. Crim. Proc. Law § 510.10",
+        "Fed. R. Crim. P. 42"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-124",
+      "returned": [
+        "N.Y. Penal Law § 130.52",
+        "N.Y. Penal Law § 165.16",
+        "N.Y. Penal Law § 450.10",
+        "N.Y. Penal Law § 178.26",
+        "22 NYCRR § 202.20-h"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-125",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 30.30",
+        "22 NYCRR § 202.22",
+        "N.Y. Penal Law § 120.05",
+        "N.Y. Crim. Proc. Law § 440.10",
+        "N.Y. Penal Law § 120.05"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-126",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 30.30",
+        "22 NYCRR § 202.21",
+        "22 NYCRR § 202.22",
+        "22 NYCRR § 202.21",
+        "22 NYCRR § 202.21"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-127",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 140.50",
+        "N.Y. Penal Law § 270.25",
+        "USSG §5B1.3",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "USSG §2B3.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-128",
+      "returned": [
+        "USSG §2B3.1",
+        "N.Y. Penal Law § 400.00",
+        "N.Y. Penal Law § 265.01-a",
+        "N.Y. Penal Law § 120.05",
+        "N.Y. Penal Law § 400.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-129",
+      "returned": [
+        "N.Y. Penal Law § 265.10",
+        "N.Y. Crim. Proc. Law § 100.55",
+        "N.Y. Penal Law § 265.10",
+        "N.Y. Crim. Proc. Law § 530.60",
+        "N.Y. Penal Law § 265.25"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-130",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 170.55",
+        "N.Y. Crim. Proc. Law § 170.55",
+        "N.Y. Crim. Proc. Law § 170.56",
+        "N.Y. Crim. Proc. Law § 170.56",
+        "N.Y. Crim. Proc. Law § 215.30"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-131",
+      "returned": [
+        "NY Courts: 1: General Rules & Court's Role",
+        "N.Y. Crim. Proc. Law § 245.20",
+        "N.Y. Penal Law § 120.05",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "Fed. R. Evid. 704"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-132",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 245.20",
+        "N.Y. Crim. Proc. Law § 245.20",
+        "N.Y. Crim. Proc. Law § 245.20",
+        "18 U.S.C. app., Pub. L. 96-456, § 8",
+        "N.Y. Crim. Proc. Law § 245.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-133",
+      "returned": [
+        "Fed. R. Crim. P. 58",
+        "Fed. R. Crim. P. 32",
+        "N.Y. Crim. Proc. Law § 460.50",
+        "Fed. R. Crim. P. 29",
+        "N.Y. Crim. Proc. Law § 440.10"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-134",
+      "returned": [
+        "Fed. R. Crim. P. 33",
+        "N.Y. Crim. Proc. Law § 440.10",
+        "Fed. R. Civ. P. 60",
+        "N.Y. Crim. Proc. Law § 440.10",
+        "Fed. R. App. P. 4"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-135",
+      "returned": [
+        "18 U.S.C. § 521",
+        "N.Y. Penal Law § 195.15",
+        "18 U.S.C. § 1030",
+        "18 U.S.C. § 982",
+        "18 U.S.C. § 3592"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-136",
+      "returned": [
+        "USSG §2B3.1",
+        "USSG §2J1.2",
+        "N.Y. Penal Law § 150.20",
+        "18 U.S.C. § 1531",
+        "N.Y. Penal Law § 145.30"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-137",
+      "returned": [
+        "18 U.S.C. § 17",
+        "18 U.S.C. § 4243",
+        "18 U.S.C. § 4242",
+        "18 U.S.C. § 4243",
+        "Fed. R. Evid. 301"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-138",
+      "returned": [
+        "18 U.S.C. § 17",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. § 4242",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "N.Y. Crim. Proc. Law § 260.30"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-139",
+      "returned": [
+        "18 U.S.C. § 228",
+        "N.Y. Penal Law § 60.35",
+        "18 U.S.C. § 3613",
+        "N.Y. Penal Law § 260.06",
+        "N.Y. Crim. Proc. Law § 530.20"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-140",
+      "returned": [
+        "USSG §5D1.3",
+        "USSG §5B1.3",
+        "N.Y. Penal Law § 120.05",
+        "18 U.S.C. § 1073",
+        "18 U.S.C. § 1074"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-141",
+      "returned": [
+        "USSG §6B1.2",
+        "USSG §7C1.1",
+        "N.Y. Penal Law § 190.42",
+        "N.Y. Penal Law § 125.27",
+        "18 U.S.C. § 249"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-142",
+      "returned": [
+        "18 U.S.C. § 24",
+        "N.Y. Veh. & Traf. Law § 1192",
+        "USSG §1B1.1",
+        "Fed. R. Evid. 801",
+        "N.Y. Penal Law § 85.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-143",
+      "returned": [
+        "18 U.S.C. § 921",
+        "18 U.S.C. § 922",
+        "18 U.S.C. § 922",
+        "N.Y. Penal Law § 265.01-e",
+        "N.Y. Penal Law § 265.35"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-144",
+      "returned": [
+        "18 U.S.C. § 921",
+        "USSG §2K2.1",
+        "USSG §2K2.1",
+        "18 U.S.C. § 3563",
+        "18 U.S.C. § 921"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-145",
+      "returned": [
+        "18 U.S.C. § 1518",
+        "18 U.S.C. § 1510",
+        "N.Y. Crim. Proc. Law § 280.10",
+        "N.Y. Crim. Proc. Law § 65.30",
+        "18 U.S.C. § 3509"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-146",
+      "returned": [
+        "18 U.S.C. § 1035",
+        "18 U.S.C. § 1515",
+        "18 U.S.C. § 1040",
+        "18 U.S.C. § 1001",
+        "18 U.S.C. § 1028"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-147",
+      "returned": [
+        "18 U.S.C. § 1039",
+        "N.Y. Crim. Proc. Law § 140.20",
+        "18 U.S.C. § 2314",
+        "18 U.S.C. § 1030",
+        "18 U.S.C. § 2516"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-148",
+      "returned": [
+        "18 U.S.C. § 2703",
+        "18 U.S.C. § 2510",
+        "18 U.S.C. § 2512",
+        "18 U.S.C. § 2512",
+        "18 U.S.C. § 875"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-149",
+      "returned": [
+        "Fed. R. Crim. P. 38",
+        "18 U.S.C. § 2336",
+        "Fed. R. Civ. P. 62",
+        "USSG §3E1.1",
+        "18 U.S.C. § 1513"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-150",
+      "returned": [
+        "N.Y. Penal Law § 230.45",
+        "N.Y. Penal Law § 215.10",
+        "N.Y. Penal Law § 215.12",
+        "N.Y. Penal Law § 215.13",
+        "N.Y. Penal Law § 215.11"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-151",
+      "returned": [
+        "18 U.S.C. § 2261",
+        "18 U.S.C. § 113",
+        "21 U.S.C. § 864",
+        "18 U.S.C. § 922",
+        "18 U.S.C. § 922"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-152",
+      "returned": [
+        "18 U.S.C. § 2261",
+        "18 U.S.C. § 3561",
+        "18 U.S.C. § 2266",
+        "18 U.S.C. § 1992",
+        "18 U.S.C. § 117"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-153",
+      "returned": [
+        "18 U.S.C. § 2262",
+        "N.Y. Crim. Proc. Law § 530.12",
+        "18 U.S.C. app., Pub. L. 96-456, § 9",
+        "18 U.S.C. § 799",
+        "Fed. R. Evid. 502"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-154",
+      "returned": [
+        "USSG §2B3.2",
+        "USSG §2B4.1",
+        "USSG §6B1.4",
+        "18 U.S.C. § 1594",
+        "18 U.S.C. § 2262"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-155",
+      "returned": [
+        "18 U.S.C. § 3145",
+        "18 U.S.C. § 3142",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 3265",
+        "N.Y. Crim. Proc. Law § 530.40"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-156",
+      "returned": [
+        "18 U.S.C. § 3168",
+        "Fed. R. Crim. P. 12",
+        "Fed. R. Civ. P. 16",
+        "18 U.S.C. § 3154",
+        "18 U.S.C. § 3145"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-157",
+      "returned": [
+        "Fed. R. Crim. P. 26.1",
+        "Fed. R. Crim. P. 4.1",
+        "Fed. R. Crim. P. 12",
+        "Fed. R. Crim. P. 60",
+        "Fed. R. Crim. P. 59"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-158",
+      "returned": [
+        "USSG §2B3.1",
+        "USSG §1B1.4",
+        "USSG §8C2.8",
+        "18 U.S.C. § 3661",
+        "USSG §5G1.3"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-159",
+      "returned": [
+        "18 U.S.C. § 3583",
+        "Fed. R. Crim. P. 32.1",
+        "18 U.S.C. § 3626",
+        "Fed. R. Crim. P. 32.1",
+        "USSG §7B1.5"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-160",
+      "returned": [
+        "18 U.S.C. § 3583",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 3626",
+        "18 U.S.C. § 4122"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-161",
+      "returned": [
+        "18 U.S.C. § 3664",
+        "USSG §8B1.1",
+        "N.Y. Penal Law § 60.27",
+        "18 U.S.C. § 3612",
+        "USSG §5B1.2"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-162",
+      "returned": [
+        "18 U.S.C. § 3663",
+        "N.Y. Crim. Proc. Law § 390.30",
+        "USSG §8C2.9",
+        "N.Y. Penal Law § 60.27",
+        "USSG §5E1.1"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-163",
+      "returned": [
+        "USSG §4B1.2",
+        "18 U.S.C. § 3632",
+        "USSG §2L1.2",
+        "21 U.S.C. § 843",
+        "21 U.S.C. § 849"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-164",
+      "returned": [
+        "21 U.S.C. § 861",
+        "21 U.S.C. § 856",
+        "21 U.S.C. § 841",
+        "21 U.S.C. § 844a",
+        "21 U.S.C. § 852"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-165",
+      "returned": [
+        "N.Y. Penal Law § 490.00",
+        "18 U.S.C. § 3048",
+        "N.Y. Crim. Proc. Law § 170.20",
+        "18 U.S.C. § 3161",
+        "N.Y. Crim. Proc. Law § 725.05"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-166",
+      "returned": [
+        "USSG §2L1.2",
+        "USSG §2L1.2",
+        "18 U.S.C. § 3624",
+        "8 U.S.C. § 1326",
+        "8 U.S.C. § 1326"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-167",
+      "returned": [
+        "Fed. R. Crim. P. 4",
+        "N.Y. Penal Law § 190.72",
+        "18 U.S.C. § 3501",
+        "Fed. R. Crim. P. 5",
+        "N.Y. Crim. Proc. Law § 570.24"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-168",
+      "returned": [
+        "18 U.S.C. § 3048",
+        "Fed. R. Crim. P. 4",
+        "Fed. R. Crim. P. 5",
+        "18 U.S.C. § 3116",
+        "18 U.S.C. § 3102"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-169",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 190.25",
+        "N.Y. Crim. Proc. Law § 190.25",
+        "N.Y. Penal Law § 215.70",
+        "N.Y. Crim. Proc. Law § 190.50",
+        "Fed. R. Crim. P. 6"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-170",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 190.25",
+        "18 U.S.C. § 3321",
+        "N.Y. Crim. Proc. Law § 270.45",
+        "Fed. R. Crim. P. 6",
+        "N.Y. Crim. Proc. Law § 270.15"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-171",
+      "returned": [
+        "USSG §2B3.1",
+        "N.Y. Crim. Proc. Law § 220.15",
+        "N.Y. Crim. Proc. Law § 220.50",
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 11"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-172",
+      "returned": [
+        "Fed. R. Crim. P. 11",
+        "USSG §6B1.1",
+        "N.Y. Crim. Proc. Law § 216.05",
+        "Fed. R. Crim. P. 11",
+        "Fed. R. Crim. P. 11"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-173",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 245.20",
+        "Fed. R. Crim. P. 16",
+        "Fed. R. Crim. P. 16",
+        "18 U.S.C. § 4014",
+        "18 U.S.C. § 3600"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-174",
+      "returned": [
+        "Fed. R. Crim. P. 24",
+        "22 NYCRR § 202.33",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Civ. P. 33",
+        "Fed. R. Civ. P. 10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-175",
+      "returned": [
+        "18 U.S.C. § 1699",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Crim. P. 17",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Crim. P. 15"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-176",
+      "returned": [
+        "18 U.S.C. § 3484",
+        "Fed. R. Crim. P. 17",
+        "N.Y. Crim. Proc. Law § 610.10",
+        "18 U.S.C. § 986",
+        "Fed. R. Civ. P. 45"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-177",
+      "returned": [
+        "USSG §2B3.1",
+        "N.Y. Crim. Proc. Law § 190.70",
+        "18 U.S.C. § 2518",
+        "22 NYCRR § 202.21",
+        "N.Y. Penal Law § 480.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-178",
+      "returned": [
+        "Fed. R. Crim. P. 29",
+        "N.Y. Crim. Proc. Law § 310.50",
+        "Fed. R. Crim. P. 31",
+        "N.Y. Crim. Proc. Law § 310.70",
+        "N.Y. Crim. Proc. Law § 310.60"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-179",
+      "returned": [
+        "Fed. R. Crim. P. 32",
+        "18 U.S.C. § 3552",
+        "Fed. R. Crim. P. 32",
+        "USSG §6A1.2",
+        "USSG §6A1.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-180",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 530.11",
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 11",
+        "N.Y. Crim. Proc. Law § 530.11",
+        "USSG §5G1.2"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-181",
+      "returned": [
+        "18 U.S.C. § 3102",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. § 3512",
+        "N.Y. Crim. Proc. Law § 690.05",
+        "N.Y. Crim. Proc. Law § 690.40"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-182",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 690.50",
+        "N.Y. Crim. Proc. Law § 690.35",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. § 2234",
+        "N.Y. Crim. Proc. Law § 690.45"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-183",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "18 U.S.C. § 3593",
+        "N.Y. Crim. Proc. Law § 245.80",
+        "18 U.S.C. § 3501",
+        "N.Y. Penal Law § 460.00"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-184",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "18 U.S.C. § 3116",
+        "Fed. R. Civ. P. 15",
+        "18 U.S.C. § 2291",
+        "Fed. R. Civ. P. 71.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-185",
+      "returned": [
+        "18 U.S.C. § 922",
+        "18 U.S.C. § 1699",
+        "Fed. R. Evid. 404",
+        "18 U.S.C. § 521",
+        "18 U.S.C. § 5032"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-186",
+      "returned": [
+        "Fed. R. Civ. P. 43",
+        "Fed. R. Evid. 404",
+        "N.Y. Crim. Proc. Law § 730.30",
+        "Fed. R. Evid. 104",
+        "N.Y. Crim. Proc. Law § 190.05"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-187",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "Fed. R. Evid. 610",
+        "Fed. R. Evid. 608",
+        "Fed. R. Evid. 609",
+        "Fed. R. Evid. 611"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-188",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Civ. P. 32",
+        "Fed. R. Evid. 609",
+        "Fed. R. App. P. 27"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-189",
+      "returned": [
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Evid. 702",
+        "N.Y. Crim. Proc. Law § 65.20",
+        "18 U.S.C. § 3509",
+        "Fed. R. Evid. 706"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-190",
+      "returned": [
+        "Fed. R. Evid. 702",
+        "Fed. R. Evid. 703",
+        "Fed. R. Evid. 901",
+        "Fed. R. Evid. 704",
+        "N.Y. C.P.L.R. § 4515"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-191",
+      "returned": [
+        "NY Courts: 8: Hearsay",
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 801",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "Fed. R. Evid. 802"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-192",
+      "returned": [
+        "Fed. R. Evid. 805",
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 804",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Evid. 802"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-193",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+        "USSG §6A1.1",
+        "N.Y. Crim. Proc. Law § 140.50",
+        "N.Y. Penal Law § 85.10",
+        "N.Y. Penal Law § 270.25"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-194",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+        "22 NYCRR § 202.13",
+        "N.Y. Crim. Proc. Law § 230.30",
+        "18 U.S.C. § 3771A",
+        "N.Y. Crim. Proc. Law § 140.27"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-195",
+      "returned": [
+        "N.Y. Crim. Proc. Law § 2.10",
+        "N.Y. Crim. Proc. Law § 1.20",
+        "N.Y. Crim. Proc. Law § 2.10",
+        "N.Y. Crim. Proc. Law § 140.15",
+        "N.Y. Penal Law § 400.00"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-196",
+      "returned": [
+        "People v De Bour, 40 NY2d 210, 213 (1976)",
+        "N.Y. Penal Law § 400.00",
+        "N.Y. Crim. Proc. Law § 140.50",
+        "N.Y. Crim. Proc. Law § 2.10",
+        "N.Y. Penal Law § 400.00"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-197",
+      "returned": [
+        "USSG §3E1.1",
+        "USSG §5G1.3",
+        "USSG §3D1.1",
+        "USSG §3E1.1",
+        "USSG §1B1.1"
+      ],
+      "recall_at_5": 1.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-198",
+      "returned": [
+        "USSG §2B3.1",
+        "USSG §1B1.10",
+        "USSG §8C2.5",
+        "USSG §1B1.10",
+        "USSG §1B1.10"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-199",
+      "returned": [
+        "Fed. R. Evid. 408",
+        "N.Y. C.P.L.R. § 4547",
+        "Fed. R. Evid. 405",
+        "Fed. R. Evid. 411",
+        "N.Y. C.P.L.R. § 4532-a"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    },
+    {
+      "id": "ny-exp-200",
+      "returned": [
+        "N.Y. C.P.L.R. § 4532-a",
+        "18 U.S.C. § 1699",
+        "Fed. R. Civ. P. 26",
+        "22 NYCRR § 200.3",
+        "N.Y. Crim. Proc. Law § 245.20"
+      ],
+      "recall_at_5": 0.0,
+      "supplement_hits_at_5": []
+    }
+  ],
+  "limitations": [
+    "This is a standalone lexical retrieval diagnostic, not a SearchService/Qdrant result.",
+    "The new statutory snapshot was retrieved 2026-12-09, and each reader row carries version_verified_from=2026-12-09. The as-of filter excludes those rows for earlier dates; per-section revision labels remain distinct from effective dates.",
+    "No legal-currentness or good-law conclusion is asserted; use only as candidate-retrieval evidence."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "artifact": "NY SOS child-safety and permanency supplement",
+  "artifact_status": "isolated_candidate_not_merged_or_promoted",
+  "created_at_utc": "2026-12-10T02:17:58.942542+00:00",
+  "row_count": 11,
+  "sections": [
+    "SOS/384-b",
+    "SOS/488",
+    "SOS/489",
+    "SOS/490",
+    "SOS/491",
+    "SOS/492",
+    "SOS/493",
+    "SOS/494",
+    "SOS/495",
+    "SOS/496",
+    "SOS/497"
+  ],
+  "source_snapshot": {
+    "law_id": "SOS",
+    "url": "https://legislation.nysenate.gov/pdf/laws/SOS?full=true",
+    "file": "raw/NY/SOS.pdf",
+    "bytes": 2138444,
+    "sha256": "2aafe13d887e8f6d7d914191628d951f072b62baa0e2b6f6fcc4492972d05805",
+    "source_version": "Current full-law PDF at retrieval; NY API activeDate unavailable without key."
+  },
+  "output": "data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_supplement.jsonl",
+  "output_sha256": "dee1e69855158401918a28b8f88a9099d8016a6b57b79121b06f8bfe43c0d9e7",
+  "official_toc": {
+    "url": "https://www.nysenate.gov/legislation/laws/SOS/A11",
+    "article_title": "Protection of People With Special Needs",
+    "enumerated_sections": [
+      "488",
+      "489",
+      "490",
+      "491",
+      "492",
+      "493",
+      "494",
+      "495",
+      "496",
+      "497"
+    ],
+    "captured_pdf_reconciled": true
+  },
+  "section_384_b_source": "https://www.nysenate.gov/legislation/laws/SOS/384-B",
+  "license": {
+    "url": "https://www.nysenate.gov/policies-and-waivers",
+    "license": "CC BY-NC-ND 3.0 US with CC+ for text; attribution waived; derivatives and commercial use allowed except political fundraising."
+  },
+  "notices": [
+    "Official page revision dates are recorded separately from legal effective dates.",
+    "No status/good-law determination is made; activeDate metadata unavailable.",
+    "Article 11 is limited to its statutory provider-agency/facility and covered-person context.",
+    "Reader-ready source rows; normal parent chunking and review still required."
+  ],
+  "section_counts": {
+    "SOS/384-b": 1,
+    "SOS/488": 1,
+    "SOS/489": 1,
+    "SOS/490": 1,
+    "SOS/491": 1,
+    "SOS/492": 1,
+    "SOS/493": 1,
+    "SOS/494": 1,
+    "SOS/495": 1,
+    "SOS/496": 1,
+    "SOS/497": 1
+  }
+}

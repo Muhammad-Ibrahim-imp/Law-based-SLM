@@ -1,0 +1,245 @@
+{
+  "artifact_status": "isolated_staged_reader_supplement_not_merged_or_promoted",
+  "source_parent_path": "data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_supplement.jsonl",
+  "source_parent_sha256": "dee1e69855158401918a28b8f88a9099d8016a6b57b79121b06f8bfe43c0d9e7",
+  "source_parent_count": 11,
+  "reader_path": "data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_2b/reader_chunks.jsonl",
+  "reader_sha256": "bb83a4aff0b82390a3537f80d70aa103216fbba4487520c9b081fb72a43b19d0",
+  "reader_chunk_count": 52,
+  "unique_reader_ids": 52,
+  "reader_min_tokens": 131,
+  "reader_max_tokens": 600,
+  "max_tokens": 600,
+  "tokenizer_path": "results/qwen-demo/tokenizer.json",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "chunking_policy": "Greedy packing of complete paragraph/subsection blocks from the official NY PDF parser output; section heading repeated; no paragraph splitting; fail closed if any unit plus heading exceeds 600 tokens.",
+  "parent_inventory": [
+    {
+      "parent_chunk_id": "d3bf2aac517bd87b08caf7c9b66ef7f4a4d0cf62be55b8332fbfbdd7de8881d8",
+      "section_id": "SOS/384-b",
+      "parent_content_hash": "083c4ec8b785a2f5884052f59b91a0774900c907fbc9a1bb9d7dc695775767d5",
+      "paragraph_units": 87,
+      "reader_chunk_ids": [
+        "ace2328fb521f110af9babafbd5a95ba355846500d1c7b7e9c3c70c869f8f9e3",
+        "cb5f0f21cdb9d1617ed255934104411315f43c7d8f541354dc5daec4a47877b1",
+        "fadae7e814f2290d4332a1196ff7b3bf5dcb922baf2a260fb17dab0787405078",
+        "b42a4ca47c8a52366d0bf0f209493a0583da9ee10f4e2543ce10bf3add8abd15",
+        "fe14f724cc83c2f5b1228768385434677f554461df9439c2d3c86a5faa00fcee",
+        "23f4019af2fe978920aa3bcc66184996bbe6a149b4cb8945e9891eb596bf8c3c",
+        "413596cb4639a0e7d886938d2bb02f1eb3ddaff185c8c3723f59583e0f86bed3",
+        "62a05a729a576f678b0dfec927f9382f40ce2b558931daa4af0e7bea29a5dc74",
+        "e03763e4484eb8bdbdea257e17069a60bd850b1238f7691b5ade0fec48968d23",
+        "14228887210fc9175cb2b25139cf16b12ed94f60f4be295a17dcf04bea4738e9",
+        "7c151d91b7b3559781acec24d18f2c430db03de03e460ec4f2b9db8803390c7e",
+        "f3a04c0965df1bdeaba6dd2b56dfaba54f12a596193609b4c2e3f3703decc229",
+        "efcdd69c036f91625f817634101c0d5378933855030604c8cba22fc58ceb1c7d",
+        "66dcf4236bbc26dedea1d80c029b94b5ab3221f8f5c3031480336de56ae21939",
+        "4d9ddd94e04731556d3aa49fd0c7e19bbd64846d1b6e4f42a9e8a8c7fe2eee78",
+        "e760a5ba1d12182ff22133cc9a85ca3cd4030cd2b20cd771e44cfa2f4abe208c",
+        "28f3ad612502eee49473c9bbc0a7044f063bd0e5f265414b44fa4ea45cb9f97b",
+        "ec4091a83c8bd78aa8426d384ef631d142950535cddbdcd47a36c7f822e6b651",
+        "ce44ff499ad6600baddf3d4fba4e4e75fe8310e623a29f7f4d123faedc72a9a1"
+      ],
+      "reader_chunk_count": 19,
+      "token_counts": [
+        480,
+        491,
+        499,
+        473,
+        529,
+        488,
+        555,
+        588,
+        512,
+        461,
+        562,
+        575,
+        515,
+        241,
+        590,
+        390,
+        596,
+        592,
+        567
+      ]
+    },
+    {
+      "parent_chunk_id": "a0d14fbf9f9185cdfe8ed2316aa5f0534a8a3bad939f781aba340cd27ca39018",
+      "section_id": "SOS/488",
+      "parent_content_hash": "e6284077029d206b3c6721866187e497efb544139a1be31d50d66e9a10317056",
+      "paragraph_units": 48,
+      "reader_chunk_ids": [
+        "e5972f2ef4a67dc762f67500e342039040c2288a668bd617ea016c1bd7a52909",
+        "752f3232133911dc484329d2fc0e919210bd97a00d02458385243f0e9b07c0c1",
+        "9bd424757ab56dd5b186aea0bd903dbe4463a3bd83c50836c9365c360b50efad",
+        "559c03a493e32b40072c4642fd977df210334bb08a581141942343e19cfe3fd7",
+        "2fbea70a358da6504bb1c10155cd93f3d92732370329ca2c42508d851def7bf1",
+        "6fee2f28b2446f262062413196d55630fc3a3601b02bab7839781098a52c9008",
+        "ad8b0ec55438095b4461e9cf4c4c9c247e5b4c776343ef2ede50ee88c11ed062"
+      ],
+      "reader_chunk_count": 7,
+      "token_counts": [
+        487,
+        458,
+        526,
+        567,
+        596,
+        562,
+        371
+      ]
+    },
+    {
+      "parent_chunk_id": "716c57d1ee61807e5fb231016d4a198646e074738eb14883b8170ea4b922c2ed",
+      "section_id": "SOS/489",
+      "parent_content_hash": "a5ddf2c1ffb6b05183a933b9275ab5d07bd25d7dc62b6d23d3d1c5e79d05edab",
+      "paragraph_units": 1,
+      "reader_chunk_ids": [
+        "39a13a36b883039ba5308e6819b7c995cc22773d5fd5495700501409524cfc86"
+      ],
+      "reader_chunk_count": 1,
+      "token_counts": [
+        131
+      ]
+    },
+    {
+      "parent_chunk_id": "63f7bbfd6f1d8e7b61f09ff7fa92c87a920166b9499ff4592dc40607fe0ebbb0",
+      "section_id": "SOS/490",
+      "parent_content_hash": "edd90f5e4ac20ce573371e028bfc85e37987005b149e692c73c8ea962afa00bc",
+      "paragraph_units": 10,
+      "reader_chunk_ids": [
+        "9721b39f13c1b2d13da8744abc642cb742fabde9bbe22f798c89b5b5e6640652",
+        "92d11b16ad2ee8e17e6cb3ae25e04ddf9bb8ca79cf63cb80d2d71a2a871c54e8",
+        "683baca9a3772c5f0528ce7503bd7c471e14179b9cf5150afe486baa399a6c38"
+      ],
+      "reader_chunk_count": 3,
+      "token_counts": [
+        543,
+        557,
+        242
+      ]
+    },
+    {
+      "parent_chunk_id": "dd6c3214669c0875e057b6e054f2946eb0df724ce46e2a63ee87aeb5596e7476",
+      "section_id": "SOS/491",
+      "parent_content_hash": "08bc062e838169e161b58c9c43119f1de1ba81353f05cca848f55cc69e4e836e",
+      "paragraph_units": 11,
+      "reader_chunk_ids": [
+        "0f85f464c803b66638a8ef6d43c26fd27dd9d4639a844ebbffca3a579b6bd6c5",
+        "60f3d1769fadad656098f376d12038be1f30adc29103538eb9887b46555fc7ca"
+      ],
+      "reader_chunk_count": 2,
+      "token_counts": [
+        579,
+        340
+      ]
+    },
+    {
+      "parent_chunk_id": "1aa846749e2fca3fa70326af653b346cac52779ea88dbc3e10df72c7fc8fcc5d",
+      "section_id": "SOS/492",
+      "parent_content_hash": "67c4b31e9da2f27265960f0426e2d0fafdb849df44255a743bbd7ae02db564fc",
+      "paragraph_units": 33,
+      "reader_chunk_ids": [
+        "888b86cc0f975dcaf4edfc070ed49b7ba6b5161cf7771f4cb15c9b96a33c9141",
+        "8717e2abf0296394c6bbea5abe2b305413aba81c6efa1be9be6b4a25cc62ec66",
+        "fee11dcf222c96dbe455225d8d8758c31fa744e8132b81683ab0a28699ce8211",
+        "3b6b6692cbe0a5d9bfafff5e12ee4beb6d755e97c0d92aebc35e3ae5b544c1f6",
+        "f11126662b50f450e044e3707942a41154029abfc4c3b2f791ee3828cfff6d1f"
+      ],
+      "reader_chunk_count": 5,
+      "token_counts": [
+        410,
+        476,
+        580,
+        560,
+        273
+      ]
+    },
+    {
+      "parent_chunk_id": "11c6189195b4758b0461ef0ddef07710d73a2f4d67c3eb2e43be48655118b9e3",
+      "section_id": "SOS/493",
+      "parent_content_hash": "af1f6a719a68da9ca72af0156db668d24d0de44fbd600b653b8d9821be882f09",
+      "paragraph_units": 33,
+      "reader_chunk_ids": [
+        "b07f8a89dfb7af52ca8d155e4248e85be2f2604c618404c8003554e7f1d5cc8a",
+        "4fd33e67a9cdf371077afa36fda1531474be53d26d68715062faefc1bca3cc38",
+        "c71645d77807ce572463acddc303da099effd693e0632d1092ee0d961a11ff59",
+        "97d0f5635c919161bd63fb4a4344909ec11b8470d414158915b3a77b0b8d742a"
+      ],
+      "reader_chunk_count": 4,
+      "token_counts": [
+        580,
+        600,
+        536,
+        304
+      ]
+    },
+    {
+      "parent_chunk_id": "c9f58452e6520a454cf9ca44061b65578a59205a3acbd9f6a65d033c3db44f9f",
+      "section_id": "SOS/494",
+      "parent_content_hash": "337d318bb9bff331c1010a783fe3fc7a358c516da501d700280ce42ec8ca1a7b",
+      "paragraph_units": 4,
+      "reader_chunk_ids": [
+        "0e5efc514660075f48b65663c757c3f152e94ca17a9057c387acc4402156ce33"
+      ],
+      "reader_chunk_count": 1,
+      "token_counts": [
+        332
+      ]
+    },
+    {
+      "parent_chunk_id": "4d8142bf3caa12e034a76e1094c1f696760e9afe5f537309374842e37922db0c",
+      "section_id": "SOS/495",
+      "parent_content_hash": "0996da0f28c446753283c0f80b69d2754564534f26672ddfdec2bdaae85b3d85",
+      "paragraph_units": 7,
+      "reader_chunk_ids": [
+        "72cfbd811e23c3e6fb827df1a3ea6f174eba33f607937653d58c1d5c567177f7"
+      ],
+      "reader_chunk_count": 1,
+      "token_counts": [
+        556
+      ]
+    },
+    {
+      "parent_chunk_id": "025e1702c6f30259750e51c013776ea2bc292b7dfcb24ab0bf070e06076782a0",
+      "section_id": "SOS/496",
+      "parent_content_hash": "d9b5bcd047c8a51e53082ca93bc4fdc123f1bd2cd95adbd7d3cb2c861d273a36",
+      "paragraph_units": 50,
+      "reader_chunk_ids": [
+        "cd3402d8260c129fa755dafc452210ba99f6b194d8563bcab9e9c260b7746b0c",
+        "92b42e56d7c77327d3d8a834b5402d2cca93e898142308d16b1d3ec0b78b86ea",
+        "45eb7bc305a730bb28c127034976597fd0d88b9cfa5bd60f3227cf2cbd9ec6b1",
+        "d18a255522af694d2a7f1a340e5ff76921bbbd467bc4fce5bd5db14f21db7282",
+        "b5ef6f5908a64aaaf693b6d484b4798ffa79b4f42f2489940382b50c7aead91c",
+        "918126f61431b3360b40fb06e22226f1fab66d4e3227a53164c2baa60598909a",
+        "a64ebccc5d91d83f2b9ce14f4f7e4fb51ec8f3b0ef83b260d35c01a2c68de340",
+        "123596403c2601b5cc056de65b97af7c90579e24de5fbd97e31f2bddda56f839"
+      ],
+      "reader_chunk_count": 8,
+      "token_counts": [
+        568,
+        543,
+        435,
+        586,
+        575,
+        537,
+        511,
+        438
+      ]
+    },
+    {
+      "parent_chunk_id": "21786dd522303073041c722f0005754f26d21d90d00cfcdb8e307bb2030dd114",
+      "section_id": "SOS/497",
+      "parent_content_hash": "306735ae81ff0e298885f372b5af74add870037ff43c04202f18e57b39e1922a",
+      "paragraph_units": 1,
+      "reader_chunk_ids": [
+        "8bf7470ae10bda77b1633207263238fb577667b36a78d6dde5aebe732886a69e"
+      ],
+      "reader_chunk_count": 1,
+      "token_counts": [
+        148
+      ]
+    }
+  ],
+  "unverified_status_limit": "Current-page snapshot only; activeDate and legal effective dates unavailable. version_eligibility remains unverified_current_snapshot and no good-law conclusion is asserted.",
+  "contains_no_supersedes_mapping": true
+}
