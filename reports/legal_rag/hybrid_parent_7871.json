@@ -1,0 +1,6813 @@
+{
+  "method": "actual legal_rag.search.SearchService; opt-in SQLite BM25 + Qdrant dense top-80; distinct citations; RRF k=60",
+  "strategy": "hybrid_rrf",
+  "production_default_changed": false,
+  "activation": false,
+  "corpus_path": "data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl",
+  "corpus_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+  "corpus_rows": 7871,
+  "qdrant_snapshot": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-distinct-parent-section-v1-84ad33af0eaf",
+  "qdrant_model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "answer_tokenizer_path": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\results\\qwen-demo\\tokenizer.json",
+  "answer_tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "searchservice_context_budget_tokens": 1500,
+  "fts_index_path": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\production-data\\hybrid-chart-7871-fts-v4.sqlite",
+  "fts_index_sha256": "5a1ee589c93ebed84e6f27f54556deb7c9e0b2a8043e6c03cd2cc8a1b2718278",
+  "gold_path": "evaluation/ny_expansion_200.jsonl",
+  "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+  "gold_rows": 200,
+  "as_of": "2026-12-09",
+  "scores": {
+    "overall": {
+      "before_abstention": {
+        "n": 200,
+        "recall_at_5": 0.71
+      },
+      "after_abstention": {
+        "n": 200,
+        "recall_at_5": 0.55
+      }
+    },
+    "family": {
+      "before_abstention": {
+        "n": 100,
+        "recall_at_5": 0.66
+      },
+      "after_abstention": {
+        "n": 100,
+        "recall_at_5": 0.46
+      }
+    },
+    "statutes": {
+      "before_abstention": {
+        "n": 128,
+        "recall_at_5": 0.671875
+      },
+      "after_abstention": {
+        "n": 128,
+        "recall_at_5": 0.4765625
+      }
+    },
+    "rules": {
+      "before_abstention": {
+        "n": 48,
+        "recall_at_5": 0.875
+      },
+      "after_abstention": {
+        "n": 48,
+        "recall_at_5": 0.7708333333333334
+      }
+    },
+    "opinions": {
+      "before_abstention": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "after_abstention": {
+        "n": 8,
+        "recall_at_5": 0.625
+      }
+    },
+    "figures": {
+      "before_abstention": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "after_abstention": {
+        "n": 2,
+        "recall_at_5": 1.0
+      }
+    },
+    "guides": {
+      "before_abstention": {
+        "n": 8,
+        "recall_at_5": 0.625
+      },
+      "after_abstention": {
+        "n": 8,
+        "recall_at_5": 0.5
+      }
+    },
+    "criminal": {
+      "before_abstention": {
+        "n": 100,
+        "recall_at_5": 0.76
+      },
+      "after_abstention": {
+        "n": 100,
+        "recall_at_5": 0.64
+      }
+    },
+    "jury_instructions": {
+      "before_abstention": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "after_abstention": {
+        "n": 4,
+        "recall_at_5": 0.0
+      }
+    },
+    "sentencing_guidelines": {
+      "before_abstention": {
+        "n": 2,
+        "recall_at_5": 0.5
+      },
+      "after_abstention": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    }
+  },
+  "limitations": [
+    "Scores are retrieval-only; no answer generation or SearchService activation.",
+    "SearchService context counting uses the pinned production Qwen tokenizer without special tokens and a 1,500-token budget.",
+    "After-abstention scores treat low_confidence results as no source context, matching the legal-answer refusal path."
+  ],
+  "results": [
+    {
+      "id": "ny-exp-001",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 545"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        621,
+        585,
+        288
+      ],
+      "actual_context_tokens": 1494,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-002",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 235",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        511,
+        520,
+        232,
+        216
+      ],
+      "actual_context_tokens": 1479,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-003",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 416",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        595,
+        612,
+        271
+      ],
+      "actual_context_tokens": 1478,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 129
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-004",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "42 U.S.C. \u00a7 666"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        585,
+        585,
+        322
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 131
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-005",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Soc. Serv. Law \u00a7 111-k",
+        "N.Y. Fam. Ct. Act \u00a7 418",
+        "N.Y. Fam. Ct. Act \u00a7 532"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        508,
+        491,
+        498
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 127
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-006",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 532",
+        "N.Y. Fam. Ct. Act \u00a7 418",
+        "N.Y. Soc. Serv. Law \u00a7 111-k",
+        "N.Y. Fam. Ct. Act \u00a7 439"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        608,
+        491,
+        368,
+        33
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-007",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 413-b",
+        "N.Y. Dom. Rel. Law \u00a7 240-d",
+        "N.Y. Fam. Ct. Act \u00a7 1081",
+        "N.Y. Fam. Ct. Act \u00a7 425"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        489,
+        480,
+        406,
+        124
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-008",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 545",
+        "N.Y. Fam. Ct. Act \u00a7 443",
+        "N.Y. Fam. Ct. Act \u00a7 422",
+        "N.Y. Fam. Ct. Act \u00a7 413"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        567,
+        488,
+        284,
+        157
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 129
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-009",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "Fed. R. Civ. P. 72",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.32"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        464,
+        489,
+        521
+      ],
+      "actual_context_tokens": 1474,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-010",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "Fed. R. Civ. P. 72",
+        "N.Y. Soc. Serv. Law \u00a7 111-h",
+        "Fed. R. Civ. P. 46"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        627,
+        464,
+        260,
+        132
+      ],
+      "actual_context_tokens": 1483,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-011",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 437-a",
+        "N.Y. Soc. Serv. Law \u00a7 111-b",
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Fam. Ct. Act \u00a7 454"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        155,
+        436,
+        614,
+        271
+      ],
+      "actual_context_tokens": 1476,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-012",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "22 NYCRR \u00a7 205.33",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        129,
+        627,
+        595,
+        149
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-013",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Soc. Serv. Law \u00a7 111-b",
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 465",
+        "N.Y. Fam. Ct. Act \u00a7 580-205"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        436,
+        572,
+        151,
+        318
+      ],
+      "actual_context_tokens": 1477,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-014",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1072",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Soc. Serv. Law \u00a7 111-b"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        251,
+        506,
+        519,
+        223
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-015",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Soc. Serv. Law \u00a7 111-k",
+        "N.Y. Dom. Rel. Law \u00a7 124",
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Fam. Ct. Act \u00a7 516-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        508,
+        277,
+        620,
+        90
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 122
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-016",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 418",
+        "N.Y. Soc. Serv. Law \u00a7 111-k",
+        "N.Y. Fam. Ct. Act \u00a7 532",
+        "N.Y. Fam. Ct. Act \u00a7 516-a"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        491,
+        508,
+        456,
+        45
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-017",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 1056",
+        "22 NYCRR \u00a7 205.71",
+        "N.Y. Fam. Ct. Act \u00a7 154-d"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        572,
+        529,
+        222,
+        176
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-018",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 821-a",
+        "N.Y. Fam. Ct. Act \u00a7 925",
+        "N.Y. Fam. Ct. Act \u00a7 814",
+        "N.Y. Fam. Ct. Act \u00a7 813"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        624,
+        216,
+        180,
+        126,
+        271
+      ],
+      "actual_context_tokens": 1417,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-019",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 153-c",
+        "N.Y. Fam. Ct. Act \u00a7 821-a",
+        "N.Y. Fam. Ct. Act \u00a7 154-d"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        572,
+        599,
+        216,
+        110
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-020",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "Fed. R. App. P. 18",
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "22 NYCRR \u00a7 205.49",
+        "N.Y. Fam. Ct. Act \u00a7 154-d"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        322,
+        572,
+        479,
+        125
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 123
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-021",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 551",
+        "N.Y. Fam. Ct. Act \u00a7 656",
+        "N.Y. Fam. Ct. Act \u00a7 842",
+        "N.Y. Fam. Ct. Act \u00a7 550",
+        "10 U.S.C. \u00a7 1408"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        345,
+        354,
+        460,
+        237,
+        101
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-022",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 252",
+        "N.Y. Fam. Ct. Act \u00a7 812"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        563,
+        599,
+        326
+      ],
+      "actual_context_tokens": 1488,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 138
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-023",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1072",
+        "N.Y. Exec. Law \u00a7 837-e",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Exec. Law \u00a7 214-a",
+        "N.Y. Soc. Serv. Law \u00a7 424-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        251,
+        506,
+        504,
+        189,
+        48
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-024",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Soc. Serv. Law \u00a7 412",
+        "N.Y. Fam. Ct. Act \u00a7 1042",
+        "N.Y. Soc. Serv. Law \u00a7 413",
+        "N.Y. Fam. Ct. Act \u00a7 1012"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        588,
+        229,
+        596,
+        81
+      ],
+      "actual_context_tokens": 1494,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-025",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "N.Y. Fam. Ct. Act \u00a7 1026",
+        "N.Y. Dom. Rel. Law \u00a7 76-c",
+        "N.Y. Fam. Ct. Act \u00a7 1073",
+        "N.Y. Dom. Rel. Law \u00a7 77-i"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        368,
+        421,
+        491,
+        129,
+        91
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-026",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "N.Y. Soc. Serv. Law \u00a7 417",
+        "N.Y. Fam. Ct. Act \u00a7 1056",
+        "N.Y. Fam. Ct. Act \u00a7 759"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        209,
+        542,
+        529,
+        206
+      ],
+      "actual_context_tokens": 1486,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-027",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1028",
+        "N.Y. Fam. Ct. Act \u00a7 1026",
+        "N.Y. Fam. Ct. Act \u00a7 1022",
+        "N.Y. Soc. Serv. Law \u00a7 417"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        630,
+        421,
+        416,
+        33
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 126
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-028",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 728",
+        "N.Y. Fam. Ct. Act \u00a7 307.4",
+        "28 U.S.C. \u00a7 1738A"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        584,
+        598,
+        313
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-029",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1046",
+        "N.Y. Soc. Serv. Law \u00a7 422",
+        "N.Y. Fam. Ct. Act \u00a7 631",
+        "N.Y. Fam. Ct. Act \u00a7 1051"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        372,
+        601,
+        218,
+        288
+      ],
+      "actual_context_tokens": 1479,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-030",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 622",
+        "N.Y. Fam. Ct. Act \u00a7 1095",
+        "N.Y. Fam. Ct. Act \u00a7 342.2",
+        "N.Y. Fam. Ct. Act \u00a7 744",
+        "N.Y. Fam. Ct. Act \u00a7 1044"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        117,
+        607,
+        197,
+        124,
+        81
+      ],
+      "actual_context_tokens": 1126,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 125
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-031",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 170",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 200",
+        "N.Y. Fam. Ct. Act \u00a7 581-402"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        190,
+        543,
+        545,
+        211
+      ],
+      "actual_context_tokens": 1489,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-032",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 170",
+        "N.Y. Dom. Rel. Law \u00a7 221",
+        "N.Y. Dom. Rel. Law \u00a7 7"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        609,
+        514,
+        348,
+        29
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-033",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law \u00a7 13",
+        "N.Y. Dom. Rel. Law \u00a7 19-a",
+        "N.Y. Dom. Rel. Law \u00a7 237",
+        "N.Y. Dom. Rel. Law \u00a7 20"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        100,
+        307,
+        152,
+        585,
+        314
+      ],
+      "actual_context_tokens": 1458,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-034",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 231",
+        "N.Y. Dom. Rel. Law \u00a7 13",
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Dom. Rel. Law \u00a7 20",
+        "N.Y. Dom. Rel. Law \u00a7 19-a"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        90,
+        307,
+        267,
+        314,
+        152
+      ],
+      "actual_context_tokens": 1130,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-035",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 233",
+        "N.Y. Dom. Rel. Law \u00a7 50",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 234",
+        "N.Y. Dom. Rel. Law \u00a7 170"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        502,
+        122,
+        602,
+        239,
+        35
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 122
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-036",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 239",
+        "N.Y. Fam. Ct. Act \u00a7 466",
+        "N.Y. Fam. Ct. Act \u00a7 464",
+        "22 NYCRR \u00a7 202.16"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        550,
+        180,
+        395,
+        247,
+        126
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 126
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-037",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 467",
+        "N.Y. Fam. Ct. Act \u00a7 447",
+        "N.Y. Fam. Ct. Act \u00a7 549",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 728"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        339,
+        172,
+        177,
+        405,
+        385
+      ],
+      "actual_context_tokens": 1478,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 138
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-038",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 467",
+        "N.Y. Fam. Ct. Act \u00a7 652",
+        "N.Y. Dom. Rel. Law \u00a7 76-f"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        504,
+        339,
+        360,
+        287
+      ],
+      "actual_context_tokens": 1490,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 129
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-039",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 519",
+        "N.Y. Dom. Rel. Law \u00a7 115-e",
+        "N.Y. Dom. Rel. Law \u00a7 113-a",
+        "N.Y. Dom. Rel. Law \u00a7 72",
+        "N.Y. Fam. Ct. Act \u00a7 1081"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        198,
+        178,
+        178,
+        557,
+        357
+      ],
+      "actual_context_tokens": 1468,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-040",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 72",
+        "N.Y. Fam. Ct. Act \u00a7 651",
+        "N.Y. Dom. Rel. Law \u00a7 124",
+        "N.Y. Fam. Ct. Act \u00a7 1081"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        557,
+        616,
+        277,
+        50
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 146
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-041",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 121",
+        "N.Y. Fam. Ct. Act \u00a7 141",
+        "N.Y. Fam. Ct. Act \u00a7 118",
+        "22 NYCRR \u00a7 205.4",
+        "N.Y. Fam. Ct. Act \u00a7 124"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        87,
+        196,
+        91,
+        538,
+        140
+      ],
+      "actual_context_tokens": 1052,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-042",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 340.2",
+        "22 NYCRR \u00a7 205.4",
+        "N.Y. Fam. Ct. Act \u00a7 728",
+        "N.Y. Fam. Ct. Act \u00a7 163"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        259,
+        538,
+        584,
+        117
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 131
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-043",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.7",
+        "N.Y. Fam. Ct. Act \u00a7 118",
+        "N.Y. Fam. Ct. Act \u00a7 254",
+        "N.Y. Dom. Rel. Law \u00a7 114",
+        "N.Y. Fam. Ct. Act \u00a7 431"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        284,
+        91,
+        204,
+        500,
+        206
+      ],
+      "actual_context_tokens": 1285,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 142
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-044",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.5",
+        "N.Y. Fam. Ct. Act \u00a7 216-a",
+        "Fed. R. Civ. P. 79",
+        "N.Y. Dom. Rel. Law \u00a7 114"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        508,
+        91,
+        479,
+        419
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 131
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-045",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.14",
+        "N.Y. Fam. Ct. Act \u00a7 549",
+        "N.Y. Dom. Rel. Law \u00a7 77-c",
+        "N.Y. Fam. Ct. Act \u00a7 652",
+        "N.Y. Fam. Ct. Act \u00a7 467"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        106,
+        177,
+        218,
+        360,
+        339
+      ],
+      "actual_context_tokens": 1200,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-046",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.17",
+        "N.Y. Fam. Ct. Act \u00a7 1049",
+        "Fed. R. Civ. P. 16",
+        "Fed. R. Civ. P. 40",
+        "N.Y. Fam. Ct. Act \u00a7 1089"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        530,
+        106,
+        612,
+        81,
+        167
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-047",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 202.16",
+        "22 NYCRR \u00a7 205.19",
+        "N.Y. Fam. Ct. Act \u00a7 131",
+        "22 NYCRR \u00a7 205.43",
+        "N.Y. Judiciary Law \u00a7 35"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        222,
+        484,
+        361,
+        216,
+        215
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 146
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-048",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.19",
+        "22 NYCRR \u00a7 202.16",
+        "N.Y. Fam. Ct. Act \u00a7 241",
+        "N.Y. Fam. Ct. Act \u00a7 261",
+        "N.Y. Fam. Ct. Act \u00a7 424-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        484,
+        629,
+        168,
+        148,
+        70
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-049",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.37",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.34",
+        "22 NYCRR \u00a7 205.35",
+        "22 NYCRR \u00a7 205.36"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        360,
+        627,
+        227,
+        167,
+        117
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-050",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.37",
+        "22 NYCRR \u00a7 205.86",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "N.Y. Fam. Ct. Act \u00a7 413-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        360,
+        386,
+        604,
+        148
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-051",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.43",
+        "N.Y. Fam. Ct. Act \u00a7 454",
+        "N.Y. Soc. Serv. Law \u00a7 111-b",
+        "N.Y. Soc. Serv. Law \u00a7 111-h"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        477,
+        543,
+        445,
+        35
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-052",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.43",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "Fed. R. Civ. P. 72"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        477,
+        627,
+        387
+      ],
+      "actual_context_tokens": 1491,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-053",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 531-a",
+        "N.Y. Fam. Ct. Act \u00a7 433",
+        "22 NYCRR \u00a7 205.44",
+        "N.Y. Fam. Ct. Act \u00a7 580-316"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        388,
+        611,
+        440,
+        61
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-054",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.44",
+        "N.Y. Fam. Ct. Act \u00a7 343.3",
+        "22 NYCRR \u00a7 202.15",
+        "Fed. R. Civ. P. 27"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        440,
+        265,
+        565,
+        217
+      ],
+      "actual_context_tokens": 1487,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 137
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-055",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.51",
+        "N.Y. Fam. Ct. Act \u00a7 115",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 1089-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        125,
+        550,
+        504,
+        316
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 129
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-056",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 115",
+        "N.Y. Fam. Ct. Act \u00a7 581-206",
+        "N.Y. Dom. Rel. Law \u00a7 71",
+        "N.Y. Dom. Rel. Law \u00a7 72"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        550,
+        201,
+        232,
+        505
+      ],
+      "actual_context_tokens": 1488,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 145
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-057",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 113",
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 114",
+        "N.Y. Dom. Rel. Law \u00a7 115-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        496,
+        620,
+        344,
+        40
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 127
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-058",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 115-b",
+        "22 NYCRR \u00a7 205.53"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        620,
+        583,
+        292
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 126
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-059",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 114",
+        "N.Y. Dom. Rel. Law \u00a7 113"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        620,
+        500,
+        375
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 121
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-060",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 115-a",
+        "N.Y. Dom. Rel. Law \u00a7 114"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        620,
+        475,
+        402
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 119
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-061",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 237",
+        "22 NYCRR \u00a7 202.50"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        100,
+        545,
+        585,
+        254
+      ],
+      "actual_context_tokens": 1484,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-062",
+      "domain": "family",
+      "doc_type": "rules",
+      "returned": [
+        "22 NYCRR \u00a7 202.12",
+        "22 NYCRR \u00a7 202.16",
+        "22 NYCRR \u00a7 202.11",
+        "22 NYCRR \u00a7 202.19"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        601,
+        554,
+        173,
+        160
+      ],
+      "actual_context_tokens": 1488,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 119
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-063",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "N.Y. Fam. Ct. Act \u00a7 1093",
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "N.Y. Fam. Ct. Act \u00a7 1026"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        86,
+        136,
+        581,
+        496,
+        201
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 128
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-064",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "N.Y. Dom. Rel. Law \u00a7 77-n",
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "N.Y. Fam. Ct. Act \u00a7 1028",
+        "22 U.S.C. \u00a7 9003"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        86,
+        226,
+        496,
+        630,
+        61
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-065",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "N.Y. Fam. Ct. Act \u00a7 1055-b",
+        "N.Y. Fam. Ct. Act \u00a7 1033",
+        "N.Y. Fam. Ct. Act \u00a7 1027",
+        "N.Y. Fam. Ct. Act \u00a7 1089-a"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        86,
+        629,
+        125,
+        436,
+        213
+      ],
+      "actual_context_tokens": 1489,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-066",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "N.Y. Dom. Rel. Law \u00a7 76-c",
+        "N.Y. Dom. Rel. Law \u00a7 77-n",
+        "N.Y. Fam. Ct. Act \u00a7 1028",
+        "N.Y. Soc. Serv. Law \u00a7 417"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        86,
+        491,
+        226,
+        630,
+        66
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 120
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-067",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "Fed. R. Evid. 902",
+        "N.Y. C.P.L.R. \u00a7 4542",
+        "N.Y. Dom. Rel. Law \u00a7 115-a"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        86,
+        620,
+        371,
+        423
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 137
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-068",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 115-d",
+        "22 NYCRR \u00a7 205.58",
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "N.Y. Fam. Ct. Act \u00a7 581-203",
+        "N.Y. Fam. Ct. Act \u00a7 1089-a"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        391,
+        343,
+        86,
+        275,
+        381
+      ],
+      "actual_context_tokens": 1476,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 143
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-069",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "N.Y. Dom. Rel. Law \u00a7 77-n",
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "N.Y. Fam. Ct. Act \u00a7 1065",
+        "N.Y. Dom. Rel. Law \u00a7 76-i"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        86,
+        226,
+        136,
+        176,
+        279
+      ],
+      "actual_context_tokens": 903,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-070",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "22 U.S.C. \u00a7 9001",
+        "N.Y. Dom. Rel. Law \u00a7 237",
+        "22 U.S.C. \u00a7 9007",
+        "N.Y. Fam. Ct. Act \u00a7 1028"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        86,
+        389,
+        585,
+        306,
+        133
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-071",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 76-a",
+        "N.Y. Dom. Rel. Law \u00a7 77-b",
+        "N.Y. Fam. Ct. Act \u00a7 581-206",
+        "N.Y. Dom. Rel. Law \u00a7 77-g",
+        "N.Y. Dom. Rel. Law \u00a7 77-d"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        243,
+        199,
+        201,
+        198,
+        631
+      ],
+      "actual_context_tokens": 1472,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 142
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-072",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "28 U.S.C. \u00a7 1738A",
+        "N.Y. Dom. Rel. Law \u00a7 76-e",
+        "N.Y. Dom. Rel. Law \u00a7 76-a",
+        "N.Y. Dom. Rel. Law \u00a7 76-f",
+        "N.Y. Dom. Rel. Law \u00a7 76-b"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        227,
+        399,
+        243,
+        467,
+        153
+      ],
+      "actual_context_tokens": 1489,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 122
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-073",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 580-609",
+        "N.Y. Fam. Ct. Act \u00a7 580-206",
+        "28 U.S.C. \u00a7 1738B",
+        "N.Y. Fam. Ct. Act \u00a7 580-612",
+        "N.Y. Fam. Ct. Act \u00a7 580-616"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        156,
+        194,
+        488,
+        164,
+        157
+      ],
+      "actual_context_tokens": 1159,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 125
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-074",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 580-205",
+        "N.Y. Fam. Ct. Act \u00a7 580-611",
+        "N.Y. Fam. Ct. Act \u00a7 580-711",
+        "N.Y. Fam. Ct. Act \u00a7 580-613",
+        "28 U.S.C. \u00a7 1738B"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        455,
+        586,
+        207,
+        183,
+        67
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 122
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-075",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 663",
+        "N.Y. Exec. Law \u00a7 837-e",
+        "42 U.S.C. \u00a7 653"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        591,
+        506,
+        382
+      ],
+      "actual_context_tokens": 1479,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 119
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-076",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 653",
+        "22 U.S.C. \u00a7 9008",
+        "42 U.S.C. \u00a7 663",
+        "42 U.S.C. \u00a7 654a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        621,
+        215,
+        591,
+        73
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 128
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-077",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Fam. Ct. Act \u00a7 580-502",
+        "N.Y. Dom. Rel. Law \u00a7 241",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        585,
+        411,
+        177,
+        309
+      ],
+      "actual_context_tokens": 1482,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 69,
+        "distinct_union": 115
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-078",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 546",
+        "N.Y. Soc. Serv. Law \u00a7 111-h",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        114,
+        614,
+        625,
+        147
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 118
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-079",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 666",
+        "42 U.S.C. \u00a7 659",
+        "N.Y. Soc. Serv. Law \u00a7 111-j"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        638,
+        618,
+        231
+      ],
+      "actual_context_tokens": 1487,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 120
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-080",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "42 U.S.C. \u00a7 659",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        545,
+        634,
+        303
+      ],
+      "actual_context_tokens": 1482,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-081",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 664",
+        "N.Y. Soc. Serv. Law \u00a7 111-z",
+        "42 U.S.C. \u00a7 666"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        626,
+        631,
+        234
+      ],
+      "actual_context_tokens": 1491,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 124
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-082",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 664",
+        "N.Y. Soc. Serv. Law \u00a7 111-u",
+        "N.Y. Soc. Serv. Law \u00a7 111-z"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        626,
+        440,
+        413
+      ],
+      "actual_context_tokens": 1479,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 125
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-083",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 667",
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        315,
+        603,
+        468,
+        114
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 13,
+        "distinct_union": 82
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-084",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        520,
+        519,
+        459
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 57,
+        "distinct_union": 108
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-085",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 669b",
+        "42 U.S.C. \u00a7 657",
+        "42 U.S.C. \u00a7 652",
+        "42 U.S.C. \u00a7 655"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        546,
+        304,
+        475,
+        171
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 124
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-086",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "42 U.S.C. \u00a7 669b",
+        "N.Y. Fam. Ct. Act \u00a7 1018",
+        "N.Y. Fam. Ct. Act \u00a7 1089",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        546,
+        120,
+        540,
+        291
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 126
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-087",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "10 U.S.C. \u00a7 1408",
+        "N.Y. Dom. Rel. Law \u00a7 239",
+        "N.Y. Dom. Rel. Law \u00a7 243",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        603,
+        180,
+        494,
+        213
+      ],
+      "actual_context_tokens": 1490,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 121
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-088",
+      "domain": "family",
+      "doc_type": "statutes",
+      "returned": [
+        "10 U.S.C. \u00a7 1408",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 239",
+        "N.Y. Dom. Rel. Law \u00a7 243"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        627,
+        550,
+        180,
+        135
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 121
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-089",
+      "domain": "family",
+      "doc_type": "opinions",
+      "returned": [
+        "Troxel v. Granville, 530 U.S. 57, 65\u201373 (2000)",
+        "N.Y. Fam. Ct. Act \u00a7 1089",
+        "N.Y. Fam. Ct. Act \u00a7 141",
+        "N.Y. Dom. Rel. Law \u00a7 71",
+        "28 U.S.C. \u00a7 1738A"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        140,
+        561,
+        196,
+        232,
+        227
+      ],
+      "actual_context_tokens": 1356,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-090",
+      "domain": "family",
+      "doc_type": "opinions",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 72",
+        "Troxel v. Granville, 530 U.S. 57, 65\u201373 (2000)",
+        "N.Y. Fam. Ct. Act \u00a7 1081",
+        "N.Y. Fam. Ct. Act \u00a7 141",
+        "N.Y. Dom. Rel. Law \u00a7 71"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        557,
+        140,
+        344,
+        196,
+        232
+      ],
+      "actual_context_tokens": 1469,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-091",
+      "domain": "family",
+      "doc_type": "opinions",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1073",
+        "N.Y. Fam. Ct. Act \u00a7 581-402",
+        "N.Y. Exec. Law \u00a7 837-e",
+        "N.Y. Dom. Rel. Law \u00a7 115",
+        "N.Y. Fam. Ct. Act \u00a7 581-206"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        129,
+        300,
+        506,
+        332,
+        201
+      ],
+      "actual_context_tokens": 1468,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-092",
+      "domain": "family",
+      "doc_type": "opinions",
+      "returned": [
+        "Matter of Tropea v Tropea, 87 NY2d 727, 738\u2013739 (1996)",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 141",
+        "N.Y. Fam. Ct. Act \u00a7 1089"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        162,
+        622,
+        196,
+        507
+      ],
+      "actual_context_tokens": 1487,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 152
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-093",
+      "domain": "family",
+      "doc_type": "figures",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        215,
+        468,
+        611,
+        198
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 11,
+        "distinct_union": 81
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-094",
+      "domain": "family",
+      "doc_type": "figures",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+        "N.Y. Fam. Ct. Act \u00a7 412"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        215,
+        611,
+        373,
+        297
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 16,
+        "distinct_union": 85
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-095",
+      "domain": "family",
+      "doc_type": "guides",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR \u00a7 202.50",
+        "22 NYCRR \u00a7 202.21",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        100,
+        417,
+        593,
+        385
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-096",
+      "domain": "family",
+      "doc_type": "guides",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 249",
+        "N.Y. Dom. Rel. Law \u00a7 237"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        100,
+        609,
+        268,
+        514
+      ],
+      "actual_context_tokens": 1491,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-097",
+      "domain": "family",
+      "doc_type": "guides",
+      "returned": [
+        "22 NYCRR \u00a7 202.16",
+        "N.Y. C.P.L.R. \u00a7 4517",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Fam. Ct. Act \u00a7 1027"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        407,
+        581,
+        100,
+        392
+      ],
+      "actual_context_tokens": 1480,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 137
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-098",
+      "domain": "family",
+      "doc_type": "guides",
+      "returned": [
+        "NY Courts: 6: Witnesses & Impeachment",
+        "NY Courts: 8: Hearsay",
+        "N.Y. C.P.L.R. \u00a7 4517"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        568,
+        381,
+        525
+      ],
+      "actual_context_tokens": 1474,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-099",
+      "domain": "family",
+      "doc_type": "guides",
+      "returned": [
+        "NY Courts: 5: Privileges",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 2: Judicial Notice",
+        "NY Courts: 1: General Rules & Court's Role",
+        "NY Courts: 8: Hearsay"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        189,
+        160,
+        126,
+        156,
+        381
+      ],
+      "actual_context_tokens": 1012,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-100",
+      "domain": "family",
+      "doc_type": "guides",
+      "returned": [
+        "22 NYCRR \u00a7 205.5",
+        "22 NYCRR \u00a7 205.4",
+        "22 NYCRR \u00a7 202.16",
+        "N.Y. Soc. Serv. Law \u00a7 427-a"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        508,
+        538,
+        407,
+        47
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "family",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 151
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-101",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 15.05",
+        "N.Y. Penal Law \u00a7 15.00",
+        "N.Y. Penal Law \u00a7 10.00",
+        "N.Y. Penal Law \u00a7 240.45",
+        "N.Y. Penal Law \u00a7 20.20"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        346,
+        233,
+        607,
+        144,
+        167
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 151
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-102",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 125.10",
+        "N.Y. Penal Law \u00a7 15.05",
+        "N.Y. Penal Law \u00a7 125.11",
+        "N.Y. Penal Law \u00a7 15.00",
+        "N.Y. Penal Law \u00a7 15.15"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        85,
+        346,
+        129,
+        233,
+        287
+      ],
+      "actual_context_tokens": 1080,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 150
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-103",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 25.00",
+        "N.Y. Penal Law \u00a7 177.30",
+        "N.Y. Penal Law \u00a7 230.01",
+        "N.Y. Crim. Proc. Law \u00a7 250.10",
+        "N.Y. Penal Law \u00a7 220.78"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        130,
+        131,
+        233,
+        194,
+        336
+      ],
+      "actual_context_tokens": 1024,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 138
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-104",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 25.00",
+        "N.Y. Crim. Proc. Law \u00a7 400.27",
+        "N.Y. Crim. Proc. Law \u00a7 200.95",
+        "N.Y. Crim. Proc. Law \u00a7 400.20"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        130,
+        567,
+        493,
+        284
+      ],
+      "actual_context_tokens": 1474,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 143
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-105",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 60.55",
+        "N.Y. Penal Law \u00a7 40.15",
+        "N.Y. Crim. Proc. Law \u00a7 330.20",
+        "N.Y. Crim. Proc. Law \u00a7 220.15"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        376,
+        135,
+        623,
+        359
+      ],
+      "actual_context_tokens": 1493,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 145
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-106",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 17",
+        "18 U.S.C. \u00a7 4242",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. \u00a7 4241",
+        "18 U.S.C. \u00a7 4243"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        154,
+        273,
+        608,
+        311,
+        150
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-107",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 35.15",
+        "N.Y. Penal Law \u00a7 35.30",
+        "N.Y. Penal Law \u00a7 35.10",
+        "N.Y. Penal Law \u00a7 35.25"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        488,
+        295,
+        575,
+        127
+      ],
+      "actual_context_tokens": 1485,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 142
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-108",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 35.30",
+        "N.Y. Penal Law \u00a7 35.15",
+        "N.Y. Penal Law \u00a7 35.20",
+        "N.Y. Penal Law \u00a7 400.00"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        295,
+        488,
+        588,
+        127
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 143
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-109",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 110.10",
+        "N.Y. Penal Law \u00a7 110.05",
+        "N.Y. Penal Law \u00a7 110.00",
+        "N.Y. Crim. Proc. Law \u00a7 100.05",
+        "N.Y. Crim. Proc. Law \u00a7 570.46"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        133,
+        365,
+        84,
+        284,
+        134
+      ],
+      "actual_context_tokens": 1000,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 147
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-110",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 120.35",
+        "N.Y. Penal Law \u00a7 110.00",
+        "N.Y. Penal Law \u00a7 110.10",
+        "N.Y. Crim. Proc. Law \u00a7 270.15",
+        "USSG \u00a72A3.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        108,
+        84,
+        133,
+        473,
+        566
+      ],
+      "actual_context_tokens": 1364,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 152
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-111",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 120.00",
+        "N.Y. Penal Law \u00a7 120.10",
+        "N.Y. Penal Law \u00a7 170.20",
+        "N.Y. Penal Law \u00a7 170.05",
+        "N.Y. Penal Law \u00a7 120.05"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        141,
+        255,
+        118,
+        99,
+        554
+      ],
+      "actual_context_tokens": 1167,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 129
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-112",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 400.00",
+        "N.Y. Penal Law \u00a7 265.20",
+        "N.Y. Penal Law \u00a7 265.25",
+        "N.Y. Crim. Proc. Law \u00a7 20.40"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        546,
+        536,
+        228,
+        186
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 149
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-113",
+      "domain": "criminal",
+      "doc_type": "jury_instructions",
+      "returned": [
+        "N.Y. Penal Law \u00a7 60.21",
+        "N.Y. Penal Law \u00a7 60.36",
+        "N.Y. Veh. & Traf. Law \u00a7 1192",
+        "USSG \u00a74A1.2"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        199,
+        143,
+        627,
+        520
+      ],
+      "actual_context_tokens": 1489,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-114",
+      "domain": "criminal",
+      "doc_type": "jury_instructions",
+      "returned": [
+        "N.Y. Veh. & Traf. Law \u00a7 1192",
+        "N.Y. Penal Law \u00a7 120.04-a",
+        "N.Y. Penal Law \u00a7 120.04",
+        "N.Y. Veh. & Traf. Law \u00a7 1194-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        590,
+        218,
+        237,
+        424
+      ],
+      "actual_context_tokens": 1469,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-115",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 1793",
+        "N.Y. Penal Law \u00a7 156.10",
+        "N.Y. Penal Law \u00a7 140.00",
+        "N.Y. Penal Law \u00a7 140.05",
+        "18 U.S.C. \u00a7 1863"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        104,
+        130,
+        497,
+        75,
+        108
+      ],
+      "actual_context_tokens": 914,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 147
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-116",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 140.10",
+        "N.Y. Penal Law \u00a7 140.05",
+        "USSG \u00a72B2.3",
+        "N.Y. Penal Law \u00a7 140.17",
+        "N.Y. Penal Law \u00a7 156.10"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        405,
+        75,
+        383,
+        204,
+        130
+      ],
+      "actual_context_tokens": 1197,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 149
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-117",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 140.25",
+        "N.Y. Penal Law \u00a7 140.20",
+        "N.Y. Penal Law \u00a7 140.30",
+        "N.Y. Penal Law \u00a7 140.00",
+        "USSG \u00a72B2.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        206,
+        96,
+        284,
+        497,
+        388
+      ],
+      "actual_context_tokens": 1471,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 145
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-118",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 140.20",
+        "N.Y. Penal Law \u00a7 140.30",
+        "N.Y. Penal Law \u00a7 485.05",
+        "N.Y. Penal Law \u00a7 140.25",
+        "N.Y. Penal Law \u00a7 160.05"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        96,
+        284,
+        630,
+        206,
+        80
+      ],
+      "actual_context_tokens": 1296,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 123
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-119",
+      "domain": "criminal",
+      "doc_type": "jury_instructions",
+      "returned": [
+        "N.Y. Penal Law \u00a7 155.25",
+        "N.Y. Penal Law \u00a7 155.45",
+        "N.Y. Crim. Proc. Law \u00a7 200.63",
+        "N.Y. Crim. Proc. Law \u00a7 400.27",
+        "N.Y. Crim. Proc. Law \u00a7 360.10"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        75,
+        219,
+        568,
+        567,
+        71
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-120",
+      "domain": "criminal",
+      "doc_type": "jury_instructions",
+      "returned": [
+        "N.Y. Penal Law \u00a7 450.10",
+        "N.Y. Penal Law \u00a7 155.20",
+        "N.Y. Penal Law \u00a7 460.30"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        635,
+        439,
+        423
+      ],
+      "actual_context_tokens": 1497,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 142
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-121",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 400.10",
+        "N.Y. Penal Law \u00a7 450.10",
+        "N.Y. Penal Law \u00a7 160.00",
+        "N.Y. Penal Law \u00a7 160.05",
+        "N.Y. Penal Law \u00a7 160.15"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        378,
+        635,
+        154,
+        80,
+        242
+      ],
+      "actual_context_tokens": 1489,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 140
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-122",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 160.00",
+        "N.Y. Penal Law \u00a7 35.30",
+        "N.Y. Penal Law \u00a7 35.15",
+        "N.Y. Penal Law \u00a7 35.25",
+        "USSG \u00a72L1.2"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        154,
+        622,
+        488,
+        127,
+        108
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 127
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-123",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 215.51",
+        "N.Y. Penal Law \u00a7 215.50",
+        "Fed. R. Crim. P. 42",
+        "18 U.S.C. \u00a7 402"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        507,
+        419,
+        403,
+        171
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 140
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-124",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 145.00",
+        "N.Y. Penal Law \u00a7 165.15",
+        "N.Y. Penal Law \u00a7 215.12",
+        "N.Y. Penal Law \u00a7 215.13",
+        "N.Y. Crim. Proc. Law \u00a7 20.40"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        301,
+        555,
+        168,
+        168,
+        284
+      ],
+      "actual_context_tokens": 1476,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 152
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-125",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 30.30",
+        "22 NYCRR \u00a7 202.21",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "N.Y. Crim. Proc. Law \u00a7 200.95"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        440,
+        535,
+        360,
+        156
+      ],
+      "actual_context_tokens": 1491,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 150
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-126",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 30.30",
+        "22 NYCRR \u00a7 202.21",
+        "18 U.S.C. \u00a7 5036",
+        "18 U.S.C. \u00a7 3161"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        564,
+        535,
+        184,
+        212
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-127",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 140.50",
+        "N.Y. Penal Law \u00a7 270.25",
+        "N.Y. Crim. Proc. Law \u00a7 140.10",
+        "N.Y. Crim. Proc. Law \u00a7 150.20"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        510,
+        193,
+        582,
+        201
+      ],
+      "actual_context_tokens": 1486,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 121
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-128",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 400.00",
+        "N.Y. Crim. Proc. Law \u00a7 140.50",
+        "N.Y. Penal Law \u00a7 400.10"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        624,
+        510,
+        340
+      ],
+      "actual_context_tokens": 1474,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 140
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-129",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 170.56",
+        "N.Y. Crim. Proc. Law \u00a7 280.20",
+        "N.Y. Crim. Proc. Law \u00a7 180.30",
+        "N.Y. Crim. Proc. Law \u00a7 530.60",
+        "N.Y. Crim. Proc. Law \u00a7 215.40"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        481,
+        146,
+        219,
+        593,
+        60
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 145
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-130",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 170.55",
+        "N.Y. Crim. Proc. Law \u00a7 215.30",
+        "N.Y. Crim. Proc. Law \u00a7 170.56",
+        "N.Y. Crim. Proc. Law \u00a7 210.47"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        562,
+        369,
+        403,
+        162
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 135
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-131",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "N.Y. Crim. Proc. Law \u00a7 245.25",
+        "NY Courts: 1: General Rules & Court's Role",
+        "N.Y. Penal Law \u00a7 480.10"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        193,
+        400,
+        398,
+        156,
+        328
+      ],
+      "actual_context_tokens": 1475,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-132",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "18 U.S.C. app., Pub. L. 96-456, \u00a7 8",
+        "18 U.S.C. \u00a7 3500",
+        "N.Y. Crim. Proc. Law \u00a7 245.10",
+        "N.Y. Crim. Proc. Law \u00a7 245.85"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        400,
+        308,
+        244,
+        380,
+        96
+      ],
+      "actual_context_tokens": 1428,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-133",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 440.10",
+        "N.Y. Crim. Proc. Law \u00a7 460.50",
+        "N.Y. Crim. Proc. Law \u00a7 330.30",
+        "N.Y. Crim. Proc. Law \u00a7 330.50"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        540,
+        544,
+        266,
+        141
+      ],
+      "actual_context_tokens": 1491,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-134",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 440.10",
+        "N.Y. Crim. Proc. Law \u00a7 440.30",
+        "Fed. R. Crim. P. 33",
+        "N.Y. Crim. Proc. Law \u00a7 330.30",
+        "N.Y. Crim. Proc. Law \u00a7 710.40"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        540,
+        370,
+        212,
+        266,
+        108
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 119
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-135",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 3592",
+        "18 U.S.C. \u00a7 521",
+        "18 U.S.C. \u00a7 2241",
+        "N.Y. Crim. Proc. Law \u00a7 20.20",
+        "N.Y. Penal Law \u00a7 260.11"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        560,
+        215,
+        229,
+        442,
+        54
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-136",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "USSG \u00a78B2.1",
+        "N.Y. Penal Law \u00a7 145.30",
+        "N.Y. Penal Law \u00a7 135.35",
+        "18 U.S.C. \u00a7 2521",
+        "USSG \u00a72L2"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        444,
+        172,
+        549,
+        221,
+        110
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 155
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-137",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 17",
+        "18 U.S.C. \u00a7 4242",
+        "18 U.S.C. \u00a7 4243",
+        "Fed. R. Crim. P. 12.2",
+        "N.Y. Penal Law \u00a7 25.00"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        154,
+        273,
+        624,
+        414,
+        35
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 143
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-138",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 17",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. \u00a7 4242",
+        "18 U.S.C. \u00a7 4241",
+        "N.Y. Crim. Proc. Law \u00a7 400.27"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        154,
+        608,
+        273,
+        311,
+        144
+      ],
+      "actual_context_tokens": 1490,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-139",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 228",
+        "N.Y. Penal Law \u00a7 260.06",
+        "Fed. R. Evid. 414",
+        "N.Y. Crim. Proc. Law \u00a7 570.12",
+        "18 U.S.C. \u00a7 3615"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        543,
+        249,
+        417,
+        161,
+        112
+      ],
+      "actual_context_tokens": 1482,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 152
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-140",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 1073",
+        "18 U.S.C. \u00a7 228",
+        "N.Y. Penal Law \u00a7 165.15"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        400,
+        543,
+        556
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 155
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-141",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "USSG \u00a76B1.2",
+        "N.Y. Penal Law \u00a7 110.00",
+        "N.Y. Penal Law \u00a7 110.10",
+        "N.Y. Penal Law \u00a7 215.45",
+        "N.Y. Crim. Proc. Law \u00a7 570.16"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        434,
+        84,
+        133,
+        186,
+        335
+      ],
+      "actual_context_tokens": 1172,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 150
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-142",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 105.20",
+        "Fed. R. Crim. P. 8",
+        "18 U.S.C. \u00a7 2384",
+        "18 U.S.C. \u00a7 1512",
+        "18 U.S.C. \u00a7 3006A"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        88,
+        202,
+        178,
+        350,
+        594
+      ],
+      "actual_context_tokens": 1412,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 151
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-143",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 921",
+        "18 U.S.C. \u00a7 922",
+        "N.Y. Penal Law \u00a7 400.00"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        613,
+        560,
+        308
+      ],
+      "actual_context_tokens": 1481,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 138
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-144",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 921",
+        "N.Y. Penal Law \u00a7 265.17",
+        "18 U.S.C. \u00a7 924",
+        "USSG \u00a72K2.4"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        613,
+        350,
+        502,
+        35
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 129
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-145",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 3271",
+        "18 U.S.C. \u00a7 1512",
+        "18 U.S.C. \u00a7 1518",
+        "N.Y. Penal Law \u00a7 210.40",
+        "18 U.S.C. \u00a7 1510"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        223,
+        350,
+        174,
+        170,
+        570
+      ],
+      "actual_context_tokens": 1487,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 158
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-146",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 1002",
+        "18 U.S.C. \u00a7 1007",
+        "N.Y. Penal Law \u00a7 175.45",
+        "18 U.S.C. \u00a7 1035",
+        "18 U.S.C. \u00a7 1521"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        141,
+        125,
+        176,
+        220,
+        191
+      ],
+      "actual_context_tokens": 853,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 127
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-147",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 1039",
+        "18 U.S.C. \u00a7 2314",
+        "18 U.S.C. \u00a7 1084"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        575,
+        517,
+        384
+      ],
+      "actual_context_tokens": 1476,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 147
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-148",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 875",
+        "18 U.S.C. \u00a7 2510",
+        "18 U.S.C. \u00a7 1343",
+        "18 U.S.C. \u00a7 2425",
+        "18 U.S.C. \u00a7 2703"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        321,
+        627,
+        273,
+        191,
+        87
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 140
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-149",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "USSG \u00a72J1.9",
+        "Fed. R. Crim. P. 12.3",
+        "18 U.S.C. \u00a7 3499",
+        "18 U.S.C. \u00a7 3144",
+        "Fed. R. Crim. P. 17"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        313,
+        356,
+        86,
+        210,
+        261
+      ],
+      "actual_context_tokens": 1226,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-150",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 215.10",
+        "N.Y. Penal Law \u00a7 215.11",
+        "N.Y. Penal Law \u00a7 215.12",
+        "N.Y. Penal Law \u00a7 215.13",
+        "18 U.S.C. \u00a7 1512"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        165,
+        202,
+        168,
+        168,
+        639
+      ],
+      "actual_context_tokens": 1342,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-151",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 2261",
+        "18 U.S.C. \u00a7 113",
+        "18 U.S.C. \u00a7 922"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        514,
+        532,
+        441
+      ],
+      "actual_context_tokens": 1487,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 149
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-152",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 2261",
+        "18 U.S.C. \u00a7 117",
+        "18 U.S.C. \u00a7 2266",
+        "18 U.S.C. \u00a7 921"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        514,
+        323,
+        486,
+        169
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 142
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-153",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 2262",
+        "N.Y. Penal Law \u00a7 215.51",
+        "N.Y. Crim. Proc. Law \u00a7 530.12",
+        "N.Y. Crim. Proc. Law \u00a7 140.10"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        542,
+        331,
+        465,
+        161
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-154",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 2262",
+        "USSG \u00a72M6.2",
+        "USSG \u00a77B1.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        542,
+        340,
+        602
+      ],
+      "actual_context_tokens": 1484,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-155",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 3142",
+        "18 U.S.C. \u00a7 3626",
+        "Fed. R. Crim. P. 46"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        635,
+        621,
+        244
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 126
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-156",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "Fed. R. Civ. P. 16",
+        "Fed. R. Crim. P. 12",
+        "Fed. R. Crim. P. 5",
+        "USSG \u00a75K1.1"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        585,
+        405,
+        467,
+        43
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-157",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 59",
+        "USSG \u00a74C1.1"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        619,
+        491,
+        368
+      ],
+      "actual_context_tokens": 1478,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 122
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-158",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 3661",
+        "USSG \u00a71B1.4",
+        "21 U.S.C. \u00a7 850",
+        "USSG \u00a71A1.1",
+        "USSG \u00a75G1.3"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        101,
+        502,
+        138,
+        592,
+        165
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-159",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "USSG \u00a77B1.5",
+        "18 U.S.C. \u00a7 3583",
+        "USSG \u00a75C1.2",
+        "Fed. R. Crim. P. 32.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        433,
+        580,
+        350,
+        132
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 124
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-160",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "18 U.S.C. \u00a7 3626",
+        "18 U.S.C. \u00a7 3624",
+        "18 U.S.C. \u00a7 3583"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        621,
+        602,
+        275
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-161",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "USSG \u00a78B1.1",
+        "18 U.S.C. \u00a7 3664",
+        "N.Y. Crim. Proc. Law \u00a7 420.10"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        497,
+        574,
+        412
+      ],
+      "actual_context_tokens": 1483,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 131
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-162",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 60.27",
+        "18 U.S.C. \u00a7 3664",
+        "USSG \u00a75E1.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        557,
+        574,
+        353
+      ],
+      "actual_context_tokens": 1484,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 127
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-163",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "N.Y. Penal Law \u00a7 220.25",
+        "USSG \u00a74B1.2",
+        "N.Y. Penal Law \u00a7 220.03",
+        "N.Y. Penal Law \u00a7 220.21",
+        "N.Y. Penal Law \u00a7 220.06"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        357,
+        576,
+        247,
+        162,
+        150
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 126
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-164",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "21 U.S.C. \u00a7 841",
+        "21 U.S.C. \u00a7 844a",
+        "18 U.S.C. \u00a7 3632"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        638,
+        593,
+        248
+      ],
+      "actual_context_tokens": 1479,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 143
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-165",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "8 U.S.C. \u00a7 1326",
+        "Fed. R. Civ. P. 81",
+        "18 U.S.C. \u00a7 3264"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        628,
+        494,
+        368
+      ],
+      "actual_context_tokens": 1490,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 156
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-166",
+      "domain": "criminal",
+      "doc_type": "statutes",
+      "returned": [
+        "USSG \u00a72L1.2",
+        "8 U.S.C. \u00a7 1326",
+        "N.Y. Penal Law \u00a7 70.25",
+        "USSG \u00a75G1.3"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        388,
+        287,
+        490,
+        334
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 138
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-167",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 5",
+        "Fed. R. Crim. P. 4",
+        "Fed. R. Crim. P. 40",
+        "18 U.S.C. \u00a7 5033"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        520,
+        616,
+        248,
+        115
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-168",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 5",
+        "Fed. R. Crim. P. 40",
+        "Fed. R. Crim. P. 4"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        637,
+        248,
+        614
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-169",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Penal Law \u00a7 215.70",
+        "N.Y. Crim. Proc. Law \u00a7 190.25",
+        "Fed. R. Crim. P. 6",
+        "18 U.S.C. \u00a7 3322"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        215,
+        498,
+        506,
+        276
+      ],
+      "actual_context_tokens": 1495,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 120
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-170",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 190.25",
+        "N.Y. Crim. Proc. Law \u00a7 270.45",
+        "Fed. R. Crim. P. 6",
+        "18 U.S.C. \u00a7 3321"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        498,
+        171,
+        609,
+        195
+      ],
+      "actual_context_tokens": 1473,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 123
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-171",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 11",
+        "N.Y. Crim. Proc. Law \u00a7 220.50",
+        "Fed. R. Crim. P. 58"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        621,
+        441,
+        429
+      ],
+      "actual_context_tokens": 1491,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 136
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-172",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 11",
+        "USSG \u00a76B1.3",
+        "USSG \u00a76B1.1",
+        "N.Y. Crim. Proc. Law \u00a7 220.60"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        486,
+        330,
+        513,
+        164
+      ],
+      "actual_context_tokens": 1493,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 130
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-173",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 16",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "N.Y. Crim. Proc. Law \u00a7 245.25"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        619,
+        605,
+        261
+      ],
+      "actual_context_tokens": 1485,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 146
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-174",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "18 U.S.C. app., Pub. L. 96-456, \u00a7 4",
+        "Fed. R. Civ. P. 26",
+        "18 U.S.C. \u00a7 3489",
+        "18 U.S.C. \u00a7 3009",
+        "Fed. R. Crim. P. 16"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        216,
+        625,
+        80,
+        81,
+        484
+      ],
+      "actual_context_tokens": 1486,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-175",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 15",
+        "Fed. R. Crim. P. 17",
+        "N.Y. Crim. Proc. Law \u00a7 190.50",
+        "N.Y. C.P.L.R. \u00a7 4517"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        445,
+        590,
+        429,
+        36
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-176",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "18 U.S.C. \u00a7 3484",
+        "Fed. R. Crim. P. 17",
+        "Fed. R. Civ. P. 45",
+        "N.Y. Crim. Proc. Law \u00a7 610.10",
+        "18 U.S.C. \u00a7 986"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        160,
+        261,
+        611,
+        238,
+        222
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-177",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 29",
+        "N.Y. Crim. Proc. Law \u00a7 170.50"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        539,
+        633,
+        326
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 147
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-178",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 29",
+        "Fed. R. Crim. P. 31",
+        "N.Y. Crim. Proc. Law \u00a7 310.60",
+        "N.Y. Crim. Proc. Law \u00a7 310.50"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        633,
+        352,
+        229,
+        282
+      ],
+      "actual_context_tokens": 1496,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 108
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-179",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "18 U.S.C. \u00a7 3552",
+        "Fed. R. Crim. P. 32",
+        "USSG \u00a76A1.2",
+        "USSG \u00a76A1.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        229,
+        634,
+        469,
+        167
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-180",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Crim. P. 32",
+        "N.Y. Crim. Proc. Law \u00a7 380.40",
+        "N.Y. Crim. Proc. Law \u00a7 380.50",
+        "Fed. R. Crim. P. 11"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        539,
+        196,
+        625,
+        134
+      ],
+      "actual_context_tokens": 1494,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 143
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-181",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "18 U.S.C. \u00a7 3102",
+        "18 U.S.C. \u00a7 3512",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. \u00a7 3103",
+        "18 U.S.C. \u00a7 3106"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        94,
+        392,
+        601,
+        84,
+        84
+      ],
+      "actual_context_tokens": 1255,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 117
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-182",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 690.50",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. \u00a7 3104",
+        "18 U.S.C. \u00a7 3106",
+        "18 U.S.C. \u00a7 3103"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        204,
+        527,
+        99,
+        84,
+        84
+      ],
+      "actual_context_tokens": 998,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 121
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-183",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "Fed. R. Evid. 103",
+        "18 U.S.C. \u00a7 3593",
+        "N.Y. Crim. Proc. Law \u00a7 400.27"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        121,
+        351,
+        547,
+        449
+      ],
+      "actual_context_tokens": 1468,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-184",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "Fed. R. Crim. P. 26.1",
+        "Fed. R. Civ. P. 16",
+        "18 U.S.C. \u00a7 3116",
+        "Fed. R. Crim. P. 59"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        121,
+        117,
+        585,
+        118,
+        491
+      ],
+      "actual_context_tokens": 1432,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 146
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-185",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "18 U.S.C. \u00a7 5032",
+        "Fed. R. Evid. 404",
+        "N.Y. Crim. Proc. Law \u00a7 200.50",
+        "N.Y. Penal Law \u00a7 275.20"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        633,
+        494,
+        334,
+        39
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 154
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-186",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "18 U.S.C. \u00a7 3332",
+        "Fed. R. Evid. 404",
+        "Fed. R. Evid. 104",
+        "Fed. R. Civ. P. 39",
+        "18 U.S.C. \u00a7 3501"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        226,
+        494,
+        310,
+        314,
+        155
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 146
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-187",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 608",
+        "Fed. R. Evid. 607",
+        "Fed. R. Evid. 609",
+        "Fed. R. Evid. 610",
+        "Fed. R. Evid. 806"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        274,
+        77,
+        577,
+        80,
+        198
+      ],
+      "actual_context_tokens": 1206,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-188",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "Fed. R. Evid. 609",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Civ. P. 32"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        77,
+        577,
+        568,
+        270
+      ],
+      "actual_context_tokens": 1492,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-189",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 702",
+        "Fed. R. Evid. 706",
+        "18 U.S.C. \u00a7 3485",
+        "Fed. R. Evid. 605",
+        "Fed. R. Evid. 602"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        187,
+        385,
+        83,
+        83,
+        115
+      ],
+      "actual_context_tokens": 853,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 132
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-190",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 702",
+        "Fed. R. Evid. 703",
+        "Fed. R. Evid. 705",
+        "Fed. R. Evid. 704",
+        "N.Y. C.P.L.R. \u00a7 4515"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        187,
+        168,
+        111,
+        139,
+        108
+      ],
+      "actual_context_tokens": 713,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 133
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-191",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 801",
+        "Fed. R. Evid. 802",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "Fed. R. Evid. 804"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        258,
+        535,
+        92,
+        220,
+        364
+      ],
+      "actual_context_tokens": 1469,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 147
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-192",
+      "domain": "criminal",
+      "doc_type": "rules",
+      "returned": [
+        "Fed. R. Evid. 805",
+        "Fed. R. Evid. 802",
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 804",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        89,
+        92,
+        258,
+        621,
+        220
+      ],
+      "actual_context_tokens": 1280,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 134
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-193",
+      "domain": "criminal",
+      "doc_type": "opinions",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21\u201327, 30\u201331 (1968)",
+        "N.Y. Crim. Proc. Law \u00a7 140.50",
+        "N.Y. Veh. & Traf. Law \u00a7 1194",
+        "N.Y. Veh. & Traf. Law \u00a7 1194-a"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        146,
+        510,
+        504,
+        313
+      ],
+      "actual_context_tokens": 1473,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 148
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-194",
+      "domain": "criminal",
+      "doc_type": "opinions",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21\u201327, 30\u201331 (1968)",
+        "N.Y. Crim. Proc. Law \u00a7 570.34",
+        "N.Y. Crim. Proc. Law \u00a7 140.55",
+        "N.Y. Crim. Proc. Law \u00a7 140.27",
+        "N.Y. Crim. Proc. Law \u00a7 140.05"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        146,
+        172,
+        482,
+        549,
+        117
+      ],
+      "actual_context_tokens": 1466,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-195",
+      "domain": "criminal",
+      "doc_type": "opinions",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 2.10",
+        "N.Y. Penal Law \u00a7 400.00",
+        "N.Y. Crim. Proc. Law \u00a7 1.20",
+        "NY Courts: 5: Privileges"
+      ],
+      "low_confidence": true,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        597,
+        558,
+        314,
+        31
+      ],
+      "actual_context_tokens": 1500,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 141
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-196",
+      "domain": "criminal",
+      "doc_type": "opinions",
+      "returned": [
+        "People v De Bour, 40 NY2d 210, 213 (1976)",
+        "N.Y. Crim. Proc. Law \u00a7 140.50",
+        "N.Y. Penal Law \u00a7 400.00",
+        "N.Y. Penal Law \u00a7 265.00"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 4,
+      "actual_source_token_counts": [
+        133,
+        510,
+        558,
+        297
+      ],
+      "actual_context_tokens": 1498,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 144
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-197",
+      "domain": "criminal",
+      "doc_type": "sentencing_guidelines",
+      "returned": [
+        "USSG \u00a73E1.1",
+        "USSG \u00a75G1.3",
+        "USSG \u00a71B1.1"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        592,
+        499,
+        395
+      ],
+      "actual_context_tokens": 1486,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 118
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-198",
+      "domain": "criminal",
+      "doc_type": "sentencing_guidelines",
+      "returned": [
+        "USSG \u00a71B1.10",
+        "USSG \u00a76B1.2",
+        "Fed. R. Crim. P. 11"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 3,
+      "actual_source_token_counts": [
+        533,
+        434,
+        513
+      ],
+      "actual_context_tokens": 1480,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 121
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    },
+    {
+      "id": "ny-exp-199",
+      "domain": "criminal",
+      "doc_type": "guides",
+      "returned": [
+        "NY Courts: 11: Real & Demonstrative Evidence",
+        "22 NYCRR \u00a7 202.20-h",
+        "NY Courts: 10: Best Evidence Rules",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 9: Authenticity & Identification"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        159,
+        321,
+        137,
+        160,
+        170
+      ],
+      "actual_context_tokens": 947,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 139
+      },
+      "recall_at_5_before_abstention": 1.0,
+      "recall_at_5_after_abstention": 1.0
+    },
+    {
+      "id": "ny-exp-200",
+      "domain": "criminal",
+      "doc_type": "guides",
+      "returned": [
+        "22 NYCRR \u00a7 202.34",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "22 NYCRR \u00a7 202.20-h",
+        "Fed. R. Civ. P. 26",
+        "NY Courts: 8: Hearsay"
+      ],
+      "low_confidence": false,
+      "actual_sources_returned": 5,
+      "actual_source_token_counts": [
+        197,
+        549,
+        321,
+        401,
+        31
+      ],
+      "actual_context_tokens": 1499,
+      "coverage": {
+        "state": "NY",
+        "secondary_state": null,
+        "as_of": "2026-12-09",
+        "domain": "criminal",
+        "indexed_chunks": 7871,
+        "retrieval_strategy": "hybrid_rrf",
+        "fts_candidates": 80,
+        "dense_candidates": 80,
+        "distinct_union": 149
+      },
+      "recall_at_5_before_abstention": 0.0,
+      "recall_at_5_after_abstention": 0.0
+    }
+  ]
+}
