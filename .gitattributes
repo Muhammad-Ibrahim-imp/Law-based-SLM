@@ -1,2 +1,7 @@
 /experiments/baseline_stage_c_epoch3_preserved/final-inference/model.safetensors filter=lfs diff=lfs merge=lfs -text
 /data/legal_corpus/ny-rules/**/*.txt -text
+/data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl -text
+/data/legal_corpus/pending_official/cssa_2026/cssa_2026_reader_chunks.jsonl -text
+/data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_supplement.jsonl -text
+/data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_2b/reader_chunks.jsonl -text
+/data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b/parent_plus_chart_and_ny_sos_2b.jsonl -text
