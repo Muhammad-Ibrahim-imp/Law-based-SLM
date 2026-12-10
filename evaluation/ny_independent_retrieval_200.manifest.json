@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "evaluation/ny_independent_retrieval_200.jsonl",
+    "rows": 200,
+    "sha256": "93e372a60a3ff4e2dcfc0b49afb2091404ae109c67fb1463dfd7feeff58a4b7d",
+    "sha256_lf": "93e372a60a3ff4e2dcfc0b49afb2091404ae109c67fb1463dfd7feeff58a4b7d",
+    "sealed_before_scoring": true,
+    "sealed_at": "2026-12-10"
+  },
+  "purpose": "Independent held-out retrieval-only benchmark for New York and federal criminal and family law.",
+  "use_policy": "Evaluation only. Do not use prompts, labels, evidence anchors, or outcomes for training, prompt construction, calibration, threshold selection, or iterative tuning.",
+  "snapshot": {
+    "as_of": "2026-12-09",
+    "corpus_path": "data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b_romualdo_correction/parent_plus_chart_and_ny_sos_2b.jsonl",
+    "corpus_rows": 7923,
+    "corpus_sha256": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+    "corpus_sha256_lf": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+    "source_row_retrieval_dates_preserved": true,
+    "cji_metadata_catalog": "data/legal_corpus/pending_official/materials_2026/source_checks/cji_metadata_catalog_2026-12-09.json",
+    "cji_catalog_sha256": "e73db79b0b46b44cdf771d2bad8e255fc5c06973b720c17bf0d9b135b2c06cd7",
+    "cji_catalog_sha256_lf": "dd0c245f4548016b5958ac4d3e6db2caf7b4999f66c7d939926fae0d3e508e23",
+    "cji_catalog_snapshot_date": "2026-12-09",
+    "cji_partial_charge_inventory": "data/legal_corpus/pending_official/materials_2026/source_checks/cji_penal_charge_metadata_partial.json",
+    "cji_partial_sha256": "a0e9051cc820ca04f091c16282122c6038becb82caf7bc088fa84e4cd39b9d13",
+    "cji_partial_sha256_lf": "a0e9051cc820ca04f091c16282122c6038becb82caf7bc088fa84e4cd39b9d13"
+  },
+  "provenance": {
+    "authorship": "Independently authored by lead and assistant from pinned official corpus passages and verified official CJI charge metadata. No score or retrieval outcome informed question selection.",
+    "anchor_method": "Corpus rows store exact chunk ID/content hash/citation/URL and literal source excerpt with character offsets. CJI rows use verified official charge-specific PDF links and official titles only; instruction body is not stored.",
+    "source_types": {
+      "statutes": 112,
+      "rules": 40,
+      "opinions": 9,
+      "guides": 11,
+      "figures": 9,
+      "official_guidance_summary": 1,
+      "guideline_section": 10
+    },
+    "answer_models_used": false,
+    "retrieval_scores_or_ranks_used": false,
+    "prompts_or_labels_sent_to_rank_workers": false
+  },
+  "counts": {
+    "domain": {
+      "family": 100,
+      "criminal": 100
+    },
+    "jurisdiction_domain": {
+      "NY|family": 71,
+      "federal|family": 29,
+      "federal|criminal": 57,
+      "NY|criminal": 43
+    },
+    "benchmark_doc_type": {
+      "statutes": 112,
+      "rules": 40,
+      "opinions": 9,
+      "guides": 11,
+      "figures": 10,
+      "sentencing_guidelines": 10,
+      "jury_instructions": 8
+    },
+    "distinct_gold_authorities": 186,
+    "ny_cji_charge_metadata_questions": 8,
+    "cji_request_type_counts": {
+      "navigational": 4,
+      "substantive_body": 4
+    }
+  },
+  "validation": {
+    "normalized_exact_method": "Unicode NFKC, casefold, collapsed whitespace",
+    "lexical_near_duplicate_method": "word-token Jaccard; threshold 0.45; lexical screen does not establish semantic uniqueness",
+    "protected_comparisons": {
+      "evaluation/ny_expansion_200.jsonl": {
+        "rows": 200,
+        "sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+        "sha256_lf": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91"
+      },
+      "evaluation/ny_fresh_retrieval_200.jsonl": {
+        "rows": 200,
+        "sha256": "234674787afd0710844f6017cb7d4326d6eeeb3ad048ce59d9bb1db489752234",
+        "sha256_lf": "51c3216735b2cf02675ab44213e93731a7e308eb7c2442d339b468615085535a"
+      },
+      "reports/legal_rag/hybrid_confidence_dev.json": {
+        "query_rows": 47,
+        "sha256": "f616d098cd8c35d432b427af210e731029d06c0a9f8e1eef8be40ac1ab7fcef6",
+        "sha256_lf": "d881710767ac942cf4fa79554d1cf20b1db1bc86ffabba18b39f1123f832f48b",
+        "comparison_scope": "query fields only; scores/ranks ignored"
+      }
+    },
+    "frozen120": {
+      "status": "not available in reviewed workspace",
+      "checked": false
+    }
+  },
+  "limitations": [
+    "Official source URLs were not checked for live reachability; validation is against pinned corpus and verified official metadata.",
+    "No independent attorney review is represented.",
+    "CJI body requests are intentionally separate from navigational requests; available labels prove only the official charge identity/link, not that an instruction body is in the retrieval corpus.",
+    "The 47 development report was compared on query text only; scores and ranks were not read."
+  ]
+}

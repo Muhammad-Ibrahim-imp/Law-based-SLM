@@ -52,6 +52,17 @@ def test_local_qdrant_filters_leaks_and_excludes_repealed(tmp_path):
     client.close()
 
 
+def test_ny_cji_search_fails_closed_before_retrieval():
+    service = SearchService(client=object(), encoder=FixtureEncoder())
+    result = service.search("Give me CJI2d wording for a statutory theft jury charge.", "NY", "criminal")
+    assert result.chunks == []
+    assert result.low_confidence
+    assert result.coverage["available_bodies"] == 0
+    assert result.coverage["catalog_records"] == 107
+    assert result.coverage["navigation_level"] == "directory"
+    assert result.coverage["navigation_url"].rstrip("/").endswith("model-colloquies")
+
+
 def test_retrieval_returns_cited_statute_before_procedure(tmp_path):
     client = qdrant_client.QdrantClient(path=str(tmp_path / "qdrant"))
     service = SearchService(client=client, encoder=FixtureEncoder(), token_counter=lambda text: len(text.split()))

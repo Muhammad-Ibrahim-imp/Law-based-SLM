@@ -157,6 +157,33 @@ def test_none_route_never_initializes_retrieval():
     assert sections[0]["profile"] == "general"
 
 
+def test_ny_cji_request_returns_navigation_only_without_search_or_generation():
+    route = "Criminal Law"
+    instance = model(None, route=route)
+    instance.search_index = lambda: (_ for _ in ()).throw(AssertionError("CJI body is unavailable"))
+    instance.generate_prompt = lambda *args, **kwargs: (_ for _ in ()).throw(AssertionError("must fail closed"))
+    actual_route, sections = instance.answer_legal(
+        [], "Provide jury-charge contents for a minor theft accusation.", "NY", None, lambda *_: None,
+    )
+    assert actual_route == route
+    assert sections[0]["profile"] == ("general" if route == "None" else "criminal")
+    assert "nycourts.gov" in sections[0]["text"]
+    assert "no instruction bodies" in sections[0]["text"]
+    assert "[Source" not in sections[0]["text"]
+
+
+@pytest.mark.parametrize("route,profile", [("Family Law", "family"), ("None", "general")])
+def test_ny_criminal_cji_query_respects_noncriminal_router(route, profile):
+    instance = model(None, route=route)
+    instance.search_index = lambda: (_ for _ in ()).throw(AssertionError("out-of-scope route must skip search"))
+    actual_route, sections = instance.answer_legal(
+        [], "What would jurors be told about petit larceny?", "NY", None, lambda *_: None,
+    )
+    assert actual_route == route
+    assert sections[0]["profile"] == profile
+    assert "nycourts.gov" not in sections[0]["text"]
+
+
 def test_both_route_searches_each_domain_in_new_york():
     search = Search([{"chunk_id": "shared", "state": "NY", "text": "Shared evidence."}])
     instance = model(search, route="Both")

@@ -24,6 +24,17 @@ class TestModels:
         return "None", [{"profile": "general", "text": "Hello."}]
 
 
+class CJIModels:
+    def __init__(self, route="Criminal Law"):
+        self.route = route
+
+    def answer_legal(self, history, question, state, secondary_state, emit):
+        from production.inference import LocalModels
+        model = object.__new__(LocalModels)
+        model.route = lambda *_: self.route
+        return model.answer_legal(history, question, state, secondary_state, emit)
+
+
 class AccountAndChatTests(unittest.TestCase):
     def setUp(self):
         temporary = tempfile.TemporaryDirectory()
@@ -203,6 +214,18 @@ class AccountAndChatTests(unittest.TestCase):
         update = self.alice.put(path + "/jurisdiction", json={"state": "WA", "secondary_state": None}, headers=ORIGIN)
         self.assertEqual(update.status_code, 422)
         self.assertEqual(self.alice.get(path).json()["state"], "NY")
+
+    def test_guest_sse_returns_cji_navigation_without_streaming_answer_text(self):
+        settings = Settings(BASE, "test-id", "test-secret", self.database.with_name("cji.sqlite3"))
+        with TestClient(create_app(settings, models=CJIModels()), base_url=BASE) as client:
+            response = client.post("/api/guest/messages", json={
+                "question": "Provide jury-charge contents for a minor theft accusation.",
+            }, headers=ORIGIN)
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertNotIn("event: chunk", response.text)
+        self.assertIn("event: done", response.text)
+        self.assertIn("nycourts.gov", response.text)
+        self.assertIn("no instruction bodies", response.text)
 
     def test_google_is_optional(self):
         self.assertTrue(self.alice.get("/api/features").json()["google_sign_in"])

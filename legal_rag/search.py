@@ -16,6 +16,8 @@ from datetime import date
 from typing import Any, Iterable
 
 _WORD = re.compile(r"[a-z0-9]+(?:§[a-z0-9.-]+)?", re.I)
+_NUMBER_RANGE = re.compile(r"\d{1,3}(?:,\d{3})*(?:\.\d+)?(?:\s*[-–—]\s*\d{1,3}(?:,\d{3})*(?:\.\d+)?)?")
+_AMOUNT = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
 _USC_CITATION = re.compile(r"\b(\d+)\s*U\.?\s*S\.?\s*C\.?\s*§{1,2}\s*(\d+[a-zA-Z0-9().-]*)", re.I)
 _BAD_STATUS = {"repealed", "overruled"}
 _EXCERPT_STOP = {"a", "about", "after", "all", "an", "and", "are", "as", "at", "be", "before",
@@ -46,6 +48,63 @@ def _sparse_vector(value: str) -> tuple[list[int], list[float]]:
 
 def _chunk_text(chunk: dict[str, Any]) -> str:
     return f"{chunk.get('citation', '')}\n{chunk['text']}"
+
+
+def _passage_relevance(text: str, query: str) -> float:
+    """Prefer passages containing query concepts and literal numeric/range evidence."""
+    terms = {term for term in set(_tokens(query)) - _EXCERPT_STOP if not term.isdigit()}
+    words = {term for term in _tokens(text) if not term.isdigit()}
+    score = len(terms & words) / max(1, len(terms))
+    normalized = " ".join(query.casefold().split())
+    if len(normalized) > 3 and normalized in " ".join(text.casefold().split()):
+        score += 1.0
+    query_numbers = {re.sub(r"[\s,]+", "", value) for value in _NUMBER_RANGE.findall(query)}
+    passage_numbers = {re.sub(r"[\s,]+", "", value).replace("–", "-").replace("—", "-")
+                       for value in _NUMBER_RANGE.findall(text)}
+    query_numbers = {value.replace("–", "-").replace("—", "-") for value in query_numbers}
+    score += 2 * len(query_numbers & passage_numbers)
+    money_context = bool(re.search(r"\b(?:income|cap|limit|threshold|earnings|salary|support|maintenance|poverty)\b", query, re.I))
+    query_amounts = re.findall(r"\$\s*(" + _AMOUNT + r")", query)
+    if money_context:
+        query_amounts += re.findall(r"(?<![\w.])(" + _AMOUNT + r")(?![\w.])", query)
+    query_money = [float(value.replace(",", "")) for value in query_amounts]
+    for low, high in re.findall(r"\$?\s*(" + _AMOUNT + r")\s*[-–—]\s*\$?\s*(" + _AMOUNT + r")", text):
+        lower, upper = float(low.replace(",", "")), float(high.replace(",", ""))
+        score += 4 * sum(lower <= amount <= upper for amount in query_money)
+    return score
+
+
+def _query_scope(query: str) -> tuple[str | None, str | None]:
+    from .hybrid_fts import _STATE_NAMES
+    q = query.casefold()
+    states = {code for name, code in _STATE_NAMES.items()
+              if re.search(r"\b" + re.escape(name) + r"\b", q)}
+    federal = bool(re.search(r"\b(?:federal|u\.?s\.?)\b", q))
+    state = (next(iter(states)) if len(states) == 1 and not federal else
+             "federal" if federal and not states else None)
+    requested_type = None
+    if re.search(r"\b(?:jury instructions?|jury charges?|model jury instructions?)\b", q):
+        requested_type = "jury"
+    elif re.search(r"\bsentencing guidelines?\b", q):
+        requested_type = "guideline"
+    elif re.search(r"\b(?:official )?(?:court )?guides?\b", q):
+        requested_type = "guide"
+    elif re.search(r"\b(?:case law|court decisions?|court opinions?|precedent)\b", q):
+        requested_type = "opinion"
+    elif re.search(r"\b(?:rules of evidence|criminal procedure rules|court rules)\b", q):
+        requested_type = "rule"
+    return state, requested_type
+
+
+def _explicit_scope_boost(row: dict[str, Any], scope: tuple[str | None, str | None]) -> float:
+    """Softly prefer an expressly requested jurisdiction and source category."""
+    state, requested_type = scope
+    boost = 0.02 if state and str(row.get("state", "")).casefold() == state.casefold() else 0.0
+    if requested_type:
+        kind = " ".join(str(row.get(key, "")) for key in ("doc_type", "layer", "authority_level")).casefold()
+        if requested_type in kind or (requested_type == "jury" and "instruction" in kind):
+            boost += 0.02
+    return boost
 
 
 class OllamaEmbeddingEncoder:
@@ -202,17 +261,17 @@ class SearchService:
         self.token_counter = token_counter or (lambda text: math.ceil(len(text) / 3))
         self.context_budget = context_budget
         self.dense_threshold = dense_threshold
-        if strategy not in {"layered", "hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"}:
-            raise ValueError("strategy must be layered, hybrid_rrf, hybrid_rrf_guarded, or hybrid_rrf_calibrated")
+        if strategy not in {"layered", "hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated", "hybrid_rrf_passages"}:
+            raise ValueError("unsupported retrieval strategy")
         self.strategy = strategy
         self._hybrid_fts = None
-        if strategy in {"hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"}:
+        if strategy in {"hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated", "hybrid_rrf_passages"}:
             if not hybrid_fts_path or not hybrid_corpus_sha256:
                 raise ValueError("hybrid_rrf requires a pinned FTS index path and corpus SHA-256")
             from .hybrid_fts import HybridFtsIndex
             self._hybrid_fts = HybridFtsIndex(hybrid_fts_path, corpus_sha256=hybrid_corpus_sha256)
-            if strategy == "hybrid_rrf_calibrated" and self._hybrid_fts.metadata.get("schema_version") != "hybrid-fts-v6":
-                raise ValueError("hybrid_rrf_calibrated requires the validated hybrid-fts-v6 index")
+            if strategy in {"hybrid_rrf_calibrated", "hybrid_rrf_passages"} and self._hybrid_fts.metadata.get("schema_version") != "hybrid-fts-v6":
+                raise ValueError(f"{strategy} requires the validated hybrid-fts-v6 index")
             if not self.collection.endswith(hybrid_corpus_sha256[:12]):
                 raise ValueError("hybrid retrieval requires the immutable Qdrant snapshot named for the same corpus hash")
             alias_names = {item.alias_name for item in self.client.get_aliases().aliases}
@@ -327,12 +386,21 @@ class SearchService:
                 raise ValueError("secondary_state must be a valid two-letter US state code")
         if domain not in {"criminal", "family"}:
             raise ValueError("domain must be criminal or family")
+        if state == "NY" and domain == "criminal":
+            from .hybrid_confidence import ny_cji_navigation
+            navigation = ny_cji_navigation(query, state, domain)
+            if navigation:
+                return SearchResult([], {"state": state, "secondary_state": secondary_state,
+                    "as_of": (as_of or date.today()).isoformat(), "domain": domain,
+                    "requested_layer": "NY criminal jury instructions", "available_bodies": 0,
+                    "catalog_records": 107, "catalog_status": "verified metadata and links only",
+                    "navigation_url": navigation["url"], "navigation_level": navigation["level"]}, True)
         as_of = as_of or date.today()
         requested_version = self._requested_ny_versioned_section(query, state)
         if requested_version and not self._has_eligible_ny_version(requested_version, as_of):
             return SearchResult([], {"state": state, "secondary_state": secondary_state,
                 "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count()}, True)
-        if self.strategy in {"hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"}:
+        if self.strategy in {"hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated", "hybrid_rrf_passages"}:
             return self._search_hybrid_rrf(query, state, domain, secondary_state=secondary_state, as_of=as_of)
         dense = self.encoder.encode(query)
         indices, values = _sparse_vector(query)
@@ -441,6 +509,7 @@ class SearchService:
                     str(payload.get("text", "")), query,
                     max(0, remaining - int(self.token_counter(header))),
                     citation=str(payload.get("citation", "")),
+                    passage_aware=self.strategy == "hybrid_rrf_passages",
                 )
                 if not excerpt:
                     continue
@@ -473,6 +542,7 @@ class SearchService:
         fts_rows = self._hybrid_fts.search(query, state, domain, as_of=as_of,
                                            version_ok=self._current_version)
         authority_hint = explicit_authority_hint(query)
+        scope = _query_scope(query) if self.strategy == "hybrid_rrf_passages" else (None, None)
         use_title_pool = (self.strategy == "hybrid_rrf" or bool(authority_hint and (
             authority_hint.get("kind") in {"citation", "case"}
             or (authority_hint.get("kind") == "rule" and authority_hint.get("family"))
@@ -512,6 +582,7 @@ class SearchService:
                 break
 
         union: dict[str, dict[str, Any]] = {}
+        k = 20 if self.strategy in {"hybrid_rrf_calibrated", "hybrid_rrf_passages"} else 60
         for source, rows in (("fts", fts_rows), ("dense", dense_rows), ("title", title_rows)):
             for rank, row in enumerate(rows, 1):
                 key = citation_key(str(row.get("citation", "")))
@@ -520,7 +591,6 @@ class SearchService:
                 entry = union.setdefault(key, {"row": row, "rrf": 0.0, "sources": [],
                                                "fts_rank": None, "dense_rank": None,
                                                "title_rank": None, "dense_score": None})
-                k = 20 if self.strategy == "hybrid_rrf_calibrated" else 60
                 entry["rrf"] += 1 / (k + rank)
                 entry["sources"].append(source)
                 entry[source + "_rank"] = rank
@@ -560,6 +630,8 @@ class SearchService:
         for item in union.values():
             key = citation_key(str(item["row"].get("citation", "")))
             item["authority_compatible"] = authority_matches(item["row"], authority_hint)
+            item["scope_boost"] = _explicit_scope_boost(item["row"], scope)
+            item["ranking_score"] = item["rrf"] + item["scope_boost"]
             item["exact_authority"] = (authority_hint is not None
                                        and authority_hint.get("kind") in {"citation", "rule", "case"}
                                        and item["authority_compatible"])
@@ -569,13 +641,46 @@ class SearchService:
         ranked = sorted(union.values(), key=lambda item: (
             has_compatible and not item["authority_compatible"],
             citation_key(str(item["row"].get("citation", ""))) not in exact_keys,
-            -item["rrf"], citation_key(str(item["row"].get("citation", "")))))
+            -item["ranking_score"], citation_key(str(item["row"].get("citation", "")))))
         ranked_rows = [dict(item["row"], hybrid_rrf_score=item["rrf"],
                             hybrid_sources=item["sources"], hybrid_fts_rank=item["fts_rank"],
                             hybrid_dense_rank=item["dense_rank"], hybrid_title_rank=item["title_rank"],
                             hybrid_dense_score=item["dense_score"],
-                            hybrid_exact_authority=item["exact_authority"])
+                            hybrid_exact_authority=item["exact_authority"],
+                            hybrid_scope_boost=item["scope_boost"])
                        for item in ranked]
+        if self.strategy == "hybrid_rrf_passages" and ranked_rows:
+            # RRF admits authorities; inspect eligible sibling chunks only for those authorities.
+            citations = list(dict.fromkeys(str(row.get("citation", "")) for row in ranked_rows[:5]
+                                           if row.get("citation")))
+            sibling_filter = models.Filter(must=filt.must + [
+                models.FieldCondition(key="citation", match=models.MatchAny(any=citations))
+            ], must_not=filt.must_not)
+            best = {citation_key(str(row["citation"])): (_passage_relevance(str(row.get("text", "")), query), row)
+                    for row in ranked_rows[:5] if row.get("citation")}
+            offset = None
+            while True:
+                points, offset = self.client.scroll(self.collection, scroll_filter=sibling_filter,
+                    limit=256, offset=offset, with_payload=True)
+                for point in points:
+                    row = point.payload or {}
+                    key = citation_key(str(row.get("citation", "")))
+                    if (key not in best or not self._current_version(row, as_of)
+                            or self._hybrid_fts.legacy_ambiguous(row)
+                            or row.get("status") in _BAD_STATUS or row.get("state") not in allowed
+                            or row.get("domain") not in {domain, "both"}):
+                        continue
+                    score = _passage_relevance(str(row.get("text", "")), query)
+                    if score > best[key][0]:
+                        best[key] = (score, row)
+                if offset is None:
+                    break
+            for row in ranked_rows:
+                key = citation_key(str(row.get("citation", "")))
+                if key in best:
+                    score, passage = best[key]
+                    row.update(passage)
+                    row["hybrid_passage_score"] = score
         selected, used = [], 0
         candidates = ranked_rows[:5]
         for index, payload in enumerate(candidates):
@@ -602,18 +707,19 @@ class SearchService:
                              "exact_citation_match": citation_key(str(payload.get("citation", ""))) in exact_keys,
                              "context_token_count": tokens})
             used += tokens
-        if self.strategy == "hybrid_rrf_calibrated":
+        if self.strategy in {"hybrid_rrf_calibrated", "hybrid_rrf_passages"}:
             from .hybrid_confidence import hybrid_candidate_low_confidence
             weak = hybrid_candidate_low_confidence(query, selected, dense_threshold=self.dense_threshold)
         else:
             from .hybrid_confidence import hybrid_low_confidence
             weak = hybrid_low_confidence(query, selected, dense_threshold=self.dense_threshold)
-        k = 20 if self.strategy == "hybrid_rrf_calibrated" else 60
         title_mode = "fts_dense_title_top80" if use_title_pool else "fts_dense_only"
         return SearchResult(selected, {"state": state, "secondary_state": secondary_state,
             "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count(),
             "retrieval_strategy": self.strategy,
-            "ranking_policy": f"rrf_k{k}_{title_mode}",
+            "ranking_policy": (f"rrf_k{k}_query_aware_sibling_passages_{title_mode}"
+                               if self.strategy == "hybrid_rrf_passages"
+                               else f"rrf_k{k}_{title_mode}"),
             "fts_candidates": len(fts_rows),
             "dense_candidates": len(dense_rows), "title_candidates": len(title_rows),
             "distinct_union": len(union)}, weak)
@@ -690,8 +796,58 @@ class SearchService:
                 return False
 
     def _relevant_excerpt(self, text: str, query: str, token_budget: int, *,
-                          citation: str = "") -> tuple[str, int, int]:
+                          citation: str = "", passage_aware: bool = False) -> tuple[str, int, int]:
         """Select a verbatim query-matched window when a full source will not fit."""
+        if passage_aware:
+            raw_lines, offset = [], 0
+            for line in text.splitlines(keepends=True):
+                raw_lines.append((offset, offset + len(line), line))
+                offset += len(line)
+            table_like = (sum("|" in line or "\t" in line for _, _, line in raw_lines) >= 2
+                          or bool(re.search(r"\$\s*[\d,]+(?:\.\d+)?\s*[-–—]\s*\$?\s*[\d,]+", text)))
+            if table_like:
+                ranked_lines = [(_passage_relevance(line, query), index, start, end, line)
+                                for index, (start, end, line) in enumerate(raw_lines)]
+                if ranked_lines:
+                    score, index, start, end, line = max(ranked_lines, key=lambda item: item[0])
+                    excerpt_start, excerpt_end = start, end - len(line) + len(line.rstrip("\r\n"))
+                    excerpt = text[excerpt_start:excerpt_end]
+                    # Keep table headers or unit labels adjacent to the matched cell when they fit.
+                    for neighbor in (index - 1, index + 1):
+                        if not 0 <= neighbor < len(raw_lines):
+                            continue
+                        neighbor_line = raw_lines[neighbor][2]
+                        if (_passage_relevance(neighbor_line, query) == 0
+                                and not re.search(r"\b(?:unit|dollars?|annual|monthly|effective|as of)\b", neighbor_line, re.I)):
+                            continue
+                        new_start = raw_lines[neighbor][0] if neighbor < index else excerpt_start
+                        new_end = raw_lines[neighbor][1] if neighbor > index else excerpt_end
+                        candidate = text[new_start:new_end].rstrip("\r\n")
+                        if int(self.token_counter(candidate)) <= token_budget:
+                            excerpt_start, excerpt_end, excerpt = new_start, new_start + len(candidate), candidate
+                    if score > 0 and int(self.token_counter(excerpt)) <= token_budget:
+                        return excerpt, excerpt_start, excerpt_end
+            sentence_spans, cursor = [], 0
+            for boundary in re.finditer(r"(?<!\d)[.!?]+(?:[\"')\]]*)\s+", text):
+                if text[cursor:boundary.end()].strip():
+                    start = cursor + len(text[cursor:boundary.start()]) - len(text[cursor:boundary.start()].lstrip())
+                    sentence_spans.append((start, boundary.end()))
+                cursor = boundary.end()
+            if text[cursor:].strip():
+                start = cursor + len(text[cursor:]) - len(text[cursor:].lstrip())
+                sentence_spans.append((start, len(text.rstrip())))
+            best_sentence = None
+            for first in range(len(sentence_spans)):
+                for last in range(first, min(len(sentence_spans), first + 8)):
+                    start, end = sentence_spans[first][0], sentence_spans[last][1]
+                    excerpt = text[start:end].strip()
+                    tokens = int(self.token_counter(excerpt))
+                    score = _passage_relevance(excerpt, query)
+                    candidate = (score, tokens, excerpt, start, start + len(excerpt))
+                    if score > 0 and tokens <= token_budget and (best_sentence is None or candidate[:2] > best_sentence[:2]):
+                        best_sentence = candidate
+            if best_sentence:
+                return best_sentence[2], best_sentence[3], best_sentence[4]
         matches = list(_WORD.finditer(text))
         if not matches or token_budget <= 0:
             return "", 0, 0

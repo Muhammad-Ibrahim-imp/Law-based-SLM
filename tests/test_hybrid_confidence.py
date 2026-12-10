@@ -141,6 +141,7 @@ def test_opt_in_instruction_text_detector_separates_request_from_procedure():
         "What does the model charge tell jurors about petit larceny?",
         "What must a New York jury be told about petit larceny elements?",
         "What are the model jury instructions for petit larceny?",
+        "What must a New York jury be told about the elements of petit larceny?",
         "What should the judge tell the jury according to the official model charge?",
     ):
         assert _instruction_text_request(query)
@@ -150,6 +151,84 @@ def test_opt_in_instruction_text_detector_separates_request_from_procedure():
         "When can I request jury instructions?",
     ):
         assert not _instruction_text_request(query)
+
+
+def test_ny_cji_fallback_detects_instruction_content_not_procedure_or_other_authority():
+    from legal_rag.hybrid_confidence import NY_CJI_PORTAL, ny_cji_fallback, ny_cji_instruction_request
+    for query in (
+        "Provide jury-charge contents for a minor theft accusation.",
+        "Which New York charge instructions apply to shoplifting?",
+        "Give me CJI2d wording for a statutory theft jury charge.",
+    ):
+        assert ny_cji_instruction_request(query)
+        assert "nycourts.gov" in ny_cji_fallback(query)
+    for query in (
+        "When can I request jury instructions?",
+        "What are the elements of New York Penal Law section 125.25?",
+        "What would federal jurors be told about petit larceny?",
+        "What does the jury-selection procedure require?",
+    ):
+        assert not ny_cji_instruction_request(query)
+        assert ny_cji_fallback(query) is None
+    assert ny_cji_fallback("What instruction applies?", "CA", "criminal") is None
+    assert ny_cji_fallback("What instruction applies?", "NY", "family") is None
+
+
+def test_ny_cji_general_grammar_and_metadata_links_preserve_procedure():
+    from legal_rag.hybrid_confidence import NY_CJI_PORTAL, ny_cji_fallback, ny_cji_instruction_request
+    for query in (
+        "Which instructions guide jurors during a criminal trial?",
+        "What jury-charge wording should jurors hear?",
+        "What does the CJI tell jurors about self-defense?",
+    ):
+        assert ny_cji_instruction_request(query)
+    for query in (
+        "How do I request jury instructions?",
+        "When are jury instructions read in court?",
+        "What procedure does a court follow when giving jury instructions?",
+    ):
+        assert not ny_cji_instruction_request(query)
+    assert "vehicle-traffic-law" in ny_cji_fallback("Where can I find CJI material for a traffic offense?")
+    assert "model-colloquies" in ny_cji_fallback("What is the model colloquy wording?")
+    assert "VTL_509/VTL-509(1).pdf" in ny_cji_fallback(
+        "What is the CJI2d wording for Vehicle and Traffic Law § 509(1)?")
+    assert "1192(2).pdf" in ny_cji_fallback("What is the CJI charge for VTL § 1192(2)?")
+    assert "1192(2).pdf" in ny_cji_fallback("What does the CJI say about Driving While Intoxicated Per Se?")
+    assert "/2-PenalLaw/100/100-05%281%29.pdf" in ny_cji_fallback(
+        "What is the model charge for Penal Law section 100.05(1)?")
+    assert "penal-law-article-215" in ny_cji_fallback(
+        "What is the CJI charge for bribing a witness?")
+    assert NY_CJI_PORTAL in ny_cji_fallback("What charge instruction applies to a robbery offense?")
+    assert NY_CJI_PORTAL in ny_cji_fallback("What does the CJI say about reasonable doubt?")
+    assert "penal-law-article-155" in ny_cji_fallback("Give the CJI2d body for Penal Law § 155.25.")
+    assert "VTL/VTL_1192" not in ny_cji_fallback("Which model charge text covers alcohol impairment while operating a vehicle?")
+    assert "vehicle-traffic-law" in ny_cji_fallback("Which model charge text covers alcohol impairment while operating a vehicle?")
+    assert ny_cji_fallback("What are California's model jury instructions for petit larceny?") is None
+
+
+def test_official_charge_pdf_and_full_instruction_language_do_not_capture_charge_filings():
+    from legal_rag.hybrid_confidence import ny_cji_instruction_request
+    assert ny_cji_instruction_request("Where is the official charge PDF for a New York criminal offense?")
+    assert ny_cji_instruction_request("Give me the full charge instruction language for a New York criminal offense.")
+    for query in (
+        "Where is the official charging document PDF for a criminal case?",
+        "Can I get a copy of the indictment PDF?",
+        "Where is the New York criminal complaint document?",
+    ):
+        assert not ny_cji_instruction_request(query)
+
+
+def test_material_vtl_qualifiers_do_not_match_a_less_specific_charge_pdf():
+    from legal_rag.hybrid_confidence import NY_CJI_VTL_DIRECTORY, ny_cji_fallback
+    ordinary = ny_cji_fallback("What CJI2d instruction applies for driving ability impaired by drugs?")
+    child = ny_cji_fallback("What CJI2d instruction applies for drug-impaired driving with a child passenger?")
+    enhanced = ny_cji_fallback("What CJI2d instruction applies for enhanced drug-impaired driving?")
+    injury = ny_cji_fallback("What CJI2d instruction applies for drug-impaired driving resulting in serious injury?")
+    assert "1192(4).pdf" in ordinary
+    assert "1192(2-a)(b)-drugs.pdf" in child
+    assert NY_CJI_VTL_DIRECTORY in enhanced
+    assert NY_CJI_VTL_DIRECTORY in injury
+    assert "1192(4).pdf" not in child + enhanced + injury
 
 
 def test_opt_in_exact_requested_authority_survives_weak_score_with_valid_dual_ranks():

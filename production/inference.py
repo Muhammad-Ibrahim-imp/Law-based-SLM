@@ -119,6 +119,11 @@ class LocalModels:
                        "Both": ("family", "criminal")}.get(route)
             if domains is None:
                 return route, [{"profile": "general", "text": self.refusal()}]
+            from legal_rag.hybrid_confidence import ny_cji_fallback, ny_cji_instruction_request
+            if ny_cji_instruction_request(question, state or "NY", "criminal"):
+                if "criminal" not in domains:
+                    return route, [{"profile": domains[0], "text": self.refusal()}]
+                return route, [{"profile": "criminal", "text": ny_cji_fallback(question, state or "NY", "criminal")}]
             service = self.search_index()
             chunks = []
             for domain in domains:

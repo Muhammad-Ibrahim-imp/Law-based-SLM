@@ -43,7 +43,7 @@ def main():
     parser.add_argument("--expected-rows", type=int, default=7923)
     parser.add_argument("--answer-tokenizer", type=Path, default=Path("results/qwen-demo/tokenizer.json"))
     parser.add_argument("--qdrant-path", type=Path, help="optional isolated local snapshot copy")
-    parser.add_argument("--strategy", choices=("hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"), default="hybrid_rrf")
+    parser.add_argument("--strategy", choices=("hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated", "hybrid_rrf_passages"), default="hybrid_rrf")
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     corpus_hash = hashlib.sha256(args.corpus.read_bytes()).hexdigest()
@@ -152,13 +152,13 @@ def main():
     abstained_queries = sum(result["abstained"] for result in results)
     rank_policies = sorted({str(result["coverage"].get("ranking_policy", "legacy")) for result in results})
     title_pool_mode = ("top-80" if args.strategy == "hybrid_rrf" else "conditional: explicit citation/rule/case only")
-    rrf_k = 20 if args.strategy == "hybrid_rrf_calibrated" else 60
-    report = {"method": f"actual legal_rag.search.SearchService; distinct-citation FTS5 passage top-80 + Qdrant dense top-80; RRF k={rrf_k}, compatible-authority preference, exact-citation boost",
+    rrf_k = 20 if args.strategy in {"hybrid_rrf_calibrated", "hybrid_rrf_passages"} else 60
+    report = {"method": f"actual legal_rag.search.SearchService; distinct-citation FTS5 passage top-80 + Qdrant dense top-80; RRF k={rrf_k}, compatible-authority preference, exact-citation boost" + ("; query-aware eligible sibling passage selection" if args.strategy == "hybrid_rrf_passages" else ""),
         "strategy": args.strategy, "production_default_changed": False, "activation": False,
         "rank_strategy": {"fts_passage_pool": 80, "dense_pool": 80,
             "title_pool": title_pool_mode if fts_metadata.get("schema_version") == "hybrid-fts-v6" else 0,
             "title_pool_enabled": args.strategy == "hybrid_rrf" or
-                (args.strategy in {"hybrid_rrf_guarded", "hybrid_rrf_calibrated"} and fts_metadata.get("schema_version") == "hybrid-fts-v6"),
+                (args.strategy in {"hybrid_rrf_guarded", "hybrid_rrf_calibrated", "hybrid_rrf_passages"} and fts_metadata.get("schema_version") == "hybrid-fts-v6"),
             "ranking_policies_observed": rank_policies,
             "fusion": f"reciprocal rank fusion, k={rrf_k}; prefer compatible explicit authority when present; exact citations receive a score boost"},
         "corpus_path": args.corpus.as_posix(), "corpus_sha256": corpus_hash, "corpus_rows": args.expected_rows,

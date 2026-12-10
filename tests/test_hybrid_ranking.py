@@ -6,7 +6,7 @@ import pytest
 
 from legal_rag.hybrid_fts import (HybridFtsIndex, _section_heading, authority_matches, build_index,
                                   explicit_authority_hint)
-from legal_rag.search import SearchService
+from legal_rag.search import SearchService, _explicit_scope_boost, _passage_relevance, _query_scope
 
 
 class _Encoder:
@@ -42,6 +42,9 @@ class _Client:
 
     def count(self, *args, **kwargs):
         return SimpleNamespace(count=len(self.rows))
+
+    def scroll(self, *args, **kwargs):
+        return ([SimpleNamespace(payload=row) for row in self.rows], None)
 
 
 def _row(n, text):
@@ -142,6 +145,83 @@ def test_calibrated_strategy_uses_k20_and_rank_aware_gate():
     assert result.chunks[0]["hybrid_rrf_score"] == pytest.approx(2 / 21)
     assert result.coverage["ranking_policy"] == "rrf_k20_fts_dense_only"
     assert not result.low_confidence
+
+
+def test_passage_strategy_uses_query_relevant_eligible_sibling_chunk():
+    first = _row(22, "General provisions and definitions apply to this section.")
+    sibling = {**first, "chunk_id": "chunk-23", "text": "The threshold is 18–21 years for this theft offense."}
+    service = SearchService.__new__(SearchService)
+    service._hybrid_fts = _Fts([first])
+    service.strategy = "hybrid_rrf_passages"
+    service.encoder = _Encoder()
+    service.client = _Client([first, sibling])
+    service.collection = "immutable"
+    service.context_budget = 1500
+    service.token_counter = lambda text: len(text.split())
+    service.dense_threshold = 0.7
+
+    result = service._search_hybrid_rrf("theft threshold 18-21 years", "CA", "criminal",
+                                        secondary_state=None, as_of=date(2026, 1, 1))
+
+    assert result.chunks[0]["chunk_id"] == "chunk-23"
+    assert result.chunks[0]["hybrid_passage_score"] > 0
+    assert result.chunks[0]["hybrid_rrf_score"] == pytest.approx(2 / 21)
+    assert result.coverage["ranking_policy"].startswith("rrf_k20_query_aware_sibling_passages")
+    assert _passage_relevance("range is 18–21 years", "18-21") > _passage_relevance("range is 18 years", "18-21")
+
+
+def test_explicit_scope_boost_is_soft_and_skips_conflicting_jurisdictions():
+    federal_guide = _query_scope("Federal court guide")
+    conflicting = _query_scope("New York and federal court guide")
+    assert _explicit_scope_boost({"state": "federal", "layer": "guide"}, federal_guide) == pytest.approx(0.04)
+    assert _explicit_scope_boost({"state": "federal", "layer": "guide"}, conflicting) == pytest.approx(0.02)
+    assert _explicit_scope_boost({"state": "NY", "layer": "statute"}, conflicting) == 0
+
+
+def test_passage_scoring_and_excerpt_keep_a_complete_currency_range_row():
+    row = "Income cap | $47,000–$47,099 | annual"
+    assert _passage_relevance(row, "income cap $47,055") > _passage_relevance("income cap $48,000", "income cap $47,055")
+    assert _passage_relevance("Income cap 47,000–47,099", "income cap 47,055") > 0
+    service = SearchService.__new__(SearchService)
+    service.token_counter = lambda text: len(text.split())
+    text = "Background provision.\n" + row + "\nNext row | $47,100–$47,199"
+    excerpt, start, end = service._relevant_excerpt(text, "income cap $47,055", 10,
+                                                    passage_aware=True)
+    assert excerpt == row
+    assert text[start:end] == row
+    assert _passage_relevance("Income cap $47,000-$47,099", "income cap 47055") > 0
+    assert _passage_relevance("Income cap $47,000-$47,099", "income cap $,,") >= 0
+
+
+def test_relevant_excerpt_prefers_a_complete_matching_sentence_and_offsets():
+    text = "General background is not relevant. The filing deadline is thirty days after service. Further background follows."
+    service = SearchService.__new__(SearchService)
+    service.token_counter = lambda value: len(value.split())
+    excerpt, start, end = service._relevant_excerpt(text, "filing deadline thirty days", 12,
+                                                    passage_aware=True)
+    assert excerpt.startswith("The filing deadline is thirty days after service.")
+    assert text[start:end] == excerpt
+
+
+def test_explicit_authority_still_precedes_scope_boosted_candidates():
+    guide = {**_row(9, "Federal court guide for criminal procedure."), "state": "federal",
+             "layer": "guide", "doc_type": "guides", "citation": "Federal Court Guide"}
+    rule = {**_row(11, "Federal Rule of Criminal Procedure 11 applies."), "state": "federal",
+            "layer": "rule", "doc_type": "rules", "citation": "Fed. R. Crim. P. 11"}
+    service = SearchService.__new__(SearchService)
+    service._hybrid_fts = _Fts([guide, rule])
+    service.strategy = "hybrid_rrf_passages"
+    service.encoder = _Encoder()
+    service.client = _Client([guide, rule])
+    service.collection = "immutable"
+    service.context_budget = 1500
+    service.token_counter = lambda text: len(text.split())
+    service.dense_threshold = 0.7
+
+    result = service._search_hybrid_rrf("Federal Rule of Criminal Procedure 11 court guide", "NY", "criminal",
+                                        secondary_state=None, as_of=date(2026, 1, 1))
+
+    assert result.chunks[0]["citation"] == "Fed. R. Crim. P. 11"
 
 
 def test_authority_hints_require_matching_pinpoint_and_family():
