@@ -1,0 +1,207 @@
+{
+  "diagnostic": "paired standalone FTS5 on frozen 200-question gold; not SearchService and not a promotion decision",
+  "method": "standalone SQLite FTS5; OR terms; BM25 weights citation=4, heading=2, body=1",
+  "as_of": "2026-12-08",
+  "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+  "parent": {
+    "path": "data\\legal_corpus\\expansion-rules\\chunks.jsonl",
+    "sha256": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+    "rows": 7497,
+    "scores": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.565
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.54
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.53125
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.6875
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.375
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.59
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    }
+  },
+  "parent_plus_chart": {
+    "path": "data\\legal_corpus\\pending_official\\cssa_2026\\parent_plus_chart_candidate.jsonl",
+    "sha256": "fcfab4f295495939d6ca2e497000eb6664377db4cbe0bbb929b27185f01e136f",
+    "rows": 7871,
+    "scores": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.555
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.51
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.5234375
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.6666666666666666
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.375
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.6
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    }
+  },
+  "chart_addition": {
+    "fact_records": 1902,
+    "table_bands": 1900,
+    "bands_at_or_above_193000": 70,
+    "reader_chunks": 374,
+    "reader_min_tokens": 328,
+    "reader_max_tokens": 560,
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "parent_rows_byte_identical_prefix": true
+  },
+  "incremental": {
+    "overall_recall_at_5_delta": -0.009999999999999898,
+    "recall_changed_question_ids": [
+      "ny-exp-002",
+      "ny-exp-057",
+      "ny-exp-075",
+      "ny-exp-105"
+    ],
+    "improved_question_ids": [
+      "ny-exp-105"
+    ],
+    "regressed_question_ids": [
+      "ny-exp-002",
+      "ny-exp-057",
+      "ny-exp-075"
+    ],
+    "top5_changed_count": 76,
+    "top5_changed_question_ids": [
+      "ny-exp-002",
+      "ny-exp-006",
+      "ny-exp-007",
+      "ny-exp-008",
+      "ny-exp-009",
+      "ny-exp-010",
+      "ny-exp-011",
+      "ny-exp-012",
+      "ny-exp-013",
+      "ny-exp-015",
+      "ny-exp-017",
+      "ny-exp-019",
+      "ny-exp-020",
+      "ny-exp-021",
+      "ny-exp-022",
+      "ny-exp-023",
+      "ny-exp-024",
+      "ny-exp-025",
+      "ny-exp-026",
+      "ny-exp-028",
+      "ny-exp-029",
+      "ny-exp-037",
+      "ny-exp-040",
+      "ny-exp-041",
+      "ny-exp-043",
+      "ny-exp-047",
+      "ny-exp-048",
+      "ny-exp-051",
+      "ny-exp-053",
+      "ny-exp-054",
+      "ny-exp-055",
+      "ny-exp-057",
+      "ny-exp-064",
+      "ny-exp-065",
+      "ny-exp-070",
+      "ny-exp-074",
+      "ny-exp-075",
+      "ny-exp-083",
+      "ny-exp-084",
+      "ny-exp-091",
+      "ny-exp-093",
+      "ny-exp-097",
+      "ny-exp-098",
+      "ny-exp-104",
+      "ny-exp-105",
+      "ny-exp-108",
+      "ny-exp-109",
+      "ny-exp-110",
+      "ny-exp-114",
+      "ny-exp-121",
+      "ny-exp-123",
+      "ny-exp-124",
+      "ny-exp-129",
+      "ny-exp-131",
+      "ny-exp-135",
+      "ny-exp-136",
+      "ny-exp-139",
+      "ny-exp-140",
+      "ny-exp-147",
+      "ny-exp-151",
+      "ny-exp-157",
+      "ny-exp-161",
+      "ny-exp-164",
+      "ny-exp-165",
+      "ny-exp-170",
+      "ny-exp-174",
+      "ny-exp-177",
+      "ny-exp-179",
+      "ny-exp-182",
+      "ny-exp-183",
+      "ny-exp-186",
+      "ny-exp-191",
+      "ny-exp-192",
+      "ny-exp-194",
+      "ny-exp-196",
+      "ny-exp-200"
+    ],
+    "chart_top5_hits": []
+  }
+}
