@@ -202,15 +202,17 @@ class SearchService:
         self.token_counter = token_counter or (lambda text: math.ceil(len(text) / 3))
         self.context_budget = context_budget
         self.dense_threshold = dense_threshold
-        if strategy not in {"layered", "hybrid_rrf", "hybrid_rrf_guarded"}:
-            raise ValueError("strategy must be layered, hybrid_rrf, or hybrid_rrf_guarded")
+        if strategy not in {"layered", "hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"}:
+            raise ValueError("strategy must be layered, hybrid_rrf, hybrid_rrf_guarded, or hybrid_rrf_calibrated")
         self.strategy = strategy
         self._hybrid_fts = None
-        if strategy in {"hybrid_rrf", "hybrid_rrf_guarded"}:
+        if strategy in {"hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"}:
             if not hybrid_fts_path or not hybrid_corpus_sha256:
                 raise ValueError("hybrid_rrf requires a pinned FTS index path and corpus SHA-256")
             from .hybrid_fts import HybridFtsIndex
             self._hybrid_fts = HybridFtsIndex(hybrid_fts_path, corpus_sha256=hybrid_corpus_sha256)
+            if strategy == "hybrid_rrf_calibrated" and self._hybrid_fts.metadata.get("schema_version") != "hybrid-fts-v6":
+                raise ValueError("hybrid_rrf_calibrated requires the validated hybrid-fts-v6 index")
             if not self.collection.endswith(hybrid_corpus_sha256[:12]):
                 raise ValueError("hybrid retrieval requires the immutable Qdrant snapshot named for the same corpus hash")
             alias_names = {item.alias_name for item in self.client.get_aliases().aliases}
@@ -330,7 +332,7 @@ class SearchService:
         if requested_version and not self._has_eligible_ny_version(requested_version, as_of):
             return SearchResult([], {"state": state, "secondary_state": secondary_state,
                 "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count()}, True)
-        if self.strategy in {"hybrid_rrf", "hybrid_rrf_guarded"}:
+        if self.strategy in {"hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"}:
             return self._search_hybrid_rrf(query, state, domain, secondary_state=secondary_state, as_of=as_of)
         dense = self.encoder.encode(query)
         indices, values = _sparse_vector(query)
@@ -518,7 +520,8 @@ class SearchService:
                 entry = union.setdefault(key, {"row": row, "rrf": 0.0, "sources": [],
                                                "fts_rank": None, "dense_rank": None,
                                                "title_rank": None, "dense_score": None})
-                entry["rrf"] += 1 / (60 + rank)
+                k = 20 if self.strategy == "hybrid_rrf_calibrated" else 60
+                entry["rrf"] += 1 / (k + rank)
                 entry["sources"].append(source)
                 entry[source + "_rank"] = rank
                 if source == "dense":
@@ -599,12 +602,18 @@ class SearchService:
                              "exact_citation_match": citation_key(str(payload.get("citation", ""))) in exact_keys,
                              "context_token_count": tokens})
             used += tokens
-        from .hybrid_confidence import hybrid_low_confidence
-        weak = hybrid_low_confidence(query, selected, dense_threshold=self.dense_threshold)
+        if self.strategy == "hybrid_rrf_calibrated":
+            from .hybrid_confidence import hybrid_candidate_low_confidence
+            weak = hybrid_candidate_low_confidence(query, selected, dense_threshold=self.dense_threshold)
+        else:
+            from .hybrid_confidence import hybrid_low_confidence
+            weak = hybrid_low_confidence(query, selected, dense_threshold=self.dense_threshold)
+        k = 20 if self.strategy == "hybrid_rrf_calibrated" else 60
+        title_mode = "fts_dense_title_top80" if use_title_pool else "fts_dense_only"
         return SearchResult(selected, {"state": state, "secondary_state": secondary_state,
             "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count(),
             "retrieval_strategy": self.strategy,
-            "ranking_policy": "rrf_k60_fts_dense_title_top80" if use_title_pool else "rrf_k60_fts_dense_only",
+            "ranking_policy": f"rrf_k{k}_{title_mode}",
             "fts_candidates": len(fts_rows),
             "dense_candidates": len(dense_rows), "title_candidates": len(title_rows),
             "distinct_union": len(union)}, weak)

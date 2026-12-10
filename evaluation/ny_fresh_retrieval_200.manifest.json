@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "evaluation/ny_fresh_retrieval_200.jsonl",
+    "rows": 200,
+    "sha256": "234674787afd0710844f6017cb7d4326d6eeeb3ad048ce59d9bb1db489752234",
+    "sealed_before_scoring": true,
+    "sealed_at": "2026-12-10",
+    "sha256_lf": "51c3216735b2cf02675ab44213e93731a7e308eb7c2442d339b468615085535a"
+  },
+  "purpose": "Fresh held-out legal retrieval questions for New York and federal criminal/family law.",
+  "use_policy": "Evaluation only. Do not use prompts, labels, evidence anchors, or outcomes for training, prompt construction, calibration, threshold selection, or iterative tuning.",
+  "snapshot": {
+    "as_of": "2026-12-09",
+    "corpus_path": "data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b_romualdo_correction/parent_plus_chart_and_ny_sos_2b.jsonl",
+    "corpus_rows": 7923,
+    "corpus_sha256": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+    "source_row_retrieval_dates_preserved": true,
+    "cji_metadata_catalog": "data/legal_corpus/pending_official/materials_2026/source_checks/cji_metadata_catalog_2026-12-09.json",
+    "cji_catalog_sha256": "e73db79b0b46b44cdf771d2bad8e255fc5c06973b720c17bf0d9b135b2c06cd7",
+    "cji_catalog_snapshot_date": "2026-12-09",
+    "cji_partial_charge_inventory": "data/legal_corpus/pending_official/materials_2026/source_checks/cji_penal_charge_metadata_partial.json",
+    "cji_partial_sha256": "a0e9051cc820ca04f091c16282122c6038becb82caf7bc088fa84e4cd39b9d13",
+    "corpus_sha256_lf": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+    "cji_catalog_sha256_lf": "dd0c245f4548016b5958ac4d3e6db2caf7b4999f66c7d939926fae0d3e508e23",
+    "cji_partial_sha256_lf": "a0e9051cc820ca04f091c16282122c6038becb82caf7bc088fa84e4cd39b9d13"
+  },
+  "provenance": {
+    "authorship": "Lead authored the 100 family prompts; subagent authored 100 criminal prompts. Prompts were independently hand-written in plain language, tied to source passages or official CJI charge metadata.",
+    "anchor_method": "Each corpus row points to its exact chunk ID/content hash and a short excerpt with character offsets. CJI rows are charge-level source-location prompts; their labels verify the official charge identity and link only, with body_stored=false, and do not establish instruction-content coverage.",
+    "source_types": {
+      "statutes": 96,
+      "opinions": 10,
+      "rules": 46,
+      "guideline_section": 10,
+      "guides": 13,
+      "official_rule_summary": 1,
+      "official_guidance_summary": 2,
+      "figures": 5,
+      "court_rule_section": 9
+    },
+    "answer_models_used": false,
+    "retrieval_scores_or_ranks_used": false,
+    "prompts_or_labels_sent_to_rank_workers": false
+  },
+  "counts": {
+    "domain": {
+      "criminal": 100,
+      "family": 100
+    },
+    "jurisdiction_domain": {
+      "NY|criminal": 50,
+      "federal|criminal": 50,
+      "NY|family": 71,
+      "federal|family": 29
+    },
+    "benchmark_doc_type": {
+      "statutes": 96,
+      "opinions": 10,
+      "rules": 56,
+      "sentencing_guidelines": 10,
+      "jury_instructions": 8,
+      "guides": 13,
+      "figures": 7
+    },
+    "distinct_gold_authorities": 190,
+    "ny_cji_charge_metadata_questions": 8,
+    "official_guidance_summaries_mapped_to_figures": 2,
+    "official_rule_summaries_mapped_to_rules": 1,
+    "court_rule_section_records_mapped_to_rules": 9
+  },
+  "validation": {
+    "normalized_exact_method": "Unicode NFKC, casefold, collapsed whitespace",
+    "normalized_exact_duplicates_within_fixture": 0,
+    "normalized_exact_overlaps_old_200": 0,
+    "normalized_exact_overlaps_development_47": 0,
+    "protected_comparisons": {
+      "evaluation/ny_expansion_200.jsonl": {
+        "rows": 200,
+        "sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+        "sha256_lf": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91"
+      },
+      "reports/legal_rag/hybrid_confidence_dev.json": {
+        "query_rows": 47,
+        "sha256": "f616d098cd8c35d432b427af210e731029d06c0a9f8e1eef8be40ac1ab7fcef6",
+        "comparison_scope": "query fields only; scores/ranks ignored",
+        "sha256_lf": "d881710767ac942cf4fa79554d1cf20b1db1bc86ffabba18b39f1123f832f48b"
+      },
+      "frozen120": {
+        "status": "not available in reviewed workspace",
+        "checked": false
+      }
+    },
+    "lexical_near_duplicate_method": "Token-set Jaccard on normalized question strings; threshold >= 0.45",
+    "near_duplicate_pairs_within_fixture": 0,
+    "near_duplicate_rows_vs_old200_and_development47": 0,
+    "official_url_check": "All 200 evidence URLs parse as HTTPS, use the pinned corpus host set, and have corresponding source metadata; all 8 CJI charge-level URLs are on www.nycourts.gov and marked verified in source metadata. Live network reachability was not rechecked.",
+    "source_anchor_rows_validated": 192,
+    "source_anchor_hash_and_offset_errors": 0,
+    "mean_anchor_chars": 206.1,
+    "min_anchor_chars": 17,
+    "max_anchor_chars": 230
+  },
+  "overlap": {
+    "unique_gold_authorities_shared_with_old_200": 57,
+    "shared_authorities_with_old_200": [
+      "10 U.S.C. § 1408",
+      "18 U.S.C. § 1001",
+      "18 U.S.C. § 1343",
+      "18 U.S.C. § 1512",
+      "18 U.S.C. § 17",
+      "18 U.S.C. § 2",
+      "18 U.S.C. § 3142",
+      "18 U.S.C. § 3553",
+      "18 U.S.C. § 3583",
+      "18 U.S.C. § 3664",
+      "18 U.S.C. § 371",
+      "18 U.S.C. § 922",
+      "21 U.S.C. § 841",
+      "22 NYCRR § 205.14",
+      "22 NYCRR § 205.4",
+      "22 NYCRR § 205.5",
+      "22 U.S.C. § 9005",
+      "22 U.S.C. § 9007",
+      "28 U.S.C. § 1738B",
+      "42 U.S.C. § 659",
+      "42 U.S.C. § 664",
+      "42 U.S.C. § 667",
+      "42 U.S.C. § 669b",
+      "8 U.S.C. § 1326",
+      "Fed. R. Crim. P. 11",
+      "Fed. R. Crim. P. 16",
+      "Fed. R. Crim. P. 17",
+      "Fed. R. Crim. P. 29",
+      "Fed. R. Crim. P. 32",
+      "Fed. R. Crim. P. 41",
+      "Fed. R. Crim. P. 5",
+      "Fed. R. Crim. P. 6",
+      "Fed. R. Evid. 403",
+      "Fed. R. Evid. 404",
+      "Fed. R. Evid. 609",
+      "Fed. R. Evid. 702",
+      "Fed. R. Evid. 802",
+      "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+      "N.Y. Crim. Proc. Law § 140.50",
+      "N.Y. Crim. Proc. Law § 245.20",
+      "N.Y. Crim. Proc. Law § 30.30",
+      "N.Y. Crim. Proc. Law § 440.10",
+      "N.Y. Penal Law § 110.00",
+      "N.Y. Penal Law § 120.00",
+      "N.Y. Penal Law § 140.05",
+      "N.Y. Penal Law § 140.20",
+      "N.Y. Penal Law § 160.00",
+      "N.Y. Penal Law § 215.50",
+      "N.Y. Penal Law § 25.00",
+      "N.Y. Penal Law § 35.15",
+      "NY Courts: 5: Privileges",
+      "NY Courts: 9: Authenticity & Identification",
+      "NY Courts: Filing for an Uncontested Divorce",
+      "NY Courts: March 1, 2026 income caps",
+      "People v De Bour, 40 NY2d 210, 213 (1976)",
+      "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+      "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+    ],
+    "repeated_gold_authorities_within_fresh_fixture": {
+      "22 U.S.C. § 9006": 2,
+      "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)": 5,
+      "NY Courts: 10: Best Evidence Rules": 2,
+      "NY Courts: 12: Preservation & Appellate Review": 2,
+      "NY Courts: 2: Judicial Notice": 2,
+      "NY Courts: 7: Opinion Evidence": 2,
+      "NY Courts: March 1, 2026 income caps": 2
+    },
+    "note": "Authority overlap is intentional where independent questions test distinct retrieval intents or source-specific figures/guidance. Token-level near-duplicate screen found no pairs at the stated threshold; semantic overlap is not fully ruled out."
+  },
+  "limitations": [
+    "The frozen 120-question holdout was not available, so no exact or near-duplicate claim is made against it.",
+    "Federal family questions are 29/100; the pinned corpus has substantially fewer federal family authorities and no federal family figures/guides comparable to New York materials.",
+    "Official URL reachability was not tested live; validation uses the pinned corpus and official metadata provenance.",
+    "Question/answer gold has not received independent attorney review.",
+    "CJI requests sometimes ask what jurors would hear, but gold labels establish only the official charge title/link; results cannot be interpreted as coverage of the instruction body."
+  ]
+}

@@ -13,7 +13,6 @@ except ImportError:
     sys.path.insert(0, str(Path(".scratch/tokenizers-runtime").resolve()))
     from tokenizers import Tokenizer
 
-from legal_rag.evaluate import load_jsonl
 from legal_rag.search import OllamaEmbeddingEncoder, SearchService
 from legal_rag.hybrid_fts import citation_key
 
@@ -43,13 +42,16 @@ def main():
     parser.add_argument("--as-of", type=date.fromisoformat, default=date(2026, 12, 9))
     parser.add_argument("--expected-rows", type=int, default=7923)
     parser.add_argument("--answer-tokenizer", type=Path, default=Path("results/qwen-demo/tokenizer.json"))
-    parser.add_argument("--strategy", choices=("hybrid_rrf", "hybrid_rrf_guarded"), default="hybrid_rrf")
+    parser.add_argument("--qdrant-path", type=Path, help="optional isolated local snapshot copy")
+    parser.add_argument("--strategy", choices=("hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"), default="hybrid_rrf")
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     corpus_hash = hashlib.sha256(args.corpus.read_bytes()).hexdigest()
     if corpus_hash != manifest.get("corpus_sha256"):
         raise ValueError("corpus file does not match the Qdrant manifest")
-    rows = load_jsonl(args.gold)
+    gold_bytes = args.gold.read_bytes()
+    gold_sha256 = hashlib.sha256(gold_bytes).hexdigest()
+    rows = [json.loads(line) for line in gold_bytes.decode("utf-8").splitlines() if line.strip()]
     if len(rows) != 200 or len({row["id"] for row in rows}) != 200:
         raise ValueError("expected the fixed 200-question gold set")
     if manifest.get("chunks") != args.expected_rows:
@@ -58,7 +60,7 @@ def main():
                                      cache_path=manifest["embedding_cache"])
     answer_tokenizer = Tokenizer.from_file(str(args.answer_tokenizer.resolve()))
     answer_tokenizer_hash = hashlib.sha256(args.answer_tokenizer.read_bytes()).hexdigest()
-    service = SearchService(path=manifest["qdrant_path"], collection=manifest["snapshot"],
+    service = SearchService(path=str(args.qdrant_path.resolve()) if args.qdrant_path else manifest["qdrant_path"], collection=manifest["snapshot"],
         encoder=encoder, token_counter=lambda value: len(answer_tokenizer.encode(value, add_special_tokens=False).ids),
         context_budget=1500, strategy=args.strategy, hybrid_fts_path=str(args.fts_index.resolve()),
         hybrid_corpus_sha256=corpus_hash)
@@ -76,6 +78,29 @@ def main():
             raw = len(gold.intersection(citation_key(value) for value in returned)) / len(gold)
             accepted_chunks = [] if found.low_confidence else returned_chunks
             served = [chunk.get("citation", "") for chunk in accepted_chunks]
+            evidence_checks = []
+            if item.get("evidence_anchors"):
+                for anchor in item["evidence_anchors"]:
+                    anchor_text = str(anchor.get("anchor_text") or "")
+                    anchor_ids = {str(value) for value in (anchor.get("chunk_id"),) if value}
+                    matched_source = next((chunk for chunk in accepted_chunks
+                        if anchor_ids.intersection({str(chunk.get("chunk_id") or ""),
+                                                    str(chunk.get("parent_chunk_id") or "")})
+                        and anchor_text and anchor_text.casefold() in str(chunk.get("text", "")).casefold()), None)
+                    metadata_only = (anchor.get("body_stored") is False or bool(anchor.get("metadata_status")))
+                    metadata_source = next((chunk for chunk in accepted_chunks if (
+                        (anchor_ids and anchor_ids.intersection({str(chunk.get("chunk_id") or ""),
+                                                                 str(chunk.get("parent_chunk_id") or "")}))
+                        or (anchor.get("source_url") and chunk.get("source_url") == anchor.get("source_url"))
+                        or (anchor.get("citation") and chunk.get("citation") == anchor.get("citation")))), None)
+                    selected_source = matched_source or (metadata_source if metadata_only else None)
+                    evidence_checks.append({"chunk_id": anchor.get("chunk_id"),
+                        "source_url": anchor.get("source_url"), "citation": anchor.get("citation"),
+                        "status": "metadata_only" if metadata_only and metadata_source else
+                            "matched" if matched_source else "not_matched",
+                        **({"selected_chunk_id": selected_source.get("chunk_id"),
+                           "selected_parent_chunk_id": selected_source.get("parent_chunk_id")}
+                           if selected_source else {})})
             after = len(gold.intersection(citation_key(value) for value in served)) / len(gold)
             render_source = lambda index, chunk: (
                 f"[Source {index}] {chunk.get('citation', 'Citation unavailable')} | "
@@ -109,7 +134,13 @@ def main():
                 "candidate_diagnostics": [{key: chunk.get(key) for key in (
                     "citation", "source_url", "hybrid_sources", "hybrid_fts_rank", "hybrid_dense_rank",
                     "hybrid_title_rank", "hybrid_dense_score", "hybrid_rrf_score", "hybrid_exact_authority",
-                    "exact_citation_match", "context_token_count")} for chunk in returned_chunks]})
+                    "exact_citation_match", "context_token_count", "chunk_id", "parent_chunk_id",
+                    "text_is_excerpt", "excerpt_start", "excerpt_end")} for chunk in returned_chunks],
+                **({"evidence_anchor_checks": evidence_checks,
+                   "evidence_anchor_match": any(check["status"] == "matched" for check in evidence_checks),
+                   "evidence_anchor_metadata_only": bool(evidence_checks) and
+                       all(check["status"] == "metadata_only" for check in evidence_checks)}
+                   if item.get("evidence_anchors") else {})})
     finally:
         service.client.close()
     scores = {key: {metric: {"n": len(values), "recall_at_5": sum(values) / len(values)}
@@ -121,14 +152,15 @@ def main():
     abstained_queries = sum(result["abstained"] for result in results)
     rank_policies = sorted({str(result["coverage"].get("ranking_policy", "legacy")) for result in results})
     title_pool_mode = ("top-80" if args.strategy == "hybrid_rrf" else "conditional: explicit citation/rule/case only")
-    report = {"method": "actual legal_rag.search.SearchService; distinct-citation FTS5 passage top-80 + Qdrant dense top-80; RRF k=60, compatible-authority preference, exact-citation boost",
+    rrf_k = 20 if args.strategy == "hybrid_rrf_calibrated" else 60
+    report = {"method": f"actual legal_rag.search.SearchService; distinct-citation FTS5 passage top-80 + Qdrant dense top-80; RRF k={rrf_k}, compatible-authority preference, exact-citation boost",
         "strategy": args.strategy, "production_default_changed": False, "activation": False,
         "rank_strategy": {"fts_passage_pool": 80, "dense_pool": 80,
             "title_pool": title_pool_mode if fts_metadata.get("schema_version") == "hybrid-fts-v6" else 0,
             "title_pool_enabled": args.strategy == "hybrid_rrf" or
-                (args.strategy == "hybrid_rrf_guarded" and fts_metadata.get("schema_version") == "hybrid-fts-v6"),
+                (args.strategy in {"hybrid_rrf_guarded", "hybrid_rrf_calibrated"} and fts_metadata.get("schema_version") == "hybrid-fts-v6"),
             "ranking_policies_observed": rank_policies,
-            "fusion": "reciprocal rank fusion, k=60; prefer compatible explicit authority when present; exact citations receive a score boost"},
+            "fusion": f"reciprocal rank fusion, k={rrf_k}; prefer compatible explicit authority when present; exact citations receive a score boost"},
         "corpus_path": args.corpus.as_posix(), "corpus_sha256": corpus_hash, "corpus_rows": args.expected_rows,
         "qdrant_snapshot": manifest["snapshot"], "qdrant_model_digest": manifest["model_digest"],
         "embedding_preprocessing_revision": manifest.get("preprocessing_revision"),
@@ -137,7 +169,7 @@ def main():
         "fts_index_path": str(args.fts_index.resolve()), "fts_index_sha256": hashlib.sha256(args.fts_index.read_bytes()).hexdigest(),
         "fts_schema_version": fts_metadata.get("schema_version"),
         "fts_bm25_weights": fts_metadata.get("bm25_weights"),
-        "gold_path": args.gold.as_posix(), "gold_sha256": hashlib.sha256(args.gold.read_bytes()).hexdigest(),
+        "gold_path": args.gold.as_posix(), "gold_sha256": gold_sha256,
         "gold_rows": len(rows), "as_of": args.as_of.isoformat(), "scores": scores,
         "query_totals": {"total": len(results), "accepted": len(results) - abstained_queries,
             "abstained": abstained_queries,

@@ -63,8 +63,7 @@ def test_hybrid_reserves_context_for_five_distinct_citations_and_keeps_ranks():
     service.token_counter = lambda text: len(text.split())
     service.dense_threshold = 0.7
 
-    result = service._search_hybrid_rrf("theft custody", "CA", "criminal",
-                                        secondary_state=None, as_of=date(2026, 1, 1))
+    result = service.search("theft custody", "CA", "criminal", as_of=date(2026, 1, 1))
 
     assert len(result.chunks) == 5
     assert len({row["citation"] for row in result.chunks}) == 5
@@ -123,6 +122,26 @@ def test_guarded_strategy_uses_titles_only_for_explicit_authority():
     assert explicit.coverage["title_candidates"] == 1
     assert explicit.coverage["ranking_policy"] == "rrf_k60_fts_dense_title_top80"
     assert service._hybrid_fts.title_queries == ["Federal Rule of Criminal Procedure 11"]
+
+
+def test_calibrated_strategy_uses_k20_and_rank_aware_gate():
+    row = _row(22, "theft custody statute applies to both issues")
+    service = SearchService.__new__(SearchService)
+    service._hybrid_fts = _Fts([row])
+    service.strategy = "hybrid_rrf_calibrated"
+    service.encoder = _Encoder()
+    service.client = _Client([row])
+    service.collection = "immutable"
+    service.context_budget = 1500
+    service.token_counter = lambda text: len(text.split())
+    service.dense_threshold = 0.7
+
+    result = service._search_hybrid_rrf("theft custody", "CA", "criminal",
+                                        secondary_state=None, as_of=date(2026, 1, 1))
+
+    assert result.chunks[0]["hybrid_rrf_score"] == pytest.approx(2 / 21)
+    assert result.coverage["ranking_policy"] == "rrf_k20_fts_dense_only"
+    assert not result.low_confidence
 
 
 def test_authority_hints_require_matching_pinpoint_and_family():

@@ -84,7 +84,7 @@ class AccountAndChatTests(unittest.TestCase):
 
     def test_hybrid_retrieval_requires_explicit_pinned_snapshot_configuration(self):
         digest = "a" * 64
-        for strategy in ("hybrid_rrf", "hybrid_rrf_guarded"):
+        for strategy in ("hybrid_rrf", "hybrid_rrf_guarded", "hybrid_rrf_calibrated"):
             with self.subTest(strategy=strategy):
                 with self.assertRaisesRegex(ValueError, "requires LEGAL_HYBRID_FTS_INDEX"):
                     Settings(BASE, "", "", self.database, retrieval_strategy=strategy)
