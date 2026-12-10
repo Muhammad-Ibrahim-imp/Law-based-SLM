@@ -1,0 +1,81 @@
+{
+  "purpose": "Separate, small family-support federal-regulation sample; not activated.",
+  "activated": false,
+  "source_url": "https://www.govinfo.gov/bulkdata/ECFR/title-45/ECFR-title45.xml",
+  "source_host": "www.govinfo.gov",
+  "robots_snapshot": "raw/govinfo-robots.txt",
+  "robots_note": "GovInfo rules allow bulk content path. eCFR robots disallow /api/versioner/v1/full/, so no full endpoint was requested.",
+  "official_bulk_listing": "https://www.govinfo.gov/bulkdata/ECFR/title-45/",
+  "retrieved_at": "2026-12-10T03:46:41.270167+00:00",
+  "raw_snapshot": "raw/ECFR-title45.xml",
+  "raw_sha256": "9fe4cd07426c041056ec96e08d7a575d6a81ca6e10bf6ea6f730c0b5e5828588",
+  "raw_bytes": 13762960,
+  "snapshot_metadata": {
+    "xml_title_amddate": "Nov. 3, 2026",
+    "amddate_meaning": "title amendment date (per GPO ECFR XML guide)",
+    "GovInfo_directory_observed_modified": "08-Dec-2026 22:21 GMT",
+    "edition_date": null,
+    "edition_note": "This is the continuously updated eCFR XML title, not the 2025 annual CFR print edition.",
+    "relevant_2026_final_rule": {
+      "citation": "91 FR 68045 (Oct. 29, 2026)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-29/html/2026-22116.htm",
+      "raw_snapshot": "raw/FR-2026-10-29-2026-22116.htm",
+      "raw_sha256": "fad23a25dcc1fb0caa0b0b112618a37c675c25233a764837909808b21ad1c3da",
+      "effective_date": "2026-11-30",
+      "note": "The final rule removes § 309.01 and other sections; it does not adopt proposed-comment amendments to §§ 302.56 or 303.4, which it says will be considered in future rules. It does not amend selected § 309.10. The selected section texts are therefore outside this rule's amendments."
+    },
+    "eCFR_titles_metadata": {
+      "meta_date": "2026-12-08",
+      "import_in_progress": true,
+      "note": "Recorded for provenance only; endpoint reported import in progress and was not used to claim currentness."
+    }
+  },
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "row_count": 4,
+  "section_count": 3,
+  "reader_token_min": 439,
+  "reader_token_max": 561,
+  "sections": {
+    "302.56": {
+      "heading": "§ 302.56 Guidelines for setting child support orders.",
+      "node": "45:3.1.2.1.2.0.1.25",
+      "printed_citation_note": "[81 FR 93562, Dec. 20, 2016]",
+      "chunks": [
+        {
+          "chunk_id": "ecc18e8e8c311d2bd7523979c7f023cecd5c2c20e05189b6e75d36b86292eb5c",
+          "tokens": 561
+        },
+        {
+          "chunk_id": "036d8ed726c72949097b22838580b9034caacb35790d063068b81bb9d8e66500",
+          "tokens": 561
+        }
+      ],
+      "source_section_text_sha256": "bd1cd0134d852e2c39ee80407a8e2c200c33622fd62a41ef7b5833247679a2a2"
+    },
+    "303.4": {
+      "heading": "§ 303.4 Establishment of support obligations.",
+      "node": "45:3.1.2.1.3.0.1.4",
+      "printed_citation_note": "[40 FR 27164, June 26, 1975, as amended at 50 FR 19650, May 9, 1985; 54 FR 32310, Aug. 4, 1989; 57 FR 30681, July 10, 1992; 59 FR 66250, Dec. 23, 1994; 81 FR 93563, Dec. 20, 2016]",
+      "chunks": [
+        {
+          "chunk_id": "51d5bc5d233905575784a28917d161c56864b5fb0d7d6ef00a14e357a6ac5977",
+          "tokens": 559
+        }
+      ],
+      "source_section_text_sha256": "2c272be3b911fe1da54460abd534f9b7aa9f86324f63a93d829200b81caf2607"
+    },
+    "309.10": {
+      "heading": "§ 309.10 Who is eligible to apply for and receive Federal funding to operate a Tribal IV-D program?",
+      "node": "45:3.1.2.1.9.1.1.3",
+      "printed_citation_note": "",
+      "chunks": [
+        {
+          "chunk_id": "a4dbd9f14bad90303710a62b2314114a59ecd84722d21f3e1b04a743ce51b4ef",
+          "tokens": 439
+        }
+      ],
+      "source_section_text_sha256": "583d84c432d5aed35e1eb9272b5186d1955b65243175b6558af62c5234d47773"
+    }
+  },
+  "chunks_sha256": "e9f41708b2aa48fdf4632993579eae20877775f3bac56fbc5a7e11df2b2a26f1"
+}
