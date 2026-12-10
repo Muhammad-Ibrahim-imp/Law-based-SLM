@@ -15,7 +15,6 @@ from collections import Counter, defaultdict
 from datetime import date
 from typing import Any, Iterable
 
-
 _WORD = re.compile(r"[a-z0-9]+(?:§[a-z0-9.-]+)?", re.I)
 _USC_CITATION = re.compile(r"\b(\d+)\s*U\.?\s*S\.?\s*C\.?\s*§{1,2}\s*(\d+[a-zA-Z0-9().-]*)", re.I)
 _BAD_STATUS = {"repealed", "overruled"}
@@ -189,7 +188,9 @@ class SearchService:
     def __init__(self, *, path: str | None = None, url: str | None = None,
                  collection: str = "legal_chunks", client: Any = None,
                  encoder: Any = None, token_counter: Any = None,
-                 context_budget: int = 1500, dense_threshold: float = 0.7):
+                 context_budget: int = 1500, dense_threshold: float = 0.7,
+                 strategy: str = "layered", hybrid_fts_path: str | None = None,
+                 hybrid_corpus_sha256: str | None = None):
         if client is None:
             try:
                 from qdrant_client import QdrantClient
@@ -201,6 +202,25 @@ class SearchService:
         self.token_counter = token_counter or (lambda text: math.ceil(len(text) / 3))
         self.context_budget = context_budget
         self.dense_threshold = dense_threshold
+        if strategy not in {"layered", "hybrid_rrf"}:
+            raise ValueError("strategy must be layered or hybrid_rrf")
+        self.strategy = strategy
+        self._hybrid_fts = None
+        if strategy == "hybrid_rrf":
+            if not hybrid_fts_path or not hybrid_corpus_sha256:
+                raise ValueError("hybrid_rrf requires a pinned FTS index path and corpus SHA-256")
+            from .hybrid_fts import HybridFtsIndex
+            self._hybrid_fts = HybridFtsIndex(hybrid_fts_path, corpus_sha256=hybrid_corpus_sha256)
+            if not self.collection.endswith(hybrid_corpus_sha256[:12]):
+                raise ValueError("hybrid retrieval requires the immutable Qdrant snapshot named for the same corpus hash")
+            alias_names = {item.alias_name for item in self.client.get_aliases().aliases}
+            if self.collection in alias_names:
+                raise ValueError("hybrid retrieval cannot use a mutable Qdrant alias")
+            if not self.client.collection_exists(self.collection):
+                raise ValueError("hybrid retrieval Qdrant snapshot does not exist")
+            count = int(self.client.count(self.collection, exact=True).count)
+            if count != int(self._hybrid_fts.metadata["corpus_rows"]):
+                raise ValueError("hybrid FTS index row count does not match the Qdrant snapshot")
 
     @staticmethod
     def _version_name(version: str) -> str:
@@ -310,6 +330,8 @@ class SearchService:
         if requested_version and not self._has_eligible_ny_version(requested_version, as_of):
             return SearchResult([], {"state": state, "secondary_state": secondary_state,
                 "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count()}, True)
+        if self.strategy == "hybrid_rrf":
+            return self._search_hybrid_rrf(query, state, domain, secondary_state=secondary_state, as_of=as_of)
         dense = self.encoder.encode(query)
         indices, values = _sparse_vector(query)
         allowed = {state, "federal"} | ({secondary_state} if secondary_state else set())
@@ -436,6 +458,117 @@ class SearchService:
         weak = weak or (not federal_law_requested and not any(x.get("state") == state for x in selected))
         return SearchResult(selected, {"state": state, "secondary_state": secondary_state, "as_of": as_of.isoformat(),
             "domain": domain, "indexed_chunks": self.count()}, weak)
+
+    def _search_hybrid_rrf(self, query: str, state: str, domain: str, *,
+                           secondary_state: str | None, as_of: date) -> SearchResult:
+        """Fuse independent top-80 distinct-citation BM25 and dense pools with RRF k=60."""
+        from .hybrid_fts import citation_key
+        from qdrant_client import models
+
+        fts_rows = self._hybrid_fts.search(query, state, domain, as_of=as_of,
+                                           version_ok=self._current_version)
+        dense = self.encoder.encode(query)
+        allowed = {state, "federal"} | ({secondary_state} if secondary_state else set())
+        filt = models.Filter(must=[
+            models.FieldCondition(key="state", match=models.MatchAny(any=sorted(allowed))),
+            models.FieldCondition(key="domain", match=models.MatchAny(any=[domain, "both"])),
+        ], must_not=[
+            models.FieldCondition(key="status", match=models.MatchAny(any=list(_BAD_STATUS))),
+            models.FieldCondition(key="version_eligibility", match=models.MatchAny(any=["ineligible", "uncertain", "ambiguous"])),
+            models.FieldCondition(key="effective_from", range=models.DatetimeRange(gt=as_of)),
+            models.FieldCondition(key="effective_date", range=models.DatetimeRange(gt=as_of)),
+            models.FieldCondition(key="version_verified_from", range=models.DatetimeRange(gt=as_of)),
+            models.FieldCondition(key="effective_to", range=models.DatetimeRange(lte=as_of)),
+        ])
+        query_result = self.client.query_points(collection_name=self.collection, query=dense,
+            using="dense", query_filter=filt, limit=400, with_payload=True)
+        dense_rows, dense_seen = [], set()
+        for point in query_result.points:
+            row = point.payload or {}
+            if (not self._current_version(row, as_of) or self._hybrid_fts.legacy_ambiguous(row)
+                    or row.get("status") in _BAD_STATUS or row.get("state") not in allowed
+                    or row.get("domain") not in {domain, "both"}):
+                continue
+            citation = citation_key(str(row.get("citation", "")))
+            if not citation or citation in dense_seen:
+                continue
+            dense_seen.add(citation)
+            dense_rows.append({**row, "hybrid_dense_score": float(point.score)})
+            if len(dense_rows) == 80:
+                break
+
+        union: dict[str, dict[str, Any]] = {}
+        for source, rows in (("fts", fts_rows), ("dense", dense_rows)):
+            for rank, row in enumerate(rows, 1):
+                key = citation_key(str(row.get("citation", "")))
+                if not key:
+                    continue
+                entry = union.setdefault(key, {"row": row, "rrf": 0.0, "sources": []})
+                entry["rrf"] += 1 / (60 + rank)
+                entry["sources"].append(source)
+                if source == "dense":
+                    entry["row"] = row
+        exact_keys = set()
+        match = _USC_CITATION.search(query)
+        if match:
+            exact_citation = f"{match.group(1)} U.S.C. § {match.group(2)}"
+            exact_filter = models.Filter(must=[
+                models.FieldCondition(key="state", match=models.MatchAny(any=sorted(allowed))),
+                models.FieldCondition(key="domain", match=models.MatchAny(any=[domain, "both"])),
+                models.FieldCondition(key="citation", match=models.MatchValue(value=exact_citation)),
+            ], must_not=filt.must_not)
+            exact_result = self.client.query_points(collection_name=self.collection, query=dense,
+                using="dense", query_filter=exact_filter, limit=1, with_payload=True)
+            for point in exact_result.points:
+                row = point.payload or {}
+                if (self._current_version(row, as_of) and not self._hybrid_fts.legacy_ambiguous(row)
+                        and row.get("status") not in _BAD_STATUS and row.get("state") in allowed
+                        and row.get("domain") in {domain, "both"}):
+                    key = citation_key(str(row.get("citation", "")))
+                    if key:
+                        exact_keys.add(key)
+                        union[key] = {"row": {**row, "hybrid_dense_score": float(point.score)},
+                                      "rrf": max((entry["rrf"] for entry in union.values()), default=0.0) + 1.0,
+                                      "sources": ["exact_citation"]}
+        ranked = sorted(union.values(), key=lambda item: (citation_key(
+            str(item["row"].get("citation", ""))) not in exact_keys, -item["rrf"], citation_key(
+            str(item["row"].get("citation", "")))))
+        ranked_rows = [dict(item["row"], hybrid_rrf_score=item["rrf"],
+                            hybrid_sources=item["sources"]) for item in ranked]
+        procedural = bool(re.search(r"\b(file|filing|sue|defend|procedure|hearing|appeal|motion|serve|service|plead|rules?|rule\s+\d+)\b", query, re.I))
+        federal_requested = bool(re.search(r"\bfederal\b|\bunited states code\b|\bu\.s\.c\.", query, re.I))
+        selected, used = [], 0
+        for payload in ranked_rows:
+            if len(selected) >= 5:
+                break
+            header = f"{payload.get('citation', '')} {payload.get('source_url', '')}\n"
+            rendered = header + str(payload.get("text", ""))
+            tokens = int(self.token_counter(rendered))
+            remaining = self.context_budget - used
+            selected_payload = payload
+            if tokens > remaining:
+                excerpt, start, end = self._relevant_excerpt(str(payload.get("text", "")), query,
+                    max(0, remaining - int(self.token_counter(header))), citation=str(payload.get("citation", "")))
+                if not excerpt:
+                    continue
+                selected_payload = {**payload, "text": excerpt, "text_is_excerpt": True,
+                                    "excerpt_start": start, "excerpt_end": end}
+                rendered = header + excerpt
+                tokens = int(self.token_counter(rendered))
+                if tokens > remaining:
+                    continue
+            selected.append({**selected_payload, "score": payload["hybrid_rrf_score"],
+                             "relevance": payload.get("hybrid_dense_score", 0.0),
+                             "exact_citation_match": citation_key(str(payload.get("citation", ""))) in exact_keys,
+                             "context_token_count": tokens})
+            used += tokens
+        weak = not selected or not any(item.get("state") == state for item in selected) and not federal_requested
+        weak = weak or (not exact_keys and max((row.get("relevance", 0.0) for row in selected), default=0.0) < self.dense_threshold)
+        weak = weak or (procedural and not any(item.get("layer") in {"rule", "rules", "procedure"} for item in selected))
+        return SearchResult(selected, {"state": state, "secondary_state": secondary_state,
+            "as_of": as_of.isoformat(), "domain": domain, "indexed_chunks": self.count(),
+            "retrieval_strategy": "hybrid_rrf", "fts_candidates": len(fts_rows),
+            "dense_candidates": len(dense_rows), "distinct_union": len(union)}, weak)
 
     def _legacy_ambiguous(self, payload: dict[str, Any], cache: dict[tuple[str, str, str], bool]) -> bool:
         if payload.get("state") != "NY" or payload.get("version_eligibility") not in (None, ""):

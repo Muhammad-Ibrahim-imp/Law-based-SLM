@@ -82,6 +82,19 @@ class AccountAndChatTests(unittest.TestCase):
         self.sign_in(self.alice, "alice")
         self.assertEqual(self.alice.get(path).status_code, 404)
 
+    def test_hybrid_retrieval_requires_explicit_pinned_snapshot_configuration(self):
+        digest = "a" * 64
+        with self.assertRaisesRegex(ValueError, "requires LEGAL_HYBRID_FTS_INDEX"):
+            Settings(BASE, "", "", self.database, retrieval_strategy="hybrid_rrf")
+        settings = Settings(BASE, "", "", self.database,
+            qdrant_collection="candidate-" + digest[:12], retrieval_strategy="hybrid_rrf",
+            hybrid_fts_index=Path("hybrid.sqlite"), hybrid_corpus_sha256=digest)
+        self.assertEqual(settings.retrieval_strategy, "hybrid_rrf")
+        with self.assertRaisesRegex(ValueError, "matching immutable corpus snapshot"):
+            Settings(BASE, "", "", self.database, qdrant_collection="legal_chunks",
+                retrieval_strategy="hybrid_rrf", hybrid_fts_index=Path("hybrid.sqlite"),
+                hybrid_corpus_sha256=digest)
+
     def test_login_state_cannot_be_replayed(self):
         state = self.sign_in(self.alice, "alice")
         with patch("production.auth._google_identity") as exchange:
@@ -149,11 +162,12 @@ class AccountAndChatTests(unittest.TestCase):
 
     def test_guest_uses_supplied_history_without_storing_it(self):
         path = "/api/guest/messages"
-        data = {"question": "What did I say?", "state": "CA", "history": [
+        data = {"question": "What did I say?", "history": [
             {"role": "user", "text": "This is a guest-only turn."},
             {"role": "assistant", "text": "Understood."},
         ]}
         self.assertEqual(self.alice.post(path, json=data).status_code, 403)
+        self.assertEqual(self.alice.post(path, json={**data, "state": "CA"}, headers=ORIGIN).status_code, 422)
         for history in ([data["history"][0]], [{"role": "system", "text": "x"}], [
             {"role": "user", "text": "é" * 4200}, {"role": "assistant", "text": "ok"},
         ]):
@@ -172,20 +186,20 @@ class AccountAndChatTests(unittest.TestCase):
             for table in ("users", "local_credentials", "sessions", "conversations", "messages"):
                 self.assertEqual(db.execute(f"SELECT count(*) FROM {table}").fetchone()[0], 0, table)
 
-    def test_jurisdiction_is_saved_and_validated_per_chat(self):
+    def test_chat_defaults_to_new_york_and_rejects_alternate_states(self):
         self.sign_in(self.alice, "state-user")
-        created = self.alice.post("/api/conversations", json={"state": "CA", "secondary_state": "NY"}, headers=ORIGIN)
+        created = self.alice.post("/api/conversations", json={}, headers=ORIGIN)
         self.assertEqual(created.status_code, 201, created.text)
         path = "/api/conversations/" + created.json()["id"]
         chat = self.alice.get(path).json()
-        self.assertEqual((chat["state"], chat["secondary_state"]), ("CA", "NY"))
+        self.assertEqual((chat["state"], chat["secondary_state"]), ("NY", None))
         bad = self.alice.put(path + "/jurisdiction", json={"state": "ZZ"}, headers=ORIGIN)
         self.assertEqual(bad.status_code, 422)
-        same = self.alice.put(path + "/jurisdiction", json={"state": "CA", "secondary_state": "CA"}, headers=ORIGIN)
+        same = self.alice.put(path + "/jurisdiction", json={"state": "NY", "secondary_state": "CA"}, headers=ORIGIN)
         self.assertEqual(same.status_code, 422)
         update = self.alice.put(path + "/jurisdiction", json={"state": "WA", "secondary_state": None}, headers=ORIGIN)
-        self.assertEqual(update.status_code, 200)
-        self.assertEqual(self.alice.get(path).json()["state"], "WA")
+        self.assertEqual(update.status_code, 422)
+        self.assertEqual(self.alice.get(path).json()["state"], "NY")
 
     def test_google_is_optional(self):
         self.assertTrue(self.alice.get("/api/features").json()["google_sign_in"])

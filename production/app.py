@@ -29,19 +29,16 @@ from .storage import DEFAULT_CHAT_TITLE, StorageLimit, Store
 STATIC = Path(__file__).with_name("static")
 LOG = logging.getLogger(__name__)
 MAX_GUEST_HISTORY_BYTES = 8192
-STATES = {"AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY", "LA", "ME", "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY"}
 
 
 def validate_jurisdiction(state, secondary_state=None):
-    if state not in STATES:
-        raise HTTPException(422, "Choose a valid U.S. state.")
-    if secondary_state is not None and (secondary_state not in STATES or secondary_state == state):
-        raise HTTPException(422, "Choose a different valid secondary state.")
+    if state != "NY" or secondary_state is not None:
+        raise HTTPException(422, "Legal search supports New York and applicable federal law.")
 
 
 class NewChat(BaseModel):
     title: str | None = Field(default=None, max_length=100)
-    state: str | None = Field(default=None, min_length=2, max_length=2)
+    state: str = Field(default="NY", min_length=2, max_length=2)
     secondary_state: str | None = Field(default=None, min_length=2, max_length=2)
 
 
@@ -55,7 +52,7 @@ class GuestMessage(BaseModel):
 
 
 class GuestQuestion(Question):
-    state: str = Field(min_length=2, max_length=2)
+    state: str = Field(default="NY", min_length=2, max_length=2)
     secondary_state: str | None = Field(default=None, min_length=2, max_length=2)
     history: list[GuestMessage] = Field(default_factory=list, max_length=12)
 
@@ -219,10 +216,7 @@ def create_app(settings=None, *, store=None, models=None):
 
     @app.post("/api/conversations", status_code=201)
     def new_chat(data: NewChat, user=Depends(edit_user)):
-        if data.state is not None:
-            validate_jurisdiction(data.state, data.secondary_state)
-        elif data.secondary_state is not None:
-            raise HTTPException(422, "Choose the primary state before adding a secondary state.")
+        validate_jurisdiction(data.state, data.secondary_state)
         title = (data.title or "").strip() or DEFAULT_CHAT_TITLE
         try:
             title.encode("utf-8")
@@ -233,8 +227,6 @@ def create_app(settings=None, *, store=None, models=None):
     @app.put("/api/conversations/{conversation_id}/jurisdiction")
     def set_jurisdiction(conversation_id: UUID, data: NewChat, user=Depends(edit_user)):
         owned_conversation(user["id"], conversation_id)
-        if data.state is None:
-            raise HTTPException(422, "Choose the state where the case was filed.")
         validate_jurisdiction(data.state, data.secondary_state)
         store.set_conversation_state(user["id"], conversation_id.hex, data.state, data.secondary_state)
         return {"state": data.state, "secondary_state": data.secondary_state}

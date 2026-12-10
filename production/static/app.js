@@ -12,10 +12,6 @@ const accountForm = byId("account-form");
 const accountDialog = byId("account-dialog");
 const confirmDialog = byId("confirm-dialog");
 const sidebarToggle = byId("sidebar-toggle");
-const stateSelect = byId("state");
-const secondaryStateSelect = byId("secondary-state");
-stateSelect.value = sessionStorage.getItem("legal-state") || "";
-secondaryStateSelect.value = sessionStorage.getItem("legal-secondary-state") || "";
 const keyboardComposer = matchMedia("(hover: hover) and (pointer: fine)");
 const profileLabels = new Map([
   ["family", "Family law"],
@@ -160,8 +156,6 @@ function setSidebar(open) {
 
 function setBusy(value) {
   busy = value;
-  stateSelect.disabled = value;
-  secondaryStateSelect.disabled = value;
   for (const button of workspace.querySelectorAll("button")) {
     button.disabled = value;
   }
@@ -233,9 +227,6 @@ function addMessage(role, text, profile, animate = false) {
 
 function showChat(chat) {
   active = chat;
-  if (chat?.state) stateSelect.value = chat.state;
-  if (chat?.secondary_state !== undefined) secondaryStateSelect.value = chat.secondary_state || "";
-  if (stateSelect.value) refreshCoverage(stateSelect.value);
   byId("chat-title").textContent = chat?.title || "New chat";
   byId("delete-chat").hidden = guest || !chat;
   transcript.replaceChildren();
@@ -285,8 +276,7 @@ async function refreshList() {
 async function createChat(title) {
   const response = await request("/api/conversations", {
     method: "POST",
-    body: {title, state: stateSelect.value || null,
-      secondary_state: secondaryStateSelect.value || null},
+    body: {title},
   });
   const chat = await response.json();
   chats = [chat, ...chats.filter(item => item.id !== chat.id)];
@@ -294,32 +284,10 @@ async function createChat(title) {
   setSidebar(false);
 }
 
-async function saveJurisdiction() {
-  const state = stateSelect.value;
-  const secondary = secondaryStateSelect.value;
-  sessionStorage.setItem("legal-state", state);
-  sessionStorage.setItem("legal-secondary-state", secondary);
-  if (secondary && secondary === state) {
-    secondaryStateSelect.setCustomValidity("Choose a different state.");
-    secondaryStateSelect.reportValidity();
-    return false;
-  }
-  secondaryStateSelect.setCustomValidity("");
-  if (!guest && active?.id && state) {
-    const result = await request(chatPath(active.id) + "/jurisdiction", {
-      method: "PUT", body: {state, secondary_state: secondary || null},
-    });
-    active.state = state;
-    active.secondary_state = secondary || null;
-  }
-  if (state) await refreshCoverage(state);
-  return Boolean(state);
-}
-
-async function refreshCoverage(state) {
+async function refreshCoverage() {
   const badge = byId("coverage-indicator");
   try {
-    const response = await request(`/api/coverage/${encodeURIComponent(state)}`, {authRequired: false});
+    const response = await request("/api/coverage/NY", {authRequired: false});
     const data = await response.json();
     const count = data.layers?.filter(layer => layer.chunk_count > 0).length || 0;
     badge.textContent = data.available ? `${count}/4 layers indexed` : "Coverage unavailable";
@@ -329,9 +297,6 @@ async function refreshCoverage(state) {
     badge.textContent = "Coverage unavailable";
   }
 }
-
-stateSelect.onchange = () => runAction(saveJurisdiction);
-secondaryStateSelect.onchange = () => runAction(saveJurisdiction);
 
 async function readReply(response, onChunk) {
   if (!response.headers.get("Content-Type")?.startsWith("text/event-stream")) {
@@ -423,9 +388,6 @@ byId("composer").onsubmit = event => {
   const question = questionInput.value.trim();
   if (!question) return;
   runAction(async () => {
-    if (!await saveJurisdiction()) {
-      throw new Error("Choose the state where the case was filed.");
-    }
     setStatus("Waiting for a reply…", false, true);
     if (!guest && !active) {
       const title = [...question.replace(/\s+/g, " ")].slice(0, 60).join("");
@@ -438,8 +400,7 @@ byId("composer").onsubmit = event => {
     try {
       const response = await request(guest ? "/api/guest/messages" : chatPath(active.id) + "/messages", {
         method: "POST",
-        body: guest ? {question, history: guestHistory, state: stateSelect.value,
-          secondary_state: secondaryStateSelect.value || null} : {question},
+        body: guest ? {question, history: guestHistory} : {question},
         accept: "text/event-stream",
         authRequired: !guest,
         credentials: guest ? "omit" : "same-origin",
@@ -545,7 +506,7 @@ async function boot() {
   entryOptions.hidden = true;
   setEntryStatus("Checking your session…");
   showAvailableSignInOptions();
-  if (stateSelect.value) refreshCoverage(stateSelect.value);
+  refreshCoverage();
   try {
     const response = await request("/api/me");
     await openAccount(await response.json());

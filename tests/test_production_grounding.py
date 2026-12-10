@@ -34,10 +34,10 @@ def model(search, route="Family Law"):
     return instance
 
 
-def test_generation_searches_selected_state_and_excludes_foreign_chunks():
+def test_generation_searches_only_new_york_and_federal_regardless_of_saved_state():
     search = Search([
-        {"chunk_id": "1", "state": "CA", "citation": "Family Code § 1",
-         "source_url": "https://official.test/ca", "text": "California legal text.",
+        {"chunk_id": "1", "state": "NY", "citation": "Family Code § 1",
+         "source_url": "https://official.test/ca", "text": "New York legal text.",
          "status": "good_law", "effective_from": "2024-01-01", "version_verified_from": "2024-01-01"},
         {"chunk_id": "2", "state": "TX", "citation": "Texas Code § 2",
          "source_url": "https://official.test/tx", "text": "Wrong state text.",
@@ -48,9 +48,9 @@ def test_generation_searches_selected_state_and_excludes_foreign_chunks():
     instance.generate_prompt = lambda payload, profile, emit, **kwargs: prompts.append(json.loads(payload)) or "grounded"
     route, sections = instance.answer_legal([], "Question", "CA", "NY", lambda *_: None)
     assert route == "Family Law"
-    assert search.calls == [("Question", "CA", "family", "NY")]
+    assert search.calls == [("Question", "NY", "family", None)]
     prompt = prompts[0]["messages"][0]["content"]
-    assert "California legal text" in prompt
+    assert "New York legal text" in prompt
     assert "Wrong state text" not in prompt
     assert sections[0]["text"] == "grounded"
 
@@ -75,7 +75,7 @@ def test_retrieval_failure_remains_an_api_error_not_a_coverage_refusal():
 
 
 def test_unknown_source_currency_is_disclosed_outside_model_output():
-    search = Search([{"chunk_id": "1", "state": "CA", "citation": "Penal Code § 1",
+    search = Search([{"chunk_id": "1", "state": "NY", "citation": "Penal Code § 1",
                       "source_url": "https://official.test/ca", "text": "Source text.", "status": "unknown"}])
     instance = model(search, route="Criminal Law")
     instance.generate_prompt = lambda *args, **kwargs: "The current law requires X."
@@ -145,3 +145,21 @@ def test_legal_stream_is_buffered_until_grounding_validation(monkeypatch):
     assert "source characters 12-37" in text
     assert "Rule 801 defines hearsay." in text
     assert emitted == []
+
+
+def test_none_route_never_initializes_retrieval():
+    instance = model(None, route="None")
+    def unexpected_search():
+        raise AssertionError("None must skip retrieval")
+    instance.search_index = unexpected_search
+    route, sections = instance.answer_legal([], "Hello", None, None, lambda *_: None)
+    assert route == "None"
+    assert sections[0]["profile"] == "general"
+
+
+def test_both_route_searches_each_domain_in_new_york():
+    search = Search([{"chunk_id": "shared", "state": "NY", "text": "Shared evidence."}])
+    instance = model(search, route="Both")
+    instance.generate_prompt = lambda *args, **kwargs: "answer"
+    instance.answer_legal([], "Question", None, None, lambda *_: None)
+    assert search.calls == [("Question", "NY", "family", None), ("Question", "NY", "criminal", None)]

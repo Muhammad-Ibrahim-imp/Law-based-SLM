@@ -264,6 +264,86 @@ def test_unpromoted_snapshot_keeps_the_active_alias_untouched(tmp_path):
     client.close()
 
 
+def test_opt_in_hybrid_rrf_uses_pinned_fts_and_dense_with_legal_filters(tmp_path):
+    import hashlib
+    from datetime import date
+    from legal_rag.hybrid_fts import build_index
+
+    corpus = tmp_path / "corpus.jsonl"
+    rows = [
+        chunk("ny-good", "NY", "New York criminal law requires notice before a hearing", citation="NY Criminal Law § 1", effective_date="2026-01-01"),
+        chunk("ny-stale", "NY", "New York criminal law requires notice before a hearing", citation="NY Criminal Law § 2", status="repealed"),
+        chunk("ca-leak", "CA", "New York criminal law requires notice before a hearing", citation="CA Criminal Law § 1"),
+        chunk("legacy-a", "NY", "New York criminal notice legacy section", citation="NY Criminal Law § 99", section_id="PEN/99", law_id=None),
+        chunk("legacy-b", "NY", "New York criminal notice legacy section", citation="NY Criminal Law § 99 (old)", section_id="PEN/99", law_id=None),
+    ]
+    corpus.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+    corpus_hash = hashlib.sha256(corpus.read_bytes()).hexdigest()
+    index_path = tmp_path / "hybrid.sqlite"
+    build_index(corpus, index_path)
+
+    client = qdrant_client.QdrantClient(path=str(tmp_path / "qdrant"))
+    builder = SearchService(client=client, encoder=FixtureEncoder())
+    snapshot = builder.ingest_snapshot(rows, "hybrid-test-" + corpus_hash[:12], activate=False)
+    service = SearchService(client=client, collection=snapshot, encoder=FixtureEncoder(),
+        token_counter=lambda value: len(value.split()), strategy="hybrid_rrf",
+        hybrid_fts_path=str(index_path), hybrid_corpus_sha256=corpus_hash)
+    result = service.search("New York criminal notice", "NY", "criminal", as_of=date(2026, 6, 1))
+    assert result.coverage["retrieval_strategy"] == "hybrid_rrf"
+    assert result.coverage["fts_candidates"] == 1
+    assert result.coverage["dense_candidates"] == 1
+    assert [item["chunk_id"] for item in result.chunks] == ["ny-good"]
+    assert not result.low_confidence
+    with pytest.raises(ValueError, match="corpus hash"):
+        SearchService(client=client, collection=snapshot, encoder=FixtureEncoder(), strategy="hybrid_rrf",
+                      hybrid_fts_path=str(index_path), hybrid_corpus_sha256="0" * 64)
+    client.close()
+
+
+def test_opt_in_hybrid_preserves_exact_federal_citation_lookup(tmp_path):
+    import hashlib
+    from datetime import date
+    from legal_rag.hybrid_fts import build_index
+
+    federal = chunk("usc-13", "federal", "Federal statute requires notice for a federal offense", domain="criminal",
+                    citation="18 U.S.C. § 13", effective_date="2026-01-01")
+    corpus = tmp_path / "corpus.jsonl"
+    corpus.write_text(json.dumps(federal) + "\n", encoding="utf-8")
+    corpus_hash = hashlib.sha256(corpus.read_bytes()).hexdigest()
+    index_path = tmp_path / "hybrid.sqlite"
+    build_index(corpus, index_path)
+    client = qdrant_client.QdrantClient(path=str(tmp_path / "qdrant"))
+    bootstrap = SearchService(client=client, encoder=FixtureEncoder())
+    snapshot = bootstrap.ingest_snapshot([federal], "exact-" + corpus_hash[:12], activate=False)
+    service = SearchService(client=client, collection=snapshot, encoder=FixtureEncoder(), strategy="hybrid_rrf",
+                            hybrid_fts_path=str(index_path), hybrid_corpus_sha256=corpus_hash)
+    result = service.search("18 U.S.C. § 13", "NY", "criminal", as_of=date(2026, 6, 1))
+    assert result.chunks[0]["citation"] == "18 U.S.C. § 13"
+    assert result.chunks[0]["exact_citation_match"]
+    assert not result.low_confidence
+    client.close()
+
+
+def test_hybrid_bm25_weights_include_body_match_column(tmp_path):
+    import hashlib
+    from datetime import date
+    from legal_rag.hybrid_fts import HybridFtsIndex, build_index
+
+    rows = [
+        chunk("heading-hit", "NY", "Notice procedure manual\nRoutine legal material", citation="NY Reference § 1"),
+        chunk("body-hit", "NY", "Routine law\nThe unusual foxtrot-needle phrase controls this criminal procedure.", citation="NY Reference § 2"),
+    ]
+    corpus = tmp_path / "corpus.jsonl"
+    corpus.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+    digest = hashlib.sha256(corpus.read_bytes()).hexdigest()
+    index_path = tmp_path / "hybrid.sqlite"
+    build_index(corpus, index_path)
+    index = HybridFtsIndex(index_path, corpus_sha256=digest)
+    found = index.search("foxtrot needle", "NY", "criminal", as_of=__import__("datetime").date(2026, 12, 1),
+                         version_ok=SearchService._current_version)
+    assert found[0]["chunk_id"] == "body-hit"
+
+
 def test_legacy_index_duplicate_ny_ids_are_detected_at_query_time(tmp_path):
     from qdrant_client import models
 

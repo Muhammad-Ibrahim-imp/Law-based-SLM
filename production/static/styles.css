@@ -244,9 +244,6 @@ a { text-underline-offset: .2em; }
 }
 
 .chat-header h1 { flex: 1; min-width: 0; font-size: .9375rem; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
-.jurisdiction-label { font-size: .68rem; color: var(--muted); }
-.jurisdiction-select { min-height: 2.5rem; width: 5rem; padding-inline: .5rem; }
-.secondary-select { width: 4.5rem; }
 .coverage-indicator { white-space: nowrap; font-size: .65rem; }
 .chat-title-icon { color: var(--brass-ink); }
 .guest-badge {
@@ -442,10 +439,6 @@ dialog p { color: var(--muted); overflow-wrap: anywhere; }
   .chat-header, .conversation, .chat-footer { grid-column: 1; }
   .chat-header { min-height: 3.6rem; gap: .35rem; padding-inline: .6rem; }
   .chat-header h1 { flex: 1 1 8rem; }
-  .jurisdiction-label { flex-basis: auto; }
-  .secondary-label { font-size: 0; }
-  .secondary-label::after { content: "Other"; font-size: .68rem; }
-  .secondary-select { width: 3.75rem; }
   .chat-title-icon { display: none; }
   .conversation { grid-row: 3; padding-top: 1rem; }
   .chat-footer { grid-row: 4; }

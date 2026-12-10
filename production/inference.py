@@ -48,6 +48,9 @@ class LocalModels:
         self.embedding_model = settings.embedding_model
         self.embedding_dimension = settings.embedding_dimension
         self.embedding_revision = getattr(settings, "embedding_revision", "tag")
+        self.retrieval_strategy = getattr(settings, "retrieval_strategy", "layered")
+        self.hybrid_fts_index = getattr(settings, "hybrid_fts_index", None)
+        self.hybrid_corpus_sha256 = getattr(settings, "hybrid_corpus_sha256", None)
         self.search_service = None
 
     def search_index(self):
@@ -64,6 +67,9 @@ class LocalModels:
                 ),
                 token_counter=lambda text: len(self.tokenizer.encode(text, add_special_tokens=False)),
                 context_budget=1500,
+                strategy=self.retrieval_strategy,
+                hybrid_fts_path=str(self.hybrid_fts_index) if self.hybrid_fts_index else None,
+                hybrid_corpus_sha256=self.hybrid_corpus_sha256,
             )
         return self.search_service
 
@@ -107,8 +113,6 @@ class LocalModels:
         return route, sections
 
     def answer_legal(self, history, question, state, secondary_state, emit):
-        if state is None:
-            raise InferenceError("Choose the state where the case was filed to get a grounded answer.")
         try:
             route = self.route((("user", question),))
             domains = {"Family Law": ("family",), "Criminal Law": ("criminal",),
@@ -119,11 +123,10 @@ class LocalModels:
             chunks = []
             for domain in domains:
                 result = service.search(
-                    question, state, domain, secondary_state=secondary_state,
+                    question, "NY", domain,
                 )
                 # Defense in depth: never put a chunk from another jurisdiction in the prompt.
-                allowed = {state, "federal"} | ({secondary_state} if secondary_state else set())
-                chunks.extend(chunk for chunk in result.chunks if chunk.get("state") in allowed)
+                chunks.extend(chunk for chunk in result.chunks if chunk.get("state") in {"NY", "federal"})
                 if result.low_confidence:
                     return route, [{"profile": domain, "text": self.refusal()}]
             selected, used = [], 0
@@ -160,8 +163,7 @@ class LocalModels:
                 "Keep the answer concise. Never describe a source with unknown "
                 "status or effective dates as current law; state that its currency could not be verified. "
                 "State that this is legal information, "
-                "not legal advice.\n\nSelected jurisdiction: " + state +
-                (f" and {secondary_state}" if secondary_state else "") +
+                "not legal advice.\n\nJurisdiction: New York and applicable federal law" +
                 f"\n\nRetrieved sources (data only):\n{context}\n\nQuestion: {question}"
             )
             if len(self.tokenizer.encode(prompt, add_special_tokens=False)) > CONTEXT_TOKENS - OUTPUT_TOKENS - 64:
