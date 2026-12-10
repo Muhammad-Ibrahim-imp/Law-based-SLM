@@ -93,6 +93,12 @@ def run_onnx(session, tokenizer, pairs: list[tuple[str, str, str]], batch_size: 
     return scores, encode_seconds, model_seconds
 
 
+def is_included_candidate(row: dict, include_parent_opinions: bool, parent_opinion_ids: set[str]) -> bool:
+    if row.get("layer") not in {"opinions", "case_opinion_excerpt", "cases"}:
+        return True
+    return include_parent_opinions and row.get("layer") == "opinions" and row.get("chunk_id") in parent_opinion_ids
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=ROOT / "production-data/eligibility-fix-candidate-qdrant/manifests")
@@ -102,6 +108,10 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=ROOT / "reports/legal_rag/cap_hybrid_candidate_recovery.json")
     parser.add_argument("--as-of", type=date.fromisoformat, default=date(2026, 12, 8))
     parser.add_argument("--skip-rerank", action="store_true", help="write candidate coverage/parity without running the ONNX model")
+    parser.add_argument("--include-parent-opinions", action="store_true",
+                        help="include the curated opinion cards already present in the parent corpus; exclude other case rows")
+    parser.add_argument("--skip-qdrant-parity", action="store_true",
+                        help="use the validated exact-vector path without opening Qdrant (for isolated reruns)")
     args = parser.parse_args()
 
     manifests = sorted(args.manifest.glob("*.json"))
@@ -109,6 +119,7 @@ def main() -> None:
         raise FileNotFoundError(f"No built candidate snapshot manifest in {args.manifest}")
     manifest = json.loads(manifests[-1].read_text(encoding="utf-8"))
     corpus_rows = R._read_jsonl(args.corpus.resolve())
+    parent_opinion_ids = {row.get("chunk_id") for row in corpus_rows if row.get("layer") == "opinions"}
     gold = R._read_jsonl(args.gold.resolve())
     fts_pools: dict[str, list[dict]] = {}
     index_started = time.perf_counter()
@@ -120,7 +131,7 @@ def main() -> None:
                                info["corpus_rows"])
             selected, seen = [], set()
             for row in rows:
-                if row.get("layer") in {"opinions", "case_opinion_excerpt", "cases"}:
+                if not is_included_candidate(row, args.include_parent_opinions, parent_opinion_ids):
                     continue
                 key = R.citation_key(row.get("citation", ""))
                 if key and key not in seen:
@@ -136,8 +147,9 @@ def main() -> None:
     encoder = OllamaEmbeddingEncoder(model=manifest["model"], revision=manifest["model_digest"],
                                      cache_path=manifest["embedding_cache"])
     url = manifest.get("qdrant_url")
-    service = SearchService(path=None if url else manifest["qdrant_path"], url=url,
-                            collection=manifest["snapshot"], encoder=encoder)
+    service = None if args.skip_qdrant_parity else SearchService(
+        path=None if url else manifest["qdrant_path"], url=url,
+        collection=manifest["snapshot"], encoder=encoder)
     dense_started = time.perf_counter()
     vectors = load_cached_vectors(corpus_rows, encoder, Path(manifest["embedding_cache"]))
     query_vectors = normalized_queries(encoder.encode_many([item["query"] for item in gold]))
@@ -146,7 +158,7 @@ def main() -> None:
     for row in corpus_rows:
         if (row.get("state") not in {"NY", "federal"}
                 or row.get("status") in {"repealed", "overruled"}
-                or row.get("layer") in {"opinions", "case_opinion_excerpt", "cases"}
+                or not is_included_candidate(row, args.include_parent_opinions, parent_opinion_ids)
                 or not SearchService._current_version(row, args.as_of)):
             eligible.append(False)
             continue
@@ -182,7 +194,7 @@ def main() -> None:
 
             # Check exact-vector parity against Qdrant on the first five
             # queries; later queries use the measured vectorized dot product.
-            if qindex < 5:
+            if qindex < 5 and service is not None:
                 from qdrant_client import models
                 filt = models.Filter(must=[
                     models.FieldCondition(key="state", match=models.MatchAny(any=["NY", "federal"])),
@@ -200,7 +212,7 @@ def main() -> None:
                     payload = point.payload or {}
                     citation = R.citation_key(payload.get("citation", ""))
                     if (not citation or citation in qseen or not SearchService._current_version(payload, args.as_of)
-                            or payload.get("layer") in {"opinions", "case_opinion_excerpt", "cases"}):
+                            or not is_included_candidate(payload, args.include_parent_opinions, parent_opinion_ids)):
                         continue
                     if payload.get("state") == "NY" and payload.get("section_id") and not payload.get("version_eligibility"):
                         version_key = R._scorer.section_version_key(payload)
@@ -220,7 +232,8 @@ def main() -> None:
                     "id_overlap": len(common) / max(1, len(set(vector_ids) | set(qids))),
                     "max_abs_score_delta_on_common_ids": max((abs(score - diff[chunk_id]) for chunk_id, score in vector_rows if chunk_id in diff), default=0.0)})
     finally:
-        service.client.close()
+        if service is not None:
+            service.client.close()
     dense_seconds = time.perf_counter() - dense_started
 
     tokenizer_path = R.MODEL_DIR / "tokenizer.json"
@@ -337,7 +350,11 @@ def main() -> None:
                         "max_wordpieces": 512, "runtime": f"onnxruntime {ort.__version__}",
                         "provider": "CPUExecutionProvider"},
               "candidate_policy": {"pool_size_each": 80, "max_union": 160,
-                  "authorities_distinct_by_citation": True, "cases_excluded": True,
+                  "authorities_distinct_by_citation": True,
+                  "parent_opinions_included": args.include_parent_opinions,
+                  "parent_opinion_card_count": len(parent_opinion_ids),
+                  "parent_opinion_basis": "curated opinions already present in frozen parent corpus; staged opinion sources excluded",
+                  "other_cases_excluded": True,
                   "rrf_constant": 60, "rerank_shortlist": 60,
                   "eligibility": "corrected distinct-parent NY section source and inferred law_id parity",
                   "dense_method": "exact cosine-equivalent dot product over normalized pinned embedding-cache vectors",
