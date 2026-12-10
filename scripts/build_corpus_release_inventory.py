@@ -274,7 +274,7 @@ def main() -> None:
         paired_evaluation = {
             "method": "real legal_rag.search.SearchService; paired 200-question evaluation; no alternate retrieval fallback",
             "evaluation_use": "research-only; do not use as promotion evidence or a current-law ranking guarantee",
-            "known_limitation": "The original rules parent includes F.L. v. J.M., 173 AD3d 428 (2019), later recalled/vacated. Both scored snapshots are treated as research/inactive for this comparison until opinion-status and corpus eligibility are resolved.",
+            "known_limitation": "A full-name published version of F.L. v. J.M., 173 AD3d 428 (2019), was recalled; the same merits decision was reissued under the parties' initials as 2019 NY Slip Op 04453. The official 2022 decision, F.L. v. J.M., 2022 NY Slip Op 05590, 209 AD3d 430, explains that the recall/reissue changed the caption to protect privacy, not the merits. The stored card points to the anonymized reissued decision. Scores remain research-only and the candidate snapshot inactive for retrieval-quality review pending citation/version normalization; this is not a merits-vacatur signal. Official source: https://www.nycourts.gov/reporter/3dseries/2022/2022_05590.htm",
             "snapshot_activation_changed": False,
             "as_of": measured["as_of"],
             "gold_sha256": measured["gold_sha256"],
@@ -307,7 +307,7 @@ def main() -> None:
         "paired_evaluation": paired_evaluation,
         "opinion_policy": "No opinion-stage artifact is part of the CSSA release candidate or active serving snapshot. All opinion files below are separately inventoried with their own source policy and eligibility.",
         "research_limitations": [
-            "F.L. v. J.M., 173 AD3d 428 (2019), an opinion in the original rules parent, was later recalled/vacated. Paired SearchService scores are research-only and do not establish current-law validity or support promotion."
+            "A full-name published version of F.L. v. J.M., 173 AD3d 428 (2019), was recalled; the same merits decision was reissued under initials as 2019 NY Slip Op 04453. The stored card points to the anonymized decision. The 2022 official explanation states this recall/reissue concerned caption and privacy, not the merits. Paired SearchService scores remain research-only for retrieval-quality review and do not support promotion. Official source: https://www.nycourts.gov/reporter/3dseries/2022/2022_05590.htm"
         ],
         "counts": {
             "artifact_files": len(records),
