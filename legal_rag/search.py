@@ -11,7 +11,7 @@ import sqlite3
 import time
 import uuid
 from urllib.request import Request, urlopen
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 from typing import Any, Iterable
 
@@ -215,8 +215,15 @@ class SearchService:
         rows = list(chunks)
         for chunk in rows:
             self._validate_chunk(chunk)
-        variant_counts = Counter((row.get("state"), row.get("law_id"), row.get("section_id"))
-                                 for row in rows if row.get("section_id"))
+        version_sources: dict[tuple[str, str | None, str], set[str]] = defaultdict(set)
+        for row in rows:
+            section_id = row.get("section_id")
+            if not section_id:
+                continue
+            law_id = row.get("law_id") or (section_id.split("/", 1)[0] if "/" in section_id else None)
+            source_id = row.get("parent_chunk_id") or row.get("chunk_id")
+            version_sources[(row.get("state"), law_id, section_id)].add(str(source_id))
+        variant_counts = {key: len(source_ids) for key, source_ids in version_sources.items()}
         self.client.create_collection(name, vectors_config={"dense": models.VectorParams(size=self.encoder.dimension, distance=models.Distance.COSINE)},
             sparse_vectors_config={"lexical": models.SparseVectorParams(modifier=models.Modifier.IDF)})
         try:
@@ -232,8 +239,10 @@ class SearchService:
                     except (ValueError, TypeError, AttributeError):
                         point_id = str(uuid.uuid5(uuid.NAMESPACE_URL, str(point_id)))
                     payload = dict(chunk)
-                    key = (chunk.get("state"), chunk.get("law_id"), chunk.get("section_id"))
-                    if payload.get("version_eligibility") is None and variant_counts[key] > 1:
+                    section_id = chunk.get("section_id")
+                    law_id = chunk.get("law_id") or (section_id.split("/", 1)[0] if section_id and "/" in section_id else None)
+                    key = (chunk.get("state"), law_id, section_id)
+                    if not payload.get("version_eligibility") and variant_counts.get(key, 0) > 1:
                         payload["version_eligibility"] = "ineligible"
                     points.append(models.PointStruct(id=point_id, vector={"dense": dense,
                         "lexical": models.SparseVector(indices=indices, values=values)}, payload=payload))
@@ -429,12 +438,12 @@ class SearchService:
             "domain": domain, "indexed_chunks": self.count()}, weak)
 
     def _legacy_ambiguous(self, payload: dict[str, Any], cache: dict[tuple[str, str, str], bool]) -> bool:
-        if payload.get("state") != "NY" or payload.get("version_eligibility") is not None:
+        if payload.get("state") != "NY" or payload.get("version_eligibility") not in (None, ""):
             return False
         section_id, law_id = payload.get("section_id"), payload.get("law_id")
         if not section_id:
             return False
-        law_id = law_id or section_id.split("/", 1)[0] if "/" in section_id else law_id
+        law_id = law_id or (section_id.split("/", 1)[0] if "/" in section_id else None)
         if not law_id:
             return True
         key = (payload["state"], law_id, section_id)
@@ -446,8 +455,21 @@ class SearchService:
                 conditions.append(models.FieldCondition(key="law_id", match=models.MatchValue(value=key[1])))
             filt = models.Filter(must=conditions)
             try:
-                points, _ = self.client.scroll(self.collection, scroll_filter=filt, limit=2, with_payload=True)
-                cache[key] = len(points) > 1
+                source_ids = set()
+                offset = None
+                while True:
+                    points, offset = self.client.scroll(self.collection, scroll_filter=filt, limit=256,
+                                                        offset=offset, with_payload=True)
+                    for point in points:
+                        point_payload = point.payload or {}
+                        source_id = point_payload.get("parent_chunk_id") or point_payload.get("chunk_id") or str(point.id)
+                        source_ids.add(str(source_id))
+                        if len(source_ids) > 1:
+                            cache[key] = True
+                            return True
+                    if offset is None:
+                        break
+                cache[key] = False
             except Exception:
                 cache[key] = True
         return cache[key]
@@ -535,7 +557,7 @@ class SearchService:
             if payload["section_id"] in VERSIONED_SECTION_IDS:
                 return is_eligible(payload, as_of)
         eligibility = payload.get("version_eligibility")
-        if eligibility in {"ineligible", "uncertain", "ambiguous"} or (eligibility is not None and eligibility != "eligible"):
+        if eligibility in {"ineligible", "uncertain", "ambiguous"} or (eligibility and eligibility != "eligible"):
             return False
         if eligibility == "eligible" and not payload.get("version_verified_from"):
             return False

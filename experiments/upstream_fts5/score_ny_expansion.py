@@ -29,6 +29,25 @@ def fts_query(question: str) -> str:
     terms = list(dict.fromkeys(t for t in WORD.findall(question.casefold()) if t not in STOP))
     return " OR ".join('"' + t.replace('"', '""') + '"' for t in terms)
 
+
+def section_version_key(row: dict) -> tuple[str | None, str | None, str | None]:
+    section_id = row.get("section_id")
+    law_id = row.get("law_id")
+    if not law_id and isinstance(section_id, str) and "/" in section_id:
+        law_id = section_id.split("/", 1)[0]
+    return row.get("state"), law_id or None, section_id
+
+
+def section_version_counts(chunks: list[dict]) -> dict[tuple[str | None, str | None, str | None], int]:
+    sources: dict[tuple[str | None, str | None, str | None], set[str]] = defaultdict(set)
+    for index, row in enumerate(chunks):
+        if not row.get("section_id"):
+            continue
+        identity = row.get("parent_chunk_id") or row.get("chunk_id") or f"row:{index}"
+        sources[section_version_key(row)].add(str(identity))
+    return {key: len(identities) for key, identities in sources.items()}
+
+
 def eligible(row: dict, day: date, variants: dict) -> bool:
     if row.get("state") not in {"NY", "federal"} or row.get("domain") not in {"both"}:
         # Domain-specific comparison is applied by the caller.
@@ -47,9 +66,11 @@ def eligible(row: dict, day: date, variants: dict) -> bool:
             return False
     except ValueError:
         return False
-    if row.get("state") == "NY" and row.get("section_id") and row.get("version_eligibility") is None:
-        key = (row.get("state"), row.get("law_id"), row.get("section_id"))
-        if variants.get(key, 0) > 1 or (variants.get(key, 0) and not row.get("law_id")):
+    # SQLite returns absent UNINDEXED metadata as an empty string, while JSON
+    # rows expose it as None. Treat both representations identically.
+    if row.get("state") == "NY" and row.get("section_id") and not row.get("version_eligibility"):
+        key = section_version_key(row)
+        if not key[1] or variants.get(key, 0) > 1:
             return False
     return True
 
@@ -65,10 +86,7 @@ def main() -> None:
     args.output = args.output.resolve()
     chunks = [json.loads(line) for line in args.corpus.read_text(encoding="utf-8").splitlines() if line.strip()]
     gold = [json.loads(line) for line in args.gold.read_text(encoding="utf-8").splitlines() if line.strip()]
-    variants = defaultdict(int)
-    for c in chunks:
-        if c.get("section_id"):
-            variants[(c.get("state"), c.get("law_id"), c.get("section_id"))] += 1
+    variants = section_version_counts(chunks)
     # All corpus layers enter the same index; metadata columns support filters.
     with tempfile.TemporaryDirectory(prefix="ny-fts5-") as tmp:
         db = sqlite3.connect(str(Path(tmp) / "corpus.sqlite"))

@@ -281,6 +281,53 @@ def test_legacy_index_duplicate_ny_ids_are_detected_at_query_time(tmp_path):
     client.close()
 
 
+def test_reader_siblings_do_not_count_as_competing_ny_versions(tmp_path):
+    client = qdrant_client.QdrantClient(path=str(tmp_path / "qdrant"))
+    service = SearchService(client=client, encoder=FixtureEncoder())
+    siblings = [
+        chunk("split-1", "NY", "Section opening", parent_chunk_id="parent-1",
+              section_id="FCT/111", law_id=None, version_eligibility=""),
+        chunk("split-2", "NY", "Section continuation", parent_chunk_id="parent-1",
+              section_id="FCT/111", law_id=None, version_eligibility=""),
+    ]
+    name = service.ingest_snapshot(siblings, "siblings-only", activate=False)
+    points, _ = client.scroll(name, limit=10, with_payload=True)
+    assert len(points) == 2
+    assert all(point.payload.get("version_eligibility") in (None, "") for point in points)
+
+    competing = siblings + [chunk("other-version", "NY", "A separate source", parent_chunk_id="parent-2",
+                                    section_id="FCT/111", law_id=None)]
+    second_name = service.ingest_snapshot(competing, "competing-versions", activate=False)
+    points, _ = client.scroll(second_name, limit=10, with_payload=True)
+    assert all(point.payload.get("version_eligibility") == "ineligible" for point in points)
+    client.close()
+
+
+def test_legacy_reader_siblings_inferred_law_are_not_ambiguous(tmp_path):
+    from qdrant_client import models
+
+    client = qdrant_client.QdrantClient(path=str(tmp_path / "qdrant"))
+    client.create_collection("legacy-siblings", vectors_config={
+        "dense": models.VectorParams(size=16, distance=models.Distance.COSINE)})
+    client.upload_points("legacy-siblings", points=[
+        models.PointStruct(id=1, vector={"dense": [1.0] + [0.0] * 15},
+                           payload={"state": "NY", "section_id": "FCT/111", "chunk_id": "split-a", "parent_chunk_id": "parent-a"}),
+        models.PointStruct(id=2, vector={"dense": [0.0, 1.0] + [0.0] * 14},
+                           payload={"state": "NY", "section_id": "FCT/111", "chunk_id": "split-b", "parent_chunk_id": "parent-a"}),
+    ])
+    service = SearchService(client=client, collection="legacy-siblings", encoder=FixtureEncoder())
+    cache = {}
+    payload = {"state": "NY", "section_id": "FCT/111", "law_id": "", "version_eligibility": ""}
+    assert service._current_version(payload, __import__("datetime").date(2026, 12, 8))
+    assert not service._legacy_ambiguous(payload, cache)
+    client.upload_points("legacy-siblings", points=[
+        models.PointStruct(id=3, vector={"dense": [0.0, 0.0, 1.0] + [0.0] * 13},
+                           payload={"state": "NY", "section_id": "FCT/111", "chunk_id": "other", "parent_chunk_id": "parent-b"}),
+    ])
+    assert service._legacy_ambiguous(payload, {})
+    client.close()
+
+
 def test_legacy_duplicate_versions_are_removed_from_search_results(tmp_path):
     from qdrant_client import models
 

@@ -29,12 +29,13 @@ if _scorer_spec is None or _scorer_spec.loader is None:
 _scorer = importlib.util.module_from_spec(_scorer_spec)
 _scorer_spec.loader.exec_module(_scorer)
 citation_key, eligible, fts_query = _scorer.citation_key, _scorer.eligible, _scorer.fts_query
+section_version_key = _scorer.section_version_key
 
 MODEL_DIR = Path(__file__).resolve().parent / "model"
 REPO = "cross-encoder/ms-marco-MiniLM-L6-v2"
 REVISION = "bab1d768960f343dc81780b948130b6d5f253594"
 MODEL_SHA256 = "c80a8b34256ea453093d612e3ac48d3d965a0c0a48c7906709af8b8e28461bf9"
-BM25 = "bm25(f," + ",".join(["0"] * 12 + ["4", "2", "1"]) + ")"
+BM25 = "bm25(f," + ",".join(["0"] * 14 + ["4", "2", "1"]) + ")"
 
 
 def sha256(path: Path) -> str:
@@ -51,8 +52,8 @@ def _read_jsonl(path: Path) -> list[dict]:
 
 def _build_index(db: sqlite3.Connection, corpus: Path) -> tuple[dict[tuple, int], float]:
     started = time.perf_counter()
-    variants: dict[tuple, int] = defaultdict(int)
-    db.execute("CREATE VIRTUAL TABLE f USING fts5(chunk_index UNINDEXED, chunk_id UNINDEXED, state UNINDEXED, domain UNINDEXED, status UNINDEXED, version_eligibility UNINDEXED, effective_from UNINDEXED, effective_date UNINDEXED, version_verified_from UNINDEXED, effective_to UNINDEXED, section_id UNINDEXED, law_id UNINDEXED, citation, heading, body, tokenize='unicode61')")
+    version_sources: dict[tuple, set[str]] = defaultdict(set)
+    db.execute("CREATE VIRTUAL TABLE f USING fts5(chunk_index UNINDEXED, chunk_id UNINDEXED, parent_chunk_id UNINDEXED, layer UNINDEXED, state UNINDEXED, domain UNINDEXED, status UNINDEXED, version_eligibility UNINDEXED, effective_from UNINDEXED, effective_date UNINDEXED, version_verified_from UNINDEXED, effective_to UNINDEXED, section_id UNINDEXED, law_id UNINDEXED, citation, heading, body, tokenize='unicode61')")
     values = []
     count = 0
     with corpus.open("r", encoding="utf-8") as stream:
@@ -61,23 +62,25 @@ def _build_index(db: sqlite3.Connection, corpus: Path) -> tuple[dict[tuple, int]
                 continue
             row = json.loads(line)
             if row.get("section_id"):
-                variants[(row.get("state"), row.get("law_id"), row.get("section_id"))] += 1
+                source_id = row.get("parent_chunk_id") or row.get("chunk_id") or f"row:{index}"
+                version_sources[section_version_key(row)].add(str(source_id))
             text = row.get("text", "")
             heading, sep, body = text.partition("\n")
             if not sep:
                 heading, body = "", text
-            values.append((index, row.get("chunk_id", ""), row.get("state", ""), row.get("domain", ""),
+            values.append((index, row.get("chunk_id", ""), row.get("parent_chunk_id", ""), row.get("layer", ""), row.get("state", ""), row.get("domain", ""),
                            row.get("status", ""), row.get("version_eligibility", ""), row.get("effective_from", ""),
                            row.get("effective_date", ""), row.get("version_verified_from", ""), row.get("effective_to", ""),
                            row.get("section_id", ""), row.get("law_id", ""), row.get("citation", ""), heading, body))
             if len(values) >= 500:
-                db.executemany("INSERT INTO f VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", values)
+                db.executemany("INSERT INTO f VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", values)
                 count += len(values)
                 values.clear()
     if values:
-        db.executemany("INSERT INTO f VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", values)
+        db.executemany("INSERT INTO f VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", values)
         count += len(values)
     db.commit()
+    variants = {key: len(source_ids) for key, source_ids in version_sources.items()}
     return {"variants": variants, "corpus_rows": count}, time.perf_counter() - started
 
 
@@ -88,12 +91,13 @@ def _retrieve(db: sqlite3.Connection, variants: dict[tuple, int], query: str,
         return []
     candidates, seen_chunk_ids = [], set()
     for values in db.execute(
-        f"SELECT chunk_id,state,domain,status,version_eligibility,effective_from,effective_date,version_verified_from,effective_to,section_id,law_id,citation,heading,body FROM f WHERE f MATCH ? AND state IN ('NY','federal') AND domain IN (?, 'both') ORDER BY {BM25}",
+        f"SELECT chunk_id,parent_chunk_id,layer,state,domain,status,version_eligibility,effective_from,effective_date,version_verified_from,effective_to,section_id,law_id,citation,heading,body FROM f WHERE f MATCH ? AND state IN ('NY','federal') AND domain IN (?, 'both') ORDER BY {BM25}",
         (query_text, domain),
     ):
-        (chunk_id, state, row_domain, status, version_eligibility, effective_from, effective_date,
+        (chunk_id, parent_chunk_id, layer, state, row_domain, status, version_eligibility, effective_from, effective_date,
          version_verified_from, effective_to, section_id, law_id, citation, heading, body) = values
-        row = {"chunk_id": chunk_id, "state": state, "domain": row_domain, "status": status,
+        row = {"chunk_id": chunk_id, "parent_chunk_id": parent_chunk_id or None, "layer": layer,
+               "state": state, "domain": row_domain, "status": status,
                "version_eligibility": version_eligibility, "effective_from": effective_from,
                "effective_date": effective_date, "version_verified_from": version_verified_from,
                "effective_to": effective_to, "section_id": section_id, "law_id": law_id,

@@ -11,7 +11,7 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
-from score_ny_expansion import ROOT, citation_key, eligible, fts_query
+from score_ny_expansion import ROOT, citation_key, eligible, fts_query, section_version_counts
 
 
 CASE_REQUEST = re.compile(r"\b(?:case(?:s)?|precedent(?:s)?|case\s+law|opinion(?:s)?|holding(?:s)?|court\s+decision(?:s)?|judicial\s+decision(?:s)?)\b", re.I)
@@ -34,10 +34,7 @@ def route(query: str) -> tuple[str, int, int]:
 def score(corpus: Path, gold_path: Path, as_of: date) -> dict:
     chunks = [json.loads(line) for line in corpus.read_text(encoding="utf-8").splitlines() if line.strip()]
     gold = [json.loads(line) for line in gold_path.read_text(encoding="utf-8").splitlines() if line.strip()]
-    variants: dict[tuple, int] = defaultdict(int)
-    for chunk in chunks:
-        if chunk.get("section_id"):
-            variants[(chunk.get("state"), chunk.get("law_id"), chunk.get("section_id"))] += 1
+    variants = section_version_counts(chunks)
     case_rows = [chunk for chunk in chunks if is_case(chunk)]
     authority_rows = [chunk for chunk in chunks if not is_case(chunk)]
     with tempfile.TemporaryDirectory(prefix="layered-case-fts5-") as tmp:
