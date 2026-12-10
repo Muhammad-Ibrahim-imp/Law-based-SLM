@@ -13,9 +13,18 @@ OUTPUT = ROOT / "data/legal_corpus/pending_official/reviewed_treatment_10_cards.
 # not a downloaded copy of the whole source page.
 EVIDENCE = {
     "Troxel v. Granville": {
-        "status": "unmatched_on_checked_sources",
-        "note": "No subsequent court-authored official opinion passage specifically applying, distinguishing, limiting, or reversing the card's third-party-visitation proposition was verified in this bounded check. The official United States Reports source for Troxel was checked; no treatment conclusion follows from silence.",
-        "checked": ["Official United States Reports, vol. 530", "Official Supreme Court opinion search results"],
+        "status": "applied",
+        "items": [{
+            "later_citation": "Matter of E.S. v P.D., 8 NY3d 150, 158–60 (2007)",
+            "decision_date": "2007-02-15", "court": "New York Court of Appeals",
+            "source_url": "https://www.nycourts.gov/reporter/3dseries/2007/2007_01336.htm",
+            "pinpoint": "8 NY3d at 158–60",
+            "classification": "applied_and_distinguished_on_statutory_facts",
+            "proposition": "The Court of Appeals applied Troxel's special-weight rule, upheld New York's narrower grandparent-visitation statute, and distinguished Troxel's broad Washington statute and application.",
+            "quote": "the court must accord at least some special weight to the parent's own determination",
+            "source_basis": "Official New York State Law Reporting Bureau opinion.",
+            "scope_note": "E.S. upheld Domestic Relations Law § 72 on its face and as applied in that record; it did not displace Troxel's case-specific due-process holding.",
+        }],
     },
     "Terry v. Ohio": {
         "status": "applied",
@@ -62,17 +71,27 @@ EVIDENCE = {
         "checked": ["Official New York Law Reporting Bureau decision and motions pages", "Exact reporter-citation search"],
     },
     "F.L. v J.M.": {
-        "status": "reversed_or_vacated",
+        "status": "reissued_merits_decision_anonymized",
         "items": [{
             "later_citation": "F.L. v J.M., 2022 NY Slip Op 05590, 209 AD3d 430 (1st Dept 2022)",
             "decision_date": "2022-10-06", "court": "Appellate Division, First Department",
             "source_url": "https://www.nycourts.gov/reporter/3dseries/2022/2022_05590.htm",
             "pinpoint": "209 AD3d at 430; NY Slip Op at *1",
-            "classification": "reversed_or_vacated",
-            "proposition": "The 2019 merits decision represented in the card was recalled and vacated; the card's merits statements are historical and should not be presented as operative precedent.",
-            "quote": "a prior published appellate decision that was later recalled and vacated",
-            "source_basis": "Official New York State Law Reporting Bureau opinion; the related 2019 official opinion itself records recall and vacatur of an earlier differently captioned decision, then reissues merits under initials.",
-            "scope_note": "This evidence establishes recall/vacatur of the 2019 decision. It does not adjudicate the merits anew or supply a substitute merits rule.",
+            "classification": "same_merits_reissued_under_initials",
+            "proposition": "The court expressly states it recalled the March full-name edition to protect privacy and reissued the same merits decision under the initials caption; the June 173 AD3d card is the anonymized merits reissue and remains the citable merits authority.",
+            "quote": "reissuing the same decision using only the parties' initials",
+            "source_basis": "Official New York State Law Reporting Bureau opinion.",
+            "scope_note": "The June 6, 2019 opinion (2019 NY Slip Op 04453, 173 AD3d 428) itself says its simultaneous order recalled and vacated only the March 5, 2019 decision (170 AD3d 409). This is caption/anonymity replacement, not merits reversal or vacatur.",
+        }, {
+            "later_citation": "F.L. v J.M., 2019 NY Slip Op 04453, 173 AD3d 428 (1st Dept 2019)",
+            "decision_date": "2019-06-06", "court": "Appellate Division, First Department",
+            "source_url": "https://www.nycourts.gov/reporter/3dseries/2019/2019_04453.htm",
+            "pinpoint": "173 AD3d at 428–430; final paragraph",
+            "classification": "reissued_merits_and_recalled_superseded_caption",
+            "proposition": "The June 6 opinion contains the merits and identifies the exact superseded edition: the March 5 decision reported at 170 AD3d 409.",
+            "quote": "entered herein on March 5, 2019 (170 AD3d 409) is hereby recalled and vacated",
+            "source_basis": "Official New York State Law Reporting Bureau opinion; simultaneous anonymized reissue order is 2019 NY Slip Op 71984(U).",
+            "scope_note": "Only the earlier March full-name edition is recalled. Do not suppress the June anonymized 173 AD3d 428 card.",
         }],
     },
     "Matter of L.S. (Diana A.)": {
@@ -164,10 +183,10 @@ for card in cards:
     })
 
 doc = {
-    "ledger_version": "1.0",
+    "ledger_version": "1.1",
     "purpose": "Verified subsequent-treatment evidence for the ten historical opinion cards; this ledger does not change the cards or warrant current good-law status.",
     "candidate_path": INPUT.relative_to(ROOT).as_posix(),
-    "candidate_sha256": sha(INPUT.read_bytes().decode("utf-8")),
+    "candidate_sha256": hashlib.sha256(INPUT.read_bytes()).hexdigest(),
     "candidate_opinion_card_count": len(cards),
     "quote_hash_method": "SHA-256 of exact UTF-8 quote string recorded in each treatment item; source page/PDF is linked separately. It is not a hash of the whole source document.",
     "search_cutoff_date": "2026-12-09",

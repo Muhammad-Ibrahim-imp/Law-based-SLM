@@ -1,5 +1,5 @@
 {
-  "ledger_version": "1.0",
+  "ledger_version": "1.1",
   "purpose": "Verified subsequent-treatment evidence for the ten historical opinion cards; this ledger does not change the cards or warrant current good-law status.",
   "candidate_path": "data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl",
   "candidate_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
@@ -11,13 +11,25 @@
       "card_id": "c35ea274a84d16e5dddbdac1b7a5897457576a460732d2a2a5179c38f2a62140",
       "card_citation": "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
       "card_content_hash": "7527e7385192be8eedb0a291ce8d8474703cfcc55258ae2145b04440c6c98e13",
-      "verified_treatment_status": "unmatched_on_checked_sources",
-      "treatments": [],
-      "bounded_search_note": "No subsequent court-authored official opinion passage specifically applying, distinguishing, limiting, or reversing the card's third-party-visitation proposition was verified in this bounded check. The official United States Reports source for Troxel was checked; no treatment conclusion follows from silence.",
-      "checked_source_scopes": [
-        "Official United States Reports, vol. 530",
-        "Official Supreme Court opinion search results"
-      ]
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "Matter of E.S. v P.D., 8 NY3d 150, 158–60 (2007)",
+          "decision_date": "2007-02-15",
+          "court": "New York Court of Appeals",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2007/2007_01336.htm",
+          "pinpoint": "8 NY3d at 158–60",
+          "classification": "applied_and_distinguished_on_statutory_facts",
+          "proposition": "The Court of Appeals applied Troxel's special-weight rule, upheld New York's narrower grandparent-visitation statute, and distinguished Troxel's broad Washington statute and application.",
+          "quote": "the court must accord at least some special weight to the parent's own determination",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "E.S. upheld Domestic Relations Law § 72 on its face and as applied in that record; it did not displace Troxel's case-specific due-process holding.",
+          "evidence_text_sha256": "f6f79c740b482bf08925c871ce35a6cf0293f37a3de349e56cc423762e051d9c",
+          "quote_word_count": 14
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
     },
     {
       "card_id": "3033c82c6bff3e97ba46574ed460c5581313c71099da368af61a9fd210c3dd0a",
@@ -104,7 +116,7 @@
       "card_id": "6b1e65592ea192d44a17d415e1e3273d602218b20b6241f1b437a6fcb18032cc",
       "card_citation": "F.L. v J.M., 173 AD3d 428, 429 (2019)",
       "card_content_hash": "225978288b8450f22c688a03257dcf329afdb53bb1663e505544e3f0da49d4d3",
-      "verified_treatment_status": "reversed_or_vacated",
+      "verified_treatment_status": "reissued_merits_decision_anonymized",
       "treatments": [
         {
           "later_citation": "F.L. v J.M., 2022 NY Slip Op 05590, 209 AD3d 430 (1st Dept 2022)",
@@ -112,13 +124,27 @@
           "court": "Appellate Division, First Department",
           "source_url": "https://www.nycourts.gov/reporter/3dseries/2022/2022_05590.htm",
           "pinpoint": "209 AD3d at 430; NY Slip Op at *1",
-          "classification": "reversed_or_vacated",
-          "proposition": "The 2019 merits decision represented in the card was recalled and vacated; the card's merits statements are historical and should not be presented as operative precedent.",
-          "quote": "a prior published appellate decision that was later recalled and vacated",
-          "source_basis": "Official New York State Law Reporting Bureau opinion; the related 2019 official opinion itself records recall and vacatur of an earlier differently captioned decision, then reissues merits under initials.",
-          "scope_note": "This evidence establishes recall/vacatur of the 2019 decision. It does not adjudicate the merits anew or supply a substitute merits rule.",
-          "evidence_text_sha256": "15d6c0e7fa6e8625e6c0b004e3b4cd9917548c4286fb5c489eaf68f17702ada6",
-          "quote_word_count": 11
+          "classification": "same_merits_reissued_under_initials",
+          "proposition": "The court expressly states it recalled the March full-name edition to protect privacy and reissued the same merits decision under the initials caption; the June 173 AD3d card is the anonymized merits reissue and remains the citable merits authority.",
+          "quote": "reissuing the same decision using only the parties' initials",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "The June 6, 2019 opinion (2019 NY Slip Op 04453, 173 AD3d 428) itself says its simultaneous order recalled and vacated only the March 5, 2019 decision (170 AD3d 409). This is caption/anonymity replacement, not merits reversal or vacatur.",
+          "evidence_text_sha256": "5992714bf6f9bad7806bc3b13d4f1bb5c3e973ee1492971ee3d7ed7ecccf5359",
+          "quote_word_count": 9
+        },
+        {
+          "later_citation": "F.L. v J.M., 2019 NY Slip Op 04453, 173 AD3d 428 (1st Dept 2019)",
+          "decision_date": "2019-06-06",
+          "court": "Appellate Division, First Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2019/2019_04453.htm",
+          "pinpoint": "173 AD3d at 428–430; final paragraph",
+          "classification": "reissued_merits_and_recalled_superseded_caption",
+          "proposition": "The June 6 opinion contains the merits and identifies the exact superseded edition: the March 5 decision reported at 170 AD3d 409.",
+          "quote": "entered herein on March 5, 2019 (170 AD3d 409) is hereby recalled and vacated",
+          "source_basis": "Official New York State Law Reporting Bureau opinion; simultaneous anonymized reissue order is 2019 NY Slip Op 71984(U).",
+          "scope_note": "Only the earlier March full-name edition is recalled. Do not suppress the June anonymized 173 AD3d 428 card.",
+          "evidence_text_sha256": "176eed71d5c6886211e37ccee8710d226a26c230fedd2f582ecd69911a4e348a",
+          "quote_word_count": 14
         }
       ],
       "bounded_search_note": null,
