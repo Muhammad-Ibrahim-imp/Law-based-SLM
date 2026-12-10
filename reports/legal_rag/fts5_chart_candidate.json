@@ -2,7 +2,7 @@
   "method": "standalone SQLite FTS5; OR terms; BM25 weights citation=4, heading=2, body=1",
   "not_searchservice_score": true,
   "corpus_path": "data\\legal_corpus\\pending_official\\cssa_2026\\parent_plus_chart_candidate.jsonl",
-  "corpus_sha256": "178b06a1cdc037396458e96c052021c3f83052c911e2b1be94d7f3d489f05f57",
+  "corpus_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
   "corpus_rows": 7871,
   "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
   "gold_rows": 200,

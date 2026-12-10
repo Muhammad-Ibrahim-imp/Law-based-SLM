@@ -3,7 +3,7 @@
   "source_url": "https://pseudo-childsupport.otda.ny.gov/pdfs/CSSA.pdf",
   "court_mirror_url": "https://www.nycourts.gov/LegacyPDFS/COURTS/8jd/erie/family/pdfs/CSSA2026.pdf",
   "version": "LDSS 4515 (Rev. 03/26), released 2026-03-01",
-  "retrieved_at_utc": "2026-12-10T00:51:08.547313+00:00",
+  "retrieved_at_utc": "2026-12-10T01:31:36.902804+00:00",
   "retrieved_at_local_date": "2026-12-09",
   "robots": {
     "otda": {
@@ -848,12 +848,12 @@
     "fact_file": "cssa_2026_facts.jsonl",
     "fact_records_including_thresholds": 1902,
     "table_rows": 1900,
-    "fact_file_sha256": "f186fedd2d987dd8efb31a8fa4802981925903aa3340219e9f9fae3cd71d83b8",
+    "fact_file_sha256": "bd956e04cea22fa4ad266fbc1e651ac9e4034659e22e0dba700862cc945636e3",
     "reader_file": "cssa_2026_reader_chunks.jsonl",
     "reader_chunks": 374,
     "reader_min_tokens": 328,
     "reader_max_tokens": 560,
-    "reader_file_sha256": "6cb2bb6afd06a2e3b7ebb9b25b84c4b053b04b316b051636af0afb8b215b74f4"
+    "reader_file_sha256": "cc396326b67ac30bedbcde7b125f56f34d6cf71c8580c60d3038a2d93428701c"
   },
   "status": "separate pending fact reader layer; not activated or merged into measured snapshots"
 }

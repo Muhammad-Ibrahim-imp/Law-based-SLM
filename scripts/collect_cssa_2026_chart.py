@@ -133,7 +133,7 @@ def extract(tokenizer) -> tuple[list[dict], dict]:
         raise ValueError(f"threshold and worksheet reader chunk token count {intro_token_count} outside 300–600")
     reader_chunks.append({
         "chunk_id": "ny-cssa-chart-2026-front-matter",
-        "state": "NY", "domain": "family", "layer": "figures", "doc_type": "figures",
+        "state": "NY", "domain": "family", "layer": "guides", "doc_type": "figures",
         "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
         "heading": "2026 CSSA chart thresholds, percentages, worksheet, and calculation notes",
         "text": intro_text, "token_count": intro_token_count,
@@ -194,7 +194,7 @@ def extract(tokenizer) -> tuple[list[dict], dict]:
             end_income = page_rows[start_row + len(group) - 1]["income_thru_usd"]
             reader_chunks.append({
                 "chunk_id": f"ny-cssa-chart-2026-page-{page_number}-part-{part}",
-                "state": "NY", "domain": "family", "layer": "figures", "doc_type": "figures",
+                "state": "NY", "domain": "family", "layer": "guides", "doc_type": "figures",
                 "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
                 "heading": f"2026 annual child support obligation amounts, ${start_income:,}–${end_income:,}",
                 "text": text, "token_count": token_count,
@@ -237,10 +237,17 @@ def main() -> None:
     retrieved_at = datetime.now(timezone.utc).isoformat()
     reuse_note = "Official OTDA chart; no explicit reuse license identified. Reader text contains factual values and neutral calculation notes only; no chart prose/layout reproduced."
     for row in records + reader_chunks:
+        row["retrieved_at"] = retrieved_at
         row["retrieved_at_utc"] = retrieved_at
         row["snapshot_retrieved_at"] = retrieved_at
         row["snapshot_manifest"] = "manifest.json"
         row["licence"] = reuse_note
+        row["jurisdiction"] = "NY"
+        row["court_or_level"] = "New York State Office of Temporary and Disability Assistance (administrative source)"
+        row["authority_level"] = "state administrative guidance"
+        row["cited_statutes"] = ["N.Y. Fam. Ct. Act § 413"]
+        if row.get("text"):
+            row["content_hash"] = sha256(row["text"].encode("utf-8"))
     PACKAGE.mkdir(parents=True, exist_ok=True)
     robot_dir = PACKAGE / "source_checks"
     robot_dir.mkdir(parents=True, exist_ok=True)

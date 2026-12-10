@@ -1,5 +1,8 @@
 {
-  "diagnostic": "three out-of-benchmark direct FTS5 lookups against parent plus staged chart; no model call or promotion",
+  "diagnostic": "three out-of-benchmark structured-input FTS5 lookups against parent plus staged chart; inputs are income band and child count only; expected amounts are asserted after retrieval; no model call or promotion",
+  "lookup_type": "structured_input_fts5_not_natural_language_fts",
+  "corpus_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+  "expected_amount_asserted_after_retrieval": true,
   "as_of": "2026-12-08",
   "table_bands": 1900,
   "bands_at_or_above_193000": 70,

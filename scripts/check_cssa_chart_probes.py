@@ -1,8 +1,13 @@
-"""Run three out-of-benchmark, exact-FTS lookups against the staged CSSA reader layer."""
+"""Run structured-input FTS lookups against the staged CSSA reader layer.
+
+Queries contain only the income band and child count. The expected amount is
+checked only after retrieval and independently against the official PDF.
+"""
 from __future__ import annotations
 
 import json
 import importlib.util
+import hashlib
 import re
 import sqlite3
 from datetime import date
@@ -79,8 +84,8 @@ def main() -> None:
         end = target["income_thru_usd"]
         amount = target["obligation_by_child_count_usd"][str(children)]
         range_phrase = f"income {fts_number(start)} {fts_number(end)}"
-        amount_phrase = f"{children} child{'ren' if children != 1 else ''} {fts_number(amount)}"
-        terms = f'body : "{range_phrase}" AND body : "{amount_phrase}"'
+        child_phrase = f"{children} child{'ren' if children != 1 else ''}"
+        terms = f'body : "{range_phrase}" AND body : "{child_phrase}"'
         found = []
         for result in db.execute("SELECT rowid FROM f WHERE f MATCH ? AND state IN ('NY','federal') AND domain IN ('family','both') ORDER BY bm25(f,4.0,2.0,1.0) LIMIT 1000", (terms,)):
             row = corpus[result[0] - 1]
@@ -113,7 +118,10 @@ def main() -> None:
                         "not_a_case_specific_order": "not an individual court order" in exact_hit["text"],
                         "above_193000_discretion_note": "allowed but not required" in exact_hit["text"]})
     db.close()
-    report = {"diagnostic": "three out-of-benchmark direct FTS5 lookups against parent plus staged chart; no model call or promotion",
+    report = {"diagnostic": "three out-of-benchmark structured-input FTS5 lookups against parent plus staged chart; inputs are income band and child count only; expected amounts are asserted after retrieval; no model call or promotion",
+              "lookup_type": "structured_input_fts5_not_natural_language_fts",
+              "corpus_sha256": hashlib.sha256(CORPUS.read_bytes()).hexdigest(),
+              "expected_amount_asserted_after_retrieval": True,
               "as_of": AS_OF.isoformat(), "table_bands": len(bands), "bands_at_or_above_193000": sum(r["income_from_usd"] >= 193000 for r in bands),
               "reader_chunk_count": len(reader_rows), "reader_tokenizer_sha256": reader_rows[0]["token_count_method"].split(":",1)[1],
               "reader_min_tokens": min(token_counts), "reader_max_tokens": max(token_counts),
