@@ -66,9 +66,18 @@ EVIDENCE = {
         }],
     },
     "People v Anonymous": {
-        "status": "unmatched_on_checked_sources",
-        "note": "No later official merits opinion expressly citing this anonymized 158 AD3d decision was verified in the bounded search. A Court of Appeals leave-denial record was found, but it is not subsequent merits treatment and is not classified as such.",
-        "checked": ["Official New York Law Reporting Bureau decision and motions pages", "Exact reporter-citation search"],
+        "status": "applied",
+        "items": [{
+            "later_citation": "People v Hernandez, 2023 NY Slip Op 00503, 213 AD3d 425 (1st Dept 2023)",
+            "decision_date": "2023-02-02", "court": "Appellate Division, First Department",
+            "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_00503.htm",
+            "pinpoint": "213 AD3d at 425; NY Slip Op at *2",
+            "classification": "applied",
+            "proposition": "Hernandez cited Anonymous for the rule that a presentence incarceration period tolls the predicate-felony lookback period.",
+            "quote": "A presentence period of incarceration on his 1991 conviction tolled the 10-year lookback period",
+            "source_basis": "Official New York State Law Reporting Bureau opinion.",
+            "scope_note": "Hernandez applies the lookback tolling rule and cites Anonymous; it does not revisit Anonymous's assumed-without-deciding constitutional question.",
+        }],
     },
     "F.L. v J.M.": {
         "status": "reissued_merits_decision_anonymized",
@@ -109,9 +118,18 @@ EVIDENCE = {
         }],
     },
     "People v Romualdo": {
-        "status": "unmatched_on_checked_sources",
-        "note": "No later official court-authored opinion passage specifically applying, distinguishing, limiting, or reversing the card's evidentiary inference proposition was verified in this bounded exact-citation check. This is not a no-treatment or good-law finding.",
-        "checked": ["Official New York Law Reporting Bureau decision", "Exact citation searches in official reporter pages"],
+        "status": "applied_on_remittitur",
+        "items": [{
+            "later_citation": "People v Romualdo, 2023 NY Slip Op 01806, 215 AD3d 692 (2d Dept 2023)",
+            "decision_date": "2023-04-05", "court": "Appellate Division, Second Department",
+            "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_01806.htm",
+            "pinpoint": "215 AD3d at 692; NY Slip Op at *1",
+            "classification": "applied_and_completed_remittitur",
+            "proposition": "The Second Department states that the Court of Appeals reversed its 2020 dismissal, remitted for a new weight determination, and on remittitur affirmed the conviction; it found legal sufficiency and that the guilty verdict was not against the weight of the evidence.",
+            "quote": "The evidence in this case was legally sufficient to establish the defendant's guilt",
+            "source_basis": "Official New York State Law Reporting Bureau opinion.",
+            "scope_note": "The 2021 Court of Appeals opinion is officially cited as 37 NY3d 1091 (not 1092); the frozen card's `37 NY3d 1092` is a pinpoint/citation error. Official reporter metadata for 2021 NY Slip Op 06430 identifies 37 NY3d 1091. This remittitur is the same case and explains that procedural relationship.",
+        }],
     },
     "People v Worley": {
         "status": "applied",

@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from tokenizers import Tokenizer
 from legal_rag.ingest import validate_chunk
+from tokenizers import Tokenizer
 
 CHART = ROOT / "data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl"
 SUPPLEMENT = ROOT / "data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_2b/reader_chunks.jsonl"
@@ -45,7 +45,6 @@ def main() -> None:
         raise ValueError(f"Pinned tokenizer mismatch: {tok_hash}")
     tokenizer = Tokenizer.from_file(str(TOKENIZER_PATH))
     tokenizer.no_padding(); tokenizer.no_truncation()
-
     for row in supplement:
         validate_chunk(row)
         if row.get("state") != "NY" or row.get("jurisdiction") != "NY":
@@ -62,6 +61,8 @@ def main() -> None:
             raise ValueError(f"Missing license or raw source provenance: {row['citation']}")
         if sha(row["text"].encode("utf-8")) != row.get("content_hash"):
             raise ValueError(f"Reader chunk content hash mismatch: {row['citation']}")
+        if row.get("token_count_method") != f"tokenizer.json sha256:{tok_hash}":
+            raise ValueError(f"Supplement token-count provenance mismatch: {row['citation']}")
         if len(tokenizer.encode(row["text"], add_special_tokens=False).ids) != row.get("token_count"):
             raise ValueError(f"Pinned tokenizer count mismatch: {row['citation']}")
         if row["token_count"] > 600:

@@ -104,13 +104,25 @@
       "card_id": "e29586afa99f546100cdc1cc844e2335c661fe2257dc38076a23ea20c42a5293",
       "card_citation": "People v Anonymous, 158 AD3d 577, 578 (2018)",
       "card_content_hash": "4e12c7bdc05f54f2608018d781769ba72caa3ec591a24209c7db97c2779b64ab",
-      "verified_treatment_status": "unmatched_on_checked_sources",
-      "treatments": [],
-      "bounded_search_note": "No later official merits opinion expressly citing this anonymized 158 AD3d decision was verified in the bounded search. A Court of Appeals leave-denial record was found, but it is not subsequent merits treatment and is not classified as such.",
-      "checked_source_scopes": [
-        "Official New York Law Reporting Bureau decision and motions pages",
-        "Exact reporter-citation search"
-      ]
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "People v Hernandez, 2023 NY Slip Op 00503, 213 AD3d 425 (1st Dept 2023)",
+          "decision_date": "2023-02-02",
+          "court": "Appellate Division, First Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_00503.htm",
+          "pinpoint": "213 AD3d at 425; NY Slip Op at *2",
+          "classification": "applied",
+          "proposition": "Hernandez cited Anonymous for the rule that a presentence incarceration period tolls the predicate-felony lookback period.",
+          "quote": "A presentence period of incarceration on his 1991 conviction tolled the 10-year lookback period",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "Hernandez applies the lookback tolling rule and cites Anonymous; it does not revisit Anonymous's assumed-without-deciding constitutional question.",
+          "evidence_text_sha256": "4f0cb57f3658f43207605bf6747c42b1b0f927c4de8832c2de5a68db5cc92090",
+          "quote_word_count": 14
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
     },
     {
       "card_id": "6b1e65592ea192d44a17d415e1e3273d602218b20b6241f1b437a6fcb18032cc",
@@ -178,13 +190,25 @@
       "card_id": "9aceb2e1d544ae7f6c2b3114573bbe37ce8b1e4ba6fe06984b4ecc1389085fdf",
       "card_citation": "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
       "card_content_hash": "b565a439dc42561c6c6b354326e37604343e60aab4846a566c104daa89b34bc0",
-      "verified_treatment_status": "unmatched_on_checked_sources",
-      "treatments": [],
-      "bounded_search_note": "No later official court-authored opinion passage specifically applying, distinguishing, limiting, or reversing the card's evidentiary inference proposition was verified in this bounded exact-citation check. This is not a no-treatment or good-law finding.",
-      "checked_source_scopes": [
-        "Official New York Law Reporting Bureau decision",
-        "Exact citation searches in official reporter pages"
-      ]
+      "verified_treatment_status": "applied_on_remittitur",
+      "treatments": [
+        {
+          "later_citation": "People v Romualdo, 2023 NY Slip Op 01806, 215 AD3d 692 (2d Dept 2023)",
+          "decision_date": "2023-04-05",
+          "court": "Appellate Division, Second Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_01806.htm",
+          "pinpoint": "215 AD3d at 692; NY Slip Op at *1",
+          "classification": "applied_and_completed_remittitur",
+          "proposition": "The Second Department states that the Court of Appeals reversed its 2020 dismissal, remitted for a new weight determination, and on remittitur affirmed the conviction; it found legal sufficiency and that the guilty verdict was not against the weight of the evidence.",
+          "quote": "The evidence in this case was legally sufficient to establish the defendant's guilt",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "The 2021 Court of Appeals opinion is officially cited as 37 NY3d 1091 (not 1092); the frozen card's `37 NY3d 1092` is a pinpoint/citation error. Official reporter metadata for 2021 NY Slip Op 06430 identifies 37 NY3d 1091. This remittitur is the same case and explains that procedural relationship.",
+          "evidence_text_sha256": "e024d81e1746262db6024407738a0171290504639d54ad2d18409e844a5c7ff2",
+          "quote_word_count": 13
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
     },
     {
       "card_id": "1a5643524666b5aa1382b4ab704df6dd4003efb08e3558cc6dabb4e8640a9f7b",
