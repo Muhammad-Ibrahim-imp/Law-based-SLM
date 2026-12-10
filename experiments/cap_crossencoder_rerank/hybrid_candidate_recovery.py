@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import json
 import sqlite3
@@ -11,6 +12,7 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
+import numpy as np
 import onnxruntime as ort
 from tokenizers import Tokenizer
 
@@ -22,6 +24,75 @@ R = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(R)
 
 
+def load_cached_vectors(rows: list[dict], encoder, cache_path: Path) -> np.ndarray:
+    from legal_rag.search import _chunk_text
+
+    keys = [encoder._cache_key(_chunk_text(row)) for row in rows]
+    db = sqlite3.connect(f"file:{cache_path.resolve().as_posix()}?mode=ro", uri=True)
+    vectors: dict[str, list[float]] = {}
+    try:
+        for offset in range(0, len(keys), 500):
+            batch = list(dict.fromkeys(keys[offset:offset + 500]))
+            placeholders = ",".join("?" for _ in batch)
+            vectors.update({key: json.loads(value) for key, value in db.execute(
+                f"SELECT key,vector FROM embeddings WHERE key IN ({placeholders})", batch)})
+    finally:
+        db.close()
+    missing = [key for key in keys if key not in vectors]
+    if missing:
+        raise ValueError(f"embedding cache misses {len(missing)} of {len(keys)} corpus rows")
+    matrix = np.asarray([vectors[key] for key in keys], dtype=np.float32)
+    norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+    return matrix / np.maximum(norms, 1e-12)
+
+
+def normalized_queries(vectors: list[list[float]]) -> np.ndarray:
+    matrix = np.asarray(vectors, dtype=np.float32)
+    return matrix / np.maximum(np.linalg.norm(matrix, axis=1, keepdims=True), 1e-12)
+
+
+def load_score_cache(path: Path, tokenizer_sha256: str) -> dict[str, float]:
+    if not path.is_file():
+        return {}
+    cached = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        if (row.get("model_revision") == R.REVISION and row.get("model_sha256") == R.MODEL_SHA256
+                and row.get("tokenizer_sha256") == tokenizer_sha256):
+            cached[row["input_key"]] = float(row["score"])
+    return cached
+
+
+def passage(row: dict) -> str:
+    return f"{row.get('citation', '')}\n{row.get('text', '')}"
+
+
+def input_key(query: str, passage_text: str, tokenizer_sha256: str) -> str:
+    value = f"{R.REVISION}\n{R.MODEL_SHA256}\n{tokenizer_sha256}\n{query}\n{passage_text}"
+    return hashlib.sha256(value.encode("utf-8")).hexdigest()
+
+
+def run_onnx(session, tokenizer, pairs: list[tuple[str, str, str]], batch_size: int):
+    scores, encode_seconds, model_seconds = {}, 0.0, 0.0
+    input_names = {value.name for value in session.get_inputs()}
+    for start in range(0, len(pairs), batch_size):
+        batch = pairs[start:start + batch_size]
+        began = time.perf_counter()
+        encoded = tokenizer.encode_batch([(query, text) for _, query, text in batch])
+        encode_seconds += time.perf_counter() - began
+        feed = {"input_ids": np.asarray([item.ids for item in encoded], dtype=np.int64),
+                "attention_mask": np.asarray([item.attention_mask for item in encoded], dtype=np.int64)}
+        if "token_type_ids" in input_names:
+            feed["token_type_ids"] = np.asarray([item.type_ids for item in encoded], dtype=np.int64)
+        began = time.perf_counter()
+        logits = session.run(None, feed)[0].reshape(-1)
+        model_seconds += time.perf_counter() - began
+        scores.update((entry[0], float(value)) for entry, value in zip(batch, logits))
+    return scores, encode_seconds, model_seconds
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=ROOT / "production-data/eligibility-fix-candidate-qdrant/manifests")
@@ -30,6 +101,7 @@ def main() -> None:
     parser.add_argument("--cache", type=Path, default=ROOT / "experiments/cap_crossencoder_rerank/cache/authority_quota_scores.jsonl")
     parser.add_argument("--output", type=Path, default=ROOT / "reports/legal_rag/cap_hybrid_candidate_recovery.json")
     parser.add_argument("--as-of", type=date.fromisoformat, default=date(2026, 12, 8))
+    parser.add_argument("--skip-rerank", action="store_true", help="write candidate coverage/parity without running the ONNX model")
     args = parser.parse_args()
 
     manifests = sorted(args.manifest.glob("*.json"))
@@ -60,65 +132,102 @@ def main() -> None:
         db.close()
     fts_seconds = time.perf_counter() - index_started
 
-    from qdrant_client import models
     from legal_rag.search import OllamaEmbeddingEncoder, SearchService
     encoder = OllamaEmbeddingEncoder(model=manifest["model"], revision=manifest["model_digest"],
                                      cache_path=manifest["embedding_cache"])
     url = manifest.get("qdrant_url")
     service = SearchService(path=None if url else manifest["qdrant_path"], url=url,
                             collection=manifest["snapshot"], encoder=encoder)
-    dense_pools: dict[str, list[dict]] = {}
     dense_started = time.perf_counter()
+    vectors = load_cached_vectors(corpus_rows, encoder, Path(manifest["embedding_cache"]))
+    query_vectors = normalized_queries(encoder.encode_many([item["query"] for item in gold]))
+    section_versions = R._scorer.section_version_counts(corpus_rows)
+    eligible = []
+    for row in corpus_rows:
+        if (row.get("state") not in {"NY", "federal"}
+                or row.get("status") in {"repealed", "overruled"}
+                or row.get("layer") in {"opinions", "case_opinion_excerpt", "cases"}
+                or not SearchService._current_version(row, args.as_of)):
+            eligible.append(False)
+            continue
+        if row.get("state") == "NY" and row.get("section_id") and not row.get("version_eligibility"):
+            key = R._scorer.section_version_key(row)
+            if not key[1] or section_versions.get(key, 0) > 1:
+                eligible.append(False)
+                continue
+        eligible.append(True)
+    eligible_indices = np.asarray([index for index, ok in enumerate(eligible) if ok], dtype=np.int32)
+    corpus_ids = np.asarray([str(row.get("chunk_id", "")) for row in corpus_rows], dtype=object)
+    dense_pools: dict[str, list[dict]] = {}
+    parity_rows = []
     try:
-        query_vectors = encoder.encode_many([item["query"] for item in gold])
-        for item, vector in zip(gold, query_vectors):
-            filt = models.Filter(must=[
-                models.FieldCondition(key="state", match=models.MatchAny(any=["NY", "federal"])),
-                models.FieldCondition(key="domain", match=models.MatchAny(any=[item["domain"], "both"]))],
-                must_not=[models.FieldCondition(key="status", match=models.MatchAny(any=["repealed", "overruled"])),
-                    models.FieldCondition(key="version_eligibility", match=models.MatchAny(any=["ineligible", "uncertain", "ambiguous"])),
-                    models.FieldCondition(key="effective_from", range=models.DatetimeRange(gt=args.as_of)),
-                    models.FieldCondition(key="effective_date", range=models.DatetimeRange(gt=args.as_of)),
-                    models.FieldCondition(key="version_verified_from", range=models.DatetimeRange(gt=args.as_of)),
-                    models.FieldCondition(key="effective_to", range=models.DatetimeRange(lte=args.as_of))])
-            result = service.client.query_points(collection_name=manifest["snapshot"], query=vector,
-                                                 using="dense", query_filter=filt, limit=320, with_payload=True)
-            selected, seen, legacy_cache = [], set(), {}
-            for point in result.points:
-                row = point.payload or {}
-                if (not service._current_version(row, args.as_of)
-                        or service._legacy_ambiguous(row, legacy_cache)
-                        or row.get("state") not in {"NY", "federal"}
-                        or row.get("domain") not in {item["domain"], "both"}):
-                    continue
-                if row.get("layer") in {"opinions", "case_opinion_excerpt", "cases"}:
-                    continue
+        for qindex, (item, query_vector) in enumerate(zip(gold, query_vectors)):
+            domain_indices = np.asarray([index for index in eligible_indices
+                if corpus_rows[int(index)].get("domain") in {item["domain"], "both"}], dtype=np.int32)
+            scores = vectors[domain_indices] @ query_vector
+            ordering = np.lexsort((corpus_ids[domain_indices], -scores))
+            selected, seen = [], set()
+            for position in ordering:
+                row_index = int(domain_indices[int(position)])
+                row = dict(corpus_rows[row_index])
                 key = R.citation_key(row.get("citation", ""))
-                if key and key not in seen:
-                    seen.add(key)
-                    selected.append(row)
+                if not key or key in seen:
+                    continue
+                seen.add(key)
+                row["dense_score"] = float(scores[int(position)])
+                selected.append(row)
                 if len(selected) == 80:
                     break
             dense_pools[item["id"]] = selected
+
+            # Check exact-vector parity against Qdrant on the first five
+            # queries; later queries use the measured vectorized dot product.
+            if qindex < 5:
+                from qdrant_client import models
+                filt = models.Filter(must=[
+                    models.FieldCondition(key="state", match=models.MatchAny(any=["NY", "federal"])),
+                    models.FieldCondition(key="domain", match=models.MatchAny(any=[item["domain"], "both"]))],
+                    must_not=[models.FieldCondition(key="status", match=models.MatchAny(any=["repealed", "overruled"])),
+                        models.FieldCondition(key="version_eligibility", match=models.MatchAny(any=["ineligible", "uncertain", "ambiguous"])),
+                        models.FieldCondition(key="effective_from", range=models.DatetimeRange(gt=args.as_of)),
+                        models.FieldCondition(key="effective_date", range=models.DatetimeRange(gt=args.as_of)),
+                        models.FieldCondition(key="version_verified_from", range=models.DatetimeRange(gt=args.as_of)),
+                        models.FieldCondition(key="effective_to", range=models.DatetimeRange(lte=args.as_of))])
+                qresult = service.client.query_points(collection_name=manifest["snapshot"], query=query_vector.tolist(),
+                                                       using="dense", query_filter=filt, limit=320, with_payload=True)
+                qrows, qseen = [], set()
+                for point in qresult.points:
+                    payload = point.payload or {}
+                    citation = R.citation_key(payload.get("citation", ""))
+                    if (not citation or citation in qseen or not SearchService._current_version(payload, args.as_of)
+                            or payload.get("layer") in {"opinions", "case_opinion_excerpt", "cases"}):
+                        continue
+                    if payload.get("state") == "NY" and payload.get("section_id") and not payload.get("version_eligibility"):
+                        version_key = R._scorer.section_version_key(payload)
+                        if not version_key[1] or section_versions.get(version_key, 0) > 1:
+                            continue
+                    qseen.add(citation)
+                    qrows.append((str(payload.get("chunk_id", point.id)), float(point.score)))
+                    if len(qrows) == 80:
+                        break
+                vector_rows = [(str(row.get("chunk_id", "")), float(row["dense_score"])) for row in selected]
+                vector_ids = [row[0] for row in vector_rows]
+                qids = [row[0] for row in qrows]
+                common = set(vector_ids) & set(qids)
+                diff = {row[0]: row[1] for row in qrows}
+                parity_rows.append({"id": item["id"], "vectorized_count": len(vector_rows), "qdrant_count": len(qrows),
+                    "same_top80_ids": vector_ids == qids,
+                    "id_overlap": len(common) / max(1, len(set(vector_ids) | set(qids))),
+                    "max_abs_score_delta_on_common_ids": max((abs(score - diff[chunk_id]) for chunk_id, score in vector_rows if chunk_id in diff), default=0.0)})
     finally:
         service.client.close()
     dense_seconds = time.perf_counter() - dense_started
 
-    mean_coverage = sum(row["candidate_recall_at_160"] for row in results) / len(results)
-    gate_passed = mean_coverage >= 0.9
-    cache = R._load_score_cache(args.cache.resolve())
+    tokenizer_path = R.MODEL_DIR / "tokenizer.json"
+    tokenizer_hash = R.sha256(tokenizer_path)
+    cache = load_score_cache(args.cache.resolve(), tokenizer_hash)
     model_seconds = encode_seconds = model_wall = 0.0
     new_pairs = []
-    if gate_passed:
-        model_path, tokenizer_path = R.MODEL_DIR / "model_quint8_avx2.onnx", R.MODEL_DIR / "tokenizer.json"
-        options = ort.SessionOptions()
-        options.intra_op_num_threads = 4
-        options.inter_op_num_threads = 1
-        options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
-        session = ort.InferenceSession(str(model_path), sess_options=options, providers=["CPUExecutionProvider"])
-        tokenizer = Tokenizer.from_file(str(tokenizer_path))
-        tokenizer.enable_truncation(max_length=512, strategy="longest_first")
-        tokenizer.enable_padding(direction="right", pad_id=0, pad_token="[PAD]")
 
     results, score_records = [], {}
     for item in gold:
@@ -144,8 +253,8 @@ def main() -> None:
         candidate_top5 = len(gold_keys & {R.citation_key(x["row"].get("citation", "")) for x in candidates[:5]}) / len(gold_keys)
         for candidate in candidates:
             row = candidate["row"]
-            text = R.passage(row)
-            pair_key = R.input_key(item["query"], text)
+            text = passage(row)
+            pair_key = input_key(item["query"], text, tokenizer_hash)
             score_records[pair_key] = (item["query"], text, row)
         result = {"id": item["id"], "fts_count": len(fts), "dense_count": len(dense),
                   "fts_recall_at_80": len(gold_keys & fts_keys) / len(gold_keys),
@@ -155,12 +264,27 @@ def main() -> None:
                   "candidate_citations": [x["row"].get("citation", "") for x in candidates]}
         results.append(result)
 
-    if gate_passed:
-        new_pairs = [(key, query, text) for key, (query, text, _) in score_records.items() if key not in cache]
-        model_started = time.perf_counter()
-        scores, encode_seconds, model_seconds = R._run_onnx(session, tokenizer, new_pairs, batch_size=64)
-        cache.update(scores)
-        model_wall = time.perf_counter() - model_started
+    mean_coverage = sum(row["candidate_recall_at_160"] for row in results) / len(results)
+    gate_passed = mean_coverage >= 0.9
+    rerank_enabled = gate_passed and not args.skip_rerank
+    new_pairs = [(key, query, text) for key, (query, text, _) in score_records.items() if key not in cache]
+    if rerank_enabled:
+        if new_pairs:
+            model_path = R.MODEL_DIR / "model_quint8_avx2.onnx"
+            options = ort.SessionOptions()
+            options.intra_op_num_threads = 4
+            options.inter_op_num_threads = 1
+            options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
+            session = ort.InferenceSession(str(model_path), sess_options=options, providers=["CPUExecutionProvider"])
+            tokenizer = Tokenizer.from_file(str(tokenizer_path))
+            tokenizer.enable_truncation(max_length=512, strategy="longest_first")
+            tokenizer.enable_padding(direction="right", pad_id=0, pad_token="[PAD]")
+            model_started = time.perf_counter()
+            scores, encode_seconds, model_seconds = run_onnx(session, tokenizer, new_pairs, batch_size=64)
+            cache.update(scores)
+            model_wall = time.perf_counter() - model_started
+        else:
+            scores = {}
     else:
         scores = {}
     # Persist only newly scored, exact model inputs; these scores do not encode
@@ -169,13 +293,13 @@ def main() -> None:
         with args.cache.open("a", encoding="utf-8", newline="\n") as stream:
             for key, score in scores.items():
                 query, text, row = score_records[key]
-                stream.write(json.dumps({"input_key": key, "query_sha256": R.sha_bytes(query.encode()),
-                    "passage_sha256": R.sha_bytes(text.encode()), "score": score,
+                stream.write(json.dumps({"input_key": key, "query_sha256": hashlib.sha256(query.encode()).hexdigest(),
+                    "passage_sha256": hashlib.sha256(text.encode()).hexdigest(), "score": score,
                     "model_revision": R.REVISION, "model_sha256": R.MODEL_SHA256,
-                    "tokenizer_sha256": R.sha256(tokenizer_path), "chunk_id": row.get("chunk_id"),
+                    "tokenizer_sha256": tokenizer_hash, "chunk_id": row.get("chunk_id"),
                     "experiment": "hybrid_candidate_recovery"}, ensure_ascii=False) + "\n")
     for result, item in zip(results, gold):
-        if not gate_passed:
+        if not rerank_enabled:
             result["reranked_recall_at_5"] = None
             result["reranked_top_5"] = []
             continue
@@ -185,8 +309,10 @@ def main() -> None:
             key = R.citation_key(row.get("citation", "")); union.setdefault(key, {"row": row, "rrf": 0.0})["rrf"] += 1/(60+rank)
         for rank, row in enumerate(dense, 1):
             key = R.citation_key(row.get("citation", "")); union.setdefault(key, {"row": row, "rrf": 0.0})["rrf"] += 1/(60+rank)
-        ranked = sorted(union.values(), key=lambda x: (-cache[R.input_key(item["query"], R.passage(x["row"]))],
-                                                        R.citation_key(x["row"].get("citation", ""))))[:5]
+        shortlist = sorted(union.values(), key=lambda x: (-x["rrf"],
+                                                           R.citation_key(x["row"].get("citation", ""))))[:60]
+        ranked = sorted(shortlist, key=lambda x: (-cache[input_key(item["query"], passage(x["row"]), tokenizer_hash)],
+                                                   R.citation_key(x["row"].get("citation", ""))))[:5]
         gold_keys = {R.citation_key(value) for value in item["gold_citations"]}
         result["reranked_recall_at_5"] = len(gold_keys & {R.citation_key(x["row"].get("citation", "")) for x in ranked}) / len(gold_keys)
         result["reranked_top_5"] = [x["row"].get("citation", "") for x in ranked]
@@ -213,9 +339,12 @@ def main() -> None:
               "candidate_policy": {"pool_size_each": 80, "max_union": 160,
                   "authorities_distinct_by_citation": True, "cases_excluded": True,
                   "rrf_constant": 60, "rerank_shortlist": 60,
-                  "eligibility": "corrected distinct-parent NY section source and inferred law_id parity"},
+                  "eligibility": "corrected distinct-parent NY section source and inferred law_id parity",
+                  "dense_method": "exact cosine-equivalent dot product over normalized pinned embedding-cache vectors",
+                  "dense_qdrant_parity_sample": parity_rows},
               "metrics": metrics,
               "coverage_90_percent_gate_passed": gate_passed,
+              "rerank_skipped_by_flag": args.skip_rerank,
               "timings_seconds": {"fts_index_and_retrieval": fts_seconds, "dense_retrieval": dense_seconds,
                   "new_pair_count": len(new_pairs), "cached_pair_count": len(score_records)-len(new_pairs),
                   "tokenize": encode_seconds, "onnx": model_seconds, "rerank_wall": model_wall},
