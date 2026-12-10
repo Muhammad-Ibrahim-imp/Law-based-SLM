@@ -7,11 +7,14 @@ from urllib.request import urlopen
 
 from legal_rag.search import OllamaEmbeddingEncoder, SearchService
 
+ELIGIBILITY_REVISION = "distinct-parent-section-v1"
+
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--corpus", type=Path, default=Path("data/legal_corpus/chunks.jsonl"))
     parser.add_argument("--qdrant", type=Path, default=Path("production-data/legal-qdrant"))
+    parser.add_argument("--url", help="Build on a Qdrant server; --qdrant then stores the local manifest only")
     parser.add_argument("--cache", type=Path, default=Path("production-data/embedding-cache.sqlite3"))
     parser.add_argument("--model", default="nomic-embed-text")
     args = parser.parse_args()
@@ -27,8 +30,10 @@ def main():
     corpus_hash = hashlib.sha256(args.corpus.read_bytes()).hexdigest()
     encoder = OllamaEmbeddingEncoder(model=args.model, cache_path=str(args.cache), revision=model["digest"])
     preprocessing = encoder.preprocessing_revision
-    version = f"semantic-{args.model}-{model['digest'][:12]}-{preprocessing}-{corpus_hash[:12]}"
-    service = SearchService(path=str(args.qdrant), collection="legal_chunks", encoder=encoder)
+    # Snapshot identity includes payload interpretation rules so a prior
+    # collection built from the same corpus cannot mask eligibility changes.
+    version = f"semantic-{args.model}-{model['digest'][:12]}-{preprocessing}-{ELIGIBILITY_REVISION}-{corpus_hash[:12]}"
+    service = SearchService(path=None if args.url else str(args.qdrant), url=args.url, collection="legal_chunks", encoder=encoder)
     name = service._version_name(version)
     if name in {item.name for item in service.client.get_collections().collections}:
         count = service.client.count(name, exact=True).count
@@ -36,7 +41,10 @@ def main():
             manifest = {"snapshot": name, "chunks": count, "status": "already_built", "activated": False,
                         "qdrant_path": str(args.qdrant.resolve()), "embedding_cache": str(args.cache.resolve()),
                         "model": args.model, "model_digest": model["digest"],
-                        "preprocessing_revision": preprocessing, "corpus_sha256": corpus_hash}
+                        "preprocessing_revision": preprocessing, "eligibility_revision": ELIGIBILITY_REVISION,
+                        "corpus_sha256": corpus_hash}
+            if args.url:
+                manifest["qdrant_url"] = args.url
             _write_manifest(args.qdrant, name, manifest)
             print(json.dumps(manifest))
             return
@@ -48,7 +56,10 @@ def main():
                 "status": "built", "activated": False, "qdrant_path": str(args.qdrant.resolve()),
                 "embedding_cache": str(args.cache.resolve()), "model": args.model,
                 "model_digest": model["digest"], "preprocessing_revision": preprocessing,
+                "eligibility_revision": ELIGIBILITY_REVISION,
                 "corpus_sha256": corpus_hash}
+    if args.url:
+        manifest["qdrant_url"] = args.url
     _write_manifest(args.qdrant, name, manifest)
     print(json.dumps(manifest))
     service.client.close()
