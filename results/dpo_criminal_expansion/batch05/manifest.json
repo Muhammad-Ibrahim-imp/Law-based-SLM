@@ -1,0 +1,57 @@
+{
+  "author": "GPT-6.2 Sol",
+  "approved": 80,
+  "types": {
+    "authority": 31,
+    "false_premise_or_unsettled": 19,
+    "answerable": 20,
+    "missing_fact": 10
+  },
+  "states": {
+    "Iowa": 33,
+    "Minnesota": 17,
+    "Washington": 12,
+    "North Carolina": 18
+  },
+  "shards": {
+    "A": {
+      "types": {
+        "answerable": 10,
+        "authority": 16,
+        "false_premise_or_unsettled": 9,
+        "missing_fact": 5
+      },
+      "states": {
+        "Iowa": 16,
+        "Minnesota": 9,
+        "North Carolina": 9,
+        "Washington": 6
+      }
+    },
+    "B": {
+      "types": {
+        "answerable": 10,
+        "authority": 15,
+        "false_premise_or_unsettled": 10,
+        "missing_fact": 5
+      },
+      "states": {
+        "Iowa": 17,
+        "Minnesota": 8,
+        "North Carolina": 9,
+        "Washington": 6
+      }
+    }
+  },
+  "historical_files": 783,
+  "historical_scenarios": 7053,
+  "sft_passages": 118328,
+  "sha256": {
+    "prompts.jsonl": "2fcd42d372ac6be4427cef5dc5f102c03e97876a1c178eefb854fdf303ea9bbf",
+    "keys.jsonl": "1ebd8e6ea920fb986eebccb0bf543ad177a2a4b235242a5c291906fe2656a2e5",
+    "assignments.json": "0842c87d7a3847f1c2011e6c565b8fe7fa9f602a8bdc96519a62b9dcf68b9feb",
+    "exact_overlap.json": "d2379b5460aaef3378e70039e7385e779b29b2149cf39e9d539e6392ba5eb8bd",
+    "near_overlap.json": "8e2ba5942fbf549576e67ddd1dccc4187b26c6ff44a08de123d911071f230065",
+    "exclusions.json": "2373755334db0b727943ea7916afc7cead727c9782172d11bb0b3735403265e0"
+  }
+}
