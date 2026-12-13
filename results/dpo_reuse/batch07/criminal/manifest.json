@@ -5,6 +5,26 @@
   "reuse_prompts": 2251,
   "reported_additional_old_pairs": 2,
   "reported_old_total": 17,
+  "target_pairs": 1000,
+  "new_pair_quota_by_shard": {
+    "A": 328,
+    "B": 328,
+    "C": 327
+  },
+  "queue_types_by_shard": {
+    "A": {
+      "answerable": 226,
+      "missing_fact": 102
+    },
+    "B": {
+      "answerable": 227,
+      "missing_fact": 101
+    },
+    "C": {
+      "answerable": 226,
+      "missing_fact": 101
+    }
+  },
   "types": {
     "answerable": 1947,
     "missing_fact": 304
@@ -29,6 +49,7 @@
     "prompts.jsonl": "3d64bb13d61895ee5327982c67bb4880938e750f2b34907d7d705fa9f7b7947e",
     "keys.jsonl": "463891384cbb671de88357add593747e4e0e745c358b228d1e956bc442848146",
     "assignments.json": "adca545717c0a201a87d110cd0927a23f73e96c0f12cb468905a515453811660",
-    "saved_candidates.jsonl": "2d2904a964603c1f2b5dbd2eb5b009f36bf9c60d5870297903ac9cc81f7a0396"
+    "saved_candidates.jsonl": "2d2904a964603c1f2b5dbd2eb5b009f36bf9c60d5870297903ac9cc81f7a0396",
+    "queues.json": "c1e90ed629943e0742e4c507ddc8214de359ef7a7f76275521323169dfb2f29d"
   }
 }
