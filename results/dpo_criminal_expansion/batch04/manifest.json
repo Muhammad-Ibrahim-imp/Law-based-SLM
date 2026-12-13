@@ -1,0 +1,57 @@
+{
+  "author": "GPT-6.2 Sol",
+  "approved": 80,
+  "types": {
+    "authority": 29,
+    "false_premise_or_unsettled": 20,
+    "answerable": 24,
+    "missing_fact": 7
+  },
+  "states": {
+    "Vermont": 12,
+    "Delaware": 20,
+    "Washington": 29,
+    "North Carolina": 19
+  },
+  "shards": {
+    "A": {
+      "types": {
+        "answerable": 12,
+        "authority": 15,
+        "false_premise_or_unsettled": 10,
+        "missing_fact": 3
+      },
+      "states": {
+        "Delaware": 10,
+        "North Carolina": 10,
+        "Vermont": 6,
+        "Washington": 14
+      }
+    },
+    "B": {
+      "types": {
+        "answerable": 12,
+        "authority": 14,
+        "false_premise_or_unsettled": 10,
+        "missing_fact": 4
+      },
+      "states": {
+        "Delaware": 10,
+        "North Carolina": 9,
+        "Vermont": 6,
+        "Washington": 15
+      }
+    }
+  },
+  "historical_files": 782,
+  "historical_scenarios": 6973,
+  "sft_passages": 118328,
+  "sha256": {
+    "prompts.jsonl": "77d6d01cea48231d4984229f76c03c10f26db6cdf3abf668b37db066405f79dc",
+    "keys.jsonl": "030c400c1368a96e20af421a6826453077b736bdb93ee57c2de76e6598e7e879",
+    "assignments.json": "b1c6a5eb7af413a8def454acdf3c41bb5bd9102efb964014779323ce16060fdd",
+    "exact_overlap.json": "392819742af907d01f4632286af6c8cc5c2dde77e08333414967f22b2c1f9ecd",
+    "near_overlap.json": "b1988096ecd9721f456e9646106a8149c69b958b761791b385dcca5c1ab53c9e",
+    "exclusions.json": "8d4f390be5840da3df39efac913e968f12da1396a11256cf433fbe5402a00cd2"
+  }
+}
