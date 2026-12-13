@@ -1,0 +1,9 @@
+{
+  "repo": "Law-based-slms/teacher-distillation",
+  "model": "GPT-6.2 Astra",
+  "members": {
+    "uzair": {"domain": "family", "queue": "queues/family.jsonl", "output": "outputs/uzair.jsonl"},
+    "ibrahim": {"domain": "criminal", "queue": "queues/criminal_A_part{n}.jsonl", "output": "outputs/ibrahim.jsonl"},
+    "abdur_rehman": {"domain": "criminal", "queue": "queues/criminal_B_part{n}.jsonl", "output": "outputs/abdur_rehman.jsonl"}
+  }
+}
