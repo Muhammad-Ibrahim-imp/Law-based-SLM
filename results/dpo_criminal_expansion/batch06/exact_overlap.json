@@ -1,0 +1,4020 @@
+{
+  "prompt_sha256": {
+    "CR-R2-W06-0001": "86f4da04f46105f36668f9e15ec1269123a70928b44f9dd8e8f08b1d2d033485",
+    "CR-R2-W06-0002": "c41f541cdc24acbc379b155ab6edaeb5244d3c8e7f16f9030865c75d24d99601",
+    "CR-R2-W06-0003": "faf2af0804a526a35af87e5373188151d65d55965ba6a01cefdc890d2c314361",
+    "CR-R2-W06-0004": "015989d4b9db8372b1e709d0e2a8f1c272e473ff326c97f9fcd7f15febec20ed",
+    "CR-R2-W06-0005": "7c042322d97291de5e4497eff1cd84815a92e755345b40870be21bb91bab6f8d",
+    "CR-R2-W06-0006": "070c085daf578b2d06756c410ab564f9ee661ab2c012acb375582c2aeff0021f",
+    "CR-R2-W06-0007": "ec1e284abf213bce78751f08fed198e7b8fdf9bc92ed3ba41de8232824eb0f54",
+    "CR-R2-W06-0008": "368223c66c89ef6dd74eed5d808a8fa9aa0604c3fe87fa73a3c3268c260f30b5",
+    "CR-R2-W06-0009": "793995613c5c68ff1eb353523fb3faf08e4fea17078f827f6a897b14f2c7f91a",
+    "CR-R2-W06-0010": "d9f4773f9734f3117939ce66bf4bb2faf5bc8e813c3cf755cd2a0425840c2ffb",
+    "CR-R2-W06-0011": "adcdb5a17dbd1dcbdccb473cd994f082e0733c4f2b89df32aef1134cacc9c1fd",
+    "CR-R2-W06-0012": "54c18c6d5549b07c75304376ecd0be68974dc54163fc79b4f844825477962c2d",
+    "CR-R2-W06-0013": "00ee5eeac86ad5f40496baf2e809309eb545d166e3d48e0deb3ff643ac10c9af",
+    "CR-R2-W06-0014": "2778b1bcfee6931d8c96d93ebf7909238247dbad37c4dc21a7a5fb6c1b97fbf8",
+    "CR-R2-W06-0015": "f84800cad2e4f00088c867e161b330fc70d87e0dbe61f170e2270d7193ead240",
+    "CR-R2-W06-0016": "633118c9fd0451fe9af62a562d7059b9edf89f52fe877fd7173bb722c7885174",
+    "CR-R2-W06-0017": "674d8efe85b79117eea13c39de3b81b32cf719d0f0a3bfa806db011c67b8f9fa",
+    "CR-R2-W06-0018": "b19761f9ea7897199c227ff8d316985ff1b7c719eb2e754881e39afa13108272",
+    "CR-R2-W06-0019": "f7acbde932e0afbf75ca64e6187382a375208de5c8504ea4cdd9b5be1ca0bf44",
+    "CR-R2-W06-0020": "6f8942b21b0ecc15c7e2af64261ac59c9ece30520d64776c01fee0354b914571",
+    "CR-R2-W06-0021": "f5e202a37294b697a6056567fd3ae78f8906e8c51dcf2cead833e98f1b79dba5",
+    "CR-R2-W06-0022": "c07c828cb494e39d1a92592ceb95907123ffbfd4e551e21486017d4fae246f71",
+    "CR-R2-W06-0023": "ac8c5fed757dc0a5697234d359ee314402e7186e60edf221915a6082a9aa178d",
+    "CR-R2-W06-0024": "a20647f69f031f00f08453cde0ce43a8fec2a38006db156daf711c5a258f1177",
+    "CR-R2-W06-0025": "b686a00c993dc7b085daa825983eb6b0cea8071ab6454f31c8f4f1cc75f3c21c",
+    "CR-R2-W06-0026": "004b3df1c2753e4fc2416a2aac62c5139c6ac5d8989e22228bba24c1ddff0ee7",
+    "CR-R2-W06-0027": "a10ea69b15ab43d4d19b3a9b7f5fe7f6218fad96173d79a2f6550dd9f7810359",
+    "CR-R2-W06-0028": "7ddc25f16349281ad493dce27b8c8af04394968e07d8eec061b0f4cec504539a",
+    "CR-R2-W06-0029": "ac26cc73a61ecbfb87ac770af7e982b95735f4413b624d70b1bf3e3ef9f97093",
+    "CR-R2-W06-0030": "9f1df1372c362c03479e23547091db8338d1da74d9a075c6268601a41779f164",
+    "CR-R2-W06-0031": "b67e8d5287a6bad44bc2eb1148bde0046ad5f6f92a488a5cda13dbbbd07033de",
+    "CR-R2-W06-0032": "a4c552853fefb7b84961f33ad06417060f96a81ed7e9ffb9f795f6bba7e5837b",
+    "CR-R2-W06-0033": "bc8f97bde260b40ff5464a839adb13530ec33b57539cbe2ee07eec1d8711d98b",
+    "CR-R2-W06-0034": "caf11abf941838032bbeed35c9c0acfbb6fda2323cca7b17710b9f7f9883d9bb",
+    "CR-R2-W06-0035": "76140cd8b1fe034f4849df5ca46c208b1682b321c9a6c21b848a70009a61ba91",
+    "CR-R2-W06-0036": "da1086fce88a75020598b33f5bdcc6bfe23d3c5ed9ce8338eb19196e7397c328",
+    "CR-R2-W06-0037": "847cc95a738e706f581b76ca751f40f0328c02a18a24be522cb113f7f748caf1",
+    "CR-R2-W06-0038": "45e3914b79b0b6bd8302d8742fd50ab7266323c48d9164b410dbde4b5ab0e2bf",
+    "CR-R2-W06-0039": "a6ec7ae5e2dee4457b2e2536983412a5e42f707708c08d930337c7c143c1e97c",
+    "CR-R2-W06-0040": "e5ec1009c683ee4658a815664be8a7f42efaab59e910c0911eb3a793e6f409af",
+    "CR-R2-W06-0041": "85e45958756b6b346cd8df1061778978d551fa5f23a2d1c739a547c7a1740cf2",
+    "CR-R2-W06-0042": "609c7fc2795614543f9de65a37ccaa054ac696c2a7239b7c0a5a18e55752f82f",
+    "CR-R2-W06-0043": "2a81d8c742c24c1baa527df65a74433f06ce3d94d9456decc8cb6b001709d061",
+    "CR-R2-W06-0044": "999693d8e59fd13d0c9d66728769cf2842caebd92ef1762f5db6a2ec360035be",
+    "CR-R2-W06-0045": "4e1d2d3472d78c34cd642da5066261bd736ae12de277923da0b6e38ba411ec9d",
+    "CR-R2-W06-0046": "4e97f2c5edf5903fdb7ff5beb282c5dd2a4b18d18dddf56193ea3c4091a2c241",
+    "CR-R2-W06-0047": "432caa167adf1639866e5d16798e0652e2074f0fb518219ed4f835e3e1e22ec4",
+    "CR-R2-W06-0048": "833b617af679c7d7ba7fb04e745b85bed2fb996e01ea5302b7cb8fe4a88bfd13",
+    "CR-R2-W06-0049": "c8b60a162226506ebc986637ac455e7525e1fc43623c2072666119842873dd82",
+    "CR-R2-W06-0050": "a6f05f8c1ec250d8f31c4d72d6cdb964e9a872297283587ba0baa31f66b72e4d",
+    "CR-R2-W06-0051": "735b9f824e198b6d7c708d6331d0dd6c1791aecdbd2de8fd64c41e81a14f7b28",
+    "CR-R2-W06-0052": "ecaeb51398c6454611aa165f42bae5660693c95cdb8bb6cb41a138caab59a9ec",
+    "CR-R2-W06-0053": "b9a8961cee327a530d10ede3d817fb45feef791b70517ed912441fb5ed611b06",
+    "CR-R2-W06-0054": "33a6d412748e29be14140b52e10e74b6d05ce842c8bd99c6f2c9e3189f2f08ac",
+    "CR-R2-W06-0055": "65fe1db4afa54a6d90def46ec012fcd3a7b21ac6df1c100e5d6f6e383963c460",
+    "CR-R2-W06-0056": "36bbcb880767ec402c22d87dae9ebafe0a9c6658d7a12626451429a38d497edd",
+    "CR-R2-W06-0057": "54c4e34de90694caa2e4b0deb9ea2a9da4061f5be1f0621964be159de1772bb3",
+    "CR-R2-W06-0058": "52fbf48f05fe59cf884520acc64a4413aa13e91900b990708d1f86c652ef4467",
+    "CR-R2-W06-0059": "168dd40a4a8b7870e5ed8c9ad69e1222661e2f06f4905c3ced5dd3b2971544e0",
+    "CR-R2-W06-0060": "84b06376e10d3b3cb123b7c9b1911c309c0245e0b2d98ac3e4b0464ae154e382",
+    "CR-R2-W06-0061": "cb7b5e84e61b316a0d86b47312fd56512b2bcdc887f6e8c120c9d90500276431",
+    "CR-R2-W06-0062": "02337ed6c4a6e2cbf422ffe76493cc669f2649a79357081610058b5a4c25aff2",
+    "CR-R2-W06-0063": "1822e5500fd186baebaeedd5e660a6f9e799c99f755fb5d5c80e7fc97dd750f1",
+    "CR-R2-W06-0064": "ce5a71c470aa08c01e9ae9dedc8db79fe67763a9a385fec285653f29b9924b92",
+    "CR-R2-W06-0065": "a23d5e7b011397baf7be57b74b99650b98b52939a2c6f82994b0a3471c1ce0e4",
+    "CR-R2-W06-0066": "f785162b343b77cdcf6e6111ec9cfdbeca8ed3669e4cf9338cf066056d3e042e",
+    "CR-R2-W06-0067": "4a585f35c654bae97e0e03f83b3ac4a8859f2fc92ac419f81e2d78f358c15bdc",
+    "CR-R2-W06-0068": "08637f7136edcb5c4c66fd501694add9aed20c4df95a14ba1124f1ccaa49821e",
+    "CR-R2-W06-0069": "7c605ffbfe139aa54915487a4c7df81c97dc6306e52fe408b56c7b03e7399c37",
+    "CR-R2-W06-0070": "742277183d1e62bd5c40d2295a251dc1622222acabdc1cd345a3e7330fbe3299",
+    "CR-R2-W06-0071": "bfe97393f109b834f407213659e249d9202e021d1e982b2d5c571677654cbe91",
+    "CR-R2-W06-0072": "cd8ba93de67dd19c5e3535d4a08f2a19a24984f5e533e2116e08b82fe03f0e84",
+    "CR-R2-W06-0073": "8e1da45b23771bff1f21c1811fe805e3e4d429080df024f569ab26eb58dfd2ae",
+    "CR-R2-W06-0074": "e9a7b215c2f616713fc732a5a39f051c7800f59065ca5dd490f6856938c2dfd1",
+    "CR-R2-W06-0075": "66aff7da06bc5fd81eb4925e33a52b07b2c6381fd04853ce036096d65abf122d",
+    "CR-R2-W06-0076": "76857ccfeb8f5bad15aff8acc1577e26ac8a594581ebdcbe2ea42b89b0680fa1",
+    "CR-R2-W06-0077": "72a53a427d71e314ed84068a830a03f530d572bcea1640816ba3e8c250fab304",
+    "CR-R2-W06-0078": "a1f69ecefd022315a9ad0aaf8f5e4ac2f7d6b589a9c3f85c2b0a381045e5b81b",
+    "CR-R2-W06-0079": "ac85dc0ce53153ffc92d203ec7751dea0ec9a15eac2902a324537e0b832553fa",
+    "CR-R2-W06-0080": "60c561c47ce96bb0c002088b2dc67e32cf656a4111fa6f3a5f8f21dbac212355",
+    "CR-R2-W06-0081": "2452a82c3e5c6b8f1485cdf1875b2b4306a44ec01b68adfec32002e954d5240d",
+    "CR-R2-W06-0082": "28b9ac18047110265a0a3207b8fc1f10514003f2d5c56a07fe081429c92be899",
+    "CR-R2-W06-0083": "04770a1d9844b7cd01202d231f9591bb3a2b74041f25b216165ffed49db660ed",
+    "CR-R2-W06-0084": "7625dd5dbb42df719350ca317a9fb179f2c2f7a90995048c2fc2095b9d04e3a6",
+    "CR-R2-W06-0085": "84ecc332a2515ba41538ae0f75cd20453c2372e07f241eb2637fefd607b3e8e9",
+    "CR-R2-W06-0086": "4e39a70d689d2c4397cba32a79194f22c8fe47b3c721e9cdcecb2fedd1129099",
+    "CR-R2-W06-0087": "01c769e6826389e69cdb7ae691ade6136a3de04a62d759fddea3b6a965908717",
+    "CR-R2-W06-0088": "b194128c469c4ef740607891c6db31fc0ba0e22ea68098ac19104ef9ff993fac",
+    "CR-R2-W06-0089": "b73cbab226544bc30b801c2d46bb9328e5f26fbdf2e7135c9461f96a59dec2fe",
+    "CR-R2-W06-0090": "c1df1146137b3629fa41f7e5cdf3f83fa4c3225706b1d1a6f808f69170c1ccf9",
+    "CR-R2-W06-0091": "4c5ad0967507dfdc13b489de6fdf9a78432044d5eda78fcd513c3d497e1920d0",
+    "CR-R2-W06-0092": "4ebb89217741ccae86c9f4bac3198024509bdbc9144b33182a5fd4c76b632150",
+    "CR-R2-W06-0093": "d1e46108258d23ffb49fc6d6a4ffcad774b0c26d243e7ee992c6c897469fbcd4"
+  },
+  "shared_candidate_phrases": [],
+  "sources": [
+    {
+      "source": "data\\legal_benchmarks.csv",
+      "bytes": 668052,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A.jsonl",
+      "bytes": 970204846,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A_part1.jsonl",
+      "bytes": 177987011,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A_part2.jsonl",
+      "bytes": 172431965,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A_part3.jsonl",
+      "bytes": 167014401,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A_part4.jsonl",
+      "bytes": 165503359,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A_part5.jsonl",
+      "bytes": 166548195,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_A_part6.jsonl",
+      "bytes": 120719915,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B.jsonl",
+      "bytes": 971571788,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B_part1.jsonl",
+      "bytes": 179202497,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B_part2.jsonl",
+      "bytes": 172859868,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B_part3.jsonl",
+      "bytes": 165014808,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B_part4.jsonl",
+      "bytes": 166029114,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B_part5.jsonl",
+      "bytes": 167014785,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\criminal_B_part6.jsonl",
+      "bytes": 121450716,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\family.jsonl",
+      "bytes": 309459766,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\family_abdur_rehman.jsonl",
+      "bytes": 21979766,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\queues\\family_ibrahim.jsonl",
+      "bytes": 22129716,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\merged\\teacher_outputs_2026-11-30.jsonl",
+      "bytes": 5167719,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\merge_results.py",
+      "bytes": 1860,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\modal_runner.py",
+      "bytes": 5178,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\model_200m.py",
+      "bytes": 967,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\reporting.py",
+      "bytes": 2547,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\run_benchmark.py",
+      "bytes": 9844,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\run_real_data.py",
+      "bytes": 8465,
+      "first_matching_line": {}
+    },
+    {
+      "source": "benchmarks\\__init__.py",
+      "bytes": 57,
+      "first_matching_line": {}
+    },
+    {
+      "source": "evaluation\\multiple_choice.py",
+      "bytes": 5060,
+      "first_matching_line": {}
+    },
+    {
+      "source": "evaluation\\validation.py",
+      "bytes": 1892,
+      "first_matching_line": {}
+    },
+    {
+      "source": "evaluation\\__init__.py",
+      "bytes": 148,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\data\\gemma3-step9490-manifest.json",
+      "bytes": 5957,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\data\\old-dataset-manifest.json",
+      "bytes": 48169,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\logs\\metrics.jsonl",
+      "bytes": 284762,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step1_kv_bf16_DONE.json",
+      "bytes": 59,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\data\\fresh_text\\articles.jsonl",
+      "bytes": 1016660,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\sources\\sources.json",
+      "bytes": 515990,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_ours.json",
+      "bytes": 2614893,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_pythia-160m@step2000.json",
+      "bytes": 2615553,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_pythia-160m@step3000.json",
+      "bytes": 2615640,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_pythia-410m@step2000.json",
+      "bytes": 2615865,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_pythia-410m@step3000.json",
+      "bytes": 2616114,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_SmolLM2-135M.json",
+      "bytes": 2615800,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\bench_SmolLM2-360M.json",
+      "bytes": 2616465,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\validate_native.json",
+      "bytes": 203684,
+      "first_matching_line": {}
+    },
+    {
+      "source": "eval_general_base\\results\\step3\\validate_wrapper.json",
+      "bytes": 203898,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/sol-distilltion@adc034bb13dfc2fa24af3d16ab937513f7ab1955/sol/outputs/criminal/combined.jsonl",
+      "bytes": 2927310,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/sol-distilltion@adc034bb13dfc2fa24af3d16ab937513f7ab1955/sol/outputs/family/combined.jsonl",
+      "bytes": 1761661,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/teacher-distillation@d64f9d53d82a2a349c9d0e2b20fea93412658d5d/outputs/abdur_rehman.jsonl",
+      "bytes": 1228313,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/teacher-distillation@d64f9d53d82a2a349c9d0e2b20fea93412658d5d/outputs/abdur_rehman_family.jsonl",
+      "bytes": 1142780,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/teacher-distillation@d64f9d53d82a2a349c9d0e2b20fea93412658d5d/outputs/ibrahim.jsonl",
+      "bytes": 3174647,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/teacher-distillation@d64f9d53d82a2a349c9d0e2b20fea93412658d5d/outputs/ibrahim_family.jsonl",
+      "bytes": 1417430,
+      "first_matching_line": {}
+    },
+    {
+      "source": "Law-based-slms/teacher-distillation@d64f9d53d82a2a349c9d0e2b20fea93412658d5d/outputs/uzair.jsonl",
+      "bytes": 1797935,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\fresh_eval_2026-12-07\\questions.jsonl",
+      "bytes": 43737,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\fresh_eval_2026-12-07\\questions_criminal.jsonl",
+      "bytes": 21218,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\fresh_eval_2026-12-07\\questions_family.jsonl",
+      "bytes": 21212,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\fresh_eval_2026-12-07\\superseded\\questions.jsonl",
+      "bytes": 44912,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\fresh_eval_2026-12-07\\practice.json",
+      "bytes": 1059,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\source_grounded_20\\prompts.json",
+      "bytes": 49997,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\source_grounded_all\\prompts.json",
+      "bytes": 14363,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\source_grounded_six\\prompts.json",
+      "bytes": 8479,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\followup_eval\\cases.json",
+      "bytes": 7079,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\followup_eval\\supplements.json",
+      "bytes": 5381,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\teacher_queue\\outputs_uzair.jsonl",
+      "bytes": 1817396,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\sft_source_criminal.jsonl",
+      "bytes": 43199534,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\teacher_sources\\sol\\queues\\ee0a1190ab3cc427cc9f9d82\\criminal.jsonl",
+      "bytes": 27448847,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\sft_source_family.jsonl",
+      "bytes": 51627419,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\teacher_sources\\sol\\queues\\ee0a1190ab3cc427cc9f9d82\\family.jsonl",
+      "bytes": 38012435,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\training_prompts_criminal.jsonl",
+      "bytes": 592259,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\training_prompts_family.jsonl",
+      "bytes": 606631,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0001.jsonl",
+      "bytes": 11820,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0021.jsonl",
+      "bytes": 12352,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0041.jsonl",
+      "bytes": 11413,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0061.jsonl",
+      "bytes": 26991,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0111.jsonl",
+      "bytes": 21775,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0151.jsonl",
+      "bytes": 21199,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0191.jsonl",
+      "bytes": 35313,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0251.jsonl",
+      "bytes": 23199,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0291.jsonl",
+      "bytes": 22357,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0331.jsonl",
+      "bytes": 16509,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0361.jsonl",
+      "bytes": 32955,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0421.jsonl",
+      "bytes": 27768,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0471.jsonl",
+      "bytes": 23175,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0511.jsonl",
+      "bytes": 16619,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0541.jsonl",
+      "bytes": 16746,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0571.jsonl",
+      "bytes": 10800,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0591.jsonl",
+      "bytes": 22819,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0631.jsonl",
+      "bytes": 16159,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0041_0661.jsonl",
+      "bytes": 15411,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0691.jsonl",
+      "bytes": 27788,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0738.jsonl",
+      "bytes": 29956,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0789.jsonl",
+      "bytes": 34439,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0847.jsonl",
+      "bytes": 22242,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0884.jsonl",
+      "bytes": 22583,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0921_01.jsonl",
+      "bytes": 15352,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0921_02.jsonl",
+      "bytes": 16629,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\criminal_0921_03.jsonl",
+      "bytes": 19180,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0001.jsonl",
+      "bytes": 12637,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0021.jsonl",
+      "bytes": 5591,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0031.jsonl",
+      "bytes": 5299,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0041.jsonl",
+      "bytes": 4975,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0051.jsonl",
+      "bytes": 5808,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0061.jsonl",
+      "bytes": 5325,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0071.jsonl",
+      "bytes": 5698,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0081.jsonl",
+      "bytes": 5605,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0091.jsonl",
+      "bytes": 5928,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0101.jsonl",
+      "bytes": 5755,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0111.jsonl",
+      "bytes": 5421,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0121.jsonl",
+      "bytes": 5879,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0131.jsonl",
+      "bytes": 5467,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0141.jsonl",
+      "bytes": 6316,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0151.jsonl",
+      "bytes": 5949,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0161.jsonl",
+      "bytes": 5530,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0171.jsonl",
+      "bytes": 5502,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0181.jsonl",
+      "bytes": 5490,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0191.jsonl",
+      "bytes": 5663,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0201.jsonl",
+      "bytes": 5358,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0211.jsonl",
+      "bytes": 5765,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0221.jsonl",
+      "bytes": 5604,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0231.jsonl",
+      "bytes": 5809,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0241.jsonl",
+      "bytes": 5820,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0251.jsonl",
+      "bytes": 5381,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0261.jsonl",
+      "bytes": 5220,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0271.jsonl",
+      "bytes": 5611,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0281.jsonl",
+      "bytes": 5541,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0291.jsonl",
+      "bytes": 5309,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0301.jsonl",
+      "bytes": 5679,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0311.jsonl",
+      "bytes": 5615,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0321.jsonl",
+      "bytes": 5548,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0331.jsonl",
+      "bytes": 5375,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0341.jsonl",
+      "bytes": 5304,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0351.jsonl",
+      "bytes": 5505,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0361.jsonl",
+      "bytes": 5522,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0371.jsonl",
+      "bytes": 5491,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0381.jsonl",
+      "bytes": 5468,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0391.jsonl",
+      "bytes": 5678,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0401.jsonl",
+      "bytes": 5439,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0411.jsonl",
+      "bytes": 5468,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0421.jsonl",
+      "bytes": 5266,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0431.jsonl",
+      "bytes": 5208,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0441.jsonl",
+      "bytes": 5212,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0451.jsonl",
+      "bytes": 5870,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0461.jsonl",
+      "bytes": 5375,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0471.jsonl",
+      "bytes": 5467,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0481.jsonl",
+      "bytes": 5952,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0491.jsonl",
+      "bytes": 5803,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0501.jsonl",
+      "bytes": 6158,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0511.jsonl",
+      "bytes": 6424,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0521.jsonl",
+      "bytes": 6165,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0531.jsonl",
+      "bytes": 5510,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0541.jsonl",
+      "bytes": 5820,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0021_0551.jsonl",
+      "bytes": 5304,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_01.jsonl",
+      "bytes": 17564,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_02.jsonl",
+      "bytes": 22887,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_03.jsonl",
+      "bytes": 27750,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_04.jsonl",
+      "bytes": 26908,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_05.jsonl",
+      "bytes": 19146,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_06.jsonl",
+      "bytes": 23248,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_07.jsonl",
+      "bytes": 22004,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_08.jsonl",
+      "bytes": 23104,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_0671_09.jsonl",
+      "bytes": 25984,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_finish_561.jsonl",
+      "bytes": 5434,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_finish_571.jsonl",
+      "bytes": 5364,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_finish_581.jsonl",
+      "bytes": 5192,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_parent_631.jsonl",
+      "bytes": 13412,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_parent_655.jsonl",
+      "bytes": 10019,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_tail_0591.jsonl",
+      "bytes": 6001,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_tail_0601.jsonl",
+      "bytes": 6196,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_tail_0611.jsonl",
+      "bytes": 6218,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\candidates\\family_tail_0621.jsonl",
+      "bytes": 6318,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\court_payments_97.jsonl",
+      "bytes": 9009,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\federal_postjudgment_100.jsonl",
+      "bytes": 8832,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_appellate_counsel_appointments.jsonl",
+      "bytes": 5269,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_bail_forfeiture_hearings.jsonl",
+      "bytes": 2823,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_bail_surrender_certificates.jsonl",
+      "bytes": 2316,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_felony_death_restitution.jsonl",
+      "bytes": 3377,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_interstate_witness_fees.jsonl",
+      "bytes": 1727,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_juvenile_complaint_access.jsonl",
+      "bytes": 2990,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_juvenile_impact_statements.jsonl",
+      "bytes": 1683,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_juvenile_restitution_administration.jsonl",
+      "bytes": 3463,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_juvenile_victim_notifications.jsonl",
+      "bytes": 2517,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_language_assistance_in_proceedings.jsonl",
+      "bytes": 6567,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_presentence_inquiry.jsonl",
+      "bytes": 4294,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_presentence_report_access.jsonl",
+      "bytes": 3911,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_release_review_and_appeals.jsonl",
+      "bytes": 6774,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_restitution_plan_review.jsonl",
+      "bytes": 3182,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_search_application_confidentiality.jsonl",
+      "bytes": 1784,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ia_search_warrant_returns.jsonl",
+      "bytes": 2695,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\la_innocence_testing_petition.jsonl",
+      "bytes": 4912,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\la_jury_poll.jsonl",
+      "bytes": 3945,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\la_transfer_clerk.jsonl",
+      "bytes": 1771,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\la_venue_motion.jsonl",
+      "bytes": 3382,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_clemency_88.jsonl",
+      "bytes": 8488,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_expired_interstate_commitment.jsonl",
+      "bytes": 2543,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_extradition_petition_hearing.jsonl",
+      "bytes": 3530,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_history_review.jsonl",
+      "bytes": 6579,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_interstate_witness_certificate.jsonl",
+      "bytes": 1948,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_juror_employment.jsonl",
+      "bytes": 2403,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_juvenile_dispositions.jsonl",
+      "bytes": 8760,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_juvenile_restitution.jsonl",
+      "bytes": 8767,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_land_posting.jsonl",
+      "bytes": 5409,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_privacy_offense.jsonl",
+      "bytes": 3680,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_requisition_probable_cause.jsonl",
+      "bytes": 3119,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_unclaimed_property_notice.jsonl",
+      "bytes": 3784,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_vt_jury_witness_95.jsonl",
+      "bytes": 4786,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\me_waiver_of_interstate_return.jsonl",
+      "bytes": 1814,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\mi_victim_restitution_calculation.jsonl",
+      "bytes": 5744,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\mn_crime_victim_board_claims.jsonl",
+      "bytes": 6995,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\mn_reimbursement_98.jsonl",
+      "bytes": 7394,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_bond_forfeiture_set_aside.jsonl",
+      "bytes": 11147,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_forensic_evidence_retention.jsonl",
+      "bytes": 9638,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_grand_jury_hearings.jsonl",
+      "bytes": 8377,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_grand_jury_service.jsonl",
+      "bytes": 8379,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_postconviction_dna_hearing.jsonl",
+      "bytes": 3074,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_postconviction_dna_motion.jsonl",
+      "bytes": 6997,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_postjudgment_relief_procedure.jsonl",
+      "bytes": 6374,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nc_pretrial_release_conditions.jsonl",
+      "bytes": 10288,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nd_automated_notice.jsonl",
+      "bytes": 2303,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nd_victim_participation.jsonl",
+      "bytes": 4961,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\nd_victim_services.jsonl",
+      "bytes": 4687,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ne_alternate_jurors.jsonl",
+      "bytes": 4778,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ne_juror_challenges.jsonl",
+      "bytes": 4375,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ne_restitution_sentencing_and_collection.jsonl",
+      "bytes": 10281,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ne_speedy_trial_exclusions.jsonl",
+      "bytes": 8537,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ohio_bail_101.jsonl",
+      "bytes": 7082,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\ohio_wrongful_imprisonment_104.jsonl",
+      "bytes": 7947,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\pilot_missing_fact.jsonl",
+      "bytes": 12741,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_federal_appearance_04.jsonl",
+      "bytes": 2154,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_federal_appearance_additional.jsonl",
+      "bytes": 751,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_federal_supervision_05.jsonl",
+      "bytes": 1378,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_federal_supervision_07.jsonl",
+      "bytes": 773,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_federal_supervision_additional.jsonl",
+      "bytes": 1379,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ia_collateral.jsonl",
+      "bytes": 12434,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ia_witnesses.jsonl",
+      "bytes": 15489,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_id_trial_jurors.jsonl",
+      "bytes": 5083,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ks_diversion.jsonl",
+      "bytes": 10712,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_la_capacity_04.jsonl",
+      "bytes": 1973,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_la_capacity_06.jsonl",
+      "bytes": 779,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_la_capacity_07.jsonl",
+      "bytes": 692,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_la_capacity_additional.jsonl",
+      "bytes": 2759,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_la_quash_04.jsonl",
+      "bytes": 2655,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_la_quash_additional.jsonl",
+      "bytes": 3757,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ma_bail_surrender.jsonl",
+      "bytes": 3944,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ma_exoneree_judgment.jsonl",
+      "bytes": 7370,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ma_trial_sequence.jsonl",
+      "bytes": 6944,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_bail_following_conviction.jsonl",
+      "bytes": 6176,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_hearing_access.jsonl",
+      "bytes": 7868,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_identification.jsonl",
+      "bytes": 5923,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_postconviction.jsonl",
+      "bytes": 6322,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_public_office.jsonl",
+      "bytes": 12303,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_restitution_collection.jsonl",
+      "bytes": 3235,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_restitution_limits.jsonl",
+      "bytes": 6758,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_revocation_hearing.jsonl",
+      "bytes": 4590,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_seized_assets.jsonl",
+      "bytes": 4938,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_me_victim_participation.jsonl",
+      "bytes": 6281,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_mi_victim_participation.jsonl",
+      "bytes": 8748,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_mn_money_bail.jsonl",
+      "bytes": 4377,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_mn_victim_procedure.jsonl",
+      "bytes": 11916,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_child_testimony.jsonl",
+      "bytes": 6498,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_criminal_jury_polling.jsonl",
+      "bytes": 1190,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_discovery_requests.jsonl",
+      "bytes": 5996,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_discovery_sanctions.jsonl",
+      "bytes": 4036,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_exoneration.jsonl",
+      "bytes": 8975,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_identification_review.jsonl",
+      "bytes": 6333,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_jury_review_of_evidence.jsonl",
+      "bytes": 3351,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_jury_verdict_form.jsonl",
+      "bytes": 1886,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_postverdict_juror_evidence.jsonl",
+      "bytes": 2168,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_probation_duration_and_review.jsonl",
+      "bytes": 5459,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_probation_revocation_appeals.jsonl",
+      "bytes": 2773,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_process.jsonl",
+      "bytes": 19509,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nc_supplemental_jury_instructions.jsonl",
+      "bytes": 3427,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nh_annulment.jsonl",
+      "bytes": 7337,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nv_discharge.jsonl",
+      "bytes": 10077,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_nv_sentencing_reports.jsonl",
+      "bytes": 6856,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ny_appeals.jsonl",
+      "bytes": 9264,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_federal_fine.jsonl",
+      "bytes": 726,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_ny_late_appeal.jsonl",
+      "bytes": 722,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_us_appeal_limits.jsonl",
+      "bytes": 1970,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_us_foreign_certification.jsonl",
+      "bytes": 777,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_us_jury_records.jsonl",
+      "bytes": 572,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_us_plea_record.jsonl",
+      "bytes": 697,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_va_counsel.jsonl",
+      "bytes": 765,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_vt_sealed_use.jsonl",
+      "bytes": 788,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r04_vt_witness.jsonl",
+      "bytes": 713,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r05_foreign_evidence_process.jsonl",
+      "bytes": 2131,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r05_mi_eligibility.jsonl",
+      "bytes": 1479,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r05_us_child_continuance.jsonl",
+      "bytes": 689,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r05_us_prosecution_appeal.jsonl",
+      "bytes": 627,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r05_vt_defense.jsonl",
+      "bytes": 846,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r06_foreign_evidence_process.jsonl",
+      "bytes": 680,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_r06_vt_representation.jsonl",
+      "bytes": 830,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_ri_charging_process.jsonl",
+      "bytes": 7567,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_2513.jsonl",
+      "bytes": 4622,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_3600a.jsonl",
+      "bytes": 3846,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_capital_trial_other.jsonl",
+      "bytes": 1982,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_capital_trial_r04.jsonl",
+      "bytes": 1264,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_capital_trial_r06.jsonl",
+      "bytes": 709,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_child_witness_rights.jsonl",
+      "bytes": 6734,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_collection.jsonl",
+      "bytes": 9646,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_extradition_hearings.jsonl",
+      "bytes": 5851,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_fine_factors.jsonl",
+      "bytes": 4319,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_foreign_activity_records.jsonl",
+      "bytes": 6571,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_jury_challenge.jsonl",
+      "bytes": 3767,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_juvenile_appearance.jsonl",
+      "bytes": 2508,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_juvenile_detention_conditions.jsonl",
+      "bytes": 1861,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_juvenile_records.jsonl",
+      "bytes": 4659,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_juvenile_trial_deadline.jsonl",
+      "bytes": 1882,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_mental_exam.jsonl",
+      "bytes": 4562,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_overseas_process.jsonl",
+      "bytes": 7442,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_pretrial.jsonl",
+      "bytes": 10328,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_release.jsonl",
+      "bytes": 13545,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_release_appeals.jsonl",
+      "bytes": 1841,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_restitution_claims.jsonl",
+      "bytes": 1899,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_sentencing.jsonl",
+      "bytes": 13521,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_sentencing_notice.jsonl",
+      "bytes": 4703,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_us_transfer_consent.jsonl",
+      "bytes": 2994,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_va_district_appeal.jsonl",
+      "bytes": 5341,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_va_dna_records.jsonl",
+      "bytes": 4216,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_va_jury_management.jsonl",
+      "bytes": 5193,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_va_trial_interpreters.jsonl",
+      "bytes": 5314,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_va_trial_recording.jsonl",
+      "bytes": 3847,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_va_witness_process.jsonl",
+      "bytes": 3268,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_defer.jsonl",
+      "bytes": 8445,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_deferment.jsonl",
+      "bytes": 0,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_jurors.jsonl",
+      "bytes": 6673,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_record_effects.jsonl",
+      "bytes": 6832,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_representation_costs.jsonl",
+      "bytes": 5446,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_restitution.jsonl",
+      "bytes": 10331,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_sentence_calculation.jsonl",
+      "bytes": 3085,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\postpilot_vt_sentence_review.jsonl",
+      "bytes": 4020,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_access.jsonl",
+      "bytes": 5874,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_defenseservices.jsonl",
+      "bytes": 6898,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_argument.jsonl",
+      "bytes": 3639,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_contempt.jsonl",
+      "bytes": 2491,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_contents.jsonl",
+      "bytes": 5669,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_depositions.jsonl",
+      "bytes": 4335,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_evidence_purpose.jsonl",
+      "bytes": 4913,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_forfeiture.jsonl",
+      "bytes": 3966,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_neutral_experts.jsonl",
+      "bytes": 4539,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_notice.jsonl",
+      "bytes": 3849,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_preliminary_evidence.jsonl",
+      "bytes": 4284,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_testimony.jsonl",
+      "bytes": 4412,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fed_trial_management.jsonl",
+      "bytes": 4839,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_federalfinance.jsonl",
+      "bytes": 12106,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_fl_witnesses.jsonl",
+      "bytes": 14137,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_internationalprisoners.jsonl",
+      "bytes": 11250,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_iowa.jsonl",
+      "bytes": 7635,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ma_victim_services.jsonl",
+      "bytes": 6398,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_mainebaildeposits.jsonl",
+      "bytes": 5592,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_mainesurety.jsonl",
+      "bytes": 3851,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_me_identity.jsonl",
+      "bytes": 5045,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_me_witness_surrender_fines.jsonl",
+      "bytes": 5136,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_minnesota.jsonl",
+      "bytes": 8164,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_mn_check_diversion.jsonl",
+      "bytes": 3685,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_mn_grand.jsonl",
+      "bytes": 4505,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_mn_victim_participation.jsonl",
+      "bytes": 13157,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_mn_victims.jsonl",
+      "bytes": 5088,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ncevidence.jsonl",
+      "bytes": 12123,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ny_cpl_jury.jsonl",
+      "bytes": 3643,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ny_jury_selection.jsonl",
+      "bytes": 4977,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ny_preserved_testimony.jsonl",
+      "bytes": 6782,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ny_verdict.jsonl",
+      "bytes": 4990,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_ny_witness_process.jsonl",
+      "bytes": 8290,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_nyproperty.jsonl",
+      "bytes": 6114,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_or_accusation.jsonl",
+      "bytes": 4800,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_or_appeals.jsonl",
+      "bytes": 12498,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_or_compromise.jsonl",
+      "bytes": 4294,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_or_demurrer.jsonl",
+      "bytes": 4096,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_or_witness_sentencing.jsonl",
+      "bytes": 8966,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_oregonproperty.jsonl",
+      "bytes": 6480,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_pabusiness.jsonl",
+      "bytes": 9393,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_pagaming.jsonl",
+      "bytes": 5771,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_paobjects.jsonl",
+      "bytes": 2801,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_papublicpassage.jsonl",
+      "bytes": 5813,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_restitutionprocedure.jsonl",
+      "bytes": 6177,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_sc_intervention.jsonl",
+      "bytes": 11595,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_texas.jsonl",
+      "bytes": 8119,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_va_competency.jsonl",
+      "bytes": 9537,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_virginia.jsonl",
+      "bytes": 11114,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_vt_consequences.jsonl",
+      "bytes": 13445,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_wa_collections.jsonl",
+      "bytes": 3835,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_wa_entities.jsonl",
+      "bytes": 2959,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_wa_extradition.jsonl",
+      "bytes": 9427,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_wa_orders.jsonl",
+      "bytes": 11298,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_wa_state_service.jsonl",
+      "bytes": 2613,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_washington.jsonl",
+      "bytes": 2549,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_witnessallowances.jsonl",
+      "bytes": 6369,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r01_witnessrelocation.jsonl",
+      "bytes": 8359,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_federal_postconviction.jsonl",
+      "bytes": 5369,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_mn_collections.jsonl",
+      "bytes": 5095,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_mn_disposition.jsonl",
+      "bytes": 5713,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_mn_drug_property.jsonl",
+      "bytes": 8381,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_mn_restitution.jsonl",
+      "bytes": 4769,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_ny_fines_resentencing.jsonl",
+      "bytes": 7992,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_ny_hardship.jsonl",
+      "bytes": 1719,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_ny_payment_admin.jsonl",
+      "bytes": 5377,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_ny_subpoenas.jsonl",
+      "bytes": 1162,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_us_sentence_transfers.jsonl",
+      "bytes": 4934,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_va_victim_awards.jsonl",
+      "bytes": 9104,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\r02_wa_bonds_deferrals.jsonl",
+      "bytes": 9198,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_21.jsonl",
+      "bytes": 15941,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_22.jsonl",
+      "bytes": 66233,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_23.jsonl",
+      "bytes": 67033,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_44.jsonl",
+      "bytes": 69119,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_46.jsonl",
+      "bytes": 65603,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_47.jsonl",
+      "bytes": 6302,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_48.jsonl",
+      "bytes": 11519,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_49.jsonl",
+      "bytes": 28962,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_52.jsonl",
+      "bytes": 20495,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_53.jsonl",
+      "bytes": 19128,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_54.jsonl",
+      "bytes": 22121,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_55.jsonl",
+      "bytes": 16749,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_56.jsonl",
+      "bytes": 17138,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_57.jsonl",
+      "bytes": 9165,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_58.jsonl",
+      "bytes": 37362,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_59.jsonl",
+      "bytes": 12114,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_60.jsonl",
+      "bytes": 12046,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_61.jsonl",
+      "bytes": 12203,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_63.jsonl",
+      "bytes": 19902,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_64.jsonl",
+      "bytes": 21674,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_65.jsonl",
+      "bytes": 2719,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_66.jsonl",
+      "bytes": 33328,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_67.jsonl",
+      "bytes": 7073,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_68.jsonl",
+      "bytes": 7386,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_70.jsonl",
+      "bytes": 7401,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_72.jsonl",
+      "bytes": 5883,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_73.jsonl",
+      "bytes": 4971,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_74.jsonl",
+      "bytes": 716,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_75.jsonl",
+      "bytes": 4563,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_76.jsonl",
+      "bytes": 2224,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_77.jsonl",
+      "bytes": 5067,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_78.jsonl",
+      "bytes": 4977,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_79.jsonl",
+      "bytes": 3556,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_80.jsonl",
+      "bytes": 2238,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_81.jsonl",
+      "bytes": 3284,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_82.jsonl",
+      "bytes": 3264,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_83.jsonl",
+      "bytes": 1291,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_84.jsonl",
+      "bytes": 1976,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_85.jsonl",
+      "bytes": 4264,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_86.jsonl",
+      "bytes": 11904,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\reroll_87.jsonl",
+      "bytes": 5424,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\state_constitutional_trials_82.jsonl",
+      "bytes": 7957,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\state_trial_plea_rights_84.jsonl",
+      "bytes": 7764,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_appearance_bond_surrender.jsonl",
+      "bytes": 2276,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_child_witness_80.jsonl",
+      "bytes": 6547,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_child_witness_competency_and_depositions.jsonl",
+      "bytes": 6482,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_compensation_for_protected_witness_crimes.jsonl",
+      "bytes": 4314,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_continuing_offense_venue.jsonl",
+      "bytes": 3043,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_corporate_disclosures.jsonl",
+      "bytes": 2931,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_criminal_court_hours.jsonl",
+      "bytes": 2313,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_criminal_docket.jsonl",
+      "bytes": 1120,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_enclave_driving_privileges.jsonl",
+      "bytes": 2556,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_federal_prison_medical_fees.jsonl",
+      "bytes": 6439,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_federal_representation_vouchers.jsonl",
+      "bytes": 6282,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_filing_privacy.jsonl",
+      "bytes": 4610,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_foreign_evidence_limitations.jsonl",
+      "bytes": 5837,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_hearsay_83.jsonl",
+      "bytes": 7883,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_international_extradition_costs.jsonl",
+      "bytes": 2311,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_offshore_offense_venue.jsonl",
+      "bytes": 1812,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_postcustody_civil_commitment.jsonl",
+      "bytes": 6410,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_prejudgment_possession_probation.jsonl",
+      "bytes": 5972,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_pretrial_conferences.jsonl",
+      "bytes": 1794,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_prison_industries_fund.jsonl",
+      "bytes": 5165,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_reindictment_after_expiration.jsonl",
+      "bytes": 2487,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_return_after_invalid_prisoner_transfer.jsonl",
+      "bytes": 3641,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_review_of_pretrial_orders.jsonl",
+      "bytes": 1760,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_sentence_stays.jsonl",
+      "bytes": 4414,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_successor_trial_judge.jsonl",
+      "bytes": 2408,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\us_unconvicted_travel.jsonl",
+      "bytes": 2458,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\va_recognizance_default_proceedings.jsonl",
+      "bytes": 7302,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\vt_collateral_sentence_motion.jsonl",
+      "bytes": 5315,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\criminal\\vt_inquest_92.jsonl",
+      "bytes": 3920,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\az_adult_adoptions.jsonl",
+      "bytes": 5062,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\az_decree_effects.jsonl",
+      "bytes": 2308,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\az_interim_paternity.jsonl",
+      "bytes": 2235,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\az_parent_education.jsonl",
+      "bytes": 3368,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\az_parentage_registry.jsonl",
+      "bytes": 1670,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ca_first_name_113.jsonl",
+      "bytes": 757,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ca_peaceful_service_114.jsonl",
+      "bytes": 899,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ca_pet_interim_115.jsonl",
+      "bytes": 891,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\family_judgments_85.jsonl",
+      "bytes": 2169,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_decree_enforcement_costs.jsonl",
+      "bytes": 1185,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_deployment_custody_orders.jsonl",
+      "bytes": 3496,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_dissolution_contempt_remedies.jsonl",
+      "bytes": 3336,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_dissolution_records.jsonl",
+      "bytes": 3810,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_dissolution_waiting_period.jsonl",
+      "bytes": 3358,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_minor_parent_support_classes.jsonl",
+      "bytes": 1767,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_relocation_order_modification.jsonl",
+      "bytes": 3562,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_support_payment_credits.jsonl",
+      "bytes": 3733,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ia_visitation_after_conviction.jsonl",
+      "bytes": 2307,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\la_private_surrender_counsel.jsonl",
+      "bytes": 1859,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\la_surrender_counseling.jsonl",
+      "bytes": 2454,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\la_surrender_effect.jsonl",
+      "bytes": 1803,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ma_adoption_records_contact_79.jsonl",
+      "bytes": 6862,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_advertisements.jsonl",
+      "bytes": 3336,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_contact_preferences.jsonl",
+      "bytes": 3506,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_court_file.jsonl",
+      "bytes": 2437,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_hearing_evidence.jsonl",
+      "bytes": 2824,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_investigation.jsonl",
+      "bytes": 9662,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_petition_filing.jsonl",
+      "bytes": 2311,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_record_access.jsonl",
+      "bytes": 3034,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_adoption_records_96.jsonl",
+      "bytes": 3358,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_annulling_adoption.jsonl",
+      "bytes": 4657,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_enforcement_108.jsonl",
+      "bytes": 1988,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_guardian_support_87.jsonl",
+      "bytes": 8876,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_legacy_premarital_agreement.jsonl",
+      "bytes": 628,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_marriage_records_81.jsonl",
+      "bytes": 5395,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_minor_guardian_changes.jsonl",
+      "bytes": 5376,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_minor_guardian_expenses.jsonl",
+      "bytes": 3037,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_minor_letters_of_office.jsonl",
+      "bytes": 3628,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_minor_name_proceedings.jsonl",
+      "bytes": 4907,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_modification_parental_orders.jsonl",
+      "bytes": 5187,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_parental_order_evidence_remedies.jsonl",
+      "bytes": 8956,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_payroll_dismissal_112.jsonl",
+      "bytes": 774,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_processing_fee_111.jsonl",
+      "bytes": 779,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_support_110.jsonl",
+      "bytes": 1415,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\me_support_unemployment_withholding.jsonl",
+      "bytes": 5030,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_child_guardians_in_custody_proceedings.jsonl",
+      "bytes": 6999,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_custody_investigations.jsonl",
+      "bytes": 6341,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_family_litigation_fees.jsonl",
+      "bytes": 4195,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_family_name_changes.jsonl",
+      "bytes": 4371,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_lump_sum_105.jsonl",
+      "bytes": 4011,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_parent_education.jsonl",
+      "bytes": 6178,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_parenting_time_expeditor.jsonl",
+      "bytes": 8005,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_pension_survivors_109.jsonl",
+      "bytes": 734,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_summary_dissolution_93.jsonl",
+      "bytes": 5460,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_support_payments_98.jsonl",
+      "bytes": 5094,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_termination_107.jsonl",
+      "bytes": 730,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\mn_withholding_103.jsonl",
+      "bytes": 1882,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\nc_adoption_assessment_after_placement.jsonl",
+      "bytes": 2699,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\nc_child_support_payments_and_enforcement.jsonl",
+      "bytes": 7171,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\nc_execution_of_agency_relinquishment.jsonl",
+      "bytes": 4589,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\nc_relinquishment_effect_and_custody.jsonl",
+      "bytes": 4534,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ne_adoption_petition_procedure.jsonl",
+      "bytes": 4167,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ne_guardian_duties.jsonl",
+      "bytes": 4851,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ne_guardian_removal.jsonl",
+      "bytes": 2594,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ne_minor_guardian_appointment.jsonl",
+      "bytes": 4443,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ne_temporary_dissolution_relief.jsonl",
+      "bytes": 5719,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ne_tribal_customary_adoption_decree.jsonl",
+      "bytes": 6332,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\ny_double_wedding_118.jsonl",
+      "bytes": 931,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\pilot_missing_fact.jsonl",
+      "bytes": 9856,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_de_license.jsonl",
+      "bytes": 10119,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_fl_family_names.jsonl",
+      "bytes": 6575,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ia_payroll.jsonl",
+      "bytes": 12719,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ia_protection.jsonl",
+      "bytes": 12333,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ia_review.jsonl",
+      "bytes": 9249,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ia_special_advocate.jsonl",
+      "bytes": 5453,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_il_companion_animals.jsonl",
+      "bytes": 4654,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_la_education_contributions.jsonl",
+      "bytes": 4579,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_la_transfer.jsonl",
+      "bytes": 9194,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ma_divorce_group_insurance.jsonl",
+      "bytes": 5942,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_marriage_recognition_07.jsonl",
+      "bytes": 748,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_marriage_recognition_additional.jsonl",
+      "bytes": 2939,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_delayed_registration.jsonl",
+      "bytes": 3176,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_grandparents.jsonl",
+      "bytes": 8434,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_names.jsonl",
+      "bytes": 9145,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_ny_relief.jsonl",
+      "bytes": 11906,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_officiants.jsonl",
+      "bytes": 4786,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_premarital_enforcement.jsonl",
+      "bytes": 5149,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_support_remedies.jsonl",
+      "bytes": 4312,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_me_worker_settlement.jsonl",
+      "bytes": 2631,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_mi_coordinator_terms.jsonl",
+      "bytes": 5582,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_mn_cola.jsonl",
+      "bytes": 8138,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_mn_health_consent.jsonl",
+      "bytes": 5479,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_mn_medical_support.jsonl",
+      "bytes": 7706,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_adopt.jsonl",
+      "bytes": 15660,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_child_property.jsonl",
+      "bytes": 3630,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_deployment_custody.jsonl",
+      "bytes": 9240,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_parenting_coordinator.jsonl",
+      "bytes": 6799,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_pc_fees.jsonl",
+      "bytes": 1992,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_pc_records.jsonl",
+      "bytes": 2075,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_pc_reports.jsonl",
+      "bytes": 3259,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_retirement_distribution.jsonl",
+      "bytes": 8455,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_spousal_claims.jsonl",
+      "bytes": 10079,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nc_spousal_enforcement.jsonl",
+      "bytes": 5218,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nh_adoption_records.jsonl",
+      "bytes": 9133,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nv_inventory.jsonl",
+      "bytes": 8878,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nv_marriage_recording.jsonl",
+      "bytes": 3147,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nv_newborn_proceedings.jsonl",
+      "bytes": 4613,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_nv_spousal_resources.jsonl",
+      "bytes": 5230,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ny_performer_custody.jsonl",
+      "bytes": 3803,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ny_reentry.jsonl",
+      "bytes": 8192,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_pa_rehab_guardianship.jsonl",
+      "bytes": 8071,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_r04_us_permanency.jsonl",
+      "bytes": 2731,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_r05_us_access_grants.jsonl",
+      "bytes": 1277,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_r06_federal_passport.jsonl",
+      "bytes": 1431,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_ri_divorce_proceedings.jsonl",
+      "bytes": 4586,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_tx_name_change_procedure.jsonl",
+      "bytes": 4494,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_us_adoption_costs.jsonl",
+      "bytes": 9580,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_us_va_family.jsonl",
+      "bytes": 10660,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_va_delegated_care.jsonl",
+      "bytes": 7013,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_va_protective_relief.jsonl",
+      "bytes": 6080,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_va_survivor_allowance.jsonl",
+      "bytes": 5536,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_vt_adoption_payment.jsonl",
+      "bytes": 3077,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_vt_assisted_parentage.jsonl",
+      "bytes": 5351,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_vt_contact_enforcement.jsonl",
+      "bytes": 7189,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_vt_genetic_parentage.jsonl",
+      "bytes": 5458,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_vt_minor.jsonl",
+      "bytes": 8741,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_wa_ny_register.jsonl",
+      "bytes": 14995,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\postpilot_wa_standby_emergency.jsonl",
+      "bytes": 11102,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_az_sibling_search.jsonl",
+      "bytes": 6630,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_family_bonding.jsonl",
+      "bytes": 4263,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_family_placement.jsonl",
+      "bytes": 4160,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_fehb_family.jsonl",
+      "bytes": 5037,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_fl_supportoffice.jsonl",
+      "bytes": 7086,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_hague_petition.jsonl",
+      "bytes": 5781,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ia_conciliation.jsonl",
+      "bytes": 3421,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ia_course.jsonl",
+      "bytes": 4160,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ia_postsecondary.jsonl",
+      "bytes": 1417,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_il_vlog.jsonl",
+      "bytes": 5086,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_la_covenant.jsonl",
+      "bytes": 5005,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_la_performerfund.jsonl",
+      "bytes": 6314,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_la_tutorship.jsonl",
+      "bytes": 3158,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ma_names.jsonl",
+      "bytes": 5952,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_maine_custodian.jsonl",
+      "bytes": 5681,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_me_decree.jsonl",
+      "bytes": 4299,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_me_marriagepenalties.jsonl",
+      "bytes": 2412,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_me_minor_settlement.jsonl",
+      "bytes": 3951,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_me_professional_boards.jsonl",
+      "bytes": 6457,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_me_sports_winnings.jsonl",
+      "bytes": 6930,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_me_support_and_military_families.jsonl",
+      "bytes": 6375,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mi_coordinator.jsonl",
+      "bytes": 8541,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_custody_mediation.jsonl",
+      "bytes": 5975,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_license.jsonl",
+      "bytes": 3813,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_northstar.jsonl",
+      "bytes": 5830,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_parentdelegation.jsonl",
+      "bytes": 4786,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_published_names.jsonl",
+      "bytes": 6992,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_standby.jsonl",
+      "bytes": 9061,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_vehicle.jsonl",
+      "bytes": 2265,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_visitationgrounds.jsonl",
+      "bytes": 4907,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_wardcontact.jsonl",
+      "bytes": 5532,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_mn_wardpetition.jsonl",
+      "bytes": 7545,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_nc_arbitration.jsonl",
+      "bytes": 12711,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_nc_collab.jsonl",
+      "bytes": 4134,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_nc_military_school.jsonl",
+      "bytes": 9401,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_nc_support_tribunals.jsonl",
+      "bytes": 10038,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_nh_access.jsonl",
+      "bytes": 4817,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ny_burial.jsonl",
+      "bytes": 7096,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ny_divorce_counsel.jsonl",
+      "bytes": 7113,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ny_marriage_records.jsonl",
+      "bytes": 8089,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_oh_adoption_effect.jsonl",
+      "bytes": 3988,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_oh_adult_adoption.jsonl",
+      "bytes": 3317,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_or_parent_damage.jsonl",
+      "bytes": 5529,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_pa_collab.jsonl",
+      "bytes": 8776,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ssa_divorced.jsonl",
+      "bytes": 4723,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_ssa_survivor.jsonl",
+      "bytes": 4733,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_tx_childlawyer.jsonl",
+      "bytes": 6405,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_va_familyhealthagent.jsonl",
+      "bytes": 6451,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_va_minorgifts.jsonl",
+      "bytes": 8909,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_va_nonsupportprocedure.jsonl",
+      "bytes": 8103,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_va_registrysearch.jsonl",
+      "bytes": 7302,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_vt_adult_petitions.jsonl",
+      "bytes": 6795,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_vt_civil_union.jsonl",
+      "bytes": 7134,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_vt_registry.jsonl",
+      "bytes": 4205,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_donorhistory.jsonl",
+      "bytes": 6062,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_education_records.jsonl",
+      "bytes": 10005,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_familyaward.jsonl",
+      "bytes": 8967,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_familydebts.jsonl",
+      "bytes": 6271,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_propertymanagement.jsonl",
+      "bytes": 9664,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_support.jsonl",
+      "bytes": 6991,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_surrogacy.jsonl",
+      "bytes": 4328,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r01_wa_transferoversight.jsonl",
+      "bytes": 8264,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_me_later_marriage.jsonl",
+      "bytes": 4361,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_me_partners.jsonl",
+      "bytes": 8246,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_mn_support_income.jsonl",
+      "bytes": 10634,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_oh_necessary_support.jsonl",
+      "bytes": 4217,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_oh_teen_driver.jsonl",
+      "bytes": 7160,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_tx_minor_consent.jsonl",
+      "bytes": 6006,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_us_service_survivors.jsonl",
+      "bytes": 8084,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\r02_va_parentage_orders.jsonl",
+      "bytes": 8264,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_21.jsonl",
+      "bytes": 11016,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_22.jsonl",
+      "bytes": 44555,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_23.jsonl",
+      "bytes": 46556,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_44.jsonl",
+      "bytes": 42882,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_47.jsonl",
+      "bytes": 2960,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_48.jsonl",
+      "bytes": 9268,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_49.jsonl",
+      "bytes": 23282,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_52.jsonl",
+      "bytes": 5858,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_53.jsonl",
+      "bytes": 16847,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_54.jsonl",
+      "bytes": 10425,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_55.jsonl",
+      "bytes": 10273,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_56.jsonl",
+      "bytes": 5310,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_57.jsonl",
+      "bytes": 6078,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_58.jsonl",
+      "bytes": 10163,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_59.jsonl",
+      "bytes": 3865,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_60.jsonl",
+      "bytes": 3412,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_61.jsonl",
+      "bytes": 3509,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_63.jsonl",
+      "bytes": 11063,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_64.jsonl",
+      "bytes": 10919,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_65.jsonl",
+      "bytes": 13434,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_66.jsonl",
+      "bytes": 6278,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_67.jsonl",
+      "bytes": 7124,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_68.jsonl",
+      "bytes": 6963,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_70.jsonl",
+      "bytes": 8277,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_71.jsonl",
+      "bytes": 12217,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_73.jsonl",
+      "bytes": 6644,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_74.jsonl",
+      "bytes": 7787,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_75.jsonl",
+      "bytes": 3449,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_76.jsonl",
+      "bytes": 5381,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_77.jsonl",
+      "bytes": 2986,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_78.jsonl",
+      "bytes": 4335,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_80.jsonl",
+      "bytes": 694,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_81.jsonl",
+      "bytes": 2177,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_82.jsonl",
+      "bytes": 795,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_83.jsonl",
+      "bytes": 1540,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_84.jsonl",
+      "bytes": 798,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_85.jsonl",
+      "bytes": 752,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_86.jsonl",
+      "bytes": 845,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_87.jsonl",
+      "bytes": 840,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_88.jsonl",
+      "bytes": 823,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_89.jsonl",
+      "bytes": 965,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_90.jsonl",
+      "bytes": 956,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\reroll_91.jsonl",
+      "bytes": 997,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\revised_family_judgments_86.jsonl",
+      "bytes": 6624,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\us_foreign_support_reciprocity.jsonl",
+      "bytes": 1261,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\us_interstate_custody_recognition.jsonl",
+      "bytes": 5691,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\us_support_disbursement.jsonl",
+      "bytes": 2906,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\vt_parental_evidence.jsonl",
+      "bytes": 1849,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\vt_parenting_modifications.jsonl",
+      "bytes": 3489,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\replacements\\family\\vt_support_after_disability_divorce.jsonl",
+      "bytes": 3784,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\ca_engagement_gift_116.jsonl",
+      "bytes": 924,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\criminal-mixed-26-before-wave48.jsonl",
+      "bytes": 31405,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\criminal_part04_before_semantic_review.jsonl",
+      "bytes": 45477,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\criminal_state_review_originals.jsonl",
+      "bytes": 6477,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\family-mixed-26-before-wave48.jsonl",
+      "bytes": 26371,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\family-r02-part01_before_review.jsonl",
+      "bytes": 12544,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\ny_license_wait_117.jsonl",
+      "bytes": 764,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\ny_mn_part04_review.jsonl",
+      "bytes": 5978,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\pilot_semantic_screen.jsonl",
+      "bytes": 3382,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_mn_semantic_duplicates.jsonl",
+      "bytes": 1251,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_nc_overlap.jsonl",
+      "bytes": 672,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_ny_heldout_overlap.jsonl",
+      "bytes": 1395,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_tribal_eval_cluster.jsonl",
+      "bytes": 11136,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_us_transfer_overlap.jsonl",
+      "bytes": 4895,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave16_scenario_overlap.jsonl",
+      "bytes": 2118,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave21_scenario_overlap.jsonl",
+      "bytes": 5538,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave22_scenario_overlap.jsonl",
+      "bytes": 1270,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave24_scenario_overlap.jsonl",
+      "bytes": 1824,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave26_scenario_overlap.jsonl",
+      "bytes": 2767,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave27_scenario_overlap.jsonl",
+      "bytes": 10724,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave28_scenario_overlap.jsonl",
+      "bytes": 2179,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave29_scenario_overlap.jsonl",
+      "bytes": 2030,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave30_scenario_overlap.jsonl",
+      "bytes": 658,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave31_scenario_overlap.jsonl",
+      "bytes": 7380,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave32_scenario_overlap.jsonl",
+      "bytes": 1249,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave33_scenario_overlap.jsonl",
+      "bytes": 3070,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\postpilot_wave34_scenario_overlap.jsonl",
+      "bytes": 691,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\primary_overlap.jsonl",
+      "bytes": 14584,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r01_overlap_r01_federalfinance.jsonl",
+      "bytes": 629,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r01_overlap_r01_texas.jsonl",
+      "bytes": 1956,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r01_overlap_r01_washington.jsonl",
+      "bytes": 3486,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r01_va_custodial_overlap.jsonl",
+      "bytes": 2323,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r02_mn_collections_overlap.jsonl",
+      "bytes": 2140,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r02_mn_extradition_uniform_overlap.jsonl",
+      "bytes": 8403,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r02_ny_incarceration_duplicate.jsonl",
+      "bytes": 618,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r02_ny_remission_collection_priority.jsonl",
+      "bytes": 1816,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r02_oh_review.jsonl",
+      "bytes": 1446,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\r02_us_transfer_overlap.jsonl",
+      "bytes": 4397,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave38_parallel_scenarios.jsonl",
+      "bytes": 1138,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave40_parallel_scenarios.jsonl",
+      "bytes": 2507,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave41_parallel_scenarios.jsonl",
+      "bytes": 1888,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave42_parallel_arrears.jsonl",
+      "bytes": 677,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave44_parallel_scenarios.jsonl",
+      "bytes": 1910,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave45_mixed25_input_superseded.jsonl",
+      "bytes": 80403,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\discarded\\wave45_repeated_waiver_scenarios.jsonl",
+      "bytes": 1846,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\child_deposition_overlap_53.jsonl",
+      "bytes": 1180,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\dna_testing_cost_52.jsonl",
+      "bytes": 505,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\mn_expeditor_pre_screen.jsonl",
+      "bytes": 7990,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\nc_support_overlap_55.jsonl",
+      "bytes": 1868,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\overlapping_release_review_51.jsonl",
+      "bytes": 1679,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\wave100_federal_rules.jsonl",
+      "bytes": 6245,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\wave101_ohio_bail.jsonl",
+      "bytes": 693,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\wave105_processing_fee.jsonl",
+      "bytes": 697,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\wave98_mn_reimbursement_98.jsonl",
+      "bytes": 2408,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\wave98_mn_support_payments_98.jsonl",
+      "bytes": 1292,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\superseded_unsampled\\wave99_maine_record.jsonl",
+      "bytes": 652,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\heldout_drafts\\criminal.jsonl",
+      "bytes": 66079,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\heldout_drafts\\family.jsonl",
+      "bytes": 64378,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\heldout_frozen\\criminal_prompts.jsonl",
+      "bytes": 29843,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_2026-12-09\\heldout_frozen\\family_prompts.jsonl",
+      "bytes": 26949,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_criminal_expansion\\pilot80\\shard_A\\prompts.jsonl",
+      "bytes": 12662,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_criminal_expansion\\pilot80\\shard_B\\prompts.jsonl",
+      "bytes": 12670,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_criminal_expansion\\batch02\\prompts.jsonl",
+      "bytes": 19643,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_criminal_expansion\\batch03\\prompts.jsonl",
+      "bytes": 26014,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_criminal_expansion\\batch04\\prompts.jsonl",
+      "bytes": 25616,
+      "first_matching_line": {}
+    },
+    {
+      "source": "results\\dpo_criminal_expansion\\batch05\\prompts.jsonl",
+      "bytes": 25945,
+      "first_matching_line": {}
+    }
+  ]
+}
