@@ -1,0 +1,4 @@
+{"prompt_id": "FA-R04-10788", "shard": "A", "reason": "Correct model answer and incorrect model answer came from different effective system prompts."}
+{"prompt_id": "FA-R06-10735", "shard": "A", "reason": "Correct model answer and incorrect model answer came from different effective system prompts."}
+{"prompt_id": "FA-R02-10128", "shard": "C", "reason": "Correct model answer and incorrect model answer came from different effective system prompts."}
+{"prompt_id": "FA-R02-10157", "shard": "C", "reason": "Correct model answer and incorrect model answer came from different effective system prompts."}

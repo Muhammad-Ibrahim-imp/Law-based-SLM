@@ -1,0 +1,93 @@
+{
+  "criminal": {
+    "pairs": 999,
+    "old": 17,
+    "new": 982,
+    "target": 1000,
+    "ready_for_target": false,
+    "held": [
+      {
+        "prompt_id": "CR-R03-10767",
+        "shard": "C",
+        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
+      }
+    ],
+    "by_type": {
+      "missing_fact": 300,
+      "answerable": 697,
+      "authority": 1,
+      "false_premise_or_unsettled": 1
+    },
+    "by_source": {
+      "batch07_shard_C": 326,
+      "batch07_shard_A": 328,
+      "earlier_shard_A": 3,
+      "batch07_shard_B": 328,
+      "original_criminal_750": 12,
+      "earlier_shard_B": 2
+    },
+    "chosen_sources": {
+      "sol_written": 980,
+      "model_historical": 17,
+      "model_first_pass": 2
+    },
+    "format_or_context_repairs": 196,
+    "sha256": {
+      "holds.jsonl": "c3199fa63e4023182005de3cb2b3af1ea036961a5837960f1ce67ea7c19ba3af",
+      "preferences.jsonl": "fd6ce424909652dac07c3be4bb2b5f27b99c23f627b0c0cae4b3067724b01deb",
+      "provenance.jsonl": "6647992b7c77f459bf969bfb0acfc2b51bc1629dc685b112fc7e8fb7c9612dc6"
+    }
+  },
+  "family": {
+    "pairs": 996,
+    "old": 98,
+    "new": 898,
+    "target": 1000,
+    "ready_for_target": false,
+    "held": [
+      {
+        "prompt_id": "FA-R04-10788",
+        "shard": "A",
+        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
+      },
+      {
+        "prompt_id": "FA-R06-10735",
+        "shard": "A",
+        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
+      },
+      {
+        "prompt_id": "FA-R02-10128",
+        "shard": "C",
+        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
+      },
+      {
+        "prompt_id": "FA-R02-10157",
+        "shard": "C",
+        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
+      }
+    ],
+    "by_type": {
+      "answerable": 703,
+      "missing_fact": 274,
+      "authority": 5,
+      "false_premise_or_unsettled": 14
+    },
+    "by_source": {
+      "batch07_shard_C": 298,
+      "batch07_shard_A": 299,
+      "batch07_shard_B": 301,
+      "original_family_1000": 98
+    },
+    "chosen_sources": {
+      "sol_written": 893,
+      "model_historical": 98,
+      "model_first_pass": 5
+    },
+    "format_or_context_repairs": 155,
+    "sha256": {
+      "holds.jsonl": "c23e95c6372fe6ef67809804550118c139ac1cef0fdbd27e05026e864f0e46ff",
+      "preferences.jsonl": "5dd44e51a14fb93e96d4d6a15d086c39a8a5a60f4dd86553bc25a0f90e53b31c",
+      "provenance.jsonl": "37e47199d421765d585177b8cffa7ab7c9ca9f98f468a788ccaee1d19ec6b156"
+    }
+  }
+}
