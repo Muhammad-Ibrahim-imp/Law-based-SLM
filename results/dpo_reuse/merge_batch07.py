@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import random
 import re
+import subprocess
 import unicodedata
 
 ROOT = Path(__file__).resolve().parent
@@ -16,6 +17,7 @@ HANDOFF = ROOT / "handoffs" / "batch07"
 RELEASE = ROOT / "batch07"
 OUT = ROOT / "merged" / "batch07"
 RELEASE_COMMIT = "921c5b24db5ea39f6be0815df888c75d7d5222e0"
+INITIAL_MERGE_COMMIT = "42a7c6bac9328a293b4a95caf710efd010d49365"
 DOMAINS = ("criminal", "family")
 
 
@@ -221,6 +223,70 @@ def old_pairs(domain):
                       correction="Recovered both verbatim archived completions from the handoff evidence.")
 
 
+def repair_pairs(domain, holds):
+    folder = HANDOFF / "repair_laptop_A"
+    manifest = load(folder / "manifest.json")
+    assert manifest["collecting_laptop"] == "A" and manifest["batch"] == "07"
+    assert manifest["release_commit"] == RELEASE_COMMIT
+    assert manifest["verified_merge_commit"] == INITIAL_MERGE_COMMIT
+    initial = subprocess.check_output(
+        ["git", "show", f"{INITIAL_MERGE_COMMIT}:results/dpo_reuse/merged/batch07/manifest.json"],
+        cwd=ROOT)
+    assert digest(initial) == manifest["verified_merge_manifest_sha256"]
+    verify_files(folder, manifest["sha256"])
+    release = RELEASE / domain
+    verify_files(release, manifest["release_sha256"][domain])
+    prompts = keyed(rows(release / "prompts.jsonl"), "id")
+    keys = keyed(rows(release / "keys.jsonl"), "id")
+    saved = keyed(rows(release / "saved_candidates.jsonl"), "id")
+    assignments = load(release / "assignments.json")
+    queues = load(release / "queues.json")
+    folder /= domain
+    pairs = keyed(rows(folder / "preferences.jsonl"), "prompt_id")
+    provenance = keyed(rows(folder / "provenance.jsonl"), "prompt_id")
+    evidence = keyed(rows(folder / "verdict_evidence.jsonl"), "prompt_id")
+    assert pairs.keys() == provenance.keys() == evidence.keys()
+    expected_holds = {row["prompt_id"] for row in holds}
+    assert len(pairs) == len(expected_holds) == manifest["domain_counts"][domain]
+    assert {row["held_prompt_id"] for row in pairs.values()} == expected_holds
+    for ident, pair in pairs.items():
+        prov, ev = provenance[ident], evidence[ident]
+        q, key = prompts[ident], keys[ident]
+        assert prov["held_prompt_id"] == ev["held_prompt_id"] == pair["held_prompt_id"]
+        assert prov["domain"] == domain and prov["batch"] == "07" and prov["collecting_laptop"] == "A"
+        shard = prov["original_shard"]
+        assert ident in assignments[shard] and ident not in queues[shard]
+        assert pair["type"] == q["type"] and render_user(pair["rendered_prompt"]) == q["prompt"]
+        assert prov["release_key"] == key
+        render = pair["rendered_prompt"]
+        render_hash = digest(render)
+        assert prov["rendered_prompt_sha256"] == render_hash
+        assert all(prov[s]["sha256"] == digest(pair[s]) and prov[s]["effective_prompt_sha256"] == render_hash
+                   for s in ("chosen", "rejected"))
+        reject = prov["rejected"]
+        assert any(c["sha256"] == reject["sha256"] for c in saved[ident]["candidates"])
+        source_name = domain if reject["job"] == f"{domain}-r00" else reject["job"]
+        source_manifest = ORIGINAL / f"sample_manifest_{source_name}.json"
+        assert digest(source_manifest.read_bytes()) == reject["source_manifest_sha256"]
+        assert load(source_manifest)["batches"][reject["file"]] == reject["file_sha256"]
+        assert effective_prompt(domain, reject, pair["rejected"], render) == render
+        source = prov["chosen_provenance"]
+        assert source == "sol_written" and prov["chosen"]["stage"] == source
+        assert pair["chosen"].startswith("</think>") and final(pair["chosen"]) != final(pair["rejected"])
+        packet, verdict = ev["packet"], ev["verdict"]
+        w, l = verdict["winner"], verdict["rejected"]
+        assert verdict["fresh_context"] is True and packet["blind_id"] == verdict["blind_id"]
+        assert packet["prompt"] == q["prompt"] and packet["type"] == q["type"]
+        assert prov["verdict"]["blind_id"] == verdict["blind_id"]
+        assert verdict["correctness"] == {w: True, l: False} and verdict["defect"].strip()
+        assert packet["finals"][w].strip() == final(pair["chosen"]) and packet["finals"][l].strip() == final(pair["rejected"])
+        assert verdict["scores"][w] == pair["chosen_score"] and verdict["scores"][l] == pair["rejected_score"]
+        yield pair, dict(prompt_id=ident, origin="batch07_repair_laptop_A", chosen_source=source,
+                         replaced_prompt_id=pair["held_prompt_id"], original_shard=shard,
+                         source_url=prov["source_url"], rejected_sample=reject,
+                         blind_id=verdict["blind_id"], verdict_file_sha256=ev["verdict_file_sha256"])
+
+
 def main():
     summary = {}
     heldout = {
@@ -231,23 +297,26 @@ def main():
     for domain in DOMAINS:
         current, holds = assemble_new(domain)
         older = list(old_pairs(domain))
+        repaired = list(repair_pairs(domain, holds))
         all_rows = older + current
+        random.Random(20261213).shuffle(all_rows)
+        all_rows.extend(repaired)
         ids = [r["prompt_id"] for r, _ in all_rows]
         distinct = {normalized(render_user(r["rendered_prompt"])) for r, _ in all_rows}
-        assert len(set(ids)) == len(ids) == len(distinct)
+        assert len(set(ids)) == len(ids) == len(distinct) == 1000
         assert distinct.isdisjoint(heldout)
         assert all(final(r["chosen"]) and final(r["rejected"]) for r, _ in all_rows)
-        random.Random(20261213).shuffle(all_rows)
         folder = OUT / domain
         folder.mkdir(parents=True, exist_ok=True)
         provenance = (dict(p, rendered_prompt_sha256=digest(r["rendered_prompt"]),
                            chosen_sha256=digest(r["chosen"]), rejected_sha256=digest(r["rejected"]))
                       for r, p in all_rows)
         for name, data in (("preferences.jsonl", (r for r, _ in all_rows)),
-                           ("provenance.jsonl", provenance), ("holds.jsonl", holds)):
+                           ("provenance.jsonl", provenance), ("holds.jsonl", [])):
             (folder / name).write_bytes("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in data).encode())
-        summary[domain] = dict(pairs=len(all_rows), old=len(older), new=len(current), target=1000,
-                               ready_for_target=len(all_rows) == 1000, held=holds,
+        summary[domain] = dict(pairs=len(all_rows), old=len(older), new=len(current) + len(repaired), target=1000,
+                               ready_for_target=True, held=[],
+                               replacements={r["held_prompt_id"]: r["prompt_id"] for r, _ in repaired},
                                by_type=Counter(r["type"] for r, _ in all_rows),
                                by_source=Counter(p["origin"] for _, p in all_rows),
                                chosen_sources=Counter(p["chosen_source"] for _, p in all_rows),

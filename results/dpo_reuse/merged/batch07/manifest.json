@@ -1,20 +1,17 @@
 {
   "criminal": {
-    "pairs": 999,
+    "pairs": 1000,
     "old": 17,
-    "new": 982,
+    "new": 983,
     "target": 1000,
-    "ready_for_target": false,
-    "held": [
-      {
-        "prompt_id": "CR-R03-10767",
-        "shard": "C",
-        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
-      }
-    ],
+    "ready_for_target": true,
+    "held": [],
+    "replacements": {
+      "CR-R03-10767": "CR-T0242"
+    },
     "by_type": {
       "missing_fact": 300,
-      "answerable": 697,
+      "answerable": 698,
       "authority": 1,
       "false_premise_or_unsettled": 1
     },
@@ -24,50 +21,36 @@
       "earlier_shard_A": 3,
       "batch07_shard_B": 328,
       "original_criminal_750": 12,
-      "earlier_shard_B": 2
+      "earlier_shard_B": 2,
+      "batch07_repair_laptop_A": 1
     },
     "chosen_sources": {
-      "sol_written": 980,
+      "sol_written": 981,
       "model_historical": 17,
       "model_first_pass": 2
     },
     "format_or_context_repairs": 196,
     "sha256": {
-      "holds.jsonl": "c3199fa63e4023182005de3cb2b3af1ea036961a5837960f1ce67ea7c19ba3af",
-      "preferences.jsonl": "fd6ce424909652dac07c3be4bb2b5f27b99c23f627b0c0cae4b3067724b01deb",
-      "provenance.jsonl": "6647992b7c77f459bf969bfb0acfc2b51bc1629dc685b112fc7e8fb7c9612dc6"
+      "holds.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preferences.jsonl": "c6e44cb0637226020b3de428cc1ae13f65e89a11bbd8abc158b34f63dac9f0f4",
+      "provenance.jsonl": "a567ef946c2dd928d50be2c91adb37c0452fc8bbb905ecfe5ee20c2c5c92cfe5"
     }
   },
   "family": {
-    "pairs": 996,
+    "pairs": 1000,
     "old": 98,
-    "new": 898,
+    "new": 902,
     "target": 1000,
-    "ready_for_target": false,
-    "held": [
-      {
-        "prompt_id": "FA-R04-10788",
-        "shard": "A",
-        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
-      },
-      {
-        "prompt_id": "FA-R06-10735",
-        "shard": "A",
-        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
-      },
-      {
-        "prompt_id": "FA-R02-10128",
-        "shard": "C",
-        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
-      },
-      {
-        "prompt_id": "FA-R02-10157",
-        "shard": "C",
-        "reason": "Correct model answer and incorrect model answer came from different effective system prompts."
-      }
-    ],
+    "ready_for_target": true,
+    "held": [],
+    "replacements": {
+      "FA-R02-10157": "FA-T0873",
+      "FA-R06-10735": "FA-R02-10762",
+      "FA-R02-10128": "FA-T0453",
+      "FA-R04-10788": "FA-R01-10890"
+    },
     "by_type": {
-      "answerable": 703,
+      "answerable": 707,
       "missing_fact": 274,
       "authority": 5,
       "false_premise_or_unsettled": 14
@@ -76,18 +59,19 @@
       "batch07_shard_C": 298,
       "batch07_shard_A": 299,
       "batch07_shard_B": 301,
-      "original_family_1000": 98
+      "original_family_1000": 98,
+      "batch07_repair_laptop_A": 4
     },
     "chosen_sources": {
-      "sol_written": 893,
+      "sol_written": 897,
       "model_historical": 98,
       "model_first_pass": 5
     },
     "format_or_context_repairs": 155,
     "sha256": {
-      "holds.jsonl": "c23e95c6372fe6ef67809804550118c139ac1cef0fdbd27e05026e864f0e46ff",
-      "preferences.jsonl": "5dd44e51a14fb93e96d4d6a15d086c39a8a5a60f4dd86553bc25a0f90e53b31c",
-      "provenance.jsonl": "37e47199d421765d585177b8cffa7ab7c9ca9f98f468a788ccaee1d19ec6b156"
+      "holds.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preferences.jsonl": "56844a73fc36011c668e7eb759fce0131cae7b65bb83338053d7aae87736839e",
+      "provenance.jsonl": "1304fcb69e4cee1470c977e8ac16b09ca631e28eca3f1fbef622a5a2777304c1"
     }
   }
 }
