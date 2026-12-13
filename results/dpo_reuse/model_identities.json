@@ -1,0 +1,22 @@
+{
+  "criminal": {
+    "checkpoint": "criminal_C_750",
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "sha256": {
+      "adapter_config.json": "f09753b87fe104f357db50246cb8b98a781b1a552c3ceddd7291a4a7e8f95630",
+      "adapter_model.safetensors": "375cc88313207d090c8747c507ff52e7d9ebe61bfa77d29fa7c69a2e251b900d",
+      "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+    }
+  },
+  "family": {
+    "checkpoint": "family_C_1000",
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "sha256": {
+      "adapter_config.json": "070b7e6ae961b974fdbe98db8e431ca80288002c64efc29fa3b4321dbd4a0984",
+      "adapter_model.safetensors": "240e3410687f5117a0f907e1efafe92346c01d3845773a44caa192f8fa7780be",
+      "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batch": "07",
+  "domain": "family",
+  "verified_old_pairs": 98,
+  "reuse_prompts": 365,
+  "projected_total": 463,
+  "projected_remaining": 537,
+  "eligible_pool": {
+    "answerable": 1068,
+    "missing_fact": 147
+  },
+  "types": {
+    "answerable": 219,
+    "missing_fact": 146
+  },
+  "shard_sizes": {
+    "A": 125,
+    "B": 120,
+    "C": 120
+  },
+  "sources": {
+    "original_dpo": 365
+  },
+  "sha256": {
+    "prompts.jsonl": "5e3ca97a11fe7bc75bafe767a2440a3c2468161cc4b34917eb38c3e992ff95a3",
+    "keys.jsonl": "270e9420080fba58b56306c45bfce02333e25e05f577b5eae2220840612451ba",
+    "assignments.json": "1951dbd13cae550dc02a0aebafb6b03d446b0f280d747b297f08d332aaa260cc",
+    "saved_rejections.jsonl": "0f8342c8cc7ec2968912fbb310755bbb0e95908a14c3ca4a892dac91f96867fa"
+  }
+}

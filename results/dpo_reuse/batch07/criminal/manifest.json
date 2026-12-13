@@ -1,0 +1,31 @@
+{
+  "batch": "07",
+  "domain": "criminal",
+  "verified_old_pairs": 15,
+  "reuse_prompts": 390,
+  "projected_total": 405,
+  "projected_remaining": 595,
+  "eligible_pool": {
+    "answerable": 1245,
+    "missing_fact": 157
+  },
+  "types": {
+    "answerable": 234,
+    "missing_fact": 156
+  },
+  "shard_sizes": {
+    "A": 130,
+    "B": 130,
+    "C": 130
+  },
+  "sources": {
+    "criminal_expansion_shard_A": 79,
+    "original_dpo": 311
+  },
+  "sha256": {
+    "prompts.jsonl": "b8bc96b47582b8b1bc9ac3f6a6f7b849cdb646a8f3b7a9600b222f7e08531158",
+    "keys.jsonl": "86b81331da40d7736c1b8937fbd855d3396930814be0668443efc6ca6c5ea4c8",
+    "assignments.json": "a11dee30fe411d78f922fcc647f515d3ae58fa0cc6723fe374e13fba3e87f6d7",
+    "saved_rejections.jsonl": "68b83bb55cb7e9695cb4de74a57ba0853340b7989a451d273421f3f15c096385"
+  }
+}
