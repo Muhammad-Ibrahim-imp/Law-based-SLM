@@ -1,0 +1,58 @@
+{
+  "batch": "07",
+  "domains": {
+    "criminal": {
+      "accepted": 327,
+      "blocked_count": 0,
+      "by_chosen_provenance": {
+        "model_first_pass": 3,
+        "sol_written": 324
+      },
+      "by_type": {
+        "answerable": 226,
+        "missing_fact": 101
+      },
+      "release_manifest_sha256": "7778a041fae854c0ecb9a01b500c24b4d65e747e890b6a886fea2e0ae1c155cd",
+      "release_sha256": {
+        "assignments.json": "adca545717c0a201a87d110cd0927a23f73e96c0f12cb468905a515453811660",
+        "keys.jsonl": "463891384cbb671de88357add593747e4e0e745c358b228d1e956bc442848146",
+        "prompts.jsonl": "3d64bb13d61895ee5327982c67bb4880938e750f2b34907d7d705fa9f7b7947e",
+        "queues.json": "c1e90ed629943e0742e4c507ddc8214de359ef7a7f76275521323169dfb2f29d",
+        "saved_candidates.jsonl": "2d2904a964603c1f2b5dbd2eb5b009f36bf9c60d5870297903ac9cc81f7a0396"
+      },
+      "spend_usd": 0
+    },
+    "family": {
+      "accepted": 300,
+      "blocked_count": 0,
+      "by_chosen_provenance": {
+        "model_first_pass": 5,
+        "sol_written": 295
+      },
+      "by_type": {
+        "answerable": 209,
+        "missing_fact": 91
+      },
+      "release_manifest_sha256": "4e36d666714ac007b95ad2bb81b097cf01fa929cf03577a136ff1771eb5fee09",
+      "release_sha256": {
+        "assignments.json": "8926301f29fa5e962d09f69e26a864540e16c295eccb6fd936ab3689cf58f884",
+        "keys.jsonl": "81fcb243392cfeb65a2d5ccaf433a0707939af8f6efcaadba144deb65b7ccf02",
+        "prompts.jsonl": "4541dd25b7009f79fc693b843c2fd4b418e6664ca531d7a78a350bb51805d690",
+        "queues.json": "ff6a091502f10ed270534191eb9cae3b5aef8515f2a297279f71a784b5b80b68",
+        "saved_candidates.jsonl": "26ccd072adee502104cc3545eddfeaaa7d6a628fee7b6db2d4df6511825c717f"
+      },
+      "spend_usd": 0
+    }
+  },
+  "release_commit": "921c5b24db5ea39f6be0815df888c75d7d5222e0",
+  "sha256": {
+    "criminal/audit.jsonl": "aca264595475a16b4b47546da6c9ed56e83891ba5b3f524895a71c8742116de7",
+    "criminal/preferences.jsonl": "ffc9e7fac6c8ac169ad7bdd61a45e4ca9a349b43bc86ad0f0bd9db48445955ef",
+    "criminal/provenance.jsonl": "823facd797a94374afca0a78a0413beabba3c7710638f96fde40e7fd100170f2",
+    "family/audit.jsonl": "d6d9e238fc4d54e5b463c00485f4ba9a4f288ed30a3059d55bfc3e131dfb7691",
+    "family/preferences.jsonl": "53144f3ffaa9f7990bb9e7ce03fb358516f65287dc814b11fd441c2c48c583e7",
+    "family/provenance.jsonl": "eea44a66a8a67d77eae827ea70b5e144da69ed0d1350c1695abbae82b8a9d82b"
+  },
+  "shard": "C",
+  "total_accepted": 627
+}
