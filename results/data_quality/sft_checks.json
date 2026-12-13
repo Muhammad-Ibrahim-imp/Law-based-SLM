@@ -1,0 +1,36 @@
+{
+ "stackexchange_tags": {
+  "records": 10068,
+  "prompts_with_tags": 9093,
+  "raw_records_with_replaced_instruction": 9725,
+  "raw_records": 10158,
+  "tagged_prompts_whose_own_english_tags_are_known": 214,
+  "of_those_tags_match": 135,
+  "note": "a replaced instruction's tags come from a different question; only records whose own instruction was English keep their own tags"
+ },
+ "lawinstruct_reddit": {
+  "records": 50000,
+  "answer_cut_at_colon": 3213,
+  "answer_cut_share": 0.06426,
+  "answers_normal_prefix": 45958,
+  "posts_without_body": 173,
+  "distinct_posts": 38188,
+  "records_in_repeated_posts": 20253,
+  "max_answers_per_post": 16
+ },
+ "reddit_domain": {
+  "records": 30102,
+  "answer_cut_at_colon": 1674,
+  "answer_cut_share": 0.055610922862268285,
+  "answers_normal_prefix": 27951,
+  "posts_without_body": 26,
+  "distinct_posts": 16480,
+  "records_in_repeated_posts": 20301,
+  "max_answers_per_post": 23
+ },
+ "olc_memos": {
+  "records": 858,
+  "user_turn_without_question": 131,
+  "share": 0.15268065268065267
+ }
+}

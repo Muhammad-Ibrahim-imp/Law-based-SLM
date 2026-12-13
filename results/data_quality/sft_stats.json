@@ -1,0 +1,579 @@
+{
+ "casehold": {
+  "records": 42063,
+  "style": "formal (holding extraction) / multiple-choice",
+  "prompt_chars": {
+   "p1": 948.0,
+   "p10": 959.0,
+   "p50": 1026.0,
+   "p90": 1976.0,
+   "p99": 2415.3799999999974,
+   "mean": 1534.5304662054536
+  },
+  "response_chars": {
+   "p1": 52.0,
+   "p10": 87.0,
+   "p50": 157.0,
+   "p90": 272.0,
+   "p99": 423.0,
+   "mean": 174.73523048760194
+  },
+  "prompt_words": {
+   "p1": 144.0,
+   "p10": 155.0,
+   "p50": 184.0,
+   "p90": 321.0,
+   "p99": 396.0,
+   "mean": 249.8069800061812
+  },
+  "response_words": {
+   "p1": 8.0,
+   "p10": 13.0,
+   "p50": 25.0,
+   "p90": 44.0,
+   "p99": 68.0,
+   "mean": 27.614221524855573
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.00019019090412001046,
+  "short_response_share_lt20w": 0.3055179136057818,
+  "truncated_response_share": 0.0,
+  "non_english_prompt_share": 0.0006418943014050353,
+  "non_english_response_share": 0.00042792953427002353,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.0018543613151701388,
+  "near_dup_response_share": 0.010686069687582567,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 1450780,
+  "domain_records": {
+   "other": 32184,
+   "criminal": 8393,
+   "both": 183,
+   "family": 1303
+  },
+  "domain_trained_tokens": {
+   "other": 1102639,
+   "criminal": 293360,
+   "both": 6858,
+   "family": 47923
+  },
+  "multiple_choice_share": 0.4973967619998574,
+  "mc_trained_tokens": 726507
+ },
+ "RedditLegalQA-reddit_legal_qa": {
+  "records": 50000,
+  "style": "lay",
+  "prompt_chars": {
+   "p1": 207.0,
+   "p10": 469.0,
+   "p50": 1152.0,
+   "p90": 2858.0,
+   "p99": 6116.040000000008,
+   "mean": 1483.6829
+  },
+  "response_chars": {
+   "p1": 27.0,
+   "p10": 72.0,
+   "p50": 232.0,
+   "p90": 690.0,
+   "p99": 1591.0,
+   "mean": 328.81856
+  },
+  "prompt_words": {
+   "p1": 35.0,
+   "p10": 86.0,
+   "p50": 214.0,
+   "p90": 533.0,
+   "p99": 1140.010000000002,
+   "mean": 276.14746
+  },
+  "response_words": {
+   "p1": 2.0,
+   "p10": 11.0,
+   "p50": 41.0,
+   "p90": 124.0,
+   "p99": 285.01000000000204,
+   "mean": 58.06312
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.02604,
+  "short_response_share_lt20w": 0.22018,
+  "truncated_response_share": 0.02096,
+  "non_english_prompt_share": 0.00014,
+  "non_english_response_share": 0.00216,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.23194000000000004,
+  "near_dup_response_share": 0.000595554610230753,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 3862119,
+  "domain_records": {
+   "other": 38995,
+   "criminal": 6160,
+   "family": 4163,
+   "both": 682
+  },
+  "domain_trained_tokens": {
+   "other": 2964746,
+   "criminal": 485584,
+   "family": 347415,
+   "both": 64374
+  }
+ },
+ "StackExchangeQuestionsLegal-stack_exchange_questions_legal": {
+  "records": 10068,
+  "style": "lay",
+  "prompt_chars": {
+   "p1": 243.67000000000002,
+   "p10": 391.0,
+   "p50": 802.5,
+   "p90": 1870.6000000000022,
+   "p99": 4057.99,
+   "mean": 1022.326181962654
+  },
+  "response_chars": {
+   "p1": 137.67000000000002,
+   "p10": 402.0,
+   "p50": 1181.0,
+   "p90": 3546.600000000002,
+   "p99": 9925.569999999998,
+   "mean": 1744.194874851013
+  },
+  "prompt_words": {
+   "p1": 37.0,
+   "p10": 62.0,
+   "p50": 133.5,
+   "p90": 315.0,
+   "p99": 687.0,
+   "mean": 170.7728446563369
+  },
+  "response_words": {
+   "p1": 24.0,
+   "p10": 68.0,
+   "p50": 201.0,
+   "p90": 594.0,
+   "p99": 1675.3199999999997,
+   "mean": 293.3544894715932
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.0,
+  "short_response_share_lt20w": 0.006058800158919349,
+  "truncated_response_share": 0.03188319427890346,
+  "non_english_prompt_share": 0.0,
+  "non_english_response_share": 0.0002979737783075089,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.2360945570123163,
+  "near_dup_response_share": 0.0,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 3848854,
+  "domain_records": {
+   "other": 7698,
+   "criminal": 2080,
+   "family": 238,
+   "both": 52
+  },
+  "domain_trained_tokens": {
+   "other": 2874187,
+   "criminal": 831349,
+   "family": 115822,
+   "both": 27496
+  }
+ },
+ "MultiLexSum-long_to_short": {
+  "records": 2191,
+  "style": "formal",
+  "prompt_chars": {
+   "p1": 927.8,
+   "p10": 1734.0,
+   "p50": 3711.0,
+   "p90": 8058.0,
+   "p99": 16471.599999999977,
+   "mean": 4545.115928799635
+  },
+  "response_chars": {
+   "p1": 232.10000000000005,
+   "p10": 377.0,
+   "p50": 655.0,
+   "p90": 1189.0,
+   "p99": 2314.8999999999983,
+   "mean": 740.7476038338658
+  },
+  "prompt_words": {
+   "p1": 144.0,
+   "p10": 267.0,
+   "p50": 569.0,
+   "p90": 1248.0,
+   "p99": 2500.9999999999973,
+   "mean": 697.7507987220447
+  },
+  "response_words": {
+   "p1": 35.0,
+   "p10": 57.0,
+   "p50": 101.0,
+   "p90": 183.0,
+   "p99": 353.0,
+   "mean": 113.91465084436331
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.0,
+  "short_response_share_lt20w": 0.0,
+  "truncated_response_share": 0.006846188954815153,
+  "non_english_prompt_share": 0.0,
+  "non_english_response_share": 0.0,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.0,
+  "near_dup_response_share": 0.001369237790962985,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 352862,
+  "domain_records": {
+   "other": 1783,
+   "criminal": 307,
+   "family": 72,
+   "both": 29
+  },
+  "domain_trained_tokens": {
+   "other": 291453,
+   "criminal": 45453,
+   "family": 11486,
+   "both": 4470
+  }
+ },
+ "CaseBriefs-case_briefs": {
+  "records": 2595,
+  "style": "formal",
+  "prompt_chars": {
+   "p1": 490.46000000000004,
+   "p10": 806.4000000000001,
+   "p50": 1380.0,
+   "p90": 2139.6,
+   "p99": 3039.5399999999995,
+   "mean": 1445.1664739884393
+  },
+  "response_chars": {
+   "p1": 279.64,
+   "p10": 479.0,
+   "p50": 845.0,
+   "p90": 1939.1999999999998,
+   "p99": 3274.2999999999997,
+   "mean": 1060.1437379576107
+  },
+  "prompt_words": {
+   "p1": 79.94,
+   "p10": 124.40000000000003,
+   "p50": 218.0,
+   "p90": 338.5999999999999,
+   "p99": 487.05999999999995,
+   "mean": 227.72447013487476
+  },
+  "response_words": {
+   "p1": 43.0,
+   "p10": 74.40000000000003,
+   "p50": 132.0,
+   "p90": 304.0,
+   "p99": 500.0,
+   "mean": 165.9645472061657
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.0007707129094412332,
+  "short_response_share_lt20w": 0.0007707129094412332,
+  "truncated_response_share": 0.008092485549132947,
+  "non_english_prompt_share": 0.0,
+  "non_english_response_share": 0.0,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.0,
+  "near_dup_response_share": 0.0,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 548583,
+  "domain_records": {
+   "other": 1721,
+   "criminal": 817,
+   "both": 17,
+   "family": 40
+  },
+  "domain_trained_tokens": {
+   "other": 357687,
+   "criminal": 177645,
+   "both": 4049,
+   "family": 9202
+  }
+ },
+ "OLCMemos-olc_memos": {
+  "records": 858,
+  "style": "formal",
+  "prompt_chars": {
+   "p1": 67.0,
+   "p10": 82.0,
+   "p50": 512.0,
+   "p90": 1188.9,
+   "p99": 1958.089999999992,
+   "mean": 593.4370629370629
+  },
+  "response_chars": {
+   "p1": 2260.71,
+   "p10": 6168.7,
+   "p50": 20830.0,
+   "p90": 62109.000000000044,
+   "p99": 152041.81999999986,
+   "mean": 29482.527972027972
+  },
+  "prompt_words": {
+   "p1": 11.0,
+   "p10": 15.0,
+   "p50": 86.0,
+   "p90": 232.0,
+   "p99": 476.4399999999996,
+   "mean": 110.1981351981352
+  },
+  "response_words": {
+   "p1": 353.0,
+   "p10": 1037.5,
+   "p50": 3409.5,
+   "p90": 10012.0,
+   "p99": 23697.159999999985,
+   "mean": 4881.834498834499
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.0,
+  "short_response_share_lt20w": 0.0,
+  "truncated_response_share": 0.986013986013986,
+  "non_english_prompt_share": 0.009324009324009324,
+  "non_english_response_share": 0.0,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.06759906759906764,
+  "near_dup_response_share": 0.022144522144522116,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 6625631,
+  "domain_records": {
+   "other": 823,
+   "criminal": 30,
+   "family": 5
+  },
+  "domain_trained_tokens": {
+   "other": 6223381,
+   "criminal": 324648,
+   "family": 77602
+  }
+ },
+ "MCExamsLaw-mc_exams_law_explain": {
+  "records": 69,
+  "style": "exam",
+  "prompt_chars": {
+   "p1": 198.24,
+   "p10": 700.6,
+   "p50": 1211.0,
+   "p90": 2006.4000000000003,
+   "p99": 3089.9999999999995,
+   "mean": 1280.0144927536232
+  },
+  "response_chars": {
+   "p1": 54.4,
+   "p10": 253.40000000000003,
+   "p50": 604.0,
+   "p90": 1287.2,
+   "p99": 1798.6799999999994,
+   "mean": 670.4782608695652
+  },
+  "prompt_words": {
+   "p1": 36.76,
+   "p10": 122.0,
+   "p50": 193.0,
+   "p90": 328.4,
+   "p99": 503.1599999999999,
+   "mean": 210.36231884057972
+  },
+  "response_words": {
+   "p1": 9.68,
+   "p10": 40.2,
+   "p50": 98.0,
+   "p90": 209.60000000000002,
+   "p99": 294.6399999999998,
+   "mean": 108.76811594202898
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.0,
+  "short_response_share_lt20w": 0.07246376811594203,
+  "truncated_response_share": 0.855072463768116,
+  "non_english_prompt_share": 0.0,
+  "non_english_response_share": 0.0,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.0,
+  "near_dup_response_share": 0.08695652173913049,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 10527,
+  "domain_records": {
+   "other": 64,
+   "family": 1,
+   "criminal": 4
+  },
+  "domain_trained_tokens": {
+   "other": 9871,
+   "family": 70,
+   "criminal": 586
+  }
+ },
+ "reddit_domain": {
+  "records": 30102,
+  "style": "lay",
+  "prompt_chars": {
+   "p1": 311.0,
+   "p10": 588.0,
+   "p50": 1352.0,
+   "p90": 2883.0,
+   "p99": 4635.0,
+   "mean": 1590.6554381768653
+  },
+  "response_chars": {
+   "p1": 29.0,
+   "p10": 78.0,
+   "p50": 246.0,
+   "p90": 728.9000000000015,
+   "p99": 1668.989999999998,
+   "mean": 347.63603747259316
+  },
+  "prompt_words": {
+   "p1": 54.0,
+   "p10": 108.0,
+   "p50": 253.0,
+   "p90": 542.0,
+   "p99": 869.9499999999898,
+   "mean": 297.98910371403895
+  },
+  "response_words": {
+   "p1": 2.0,
+   "p10": 12.0,
+   "p50": 44.0,
+   "p90": 131.0,
+   "p99": 302.0,
+   "mean": 61.76612849644542
+  },
+  "empty_prompt_share": 0.0,
+  "empty_response_share": 0.020496976945053483,
+  "short_response_share_lt20w": 0.1936083981130822,
+  "truncated_response_share": 0.02072951963324696,
+  "non_english_prompt_share": 6.644076805527871e-05,
+  "non_english_response_share": 0.0018935618895754435,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 2.0,
+   "p90": 2.0,
+   "p99": 2.0,
+   "mean": 2.0
+  },
+  "near_dup_prompt_share": 0.4434589063849578,
+  "near_dup_response_share": 0.0002445671162043528,
+  "near_dup_basis": "all records",
+  "trained_tokens_approx": 2459117,
+  "domain_records": {
+   "criminal": 16747,
+   "family": 11614,
+   "both": 1741
+  },
+  "domain_trained_tokens": {
+   "criminal": 1318312,
+   "family": 986680,
+   "both": 154125
+  }
+ },
+ "smol_smoltalk": {
+  "records": 304905,
+  "style": "general chat",
+  "prompt_chars": {
+   "p1": 74.0,
+   "p10": 188.0,
+   "p50": 430.0,
+   "p90": 1169.0,
+   "p99": 6038.920000000042,
+   "mean": 884.4683983535856
+  },
+  "response_chars": {
+   "p1": 53.0,
+   "p10": 345.0,
+   "p50": 2833.0,
+   "p90": 5935.0,
+   "p99": 7104.0,
+   "mean": 2934.638395565832
+  },
+  "prompt_words": {
+   "p1": 13.0,
+   "p10": 32.0,
+   "p50": 75.0,
+   "p90": 195.0,
+   "p99": 988.0,
+   "mean": 141.32078188288156
+  },
+  "response_words": {
+   "p1": 9.0,
+   "p10": 53.0,
+   "p50": 482.0,
+   "p90": 931.0,
+   "p99": 1057.0,
+   "mean": 472.04682114101115
+  },
+  "empty_prompt_share": 6.887391154621931e-05,
+  "empty_response_share": 0.004394811498663518,
+  "short_response_share_lt20w": 0.03166560076089274,
+  "truncated_response_share": 0.07530870271068038,
+  "non_english_prompt_share": 0.00548039553303488,
+  "non_english_response_share": 0.013122120004591594,
+  "turns": {
+   "p1": 2.0,
+   "p10": 2.0,
+   "p50": 6.0,
+   "p90": 6.0,
+   "p99": 8.0,
+   "mean": 4.6401928469523295
+  },
+  "near_dup_prompt_share": 0.00787427874779767,
+  "near_dup_response_share": 0.0006300879602793019,
+  "near_dup_basis": "seeded 120k sample"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ocr_split_words": {
+  "rule": "n_nondict_rate >= 0.03",
+  "basis": "10% sample, extrapolated",
+  "family": {
+   "docs_flagged_in_basis": 41,
+   "token_share": 0.0017881024092078963,
+   "tokens_est": 1922264,
+   "reviewed_flagged": 1,
+   "reviewed_flagged_noise_ge3": 0,
+   "reviewed_flagged_substance_le2": 1,
+   "reviewed_flagged_off_domain": 0
+  },
+  "criminal": {
+   "docs_flagged_in_basis": 222,
+   "token_share": 0.0031369569855367128,
+   "tokens_est": 14684947,
+   "reviewed_flagged": 2,
+   "reviewed_flagged_noise_ge3": 2,
+   "reviewed_flagged_substance_le2": 0,
+   "reviewed_flagged_off_domain": 0
+  }
+ },
+ "caption_or_letter_spaced": {
+  "rule": "n_caption_share >= 0.5",
+  "basis": "10% sample, extrapolated",
+  "family": {
+   "docs_flagged_in_basis": 65,
+   "token_share": 0.0018569362838969695,
+   "tokens_est": 1996263,
+   "reviewed_flagged": 3,
+   "reviewed_flagged_noise_ge3": 1,
+   "reviewed_flagged_substance_le2": 0,
+   "reviewed_flagged_off_domain": 0
+  },
+  "criminal": {
+   "docs_flagged_in_basis": 162,
+   "token_share": 0.000990290435183147,
+   "tokens_est": 4635818
+  }
+ },
+ "composite_noise": {
+  "rule": "noise_score >= 0.15",
+  "basis": "10% sample, extrapolated",
+  "family": {
+   "docs_flagged_in_basis": 257,
+   "token_share": 0.010356907818202364,
+   "tokens_est": 11133993,
+   "reviewed_flagged": 8,
+   "reviewed_flagged_noise_ge3": 3,
+   "reviewed_flagged_substance_le2": 2,
+   "reviewed_flagged_off_domain": 0
+  },
+  "criminal": {
+   "docs_flagged_in_basis": 1662,
+   "token_share": 0.013161272147065788,
+   "tokens_est": 61611488,
+   "reviewed_flagged": 8,
+   "reviewed_flagged_noise_ge3": 2,
+   "reviewed_flagged_substance_le2": 2,
+   "reviewed_flagged_off_domain": 0
+  }
+ },
+ "low_substance_case": {
+  "rule": "substance_score < 1.0 (cases only)",
+  "basis": "10% sample, extrapolated",
+  "family": {
+   "docs_flagged_in_basis": 215,
+   "token_share": 0.0010519123283345,
+   "tokens_est": 1130838
+  },
+  "criminal": {
+   "docs_flagged_in_basis": 757,
+   "token_share": 0.000855560852741745,
+   "tokens_est": 4005112,
+   "reviewed_flagged": 2,
+   "reviewed_flagged_noise_ge3": 0,
+   "reviewed_flagged_substance_le2": 2,
+   "reviewed_flagged_off_domain": 0
+  }
+ },
+ "short_case": {
+  "rule": "smollm2_tokens < 300 (cases only)",
+  "basis": "all train docs",
+  "family": {
+   "docs_flagged_in_basis": 1258,
+   "token_share": 0.0003050229195735585,
+   "tokens_est": 327909,
+   "reviewed_flagged": 1,
+   "reviewed_flagged_noise_ge3": 0,
+   "reviewed_flagged_substance_le2": 1,
+   "reviewed_flagged_off_domain": 0
+  },
+  "criminal": {
+   "docs_flagged_in_basis": 3803,
+   "token_share": 0.00021517572626065002,
+   "tokens_est": 1007296,
+   "reviewed_flagged": 1,
+   "reviewed_flagged_noise_ge3": 0,
+   "reviewed_flagged_substance_le2": 1,
+   "reviewed_flagged_off_domain": 0
+  }
+ }
+}

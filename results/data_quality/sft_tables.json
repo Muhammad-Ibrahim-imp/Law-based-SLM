@@ -1,0 +1,245 @@
+{
+ "grades": {
+  "CaseBriefs-case_briefs": {
+   "n": 30,
+   "relevance": 1.8333333333333333,
+   "correctness": 5.0,
+   "unverifiable_share": 0.0,
+   "helpfulness": 1.4,
+   "reasoning_structure": {
+    "partial": 30
+   },
+   "style": {
+    "formal": 30
+   },
+   "harmful_or_misleading_share": 0.0,
+   "useful_for_target_share": 0.0
+  },
+  "MCExamsLaw-mc_exams_law_explain": {
+   "n": 30,
+   "relevance": 1.0333333333333334,
+   "correctness": 5.0,
+   "unverifiable_share": 0.0,
+   "helpfulness": 1.9,
+   "reasoning_structure": {
+    "yes": 27,
+    "partial": 3
+   },
+   "style": {
+    "multiple-choice": 30
+   },
+   "harmful_or_misleading_share": 0.0,
+   "useful_for_target_share": 0.0
+  },
+  "MultiLexSum-long_to_short": {
+   "n": 30,
+   "relevance": 1.4333333333333333,
+   "correctness": 3.966666666666667,
+   "unverifiable_share": 0.0,
+   "helpfulness": 1.0,
+   "reasoning_structure": {
+    "no": 30
+   },
+   "style": {
+    "formal": 30
+   },
+   "harmful_or_misleading_share": 0.0,
+   "useful_for_target_share": 0.0
+  },
+  "OLCMemos-olc_memos": {
+   "n": 30,
+   "relevance": 1.3,
+   "correctness": 5.0,
+   "unverifiable_share": 0.0,
+   "helpfulness": 1.0,
+   "reasoning_structure": {
+    "yes": 30
+   },
+   "style": {
+    "formal": 30
+   },
+   "harmful_or_misleading_share": 0.0,
+   "useful_for_target_share": 0.0
+  },
+  "RedditLegalQA-reddit_legal_qa": {
+   "n": 30,
+   "relevance": 2.9,
+   "correctness": 3.6666666666666665,
+   "unverifiable_share": 0.19999999999999996,
+   "helpfulness": 2.6333333333333333,
+   "reasoning_structure": {
+    "partial": 11,
+    "no": 18,
+    "yes": 1
+   },
+   "style": {
+    "lay": 30
+   },
+   "harmful_or_misleading_share": 0.06666666666666667,
+   "useful_for_target_share": 0.23333333333333334
+  },
+  "StackExchangeQuestionsLegal-stack_exchange_questions_legal": {
+   "n": 30,
+   "relevance": 2.1666666666666665,
+   "correctness": 3.793103448275862,
+   "unverifiable_share": 0.033333333333333326,
+   "helpfulness": 3.2666666666666666,
+   "reasoning_structure": {
+    "partial": 14,
+    "yes": 9,
+    "no": 7
+   },
+   "style": {
+    "lay": 30
+   },
+   "harmful_or_misleading_share": 0.03333333333333333,
+   "useful_for_target_share": 0.16666666666666666
+  },
+  "casehold": {
+   "n": 30,
+   "relevance": 1.4333333333333333,
+   "correctness": 5.0,
+   "unverifiable_share": 0.0,
+   "helpfulness": 1.0,
+   "reasoning_structure": {
+    "no": 30
+   },
+   "style": {
+    "formal": 15,
+    "multiple-choice": 15
+   },
+   "harmful_or_misleading_share": 0.0,
+   "useful_for_target_share": 0.0
+  },
+  "reddit_domain": {
+   "n": 30,
+   "relevance": 4.233333333333333,
+   "correctness": 3.5714285714285716,
+   "unverifiable_share": 0.30000000000000004,
+   "helpfulness": 2.2333333333333334,
+   "reasoning_structure": {
+    "partial": 8,
+    "no": 20,
+    "yes": 2
+   },
+   "style": {
+    "lay": 30
+   },
+   "harmful_or_misleading_share": 0.06666666666666667,
+   "useful_for_target_share": 0.2
+  },
+  "smol_smoltalk": {
+   "n": 30,
+   "relevance": 1.0,
+   "correctness": 4.933333333333334,
+   "unverifiable_share": 0.0,
+   "helpfulness": 4.0,
+   "reasoning_structure": {
+    "no": 30
+   },
+   "style": {
+    "general chat": 30
+   },
+   "harmful_or_misleading_share": 0.0,
+   "useful_for_target_share": 0.0
+  }
+ },
+ "legal_trained_tokens_one_pass": 14716904,
+ "style_share_of_legal_trained_tokens": {
+  "lay_qa": {
+   "tokens": 10170090,
+   "share": 0.6910481987244056
+  },
+  "formal": {
+   "tokens": 3825285,
+   "share": 0.2599246308960699
+  },
+  "exam_or_multiple_choice": {
+   "tokens": 721528,
+   "share": 0.049027170379524525
+  }
+ },
+ "domain_share_of_legal_trained_tokens": {
+  "other": {
+   "tokens": 13823964,
+   "share": 0.721558758884385
+  },
+  "criminal": {
+   "tokens": 3476937,
+   "share": 0.1814829918856268
+  },
+  "both": {
+   "tokens": 261372,
+   "share": 0.013642632165935146
+  },
+  "family": {
+   "tokens": 1596200,
+   "share": 0.08331561706405306
+  }
+ },
+ "domain_by_source": {
+  "casehold": {
+   "other": 1102639,
+   "criminal": 293360,
+   "both": 6858,
+   "family": 47923
+  },
+  "RedditLegalQA-reddit_legal_qa": {
+   "other": 2964746,
+   "criminal": 485584,
+   "family": 347415,
+   "both": 64374
+  },
+  "StackExchangeQuestionsLegal-stack_exchange_questions_legal": {
+   "other": 2874187,
+   "criminal": 831349,
+   "family": 115822,
+   "both": 27496
+  },
+  "MultiLexSum-long_to_short": {
+   "other": 291453,
+   "criminal": 45453,
+   "family": 11486,
+   "both": 4470
+  },
+  "CaseBriefs-case_briefs": {
+   "other": 357687,
+   "criminal": 177645,
+   "both": 4049,
+   "family": 9202
+  },
+  "OLCMemos-olc_memos": {
+   "other": 6223381,
+   "criminal": 324648,
+   "family": 77602
+  },
+  "MCExamsLaw-mc_exams_law_explain": {
+   "other": 9871,
+   "family": 70,
+   "criminal": 586
+  },
+  "reddit_domain": {
+   "criminal": 1318312,
+   "family": 986680,
+   "both": 154125
+  }
+ },
+ "useful_lay_tokens": {
+  "RedditLegalQA-reddit_legal_qa": {
+   "trained_tokens": 3862119,
+   "reviewed_useful_share": 0.23333333333333334,
+   "useful_tokens_est": 901161
+  },
+  "StackExchangeQuestionsLegal-stack_exchange_questions_legal": {
+   "trained_tokens": 3848854,
+   "reviewed_useful_share": 0.16666666666666666,
+   "useful_tokens_est": 641475
+  },
+  "reddit_domain": {
+   "trained_tokens": 2459117,
+   "reviewed_useful_share": 0.2,
+   "useful_tokens_est": 491823
+  }
+ },
+ "vote_score": "not available: LawInstruct records carry no score field (dataset_name, subset_name, source, *_language, jurisdiction, task_type, downloaded_timestamp, instruction, prompt, answer)"
+}

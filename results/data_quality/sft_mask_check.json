@@ -1,0 +1,185 @@
+{
+ "rows": [
+  {
+   "source": "casehold",
+   "row": 190,
+   "assistant_turns": 21,
+   "mask_exact": true,
+   "trained": 602,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\ngiven for a peremptory challenge is a pretext for purposeful discrimination and upholds a Batson motion, the court has \u201cthe discretion to fashion a remedy for a Batson violation that addresses and resolves the specific harm caused by that violation.\u201d Jones, 343 Md. at 602-03, 683 A.2d at 529. V. Turning to the merits of petitioner\u2019s Batson challenge, we note first that step one, w"
+  },
+  {
+   "source": "casehold",
+   "row": 927,
+   "assistant_turns": 19,
+   "mask_exact": true,
+   "trained": 605,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\n40 . See Landry v. Price Waterhouse Chartered Accountants, 123 F.R.D. 474, 476 (S.D.N.Y.1989). 41 . Caridad v. Metro-North Commuter R.R., 191 F.3d 283, 291 (2d Cir.1999) (alterations in original) (quoting General Tel. Co. v. Falcon, 457 U.S. 147, 157 n. 13, 102 S.Ct. 2364, 72 L.Ed.2d 740 (1982)). 42 . Fed.R.Civ.P. 23(a)(4). See also Banyai v. Ma"
+  },
+  {
+   "source": "casehold",
+   "row": 939,
+   "assistant_turns": 20,
+   "mask_exact": true,
+   "trained": 761,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nThe following excerpt from a U.S. court opinion cites a case, but the holding of the cited case has been replaced with <HOLDING>.\n\n10 . Defenders accorded the Secretary's interpretation of the statutory phrase \"in danger of extinction throughout all or a significant portion of its range\u201d no deference. 258 F.3d at 1145 n. 11. The court explained that the Secretary had entirely igno"
+  },
+  {
+   "source": "casehold",
+   "row": 1400,
+   "assistant_turns": 21,
+   "mask_exact": true,
+   "trained": 647,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nThe following excerpt from a U.S. court opinion cites a case, but the holding of the cited case has been replaced with <HOLDING>.\n\n\u201cWhat Disputes Are Covered By This Program,\u201d which states that the following claims are not covered: \u201cWorker\u2019s compensation claims; Unemployment compensation claims; and Claims by the company for injunctive relief and/or damages including but not limit"
+  },
+  {
+   "source": "casehold",
+   "row": 1654,
+   "assistant_turns": 21,
+   "mask_exact": true,
+   "trained": 659,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nHere is a passage from a court opinion with one cited holding removed (<HOLDING>):\n\nargued they were doing the best they could to produce documents in the control of a non-party. Defendants appear to have abandoned this argument, at least in this precise form. See January 9, 1986 brief at 3, noting that \u201cthe time for arguing these positions has long passed.\u201d Even if not abandoned,"
+  },
+  {
+   "source": "lawinstruct",
+   "row": 394,
+   "assistant_turns": 15,
+   "mask_exact": true,
+   "trained": 3388,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nRespond to this legal situation as if you were answering on Reddit. Add the IANAL disclaimer if you're not a legal professional.\n\nQuestion:  I had no idea my car inspection sticker was expired for 7 months as I've only had the car for 7 months. Which means i purchased the car right before it was due to expire. Now, I just received a $130 fined ticket for it. About 3 months ago an "
+  },
+  {
+   "source": "lawinstruct",
+   "row": 2206,
+   "assistant_turns": 22,
+   "mask_exact": true,
+   "trained": 1454,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nAnswer this legal concern as if you were a Reddit user. Remember to add the IANAL disclaimer if you're not a lawyer.\n\nQuestion: So my girlfriend is 8 months  pregnant and is a high risk pregnancy a while back she missed court due to being in a metal health facility and now has a warrant her doctor said she can't be walking around basically bed ridden and has a court date on the 3r"
+  },
+  {
+   "source": "lawinstruct",
+   "row": 3085,
+   "assistant_turns": 6,
+   "mask_exact": true,
+   "trained": 6991,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nDevelop a legal research memo addressing the following question.\n\nMay 22, 1979<|im_end|>\n<|im_start|>assistant\n79-35\n\nMEMORANDUM OPINION FOR THE DEPUTY\nATTORNEY GENERAL\nRight to Financial Privacy Act of 1978 (12 U.S.C.\n\u00a7 3401)\u2014Banks\u2014Disclosure of Customer Financial\nRecords\n\nThis responds to your request for our opinion o f April 30 on the follow\u00ad\ning questions concerning the Right"
+  },
+  {
+   "source": "lawinstruct",
+   "row": 3192,
+   "assistant_turns": 19,
+   "mask_exact": true,
+   "trained": 2009,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nAddress this legal concern in a manner similar to a Reddit comment. If you're not a lawyer, make sure to add the IANAL disclaimer.\n\nQuestion: Hi all, \n\nI board my horse at a commercial riding facility. I never signed a written contract, but every month I paid $500 in board. \n\n2 days ago I went out to the barn, and my horse was caught in loose wire fencing. 6 months ago, another ho"
+  },
+  {
+   "source": "lawinstruct",
+   "row": 4089,
+   "assistant_turns": 16,
+   "mask_exact": true,
+   "trained": 2552,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nProvide a response to this legal question as if you were participating in a Reddit discussion. If you aren't an attorney, use the IANAL disclaimer.\n\nQuestion: I'm going to keep the pre story SHORT and be as detailed as possible in the real story.\n\nFiance and I were having a day downtown, drinking shopping, riding bikes. We ended up at a bar where at a certain point I was too drunk"
+  },
+  {
+   "source": "reddit_domain",
+   "row": 313,
+   "assistant_turns": 19,
+   "mask_exact": true,
+   "trained": 1702,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nHere is someone's legal concern. Answer as if you were replying on Reddit. If you are not a lawyer, include the disclaimer IANAL.\n\nQuestion: I'm pro se in my child support hearing tomorrow. Through a discovery request, I finally got to see what she's paying the live-in nanny for our child (she's rich, I'm not). The nanny gets $750 a week. My ex lives in an apartment, by herself, t"
+  },
+  {
+   "source": "reddit_domain",
+   "row": 637,
+   "assistant_turns": 16,
+   "mask_exact": true,
+   "trained": 894,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nRespond to this legal inquiry as if you were commenting on Reddit. Use the IANAL disclaimer if you're not a legal professional.\n\nQuestion: My spouse and our two young kids will be visiting California and potentially staying with one of our parents who has a new business idea:  They are processing marijuana farms leftover clippings and reprocessing them into concentrated oils and w"
+  },
+  {
+   "source": "reddit_domain",
+   "row": 772,
+   "assistant_turns": 23,
+   "mask_exact": true,
+   "trained": 1493,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nRespond to this legal situation as if you were answering on Reddit. Add the IANAL disclaimer if you're not a legal professional.\n\nQuestion: My friend faked evidence and stuff that his ex used and sold drugs and did crimes during their divorce. She didn't. Her lawyer found proof and now he is freaking out about getting arrested. He got full custody of their kids where she couldn't "
+  },
+  {
+   "source": "reddit_domain",
+   "row": 859,
+   "assistant_turns": 18,
+   "mask_exact": true,
+   "trained": 1091,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nGiven this legal issue, provide advice as if you're responding on Reddit. If you aren't a lawyer, include the IANAL disclaimer.\n\nQuestion: My father's uncle died about 15 years ago. He did not leave a will and the state determined that my father was his closest living relative. He received everything, including his uncle's house, which my dad rented out for years. \n\nMy father died"
+  },
+  {
+   "source": "reddit_domain",
+   "row": 1440,
+   "assistant_turns": 19,
+   "mask_exact": true,
+   "trained": 1439,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nRespond to this legal inquiry as if you were commenting on Reddit. Use the IANAL disclaimer if you're not a legal professional.\n\nQuestion: I am a minor in Florida being charged with \"Delivery on Controlled Substance on School Grounds.\" I received a letter from the Florida Department of Juvenile Justice stating that I have an interview scheduled for next Thursday for them to \"be ab"
+  },
+  {
+   "source": "smol_smoltalk",
+   "row": 6906,
+   "assistant_turns": 24,
+   "mask_exact": true,
+   "trained": 6866,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nHow do you actually get to the point and solve math problems with the constraints placed upon you? I still require correct and complete answers.<|im_end|>\n<|im_start|>assistant\nI will provide direct and concise solutions to your math problems while maintaining a clear and narrative approach. I'll focus on the essential steps and key insights to derive the solution, avoiding unnece"
+  },
+  {
+   "source": "smol_smoltalk",
+   "row": 13476,
+   "assistant_turns": 23,
+   "mask_exact": true,
+   "trained": 6164,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nI am going to write a cover letter to apply for an internship, and I would like you to edit and polish it to be as professional as possible. I have a few sentences already written down, but I'm having trouble phrasing things. I will go ahead and share those few sentences with you.\n\nHere are the sentences I've written so far:\n\n\"I'm excited to apply for the internship at Dominion En"
+  },
+  {
+   "source": "smol_smoltalk",
+   "row": 13691,
+   "assistant_turns": 21,
+   "mask_exact": true,
+   "trained": 6710,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nWhat's an interesting way to start a story? What makes a good opening line?<|im_end|>\n<|im_start|>assistant\nThe art of crafting a captivating opening line \u2013 it's a delicate balance between intrigue, tone, and promise. A good opening line should be like a whispered secret: it should draw the reader in, hint at the story's essence, and leave them yearning for more.\n\nConsider startin"
+  },
+  {
+   "source": "smol_smoltalk",
+   "row": 16576,
+   "assistant_turns": 22,
+   "mask_exact": true,
+   "trained": 6870,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nCreate a Python class named 'Box' with an initializer that accepts two parameters: length and width. Additionally, create a method that calculates the area of the box. \n\nMake sure to include appropriate error handling to ensure that the length and width are numeric values.<|im_end|>\n<|im_start|>assistant\n```python\nclass Box:\n    def __init__(self, length, width):\n        \"\"\"\n     "
+  },
+  {
+   "source": "smol_smoltalk",
+   "row": 25004,
+   "assistant_turns": 28,
+   "mask_exact": true,
+   "trained": 6466,
+   "mismatches": 0,
+   "decoded_start": "<|im_start|>user\nImplement a function to check if a given number is a power of two. The function should return true if the number is a power of two and false otherwise. \n\nDo this in both Java and Python.<|im_end|>\n<|im_start|>assistant\nHere are the implementations in Java and Python:\n\n**Java**\n```java\npublic class Main {\n    public static boolean isPowerOfTwo(int n) {\n        if (n <= 0) {\n       "
+  }
+ ],
+ "all_exact": true
+}
