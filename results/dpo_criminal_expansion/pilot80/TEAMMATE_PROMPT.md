@@ -1,0 +1,24 @@
+# Shard B handoff
+
+Check out the `codex/criminal-dpo-pilot` branch of Law-based-SLM. Open a new GPT-6.2 Sol chat at the repository root and paste the block below as written. Configure Modal on your laptop and give the chat your spending cap locally.
+
+```powershell
+git fetch origin codex/criminal-dpo-pilot
+git switch --track origin/codex/criminal-dpo-pilot
+```
+
+```text
+I am collecting shard B of the Criminal expansion pilot from the codex/criminal-dpo-pilot branch. I will configure Modal on this laptop. Use the active locally configured profile, or the profile I select locally if more than one is configured and the intended payer is unclear. Confirm which account will pay and use only the budget I authorize in this chat. If I have not specified a cap, prepare and verify the inputs and ask me for it before any paid launch. Use GPT-6.2 Sol for blind judgments, scripts for mechanical work, and the verified Criminal SFT C-750 for all candidate generations. Work without subagents.
+
+My inputs under results/dpo_criminal_expansion/pilot80/ are shard_B/prompts.jsonl (40 approved generation prompts), shard_B/keys.jsonl (grader only), and shard_B/SHA256SUMS.txt. Resolve the manifest paths relative to the pilot80 directory. Validate hashes, unique IDs, matching ID sets and the count of 40 before any launch. Use only these IDs for the pilot. Measure preference yield on all 40 cases. The coordinator owns further prompt authorship, the global quotas, merge and training.
+
+Read results/dpo_2026-12-09/DPO_PLAN.md including its final amendments and heldout_frozen/rubric.md for the four scoring criteria. Read the sample.py, budget.py, prefilter.py, blind_pairs.py and rerolls.py reference scripts in the same round directory and the SFT manifest at results/fresh_eval_2026-12-07/criminal_C_750.json. Use the reference scripts as source for the sampler and grading mechanics. Build shard-local entry points under results/dpo_criminal_expansion/pilot80/shard_B/work/ with their own job, sample and judgment files and a distinct Modal volume prefix. The reference CLIs assume historical inputs, IDs, budgets and profile names. Adapt those assumptions to this shard and its supplied files. Use my own Modal credentials and ledger. Derive reroll attempt IDs in the shard namespace and retain each original prompt ID as its lineage key.
+
+Check the Criminal SFT adapter weights, adapter config and chat template on my volume against criminal_C_750.json and use its pinned Qwen revision. For every approved ID sample two genuine SFT completions. Use the amended two-system sampling method for answerable and missing-fact prompts. Give sample 1 the normal Criminal system instruction and sample 2 the direct-answer instruction from sample.py, with seeds 1 and 2. For authority and false-premise prompts use the normal instruction for both samples with the existing prompt-derived seeds. The old CLI activates the two-system method only on replacement batches. Make this pilot's type-based selection explicit in the shard-local entry point and keep original prompt IDs and metadata. Preserve the old temperature, top-p, token limit, thinking mode, retry for identical outputs, and common normal Criminal training prefix. Keep keys and cases' grading metadata outside model messages. Retain raw outputs and generation provenance.
+
+Before any paid call check my profile’s app list, job ledger, remote batches and remaining cap. Log the estimate and reserve it, use bounded detached jobs, collect committed outputs, and resume only missing work. Stop if the next reservation exceeds my cap. Record posted costs or label amounts still reserved.
+
+For genuine blind judgments, prepare anonymous randomized A/B packets with final answers, case key, and citation candidates. Keep the mapping, seeds, raw thinking and generation conditions separate from the judge. Use a fresh Sol grading context if this one has seen candidate identities. Grade with the amended prior rubric. Check suspect citations against primary authority. Keep both scores, flags, verdict and rationale. Preserve ties. For an eligible tie where neither answer is good, follow the documented same-prompt two-completion reroll and blinded comparison once. Keep the original verdict and all new samples. An unresolved tie remains a tie. Use no more than one accepted preference per original prompt.
+
+Deliver accepted preferences in the existing trainer row format, all ties and exclusions, raw generations, blind mappings and verdicts, keys and IDs, model and file hashes, and the job/cost ledger. Verify each accepted row traces to two genuine outputs of the same prompt and the associated verdict. Report by type the number attempted, first-pass preferences, reroll preferences, unresolved ties and cost. For answerable cases separately report how often a correct direct candidate was generated and how often one won. Return a SHA-256 delivery manifest. End at shard delivery.
+```
