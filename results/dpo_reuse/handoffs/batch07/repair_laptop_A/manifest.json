@@ -1,0 +1,42 @@
+{
+  "batch": "07",
+  "collecting_laptop": "A",
+  "release_commit": "921c5b24db5ea39f6be0815df888c75d7d5222e0",
+  "release_sha256": {
+    "criminal": {
+      "prompts.jsonl": "3d64bb13d61895ee5327982c67bb4880938e750f2b34907d7d705fa9f7b7947e",
+      "keys.jsonl": "463891384cbb671de88357add593747e4e0e745c358b228d1e956bc442848146",
+      "assignments.json": "adca545717c0a201a87d110cd0927a23f73e96c0f12cb468905a515453811660",
+      "saved_candidates.jsonl": "2d2904a964603c1f2b5dbd2eb5b009f36bf9c60d5870297903ac9cc81f7a0396",
+      "queues.json": "c1e90ed629943e0742e4c507ddc8214de359ef7a7f76275521323169dfb2f29d",
+      "manifest.json": "7778a041fae854c0ecb9a01b500c24b4d65e747e890b6a886fea2e0ae1c155cd"
+    },
+    "family": {
+      "prompts.jsonl": "4541dd25b7009f79fc693b843c2fd4b418e6664ca531d7a78a350bb51805d690",
+      "keys.jsonl": "81fcb243392cfeb65a2d5ccaf433a0707939af8f6efcaadba144deb65b7ccf02",
+      "assignments.json": "8926301f29fa5e962d09f69e26a864540e16c295eccb6fd936ab3689cf58f884",
+      "saved_candidates.jsonl": "26ccd072adee502104cc3545eddfeaaa7d6a628fee7b6db2d4df6511825c717f",
+      "queues.json": "ff6a091502f10ed270534191eb9cae3b5aef8515f2a297279f71a784b5b80b68",
+      "manifest.json": "4e36d666714ac007b95ad2bb81b097cf01fa929cf03577a136ff1771eb5fee09"
+    }
+  },
+  "verified_merge_commit": "42a7c6bac9328a293b4a95caf710efd010d49365",
+  "verified_merge_manifest_sha256": "cb29bd49748177eee2dca5ff92d37e89bd5da681d7ecd7bd2b3d976eded42fce",
+  "verified_against_branch_tip": "42a7c6bac9328a293b4a95caf710efd010d49365",
+  "excluded_reserves": {
+    "FA-T0315": "Already counted in the verified merge as an older Family pair."
+  },
+  "domain_counts": {
+    "criminal": 1,
+    "family": 4
+  },
+  "new_modal_spend_usd": "0.00",
+  "sha256": {
+    "criminal/preferences.jsonl": "ab197a73dc6ca22476e9aa43c74514e65538aa8d8771f6963e472a63c11fb1ab",
+    "criminal/provenance.jsonl": "35a50096ef62a4c9c00f22f8b0574dea02f45f6071d8594df21fddfa19feac9e",
+    "criminal/verdict_evidence.jsonl": "b530ea90471349907f5f7633cef603261d1ff7414ace56f06e01b38c94256f89",
+    "family/preferences.jsonl": "6d203936c0a4d540d2f51bf9bd9ebfb15376937290ad9b19567497dcf5cf154c",
+    "family/provenance.jsonl": "c226e8dbd9e0a29e01835df7bd53d445032c9817a0c66833f885194ca8c07458",
+    "family/verdict_evidence.jsonl": "c04b8b7bdff056928c5a5e67a1f592d781fcf24dfc5b5e0d5c91e0a81b209bd6"
+  }
+}
