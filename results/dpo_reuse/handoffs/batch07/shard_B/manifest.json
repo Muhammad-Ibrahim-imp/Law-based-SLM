@@ -1,0 +1,106 @@
+{
+  "batch": "07",
+  "counts": {
+    "new_criminal": 328,
+    "new_family": 301,
+    "prior_criminal": 2
+  },
+  "domains": {
+    "criminal": {
+      "backfills": [
+        {
+          "prompt_id": "CR-R02-10352",
+          "type": "answerable"
+        },
+        {
+          "prompt_id": "CR-R04-10574",
+          "type": "answerable"
+        },
+        {
+          "prompt_id": "CR-T0512",
+          "type": "answerable"
+        },
+        {
+          "prompt_id": "CR-T0282",
+          "type": "answerable"
+        }
+      ],
+      "blocked_count": 4,
+      "by_chosen_provenance": {
+        "model_first_pass": 0,
+        "model_reroll": 0,
+        "sol_written": 328
+      },
+      "by_type": {
+        "answerable": 231,
+        "missing_fact": 97
+      },
+      "new_accepted": 328,
+      "release_sha256": {
+        "assignments.json": "adca545717c0a201a87d110cd0927a23f73e96c0f12cb468905a515453811660",
+        "keys.jsonl": "463891384cbb671de88357add593747e4e0e745c358b228d1e956bc442848146",
+        "manifest.json": "7778a041fae854c0ecb9a01b500c24b4d65e747e890b6a886fea2e0ae1c155cd",
+        "prompts.jsonl": "3d64bb13d61895ee5327982c67bb4880938e750f2b34907d7d705fa9f7b7947e",
+        "queues.json": "c1e90ed629943e0742e4c507ddc8214de359ef7a7f76275521323169dfb2f29d",
+        "saved_candidates.jsonl": "2d2904a964603c1f2b5dbd2eb5b009f36bf9c60d5870297903ac9cc81f7a0396"
+      },
+      "spend_usd": "0.00"
+    },
+    "family": {
+      "backfills": [
+        {
+          "prompt_id": "FA-R01-0401",
+          "type": "answerable"
+        },
+        {
+          "prompt_id": "FA-R01-10982",
+          "type": "answerable"
+        }
+      ],
+      "blocked_count": 2,
+      "by_chosen_provenance": {
+        "model_first_pass": 0,
+        "model_reroll": 0,
+        "sol_written": 301
+      },
+      "by_type": {
+        "answerable": 209,
+        "missing_fact": 92
+      },
+      "new_accepted": 301,
+      "release_sha256": {
+        "assignments.json": "8926301f29fa5e962d09f69e26a864540e16c295eccb6fd936ab3689cf58f884",
+        "keys.jsonl": "81fcb243392cfeb65a2d5ccaf433a0707939af8f6efcaadba144deb65b7ccf02",
+        "manifest.json": "4e36d666714ac007b95ad2bb81b097cf01fa929cf03577a136ff1771eb5fee09",
+        "prompts.jsonl": "4541dd25b7009f79fc693b843c2fd4b418e6664ca531d7a78a350bb51805d690",
+        "queues.json": "ff6a091502f10ed270534191eb9cae3b5aef8515f2a297279f71a784b5b80b68",
+        "saved_candidates.jsonl": "26ccd072adee502104cc3545eddfeaaa7d6a628fee7b6db2d4df6511825c717f"
+      },
+      "spend_usd": "0.00"
+    }
+  },
+  "prior_criminal": {
+    "accepted": 2,
+    "extract_inventory_sha256": "218b670126d0ccd47c17b7bf3e8956b899ce69167bbebe11f43ca629b25e567f",
+    "prompt_ids": [
+      "CR-R2-W03-0023",
+      "CR-R2-W05-0057"
+    ],
+    "schema": "original_correct_only_extract"
+  },
+  "release_commit": "921c5b24db5ea39f6be0815df888c75d7d5222e0",
+  "sha256": {
+    "criminal/blocked_ids.jsonl": "615b3e61f8788953957da2f5c82ac49f06bc583ae1e8753f5dbae3fb0345d512",
+    "criminal/preferences.jsonl": "880bc0ec503a6fe10dab930de1b4d94fe54e19906410e2b027c7fb600bdb79a9",
+    "criminal/provenance.jsonl": "c405df73ea1bb027f6c60f5534c47df0e0a8c2cf9fef576feaaa836e65bd338a",
+    "criminal/verdict_evidence.jsonl": "95cbfca62d707efe2328c4e081772dfaab55655a075f9501bfaf2456f6f46c36",
+    "family/blocked_ids.jsonl": "60b444f383cc0083522cbe21fa84331aca7fe0fe8b1aadd3d6fb115846bdc620",
+    "family/preferences.jsonl": "76deab064e08c09aa5a9822f5eff184e529f40b490c2ca6d3237be5d8494bc50",
+    "family/provenance.jsonl": "d4067ea6007af5c438b2ee430896d3dd12e74aa32c84f0deb84e672b0e3ee1e2",
+    "family/verdict_evidence.jsonl": "5120d831464d49752ce069a73bbf77ddb6e1dbe1f6c2c5f572452141b019944f",
+    "prior_criminal/preferences.jsonl": "b8984c189a99f4c85305a41c72a725e2d796ed8a963eaad7e1f8219d80c1346c",
+    "prior_criminal/provenance.jsonl": "6757dc77f4937a8a44650b031746fdd6f49fcada0ac1dd20eb13ed8d1bf8e22d",
+    "prior_criminal/verdict_evidence.jsonl": "d0e4cf7701fec8befd03f6b73eadef32dd60a11d317f9dbc1d06f1a3891b6ffa"
+  },
+  "shard": "B"
+}
