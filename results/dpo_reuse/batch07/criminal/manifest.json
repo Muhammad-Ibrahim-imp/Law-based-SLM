@@ -2,30 +2,33 @@
   "batch": "07",
   "domain": "criminal",
   "verified_old_pairs": 15,
-  "reuse_prompts": 390,
-  "projected_total": 405,
-  "projected_remaining": 595,
-  "eligible_pool": {
-    "answerable": 1245,
-    "missing_fact": 157
-  },
+  "reuse_prompts": 2251,
+  "reported_additional_old_pairs": 2,
+  "reported_old_total": 17,
   "types": {
-    "answerable": 234,
-    "missing_fact": 156
+    "answerable": 1947,
+    "missing_fact": 304
   },
   "shard_sizes": {
-    "A": 130,
-    "B": 130,
-    "C": 130
+    "A": 751,
+    "B": 750,
+    "C": 750
   },
+  "balanced_prefix_by_shard": {
+    "A": 255,
+    "B": 250,
+    "C": 250
+  },
+  "cases_with_local_candidates": 2149,
   "sources": {
-    "criminal_expansion_shard_A": 79,
-    "original_dpo": 311
+    "original_dpo": 2070,
+    "criminal_expansion_shard_A": 89,
+    "criminal_expansion_shard_B": 92
   },
   "sha256": {
-    "prompts.jsonl": "b8bc96b47582b8b1bc9ac3f6a6f7b849cdb646a8f3b7a9600b222f7e08531158",
-    "keys.jsonl": "86b81331da40d7736c1b8937fbd855d3396930814be0668443efc6ca6c5ea4c8",
-    "assignments.json": "a11dee30fe411d78f922fcc647f515d3ae58fa0cc6723fe374e13fba3e87f6d7",
-    "saved_rejections.jsonl": "68b83bb55cb7e9695cb4de74a57ba0853340b7989a451d273421f3f15c096385"
+    "prompts.jsonl": "3d64bb13d61895ee5327982c67bb4880938e750f2b34907d7d705fa9f7b7947e",
+    "keys.jsonl": "463891384cbb671de88357add593747e4e0e745c358b228d1e956bc442848146",
+    "assignments.json": "adca545717c0a201a87d110cd0927a23f73e96c0f12cb468905a515453811660",
+    "saved_candidates.jsonl": "2d2904a964603c1f2b5dbd2eb5b009f36bf9c60d5870297903ac9cc81f7a0396"
   }
 }

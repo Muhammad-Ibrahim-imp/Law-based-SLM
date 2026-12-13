@@ -2,29 +2,31 @@
   "batch": "07",
   "domain": "family",
   "verified_old_pairs": 98,
-  "reuse_prompts": 365,
-  "projected_total": 463,
-  "projected_remaining": 537,
-  "eligible_pool": {
-    "answerable": 1068,
-    "missing_fact": 147
-  },
+  "reuse_prompts": 1677,
+  "reported_additional_old_pairs": 0,
+  "reported_old_total": 98,
   "types": {
-    "answerable": 219,
-    "missing_fact": 146
+    "answerable": 1402,
+    "missing_fact": 275
   },
   "shard_sizes": {
-    "A": 125,
-    "B": 120,
-    "C": 120
+    "A": 560,
+    "B": 559,
+    "C": 558
   },
+  "balanced_prefix_by_shard": {
+    "A": 230,
+    "B": 230,
+    "C": 225
+  },
+  "cases_with_local_candidates": 1677,
   "sources": {
-    "original_dpo": 365
+    "original_dpo": 1677
   },
   "sha256": {
-    "prompts.jsonl": "5e3ca97a11fe7bc75bafe767a2440a3c2468161cc4b34917eb38c3e992ff95a3",
-    "keys.jsonl": "270e9420080fba58b56306c45bfce02333e25e05f577b5eae2220840612451ba",
-    "assignments.json": "1951dbd13cae550dc02a0aebafb6b03d446b0f280d747b297f08d332aaa260cc",
-    "saved_rejections.jsonl": "0f8342c8cc7ec2968912fbb310755bbb0e95908a14c3ca4a892dac91f96867fa"
+    "prompts.jsonl": "4541dd25b7009f79fc693b843c2fd4b418e6664ca531d7a78a350bb51805d690",
+    "keys.jsonl": "81fcb243392cfeb65a2d5ccaf433a0707939af8f6efcaadba144deb65b7ccf02",
+    "assignments.json": "8926301f29fa5e962d09f69e26a864540e16c295eccb6fd936ab3689cf58f884",
+    "saved_candidates.jsonl": "26ccd072adee502104cc3545eddfeaaa7d6a628fee7b6db2d4df6511825c717f"
   }
 }
