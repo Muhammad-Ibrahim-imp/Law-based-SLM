@@ -1,0 +1,23 @@
+# Batch 02 Sol prompt
+
+Paste the block into each laptop's GPT-6.2 Sol chat. Set `SHARD=A` on the coordinator's laptop and `SHARD=B` on the teammate's laptop.
+
+```text
+SHARD=[A or B]
+
+After my pilot shard is reconciled and its available outputs and verdicts are saved, run only my assigned Batch 02 Criminal cases. Use GPT-6.2 Sol for blind judgments and the verified Criminal SFT C-750 for genuine candidate generation. Use scripts for mechanical work. Work without subagents.
+
+Use the Law-based-SLM repository at https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM on branch codex/criminal-dpo-pilot. Fetch origin, switch to the branch, and fast-forward it from origin. Preserve local pilot artifacts and other local work. Confirm the checked-out branch contains results/dpo_criminal_expansion/batch02/assignments.json before proceeding.
+
+In results/dpo_criminal_expansion/batch02/, verify the files against manifest.json. Match prompts.jsonl and keys.jsonl by ID. Confirm assignments.json has two disjoint 30-ID sets that together cover all 60 prompt IDs. Materialize generation input only for the 30 IDs in my SHARD. Keep grading keys outside model messages. Before any launch, compare the assigned IDs and normalized prompt texts with the completed pilot corpus and the local and remote ledgers for this batch. If anything conflicts with an assignment, log it and ask the coordinator to resolve ownership before spending on that case.
+
+Carry forward the same authorized payer and spending ledger from the pilot. For A, use extra first within a cumulative USD 3.00 cap for this collection work, then eldrago1029 within a separate cumulative USD 28.00 cap. Subtract pilot and current batch charges plus unresolved reservations. For B, use the profile and cap I configured in my pilot chat. If the cap or payer is unclear, ask me locally before a paid launch. Batch 02 does not reset any cap. Use actual remaining account headroom if it is lower.
+
+Follow the sampling, judging and reroll protocol in results/dpo_criminal_expansion/pilot80/TEAMMATE_PROMPT.md and the reference files it names. Use that file for the protocol only. Batch 02 uses the assignment, paths and budget rules in this message. Verify the SFT adapter, config and chat template on the payer's volume against results/fresh_eval_2026-12-07/criminal_C_750.json and use its pinned base revision. Store new work in results/dpo_criminal_expansion/batch02/work/shard_A/ or shard_B/ as appropriate. Use a distinct remote output prefix and job names containing Batch 02 and the shard letter. Keep the shared training prefix and the amended type-specific sampling settings from the pilot.
+
+Keep a durable per-case ledger keyed by original prompt ID, attempt type (initial or eligible reroll), and sample slot/seed. Before every paid launch, list active apps for all profiles that have worked on my shard, inspect prior call IDs and committed remote batches, verify and collect finished outputs, refresh caps, and log and reserve the next estimate. Exclude completed units and units in a live or unresolved call. If a CLI exits or a call stops, reconcile it using the recorded app and call IDs and its original payer's volume before resubmitting. On cross-profile recovery, transfer the verified inputs as needed and submit only slots that still lack a committed output. An eligible same-prompt reroll and the documented identical-output retry are new attempts with fresh seeds. Preserve their lineage and collect at most one accepted training pair per original prompt.
+
+Judge final answers blind in Sol using the verified key, the prior rubric, and primary sources for suspect citations. Save both scores, flags, verdict and rationale, including ties and exclusions. After each batch, give the coordinator accepted counts by type, correct-direct yield, and spend or open reservations. Send counts promptly so the coordinator can cap the remaining slots. End when my 30 assigned cases and their eligible rerolls are resolved, the coordinator closes the relevant collection slots, or the authorized budget prevents further work. Record any outstanding IDs and attempt slots.
+
+Keep a separate, verified artifact set for each batch. For the eventual combined handoff, include the prompt and key manifests, raw generations and generation provenance, blind mappings, verdicts including ties, reroll lineage, accepted trainer-format rows, job receipts, and cost ledgers. Provide one top-level SHA-256 inventory over the per-batch folders and a count by type and batch. Keep artifacts local until I request the handoff. Do not merge training sets or start training.
+```

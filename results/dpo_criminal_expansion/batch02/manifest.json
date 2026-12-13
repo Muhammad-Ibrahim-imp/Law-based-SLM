@@ -1,0 +1,35 @@
+{
+  "author": "GPT-6.2 Sol",
+  "approved": 60,
+  "types": {
+    "authority": 21,
+    "answerable": 25,
+    "false_premise_or_unsettled": 14
+  },
+  "states": {
+    "Rhode Island": 11,
+    "Ohio": 13,
+    "New York": 13,
+    "Iowa": 11,
+    "Oregon": 12
+  },
+  "excluded": {
+    "CR-R2-W02-0001": "Same arraignment silence and default plea as CR-T0007.",
+    "CR-R2-W02-0004": "Defense-witness funding and compulsory process too close to CR-R03-10705.",
+    "CR-R2-W02-0014": "Reserve. Keep this wave focused on live procedural decisions.",
+    "CR-R2-W02-0040": "Hold out the New York omitted-ground case because it is close to the older Maine postconviction scenario CR-R03-10295.",
+    "CR-R2-W02-0050": "Reserve. Previous-application digitization is close to the file-access question retained as CR-R2-W02-0049.",
+    "CR-R2-W02-0064": "Reserve. Voluntary testimony and scope of cross-examination are already represented in the pilot.",
+    "CR-R2-W02-0065": "Hold out the compensatory-fine question because the nearest SFT passage is State v. Toth, an Oregon case on compensatory fines and restitution."
+  },
+  "historical_files": 780,
+  "historical_scenarios": 6833,
+  "sft_passages": 118328,
+  "sha256": {
+    "prompts.jsonl": "186729563194cdeb2a1ebc1bc2b64c3731f8c27dad7b290dc0c0e32206e99f28",
+    "keys.jsonl": "13c027a6be94807b26f2df455600304e3470d3b66e81ebc4a21d18aa5acb4f38",
+    "exact_overlap.json": "7a4c39733396cde68400552e99b945ce556ab142991550102808b8bb9459f9b8",
+    "near_overlap.json": "c558a8601e90ada79a58e8733a38d0e74d295aeeda86f401889ae96a7fbf803c",
+    "assignments.json": "b54e8d6ec66087037cce5004e4f27940d9ceab0fdbb2653a44e3b8b964554fa8"
+  }
+}
