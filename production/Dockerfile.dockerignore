@@ -9,3 +9,5 @@
 !scripts/
 !scripts/run_laya_router.py
 !scripts/evaluate_laya.py
+!legal_rag/
+!legal_rag/**/*.py

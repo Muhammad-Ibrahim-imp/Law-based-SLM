@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal RAG architecture</title>
+<style>
+body{margin:0;padding:clamp(16px,4vw,48px);background:#f8f6f0;color:#162333;font-family:Geist,system-ui,sans-serif}
+main{max-width:1000px;margin:auto} h1{font:normal clamp(32px,5vw,56px) Georgia,serif;margin:0 0 16px}
+figure{margin:0} .diagram{overflow-x:auto;border:1px solid #dcd5c8;background:#fffcf7} svg{display:block;width:100%;min-width:960px}
+g rect{fill:#fffcf7;stroke:#8e8373}g rect.focus{fill:#efebe2;stroke:#795326;stroke-width:2}
+text{fill:#162333;font:600 16px Geist,system-ui,sans-serif}text.sub{font:12px ui-monospace,monospace;fill:#53606c}
+line{stroke:#53606c;stroke-width:1.5;marker-end:url(#arrow)} figcaption{margin-top:12px;color:#53606c}
+</style>
+<main><h1>Legal RAG architecture</h1><figure><div class="diagram">
+<svg viewBox="0 0 960 448" role="img" aria-labelledby="rag-architecture-title rag-architecture-desc">
+<title id="rag-architecture-title">Legal RAG architecture</title>
+<desc id="rag-architecture-desc">Official sources feed a versioned legal index that retrieval uses to ground answers, return evidence, or explain insufficient coverage.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#53606c"/></marker></defs>
+<text x="24" y="28" class="sub">OFFLINE INDEX BUILD</text>
+<text x="24" y="204" class="sub">REQUEST PATH</text>
+<line x1="224" y1="84" x2="260" y2="84"/><line x1="460" y1="84" x2="496" y2="84"/>
+<line x1="596" y1="120" x2="596" y2="224"/>
+<line x1="224" y1="260" x2="260" y2="260"/><line x1="460" y1="260" x2="496" y2="260"/>
+<line x1="696" y1="260" x2="732" y2="260"/><line x1="832" y1="296" x2="832" y2="352"/>
+<g transform="translate(24 48)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Official sources</text><text class="sub" x="16" y="52">NY and federal</text></g>
+<g transform="translate(260 48)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Corpus build</text><text class="sub" x="16" y="52">Normalize · hash · version</text></g>
+<g transform="translate(496 48)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Qdrant snapshot</text><text class="sub" x="16" y="52">Dense + lexical index</text></g>
+<g transform="translate(24 224)"><rect width="200" height="72" rx="6"/><text x="16" y="30">FastAPI request</text><text class="sub" x="16" y="52">Question · forum · date</text></g>
+<g transform="translate(260 224)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Laya routing</text><text class="sub" x="16" y="52">Family · criminal · both</text></g>
+<g transform="translate(496 224)"><rect width="200" height="72" rx="6" class="focus"/><text x="16" y="30">Legal retrieval</text><text class="sub" x="16" y="52">Scope · date · citations</text></g>
+<g transform="translate(732 224)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Qwen synthesis</text><text class="sub" x="16" y="52">Bounded source excerpts</text></g>
+<g transform="translate(732 352)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Response checks</text><text class="sub" x="16" y="52">Answer · evidence · refusal</text></g>
+</svg></div><figcaption>When retrieval finds insufficient authority, the API can return a refusal before synthesis. If a draft fails validation, it can return cited source excerpts.</figcaption></figure></main></html>

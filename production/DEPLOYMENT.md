@@ -4,18 +4,18 @@ This setup runs the browser app, Python API, saved Laya checkpoint, Ollama, and 
 
 ## Local preview on Windows
 
-From the repository root, run the first command once per environment and the second whenever you want to start SD-1. The launcher expects the Laya checkpoint and its runtime in `results`, a Python installation with SD-1’s inference dependencies, and Ollama running with `qwen3.5:0.8b` installed.
+From the repository root, run the first command once per environment and the second whenever you want to start SD-1. The launcher expects the Laya checkpoint and its runtime in `results`, a Python installation with SD-1â€™s inference dependencies, and Ollama running with `qwen3.5:0.8b` installed.
 
 ```cmd
 powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -Prepare
 powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1
 ```
 
-Open `http://127.0.0.1:8082` and choose **Try it out** to open the account screen. Choose **Create an account** and use a username with 3–32 letters, digits, or underscores and a password with 15–128 characters. Send a message, sign out, sign back in, and reopen the saved chat. Sign out and choose **Continue as guest** to try a temporary conversation. Ask a follow-up, then refresh to clear the guest conversation.
+Open `http://127.0.0.1:8082` and choose **Try it out** to open the account screen. Choose **Create an account** and use a username with 3â€“32 letters, digits, or underscores and a password with 15â€“128 characters. Send a message, sign out, sign back in, and reopen the saved chat. Sign out and choose **Continue as guest** to try a temporary conversation. Ask a follow-up, then refresh to clear the guest conversation.
 
 The default local database is `production-data/chat.sqlite3`. It stores private account chats and password hashes. The local login currently has no self-service password reset. Guest messages go to the inference server for the reply and remain in the current browser page for follow-ups. They are excluded from SQLite.
 
-To add Google as a third option, register `http://127.0.0.1:8082/auth/callback` on a development **Web application** OAuth client. Keep the JSON outside the repository and pass its path to the launcher. An Internal Google audience allows only organization members. [Google web server OAuth](https://developers.google.com/identity/protocols/oauth2/web-server) · [Google audience settings](https://support.google.com/cloud/answer/15549945)
+To add Google as a third option, register `http://127.0.0.1:8082/auth/callback` on a development **Web application** OAuth client. Keep the JSON outside the repository and pass its path to the launcher. An Internal Google audience allows only organization members. [Google web server OAuth](https://developers.google.com/identity/protocols/oauth2/web-server) Â· [Google audience settings](https://support.google.com/cloud/answer/15549945)
 
 ```cmd
 powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -OAuthClientFile "C:\path\to\google-web-client.json"
@@ -30,7 +30,7 @@ Open `http://127.0.0.1:8082/chat`. A first Google sign-in creates an SD-1 accoun
 3. For a service managed by another supervisor, supply `SD1_GOOGLE_CLIENT_ID` and either `SD1_GOOGLE_CLIENT_SECRET_FILE` (the path to a service-readable secret file) or `SD1_GOOGLE_CLIENT_SECRET`. Keep the file and the downloaded JSON readable only by authorized accounts. With both values absent, username login and guest access are available.
 4. Keep HTTPS enabled and redact the callback query string at any reverse proxy that logs requests. After restarting, check the button appears at `/chat`. Sign in with an authorized Google account, sign out, then sign in again and reopen a saved chat.
 
-The login service uses the authorization code flow with PKCE, a browser-bound single-use state, and nonce verification. SQLite stores the Google subject, verified email and name, Argon2id hashes for username accounts, and hashes of the app's session tokens. Google tokens are discarded after verification. The OAuth client secret lives in deployment configuration. [Google OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect) · [Google sign-in branding](https://developers.google.com/identity/branding-guidelines)
+The login service uses the authorization code flow with PKCE, a browser-bound single-use state, and nonce verification. SQLite stores the Google subject, verified email and name, Argon2id hashes for username accounts, and hashes of the app's session tokens. Google tokens are discarded after verification. The OAuth client secret lives in deployment configuration. [Google OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect) Â· [Google sign-in branding](https://developers.google.com/identity/branding-guidelines)
 
 ## Share a free HTTPS demo from your Windows PC
 
@@ -50,11 +50,11 @@ This demo uses a dedicated SSH key kept under the ignored `production-data` dire
    powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -Port 8084 -PublicOrigin "https://your-address.srv.us" -Database "production-data/public-demo.sqlite3"
    ```
 
-3. Open the HTTPS address from a phone using mobile data. Choose **Continue as guest** to test streaming or **Create an account** to check saved chats. Keep the laptop awake, Ollama running, and both commands active. The tunnel launcher retries after disconnections with a 5–60 second delay. Close its console to stop a foreground launcher. After reboot, start both commands again.
+3. Open the HTTPS address from a phone using mobile data. Choose **Continue as guest** to test streaming or **Create an account** to check saved chats. Keep the laptop awake, Ollama running, and both commands active. The tunnel launcher retries after disconnections with a 5â€“60 second delay. Close its console to stop a foreground launcher. After reboot, start both commands again.
 
 ### Tailscale Funnel alternative
 
-Tailscale Funnel can give a personal, noncommercial demo a public `*.ts.net` HTTPS address. Laya, Ollama, and the database still run on your PC. It must stay awake and connected while others use it. Funnel is a beta service with bandwidth limits. Install Tailscale and sign in with the account that owns the demo or ask a parent, guardian, or school administrator to set up the account and approve Funnel. [Install Tailscale on Windows](https://tailscale.com/docs/install/windows) · [Funnel setup](https://tailscale.com/docs/features/tailscale-funnel) · [Personal plan](https://tailscale.com/pricing)
+Tailscale Funnel can give a personal, noncommercial demo a public `*.ts.net` HTTPS address. Laya, Ollama, and the database still run on your PC. It must stay awake and connected while others use it. Funnel is a beta service with bandwidth limits. Install Tailscale and sign in with the account that owns the demo or ask a parent, guardian, or school administrator to set up the account and approve Funnel. [Install Tailscale on Windows](https://tailscale.com/docs/install/windows) Â· [Funnel setup](https://tailscale.com/docs/features/tailscale-funnel) Â· [Personal plan](https://tailscale.com/pricing)
 
 1. In one Command Prompt, start the HTTPS tunnel and copy the URL it displays. The first run may ask you to enable HTTPS and Funnel in the browser. This tunnel is public while it runs.
 
@@ -70,7 +70,7 @@ Tailscale Funnel can give a personal, noncommercial demo a public `*.ts.net` HTT
 
 3. Open the HTTPS URL on a phone using mobile data. Try guest streaming, then use two test accounts to confirm that saved chats stay private. Keep both windows running for the duration of the demo. Press Ctrl+C in the Funnel window to stop public access.
 
-Render’s free web service has 512 MB RAM and an ephemeral filesystem. Vercel’s Python functions have a 500 MB uncompressed bundle limit and temporary writable disk. SD-1’s Laya weights alone are about 843 MB on disk. Use the Windows demo above or a school-provided Linux host if you have one. [Render pricing](https://render.com/pricing) · [Render free services](https://render.com/docs/free) · [Vercel Python](https://vercel.com/docs/functions/runtimes/python) · [Vercel filesystem](https://vercel.com/docs/functions/runtimes)
+Renderâ€™s free web service has 512 MB RAM and an ephemeral filesystem. Vercelâ€™s Python functions have a 500 MB uncompressed bundle limit and temporary writable disk. SD-1â€™s Laya weights alone are about 843 MB on disk. Use the Windows demo above or a school-provided Linux host if you have one. [Render pricing](https://render.com/pricing) Â· [Render free services](https://render.com/docs/free) Â· [Vercel Python](https://vercel.com/docs/functions/runtimes/python) Â· [Vercel filesystem](https://vercel.com/docs/functions/runtimes)
 
 ## Prepare the public host
 
@@ -121,3 +121,5 @@ chmod 600 ./production-data/chat-2026-11-25.sqlite3
 ```
 
 Check backup integrity with `PRAGMA integrity_check` in a separate copy. To restore onto a fresh host, initialize the stack's volumes, stop the app, and put the verified backup in the new chat volume at `/data/chat.sqlite3` with ownership for UID 10001. Clear restored `sessions` and `pending_logins` rows before starting the app so users sign in again. Decide how long to retain backups and remove expired copies, including backups that may still contain data deleted from the live app.
+
+To enable the New York grounded pilot, set `LEGAL_QDRANT_URL` to a reachable Qdrant service with the indexed collection. Install the configured embedding model in Ollama. For a local embedded index, set `LEGAL_QDRANT_PATH` instead. The grounded pilot applies New York and applicable federal material. See [the retrieval runbook](ARCHITECTURE.md).

@@ -11,6 +11,7 @@ RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 
     && install -d -m 0700 -o chat -g chat /data /backups
 
 COPY production /app/production
+COPY legal_rag /app/legal_rag
 COPY ["System Design/sd1.py", "/app/System Design/sd1.py"]
 COPY scripts/run_laya_router.py scripts/evaluate_laya.py /app/scripts/
 
