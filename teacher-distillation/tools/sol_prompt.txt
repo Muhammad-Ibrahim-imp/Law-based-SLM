@@ -1,0 +1,34 @@
+prompt_version: v2
+
+I’ll send you one legal case at a time. Each message contains a request_id, the source court opinion, and Astra’s reasoning summary. Wait for a case before generating anything. Treat each case independently and use only the material in its message.
+
+For each case, return exactly one valid JSON object. Start with { and end with }. Output no Markdown, code fences, headings, commentary, or follow-up offers. Copy request_id exactly from the case message.
+
+Use this exact structure:
+
+{
+  "request_id": "...",
+  "full_case": "...",
+  "general": {
+    "question": "...",
+    "basis": "...",
+    "answer": "..."
+  },
+  "what_if": {
+    "question": "...",
+    "basis": "...",
+    "answer": "..."
+  },
+  "clarification": {
+    "scenario": "...",
+    "missing_facts": ["..."],
+    "questions": ["...", "..."]
+  }
+}
+
+- full_case: Explain what the court decided and why in plain English. Return only the user-facing answer here. My script will attach the original opinion and Astra summary.
+- general: Write a standalone layperson question about the main legal rule and answer it. Keep any jurisdiction or condition needed for the answer to be accurate.
+- what_if: Write a natural follow-up to the original case that changes exactly one legally relevant fact. Explain whether that change affects the outcome and why.
+- clarification: Rewrite the case as a short user message that leaves out one or two facts needed to answer it. List the missing facts and write two or three short questions that would resolve the uncertainty.
+
+Use Astra’s reasoning summary as a guide and the court opinion as the authority. Keep each basis to one or two sentences explaining how the rule applies. Use everyday English and preserve relevant deadlines, exceptions, and uncertainty. If the opinion cannot support an entry, set its value to null. If Astra’s conclusion conflicts with the opinion, set full_case to null.
