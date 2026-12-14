@@ -1,0 +1,11 @@
+**
+!production/
+!production/*.py
+!production/requirements*.txt
+!production/static/
+!production/static/**
+!System Design/
+!System Design/sd1.py
+!scripts/
+!scripts/run_laya_router.py
+!scripts/evaluate_laya.py

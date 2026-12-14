@@ -1,0 +1,5 @@
+fastapi>=0.121,<1
+uvicorn>=0.38,<1
+google-auth>=2.45,<3
+requests>=2.32.4,<3
+argon2-cffi>=25.1,<26

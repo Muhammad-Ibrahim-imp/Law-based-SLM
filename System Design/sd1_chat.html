@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal chat</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f2e9; color: #212f28; font: 16px system-ui, sans-serif; }
+  main { max-width: 800px; margin: 5vh auto; padding: 0 20px; }
+  h1 { font: 3rem Georgia, serif; margin: 0 0 20px; }
+  form, aside { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 12px 0; }
+  input, textarea, button { font: inherit; padding: 9px 12px; border: 1px solid #9caa9f; border-radius: 6px; }
+  input, textarea { background: #fffdf8; max-width: 100%; }
+  textarea { flex: 1 1 300px; min-height: 80px; resize: vertical; }
+  button { background: #244936; color: white; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  article { background: #fffdf8; border-left: 3px solid #68846d; padding: 14px; margin: 12px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #status { min-height: 1.5em; }
+</style>
+<main>
+  <h1>Legal chat</h1>
+  <aside>
+    <label for="conversation">Conversation ID</label>
+    <input id="conversation" autocomplete="off" placeholder="Paste a saved ID">
+    <button id="resume" type="button">Resume</button>
+    <button id="reset" type="button">New chat</button>
+  </aside>
+  <section id="transcript" aria-label="Chat transcript"></section>
+  <form id="chat">
+    <textarea id="question" aria-label="Question" placeholder="Ask a question" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+  <p id="status" role="status"></p>
+</main>
+<script>
+  const byId = id => document.getElementById(id);
+  const conversation = byId("conversation");
+  const transcript = byId("transcript");
+  const status = byId("status");
+  const questionInput = byId("question");
+  let activeConversationId = "";
+
+  async function post(path, body) {
+    let response;
+    try {
+      response = await fetch(path, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(body),
+      });
+    } catch {
+      throw new Error("Could not reach the chat server. Check that it is running and reopen its chat page.");
+    }
+    if (!response.ok) {
+      const data = await response.json().catch(() => ({}));
+      throw new Error(data.error || `Request failed (HTTP ${response.status}).`);
+    }
+    return response;
+  }
+
+  function addMessage(label, text) {
+    const message = document.createElement("article");
+    const title = document.createElement("strong");
+    title.textContent = label;
+    const content = document.createElement("div");
+    content.textContent = text;
+    message.append(title, content);
+    transcript.append(message);
+    return content;
+  }
+
+  function setBusy(busy) {
+    for (const control of document.querySelectorAll("input, textarea, button")) {
+      control.disabled = busy;
+    }
+  }
+
+  function openConversation(id) {
+    activeConversationId = id;
+    conversation.value = id;
+  }
+
+  function canUseConversation() {
+    if (conversation.value.trim() === activeConversationId) return true;
+    status.textContent = "Click Resume to open a saved chat, or New chat to start over.";
+    return false;
+  }
+
+  byId("resume").onclick = async () => {
+    const id = conversation.value.trim();
+    if (!id) {
+      status.textContent = "Paste a saved conversation ID first.";
+      return;
+    }
+    setBusy(true);
+    status.textContent = "Loading chat…";
+    try {
+      const response = await post("/v1/conversations/read", {conversation_id: id});
+      const data = await response.json();
+      openConversation(id);
+      transcript.replaceChildren();
+      for (const message of data.messages) {
+        addMessage(message.role === "user" ? "You" : "Reply", message.text);
+      }
+      status.textContent = "Saved chat loaded.";
+    } catch (error) {
+      status.textContent = error.message;
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  byId("reset").onclick = () => {
+    openConversation("");
+    transcript.replaceChildren();
+    questionInput.value = "";
+    status.textContent = "";
+  };
+
+  byId("chat").onsubmit = async event => {
+    event.preventDefault();
+    if (!canUseConversation()) return;
+    const question = questionInput.value.trim();
+    if (!question) {
+      status.textContent = "Enter a question.";
+      return;
+    }
+    const sections = new Map();
+    setBusy(true);
+    status.textContent = "Waiting for a reply…";
+    try {
+      const response = await post("/v1/ask/stream", {
+        question,
+        conversation_id: activeConversationId || null,
+      });
+      addMessage("You", question);
+      const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+      let buffer = "";
+      let done = false;
+      try {
+        while (!done) {
+          const result = await reader.read();
+          if (result.done) break;
+          buffer += result.value;
+          const frames = buffer.split(/\r?\n\r?\n/);
+          buffer = frames.pop();
+          for (const frame of frames) {
+            const [eventLine, dataLine] = frame.split(/\r?\n/);
+            if (!eventLine.startsWith("event: ") || !dataLine?.startsWith("data: ")) continue;
+            const eventName = eventLine.slice(7);
+            const data = JSON.parse(dataLine.slice(6));
+            if (eventName === "chunk") {
+              if (!sections.has(data.profile)) {
+                sections.set(data.profile, addMessage(data.profile, ""));
+              }
+              sections.get(data.profile).append(data.text);
+              status.textContent = "Receiving reply…";
+            } else if (eventName === "error") {
+              throw new Error(data.error);
+            } else if (eventName === "done") {
+              openConversation(data.conversation_id);
+              if (!sections.size) addMessage("Reply", data.reply);
+              done = true;
+            }
+          }
+        }
+      } finally {
+        await reader.cancel().catch(() => {});
+        reader.releaseLock();
+      }
+      if (!done) throw new Error("The connection closed before confirmation that the turn was saved.");
+      questionInput.value = "";
+      status.textContent = "Reply saved.";
+    } catch (error) {
+      status.textContent = sections.size ? `Reply interrupted. ${error.message}` : error.message;
+    } finally {
+      setBusy(false);
+    }
+  };
+</script>
