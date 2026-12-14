@@ -5,7 +5,7 @@ A legal question-answering system for **US family law** and **US criminal law**.
 The project has two model tracks:
 
 1. **From-scratch track.** We implemented four decoder-only Transformer architectures, compared them at 25M–100M parameters, pre-trained the winner (Gemma 3-style, 200M parameters) on 5B general tokens, then continued pre-training on 4.7B family-law and 4.7B criminal-law tokens each and fine-tuned on 0.38B SFT tokens.
-2. **Deployed track.** The specialists that the system serves are **Qwen3.5-2B** models adapted with LoRA: supervised fine-tuning on reasoning distilled from a stronger teacher model, followed by **direct preference optimization (DPO)** on verified preference pairs. The final specialist checkpoints are still being selected.
+2. **Deployed track.** The specialist serving design uses **Qwen3.5-2B** models adapted with LoRA: supervised fine-tuning on reasoning distilled from a stronger teacher model, followed by **direct preference optimization (DPO)** on verified preference pairs. Section 11 describes the checked-in serving configuration.
 
 **Course:** AI Semester Project, instructor Dr. Sohail Iqbal.
 
@@ -191,7 +191,7 @@ smol-smoltalk, CaseHOLD, six LawInstruct subsets and family/criminal Reddit lega
 
 1. `scripts/teacher_queue/build_queues.py` selects train-split CourtListener opinions from 2015–2026, from supreme and appellate courts, 3k–40k characters, that pass the domain tagger and an OCR-noise filter: 14,256 family and 114,618 criminal cases, with a 20% federal share and states weighted by the square root of their case count.
 2. Team members ran each case through GPT-6.2 Astra with a fixed prompt (`scripts/teacher_queue/prompt.txt`) to extract the legal reasoning. `teacher_helper.py` serves cases, validates replies and uploads them; `merge_outputs.py` merges and checks everyone's outputs.
-3. GPT-6.2 Sol then wrote, from the opinion and Astra's reasoning, a full-case answer, a general question, a "what if" variant and a clarification exchange for each case. *Sol tooling and workflow: to be added by Member B.*
+3. GPT-6.2 Sol then wrote, from the opinion and Astra's reasoning, a full-case answer, a general question, a "what if" variant and a clarification exchange for each case. Muhammad Ibrahim built the [Sol workflow](teacher-distillation/tools/SOL_WORKFLOW.md). It joins pinned court opinions to validated Astra reasoning, rejects duplicate or conflicting records, and journals Sol replies in SQLite. The export builds full-case, general-rule, what-if, and clarification conversations.
 
 The choice of teacher is documented in [`reports/teacher_model_selection.md`](reports/teacher_model_selection.md), which compares candidate teachers on 20 public legal benchmark groups ([`data/legal_benchmarks.csv`](data/legal_benchmarks.csv)).
 
@@ -221,9 +221,18 @@ Training (`training/`, `experiments/`): AdamW (betas 0.9/0.95, weight decay 0.1)
 
 ### 6.2 Qwen3.5-2B supervised fine-tuning (Member B)
 
-Base model `Qwen/Qwen3.5-2B` (revision `15852e8c`), LoRA rank 32, alpha 64, dropout 0.05 on 12 target modules, trained on the distilled family and criminal data. Four SFT variants (A–D) were saved after 500, 750 and 1,000 cases per domain. Variant C was the starting point for DPO: C-750 for criminal and C-1000 for family.
+Base model `Qwen/Qwen3.5-2B` (revision `15852e8c`), LoRA dropout 0.05 with PEFT `all-linear` targets, trained on the distilled family and criminal data. Four SFT variants (A–D) were saved after 500, 750 and 1,000 cases per domain. Variant C was the starting point for DPO: C-750 for criminal and C-1000 for family.
 
-*Training code, data mix and hyperparameters: to be added by Member B.*
+The [data builder](scripts/prepare_sol_qwen_sft.py) verifies the source hashes, pairs Astra reasoning with Sol answers, and excludes validation and test document IDs by default. The [Modal launcher](scripts/modal_qwen35_sft.py) trains each domain separately.
+
+| Variant | Rank | Alpha | Learning rate | Batch size |
+|---|---:|---:|---:|---:|
+| A | 16 | 32 | 1e-4 | 8 |
+| B | 16 | 32 | 5e-5 | 8 |
+| C | 32 | 64 | 1e-4 | 8 |
+| D | 16 | 32 | 1e-4 | 4 |
+
+C-750 and C-1000 are the recorded DPO training inputs. Section 7.3 reports a separate evaluation on frozen scenarios.
 
 ### 6.3 DPO
 
@@ -317,7 +326,7 @@ Each domain: a 30-prompt screen of all 16 DPO checkpoints plus both baselines, t
 | Criminal | 5/50 (10%) | 5.5/50 (11%) | A-250 16/50, B-750 15.5/50, B-1000 15/50 |
 | Family | 4.5/50 (9%) | 7/50 (14%) | A-1000, C-750, A-500: 16/50 each |
 
-Under both reviews, every DPO finalist scores well above both baselines in both domains. The two reviews rank the leading checkpoints differently, so the final specialist checkpoints have not been fixed yet.
+Under both reviews, every DPO finalist scores well above both baselines in both domains. The two reviews rank the leading checkpoints differently.
 
 ---
 
@@ -356,15 +365,19 @@ Under both reviews, every DPO finalist scores well above both baselines in both 
 
 ## 9. Laya orchestration
 
-Laya is a trained router that assigns each question, with the recent conversation, to Family, Criminal, Both or None (general), then coordinates the selected specialists' outputs. The current router export is used by `scripts/serve_law.py` and `production/`; see [`reports/hosted_server.md`](reports/hosted_server.md).
+Laya is a trained router that assigns each current question to Family, Criminal, Both or None (general), then coordinates the selected specialists' outputs. The current router export is used by `scripts/serve_law.py` and `production/`; see [`reports/hosted_server.md`](reports/hosted_server.md).
 
-*Router model, training data, routing accuracy and coordination logic: to be added by Member B.*
+The [training script](scripts/train_laya.py) fits a legal classification head on features from the pretrained `convaiinnovations/laya` model, using labeled routing examples prepared by the [corpus builder](scripts/prepare_laya_native_corpus.py). The native intent prototype classified 689,956 of 691,466 held-out rows correctly (99.78%). [Prototype evaluation](results/laya_routing/intent-prototypes/full-evaluation-20261120-01/summary.json)
+
+For an ungrounded request, Both dispatches the family and criminal profiles and returns their answers under separate labels. None uses the general profile. Recent chat turns are available to answer generation. The grounded pilot searches both domains for Both and supplies a single evidence set to the answer model.
 
 ---
 
 ## 10. Retrieval-augmented generation (RAG)
 
-*To be added by the team.*
+The retrieval pilot indexes New York and federal statutes, court and evidence rules, selected opinions, and guides. Ingestion associates each chunk with a citation, provenance, jurisdiction, and effective dates. The build tools support Nomic embeddings in Qdrant and SQLite full-text search for hybrid retrieval. The service filters by jurisdiction and domain and passes cited excerpts in a separate source block in the prompt. [RAG architecture](production/ARCHITECTURE.md)
+
+The calibrated candidate ranked the labeled authority in the top five on 149 of 200 fresh questions, and the gate passed it to the reader on 130 of 200. The candidate missed the release threshold. [Retrieval evaluation](reports/legal_rag/fresh_retrieval_verification.md)
 
 ---
 
@@ -374,9 +387,15 @@ Laya is a trained router that assigns each question, with the recent conversatio
 - `frontend/` — Flutter chat application.
 - `System Design/` and `reports/project_requirements.md` — system design.
 
-*Screenshots, usage and deployment details: to be added by the team.*
+Caddy terminates HTTPS for the FastAPI browser service. Account chats are stored in SQLite, and Google sign-in uses an OAuth callback. The hosted service batches routing requests and returns replies over server-sent events. The grounded path checks legal answers against the retrieved sources before emitting them. The checked-in Ollama configuration uses one model ID across legal profiles. Separate specialist serving requires dedicated model configuration. [Deployment runbook](production/DEPLOYMENT.md)
 
 ---
+
+Local web previews with model inference disabled.
+
+![Laya public landing page](docs/screenshots/laya-landing.png)
+
+![Laya account sign-in and guest entry](docs/screenshots/laya-sign-in.png)
 
 ## 12. Installation and running
 
@@ -425,9 +444,21 @@ modal run results/dpo_reuse/training/batch07/train_dpo.py --domain criminal --va
 
 The workflow, release manifests and evaluation scripts are described in [`results/dpo_reuse/WORKFLOW.md`](results/dpo_reuse/WORKFLOW.md).
 
-**Run the full system (Laya + specialists):** *to be added by Member B.*
-
 ---
+
+**Start the hosted preview.** Provision the Laya runtime and router export and start Ollama as described in the [deployment runbook](production/DEPLOYMENT.md).
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -Prepare
+powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1
+```
+
+For Linux hosting, configure `.env.production` from `.env.production.example` and provision the runtime mounts. Then run:
+
+```sh
+docker compose --env-file .env.production -f compose.production.yaml up -d --build
+docker compose --env-file .env.production -f compose.production.yaml ps
+```
 
 ## 13. Repository structure
 
@@ -459,6 +490,8 @@ Law-based-SLM/
 
 ---
 
+`teacher-distillation/tools/` contains Sol collection and export. `legal_rag/` contains retrieval. `production/` contains the hosted API and browser assets.
+
 ## 14. Team contributions
 
 All three members took part in teacher distillation, running cases through GPT-6.2 Astra.
@@ -474,7 +507,7 @@ All three members took part in teacher distillation, running cases through GPT-6
 - Teacher-model selection report; Astra distillation queues, collection helper and merge tools.
 - DPO rounds 1 and 2: prompts, answer keys, blind judging, preference datasets, DPO training runs and held-out evaluation; Qwen SFT evaluation.
 
-**Muhammad Ibrahim (B)** — four Transformer architectures, training loop, Modal launchers, architecture sweep and 200M pre-training, generation and KV cache, GPT-6.2 Sol distillation, Qwen3.5-2B SFT, Laya router and hosted service. *To be expanded by Member B.*
+**Muhammad Ibrahim (B)** — four Transformer architectures, training loop, Modal launchers, architecture sweep and 200M pre-training, generation and KV cache, GPT-6.2 Sol distillation, Qwen3.5-2B SFT, Laya router training and evaluation, legal retrieval, and hosted service integration.
 
 **Abdul Rehman Riaz (C)** — evaluation of the sweep models, legal pre-training and SFT runs of the 200M models, SFT inference, Flutter frontend. *To be expanded by Member C.*
 
@@ -486,7 +519,7 @@ All three members took part in teacher distillation, running cases through GPT-6
 
 **Teacher models:** GPT-6.2 Astra and GPT-6.2 Sol (OpenAI), used through ChatGPT. Their outputs are subject to OpenAI's terms of use.
 
-**Data:** Pile of Law (CC BY-NC-SA 4.0, non-commercial), HFforLegal case-law (CC BY 4.0), SmolLM-Corpus (ODC-BY), smol-smoltalk (Apache-2.0), CaseHOLD, LawInstruct and Reddit legal Q&A (academic use only), LegalBench (evaluation only). Court opinions come from CourtListener (Free Law Project).
+**Data:** Pile of Law (CC BY-NC-SA 4.0, non-commercial), HFforLegal case-law (CC BY 4.0), SmolLM-Corpus (ODC-BY), smol-smoltalk (Apache-2.0), CaseHOLD, LawInstruct, Reddit legal Q&A and StackExchange material (academic use only in this project), LegalBench (evaluation only). Court opinions come from CourtListener (Free Law Project).
 
 **References**
 
