@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "checkpoint": "evaluation",
+  "model": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "subjects": {
+    "learned_hands_crime": {
+      "examples": 688,
+      "counts": {
+        "YES": 344,
+        "NO": 344
+      },
+      "accuracy": 0.6191860465116279,
+      "balanced_accuracy": 0.6191860465116279,
+      "invalid_responses": 0,
+      "dataset_revision": "daec8237410aa23e3faf4bc41ad8b3a7e1696826",
+      "dataset_file_sha256": "a155c1b09c5a62f6c61fb262be38edcbde64b2a5044a27351b63fb9827752b51"
+    },
+    "learned_hands_family": {
+      "examples": 2265,
+      "counts": {
+        "YES": 1133,
+        "NO": 1132
+      },
+      "accuracy": 0.6154525386313465,
+      "balanced_accuracy": 0.6155781891784842,
+      "invalid_responses": 0,
+      "dataset_revision": "daec8237410aa23e3faf4bc41ad8b3a7e1696826",
+      "dataset_file_sha256": "47de5c5f486a1cee6bdb728b0f60395c8c04cbae58a318d926f9cd88f76502aa"
+    }
+  },
+  "additional": {
+    "reviewed_states": 0,
+    "required_states": 50,
+    "reviewed_state_names": [],
+    "missing_states": [
+      "Alabama",
+      "Alaska",
+      "Arizona",
+      "Arkansas",
+      "California",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "Florida",
+      "Georgia",
+      "Hawaii",
+      "Idaho",
+      "Illinois",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Michigan",
+      "Minnesota",
+      "Mississippi",
+      "Missouri",
+      "Montana",
+      "Nebraska",
+      "Nevada",
+      "New Hampshire",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "North Dakota",
+      "Ohio",
+      "Oklahoma",
+      "Oregon",
+      "Pennsylvania",
+      "Rhode Island",
+      "South Carolina",
+      "South Dakota",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Vermont",
+      "Virginia",
+      "Washington",
+      "West Virginia",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "mbe_criminal_status": "not_provided",
+    "mee_family_status": "not_provided"
+  }
+}
