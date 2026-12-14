@@ -219,6 +219,8 @@ Training (`training/`, `experiments/`): AdamW (betas 0.9/0.95, weight decay 0.1)
 | Legal pre-training | 4,700,241,920 tokens per domain (8,965 steps) |
 | SFT | 380,952,576 packed positions per domain (727 steps) |
 
+The [legal training launcher](scripts/modal_legal_training.py) runs the family and criminal stages using the [legal pre-training configs](configs/legal/) and [SFT configs](configs/sft/).
+
 ### 6.2 Qwen3.5-2B supervised fine-tuning (Member B)
 
 Base model `Qwen/Qwen3.5-2B` (revision `15852e8c`), LoRA dropout 0.05 with PEFT `all-linear` targets, trained on the distilled family and criminal data. Four SFT variants (A–D) were saved after 500, 750 and 1,000 cases per domain. Variant C was the starting point for DPO: C-750 for criminal and C-1000 for family.
@@ -262,6 +264,8 @@ Training scripts and checkpoint manifests (with adapter SHA-256 hashes): `result
 
 Gemma 3 also had the best loss at 50M. At 200M on 5B tokens, Gemma 3 reached 2.9243 against LFM2.5's 2.9700 (LFM2.5 trains 2.6× faster). Full results: [`reports/architecture_sweep.md`](reports/architecture_sweep.md).
 
+The [sweep evaluator](scripts/evaluate_sweep.py) also ran HellaSwag, ARC-Easy and PIQA. At 25M, scores were near chance. At 50M, LFM2.5 led on ARC-Easy and PIQA. The report has no 100M multiple-choice scores, so model selection used validation loss. [Sweep results](reports/architecture_sweep.md#multiple-choice)
+
 ### 7.2 General base model (Gemma 3 200M) vs similar-size models
 
 Zero-shot, full test sets (`eval_general_base/REPORT.md`):
@@ -275,7 +279,7 @@ Zero-shot, full test sets (`eval_general_base/REPORT.md`):
 
 Our model beats Pythia-160m at a similar token count on all four tasks (paired 95% intervals above zero) and stays below SmolLM2, which was trained on about 400× more tokens. The validation loss reproduces to 2e-5, and the fp32 KV cache gives exactly the same tokens as full recomputation.
 
-After legal pre-training and SFT, validation losses were:
+Validation losses after legal pre-training and SFT ([200M run report](reports/architecture_sweep.md#final-legal-and-sft-results)):
 
 | Model | Legal validation loss | SFT validation loss |
 |---|---:|---:|
@@ -384,8 +388,15 @@ The calibrated candidate ranked the labeled authority in the top five on 149 of 
 ## 11. Frontend and hosted service
 
 - `production/` — web application with Google sign-in, chat storage and request admission, deployed with Docker and Caddy (`production/DEPLOYMENT.md`, `compose.production.yaml`).
-- `frontend/` — Flutter chat application.
+- `frontend/` — Legal Chat, a Flutter app with a desktop sidebar, mobile drawer, chat history and projects. [App overview](frontend/README.md)
 - `System Design/` and `reports/project_requirements.md` — system design.
+
+The Flutter UI uses a controller for chat actions and a `ChatBackend` interface for streaming replies. The bundled backend leaves replies unavailable. The app saves prompts locally and has no connection to the hosted service. Chat history and projects are encrypted with AES-GCM using a key held in the operating system's secure storage. [Backend and storage docs](frontend/docs/BACKEND_AND_SYNC.md)
+
+<img src="frontend/docs/previews/desktop-dark.png" alt="Flutter desktop chat in dark mode" width="420">
+<img src="frontend/docs/previews/mobile-dark.png" alt="Flutter mobile chat in dark mode" width="160">
+
+[Desktop light preview](frontend/docs/previews/desktop-light.png)
 
 Caddy terminates HTTPS for the FastAPI browser service. Account chats are stored in SQLite, and Google sign-in uses an OAuth callback. The hosted service batches routing requests and returns replies over server-sent events. The grounded path checks legal answers against the retrieved sources before emitting them. The checked-in Ollama configuration uses one model ID across legal profiles. Separate specialist serving requires dedicated model configuration. [Deployment runbook](production/DEPLOYMENT.md)
 
@@ -446,6 +457,16 @@ The workflow, release manifests and evaluation scripts are described in [`result
 
 ---
 
+**Run the Flutter app.** Install Flutter and the SDK for your target. From the repository root:
+
+```sh
+cd frontend
+flutter pub get
+flutter run -d windows
+```
+
+Use `-d linux` or `-d macos` on those hosts. For a phone, run `flutter devices` and pass its ID to `flutter run -d`. To build a debug Android APK, run `flutter build apk --debug`. [Platform setup](frontend/docs/SETUP.md)
+
 **Start the hosted preview.** Provision the Laya runtime and router export and start Ollama as described in the [deployment runbook](production/DEPLOYMENT.md).
 
 ```powershell
@@ -482,6 +503,7 @@ Law-based-SLM/
 ├── eval_general_base/    evaluation of the 200M general base model
 ├── production/           hosted web service
 ├── frontend/             Flutter app
+│   └── docs/previews/    desktop and mobile screenshots
 ├── System Design/        system design documents
 ├── reports/              design and results reports
 ├── results/              DPO rounds, evaluations and data quality results (selected files only)
@@ -509,7 +531,13 @@ All three members took part in teacher distillation, running cases through GPT-6
 
 **Muhammad Ibrahim (B)** — four Transformer architectures, training loop, Modal launchers, architecture sweep and 200M pre-training, generation and KV cache, GPT-6.2 Sol distillation, Qwen3.5-2B SFT, Laya router training and evaluation, legal retrieval, and hosted service integration.
 
-**Abdul Rehman Riaz (C)** — evaluation of the sweep models, legal pre-training and SFT runs of the 200M models, SFT inference, Flutter frontend. *To be expanded by Member C.*
+**Abdul Rehman Riaz (C)** — evaluation, 200M legal training and SFT, Flutter frontend
+
+- Architecture sweep: held-out validation and multiple-choice evaluation.
+- 200M Gemma 3 specialists: family and criminal legal pre-training, SFT runs and validation.
+- SFT inference: interactive chat for the two 200M checkpoints.
+- Flutter frontend: responsive chat and project views, encrypted local storage, platform setup and tests.
+- DPO round 2: Laptop C's preference pairs, audit and provenance handoff for both domains. [Shard C handoff](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/tree/27ff5f9/results/dpo_reuse/handoffs/batch07/shard_C)
 
 ---
 
