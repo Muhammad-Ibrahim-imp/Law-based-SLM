@@ -1,0 +1,61 @@
+{
+  "publisher": "New York State Senate Open Legislation",
+  "upstream_data_origin": "New York State Legislative Bill Drafting Commission (LBDC)",
+  "retrieved_at_utc": "2026-12-04T21:19:04Z",
+  "retrieval_method": "One unauthenticated HTTPS GET per official full-law PDF endpoint; no API key used.",
+  "snapshot_kind": "Official full-law PDF rendering. The full=true parameter includes all descendant documents and law text according to the Open Legislation API docs.",
+  "api_docs": "https://legislation.nysenate.gov/static/docs/html/laws.html",
+  "api_docs_detail": "https://legislation.nysenate.gov/static/docs/html/laws.html#id1",
+  "source_terms": {
+    "url": "https://www.nysenate.gov/policies-and-waivers",
+    "license": "CC BY-NC-ND 3.0 US with CC+ for text; attribution is waived and derivative works and commercial use are allowed except where related to political fundraising.",
+    "retrieved_terms_text": "Text: A Creative Commons Attribution-Noncommercial-No Derivative \"CC-By-NC-ND\" with CC Plus \"CC+\" license. The CC+ waives attribution requirements and allows for the creation of derivative works and commercial usage provided that such derivative works and commercial usage do not relate to political fundraising."
+  },
+  "robots_txt": {
+    "url": "https://legislation.nysenate.gov/robots.txt",
+    "status": "Not verifiable from available web fetch; direct web tool access failed."
+  },
+  "api_json_access": "Anonymous GET to https://legislation.nysenate.gov/api/3/laws/PEN?full=true returned HTTP 401. API docs state API key is required to use API.",
+  "law_snapshots": [
+    {
+      "law_id": "FCT",
+      "name": "Family Court Act",
+      "file": "FCT.pdf",
+      "url": "https://legislation.nysenate.gov/pdf/laws/FCT?full=true",
+      "sha256": "4dfc1ed652e888d59c9140c0e4aedcdfe1fbf8d0e430e2ae14bf03170a897554",
+      "bytes": 952915,
+      "pages_reported_by_official_pdf_preview": 689,
+      "source_version": "Current full-law rendering at retrieval; API activeDate unavailable without key."
+    },
+    {
+      "law_id": "DOM",
+      "name": "Domestic Relations Law",
+      "file": "DOM.pdf",
+      "url": "https://legislation.nysenate.gov/pdf/laws/DOM?full=true",
+      "sha256": "9aee76988560f1dd617f621e48ce018c9e40776e857ff11660e6e6e4b6dded4e",
+      "bytes": 351753,
+      "pages_reported_by_official_pdf_preview": 253,
+      "source_version": "Current full-law rendering at retrieval; API activeDate unavailable without key."
+    },
+    {
+      "law_id": "PEN",
+      "name": "Penal Law",
+      "file": "PEN.pdf",
+      "url": "https://legislation.nysenate.gov/pdf/laws/PEN?full=true",
+      "sha256": "d95dffc2e4b39afb10f0432d501b66c81918ce456222f715606c42a05edaa141",
+      "bytes": 998171,
+      "pages_reported_by_official_pdf_preview": 801,
+      "source_version": "Current full-law rendering at retrieval; API activeDate unavailable without key."
+    },
+    {
+      "law_id": "CPL",
+      "name": "Criminal Procedure Law",
+      "file": "CPL.pdf",
+      "url": "https://legislation.nysenate.gov/pdf/laws/CPL?full=true",
+      "sha256": "811d184fa9048f4a50ee8e79d1da6a531e7a78124228ccfc05b9851755c0732b",
+      "bytes": 1129834,
+      "pages_reported_by_official_pdf_preview": 838,
+      "source_version": "Current full-law rendering at retrieval; API activeDate unavailable without key."
+    }
+  ]
+}

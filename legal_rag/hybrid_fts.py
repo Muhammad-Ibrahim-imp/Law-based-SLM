@@ -364,3 +364,4 @@ class HybridFtsIndex:
             if len(found) == 80:
                 break
         return found
+

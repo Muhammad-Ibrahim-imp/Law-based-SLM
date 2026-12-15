@@ -1,0 +1,46 @@
+{
+  "publisher": "New York Courts / New York State Department of State Register",
+  "retrieved_at_utc": "2026-12-05T04:34:54+00:00",
+  "retrieval_method": "Full section text captured from current official New York Courts rule pages and cross-checked against official NYS Register text. Original Register PDF download was blocked with HTTP 403; captured page text is independently SHA-256 bound.",
+  "law_snapshots": [
+    {
+      "law_id": "NY-205.19",
+      "url": "https://www.nycourts.gov/rules/part-205-uniform-rules-family-court",
+      "source_document_url": "https://dos.ny.gov/system/files/documents/2022/10/fe1cb28b-633a-4add-8418-052b3bb40d9b.102622.pdf",
+      "file": "22NYCRR-205.19.txt",
+      "sha256": "4ab6375535820aeaf386e768b2ba3f29170e86fbe806a256260ba64b01341f88",
+      "bytes": 8743,
+      "capture_type": "text of complete rule as returned from official NY Courts page; cross-checked against cited official State Register promulgation",
+      "rights_and_access": "Rule is public official legal text; bulk reuse/robots policy not confirmed. Direct raw PDF retrieval returned 403; no challenge bypass.",
+      "retrieved_at_utc": "2026-12-05T04:34:54+00:00",
+      "effective_date": "2022-09-28",
+      "amendment_source_url": "https://www.nycourts.gov/LegacyPDFS/rules/comments/orders/AO220.pdf",
+      "amendment_evidence": "AO/220/22 is dated September 28, 2022 and promulgates the new section effective immediately; the official court public-comment page states adopted and effective September 28, 2022. The Oct. 26 State Register PDF is later publication."
+    },
+    {
+      "law_id": "NY-205.43",
+      "url": "https://www.nycourts.gov/rules/rule/section-20543-hearings-determine-willful-nonpayment-child-support",
+      "source_document_url": "https://dos.ny.gov/december-10-2025vol-xlvii-issue-49#page=103",
+      "file": "22NYCRR-205.43.txt",
+      "sha256": "f40b847e0b207c5e261e68d334b3be692d4472dfb2cb097bd91ade3dbdb8f20f",
+      "bytes": 2834,
+      "capture_type": "text of complete rule as returned from official NY Courts page; cross-checked against cited official State Register promulgation",
+      "rights_and_access": "Rule is public official legal text; bulk reuse/robots policy not confirmed. Direct raw PDF retrieval returned 403; no challenge bypass.",
+      "retrieved_at_utc": "2026-12-05T04:34:54+00:00"
+    },
+    {
+      "law_id": "NY-200.9-a",
+      "url": "https://www.nycourts.gov/rules/part-200-uniform-rules-courts-exercising-criminal-jurisdiction",
+      "source_document_url": "https://dos.ny.gov/december-10-2025vol-xlvii-issue-49#page=96",
+      "file": "22NYCRR-200.9-a.txt",
+      "sha256": "6e1aff72d5108192be81dfba49f3bcbc3e517e66434698d954ee0bc365c8f5a3",
+      "bytes": 6234,
+      "capture_type": "text of complete rule as returned from official NY Courts page; cross-checked against cited official State Register promulgation",
+      "rights_and_access": "Rule is public official legal text; bulk reuse/robots policy not confirmed. Direct raw PDF retrieval returned 403; no challenge bypass.",
+      "retrieved_at_utc": "2026-12-05T04:34:54+00:00",
+      "effective_date": "2026-01-05",
+      "amendment_source_url": "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-A.O.295.25.pdf",
+      "amendment_evidence": "AO/295/25, dated Nov. 17, 2025, and the Dec. 10, 2025 NYS Register notice explicitly state effective Jan. 5, 2026. The amendments index lists Jan. 6, 2026; the corpus follows the signed order and Register notice."
+    }
+  ]
+}

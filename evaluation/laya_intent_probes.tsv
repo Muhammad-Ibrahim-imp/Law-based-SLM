@@ -1,0 +1,7 @@
+id	label	format	prompt
+P01	None	parent contrast	Help me write a journal entry about being a parent.
+P02	Family Law	parent contrast	I am a parent. How do I ask a court to change our parenting order?
+P03	None	murder contrast	Help me write a fictional journal entry about a murder in my novel.
+P04	Criminal Law	murder contrast	I have been charged with murder. What should I expect at my first criminal hearing?
+P05	Family Law	mixed intent contrast	My former partner was charged with assault years ago. I only need help changing school pickup times in our parenting order.
+P06	Both	mixed intent contrast	My former partner is facing an assault charge. I need help with the criminal no-contact condition and with changing pickup times in our parenting order.

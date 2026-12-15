@@ -1,0 +1,105 @@
+{
+  "package": "2026 supplementary legal material",
+  "retrieved_at": "2026-12-08T00:00:00+00:00",
+  "chunks_file": "chunks.jsonl",
+  "build_command": "python data/legal_corpus/pending_official/materials_2026/build.py",
+  "scope_note": "Isolated staged rows only. This package does not modify data/legal_corpus/chunks.jsonl or the shared pending_official/chunks.jsonl.",
+  "part_202_capture": {
+    "source": "raw/part202/NY-Part202-official-browser-capture.json",
+    "source_url": "https://www.nycourts.gov/rules/part-202-uniform-civil-rules-supreme-court-and-county-court",
+    "captured_file_date": "2026-12-07",
+    "coverage": "Main candidate contains 69 general civil and 2 direct matrimonial sections from 96 newly sectioned entries; 17 specialized civil rules are isolated in part202_specialized_civil.jsonl and 7 reserved/repealed headings are audit-only. Existing five matrimonial sections are already in the corpus. Per-section effective dates are not supplied by the consolidated capture.",
+    "raw_hash": "evidence stored in each Part 202 row as SHA-256 of this exact capture.",
+    "reuse_basis": "Promulgated court-rule text; government edict basis. No express NY Courts site reuse license located.",
+    "table_handling": "Captured tab-separated table rows are retained verbatim in section text."
+  },
+  "sources": [
+    {
+      "name": "Federal Rules of Evidence Rule 801 amendment",
+      "url": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure",
+      "retrieval": "Official U.S. Courts current-rules page checked 2026-12-08; it states Evidence Rule 801 became effective 2026-12-01 and points to House Document 119-151 for amended text.",
+      "version": "Effective 2026-12-01",
+      "reuse_basis": "Rule text is government-edict/legal text. The staged note summarizes the operative change and preserves the official source citation; no 2025 rules pamphlet is represented as current for Rule 801.",
+      "robots": "Official uscourts.gov robots.txt was checked. It disallows administrative/system paths but does not disallow the current-rules page."
+    },
+    {
+      "name": "New York 2026 child support and maintenance figures",
+      "url": "https://www.nycourts.gov/matrimonial-practice-advisory-and-rules-committee/whats-new-matrimonial-legislation-court-rules-forms",
+      "retrieval": "Official New York Courts matrimonial notice read 2026-12-08.",
+      "version": "Effective 2026-03-01",
+      "reuse_basis": "Only factual thresholds and effective date are included, not the source page's expressive wording, forms, worksheets, or calculator logic.",
+      "robots": "nycourts.gov robots.txt was not verifiable using available web fetch; no automated crawl or bulk download was performed."
+    },
+    {
+      "name": "Complete 2026 U.S. Sentencing Guidelines Manual",
+      "url": "https://www.ussc.gov/sites/default/files/pdf/guidelines-manual/2026/GLMFull.pdf",
+      "version": "Effective November 1, 2026",
+      "retrieval": "Full official 546-page PDF downloaded by HTTPS on 2026-12-08; SHA-256 99F3E32A44959322B496E27315D445FAC799DFA668A9A74F80A290D9DF35FC53.",
+      "reuse_basis": "No express USSC site license located. Federal government work authored in official duties; public-domain basis under 17 U.S.C. §§101, 105.",
+      "robots": "USSC robots.txt successfully captured; guidelines/manual paths are not disallowed. Capture at source_checks/www_ussc_gov_robots_txt.txt.",
+      "coverage": "The complete original PDF and text/page inventory cover all 546 pages (one unextractable page quarantined). 302 unique full guideline sections include page references; TOC pp. 3–8 are present in audit and index.",
+      "outputs": [
+        "raw/USSG-2026-GLMFull.pdf",
+        "ussg_full_manual_pages.jsonl (audit only)",
+        "ussg_guideline_sections.jsonl",
+        "ussg_page_section_inventory.json"
+      ]
+    },
+    {
+      "name": "H. Doc. 119-151, Amendments to the Federal Rules of Evidence",
+      "url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc151/pdf/CDOC-119hdoc151.pdf",
+      "version": "Rule 801 amendment effective 2026-12-01; document dated 2026-05-07",
+      "retrieval": "Official 15-page GPO PDF saved at raw/federal/CDOC-119hdoc151.pdf; U.S. Courts current-rules page identifies this as text source and says the updated pamphlet is not yet available.",
+      "reuse_basis": "Federal government work; public-domain basis under 17 U.S.C. §105. The staged candidate contains a short operative summary, not the image-only full scanned amendment pages.",
+      "related_source": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-evidence"
+    },
+    {
+      "name": "NY Courts: March 1, 2026 income caps",
+      "url": "https://www.nycourts.gov/matrimonial-practice-advisory-and-rules-committee/whats-new-matrimonial-legislation-court-rules-forms",
+      "version": "Effective 2026-03-01",
+      "retrieval": "Official court notice checked 2026-12-08; verified factual figures are preserved in raw/nycourts_2026_income_caps_facts.json and hash-linked on the candidate row.",
+      "reuse_basis": "Factual thresholds only; no source-page expressive explanation, forms, worksheet, or calculator logic reproduced."
+    }
+  ],
+  "not_ingested": [
+    {
+      "name": "Complete Part 202 external appendices and linked materials",
+      "reason": "The consolidated capture contains 96 staged section records and the existing corpus has five matrimonial sections. External appendix files and linked forms were not inlined or repackaged."
+    },
+    {
+      "name": "CJI2d[NY] Penal Law/VTL model instructions and Model Colloquies",
+      "inventory": "source_checks/cji_official_link_inventory.json",
+      "urls": [
+        "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-offenses",
+        "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-vehicle-traffic-law",
+        "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/model-colloquies",
+        "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/structure-methodology-explained"
+      ],
+      "reason": "Official link inventory is not an indexed source. No express reuse license or applicable terms permitting full-text corpus reproduction were found. The NY Courts copyright notice points to Title 17; it describes a limited private-study/scholarship/research library-copy exception, not a corpus license. Await verified permission/license before copying expressive CJI/MC text.",
+      "alternatives": "Current official NY statutes/rules can supply operative law; they are not model instruction prose. No alternative official publisher of current NY CJI2d/MC was found."
+    },
+    {
+      "name": "NY DCJS statistics and summaries",
+      "url": "https://www.criminaljustice.ny.gov/crimnet/copyr.htm",
+      "reason": "Excluded from all candidate chunks after official DCJS states site materials may not be reproduced/distributed/published without prior written permission, except stated personal noncommercial uses. No such permission obtained; the data were also outside the sentencing corpus objective."
+    }
+  ],
+  "existing_coverage_checked": {
+    "NY Penal Law": "Full Senate source snapshot is already at data/legal_corpus/ny-source/PEN.pdf under the Senate reuse terms recorded in its manifest.",
+    "NY VTL": "Being handled by the statutes collection worker; not duplicated here.",
+    "NY Parts 202 and 205": "Part 202 package has 69 general and 2 direct matrimonial sections in candidate; specialized/repealed/reserved are isolated. Part 205 operative coverage already exists in data/legal_corpus/ny-rules/chunks.jsonl.",
+    "Federal procedure rules": "2025 FRCP/FRE/FRAP rows remain in existing corpus; H. Doc. 119-151 is preserved as official current 2026 Evidence Rule 801 amendment source."
+  },
+  "supplementary_build_commands": [
+    "python data/legal_corpus/pending_official/materials_2026/extract_ussg.py"
+  ],
+  "outputs": {
+    "search_candidate": "chunks.jsonl",
+    "specialized_part202_archive": "part202_specialized_civil.jsonl (not in search candidate)",
+    "part202_status_audit": "part202_status_audit.json (reserved/repealed, not in search candidate)",
+    "ussg_complete_pdf": "raw/USSG-2026-GLMFull.pdf",
+    "ussg_page_audit": "ussg_full_manual_pages.jsonl (audit only; do not ingest with section file)",
+    "ussg_guideline_sections": "ussg_guideline_sections.jsonl",
+    "ussg_inventory": "ussg_page_section_inventory.json"
+  }
+}

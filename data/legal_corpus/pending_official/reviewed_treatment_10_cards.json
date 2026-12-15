@@ -1,0 +1,274 @@
+{
+  "ledger_version": "1.1",
+  "purpose": "Verified subsequent-treatment evidence for the ten historical opinion cards; this ledger does not change the cards or warrant current good-law status.",
+  "candidate_path": "data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl",
+  "candidate_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+  "candidate_opinion_card_count": 10,
+  "quote_hash_method": "SHA-256 of exact UTF-8 quote string recorded in each treatment item; source page/PDF is linked separately. It is not a hash of the whole source document.",
+  "search_cutoff_date": "2026-12-09",
+  "entries": [
+    {
+      "card_id": "c35ea274a84d16e5dddbdac1b7a5897457576a460732d2a2a5179c38f2a62140",
+      "card_citation": "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+      "card_content_hash": "7527e7385192be8eedb0a291ce8d8474703cfcc55258ae2145b04440c6c98e13",
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "Matter of E.S. v P.D., 8 NY3d 150, 158–60 (2007)",
+          "decision_date": "2007-02-15",
+          "court": "New York Court of Appeals",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2007/2007_01336.htm",
+          "pinpoint": "8 NY3d at 158–60",
+          "classification": "applied_and_distinguished_on_statutory_facts",
+          "proposition": "The Court of Appeals applied Troxel's special-weight rule, upheld New York's narrower grandparent-visitation statute, and distinguished Troxel's broad Washington statute and application.",
+          "quote": "the court must accord at least some special weight to the parent's own determination",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "E.S. upheld Domestic Relations Law § 72 on its face and as applied in that record; it did not displace Troxel's case-specific due-process holding.",
+          "evidence_text_sha256": "f6f79c740b482bf08925c871ce35a6cf0293f37a3de349e56cc423762e051d9c",
+          "quote_word_count": 14
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "3033c82c6bff3e97ba46574ed460c5581313c71099da368af61a9fd210c3dd0a",
+      "card_citation": "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+      "card_content_hash": "e94572777276391aefbc33c06bc5197f160d9d99939ce73989a374e267b3bff1",
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "Arizona v. Johnson, 555 U.S. 323, 326–27 (2009)",
+          "decision_date": "2009-01-26",
+          "court": "Supreme Court of the United States",
+          "source_url": "https://www.govinfo.gov/app/details/USREPORTS-555/USREPORTS-555-323",
+          "pinpoint": "555 U.S. at 326–27",
+          "classification": "applied",
+          "proposition": "The Court applied Terry's lawful-stop and armed-and-dangerous requirements to a frisk during a traffic stop.",
+          "quote": "the person subjected to the frisk is armed and dangerous",
+          "source_basis": "Official United States Reports, vol. 555 (GovInfo record and report).",
+          "evidence_text_sha256": "65f58134422bd1a68aa79c12e40cf923ba7823dd5001c282bffa0b8c28f65d5d",
+          "quote_word_count": 10
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "ac7ac4f15401ae2f3920edabe8cc22508e604addf6f29920d81bfe86edffbca8",
+      "card_citation": "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+      "card_content_hash": "ebc0edc3f1bd53010d3e915338febbe100204f6685d990819c09566f1b9ae578",
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "R.F. v A.H., 2025 NY Slip Op 50564(U), *4–5",
+          "decision_date": "2025-04-14",
+          "court": "Supreme Court of the State of New York, Westchester County",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2025/2025_50564.htm",
+          "pinpoint": "*4–5",
+          "classification": "applied",
+          "proposition": "The trial court used Tropea's individualized, child-best-interests relocation analysis and factors.",
+          "quote": "each relocation request must be considered on its own merits",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "evidence_text_sha256": "dc3fe2d3149d4e237243551f9ef4c660387429ffb637e912645e7c0830b9642d",
+          "quote_word_count": 10
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "d539ea367470fd4e4b98c442af7cb1292d745acdb1bcdba436af2f17a9bc239c",
+      "card_citation": "People v De Bour, 40 NY2d 210, 213 (1976)",
+      "card_content_hash": "118b512af120ebbb0fb3ff081762e0be2774cf344de54b3154d0e9670397f84c",
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "People v Caisaguano, 2023 NY Slip Op 50233(U), *4–5",
+          "decision_date": "2023-03-28",
+          "court": "Criminal Court of the City of New York, Queens County",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_50233.htm",
+          "pinpoint": "*4–5",
+          "classification": "applied",
+          "proposition": "The court classified an approach to a parked car under De Bour's first level, then found later detention exceeded the supported level.",
+          "quote": "they were operating on De Bour's first level",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "evidence_text_sha256": "22a6b579969371db41db5d5296f778fee987f7aeba7f766998e97cad96bbe214",
+          "quote_word_count": 8
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "e29586afa99f546100cdc1cc844e2335c661fe2257dc38076a23ea20c42a5293",
+      "card_citation": "People v Anonymous, 158 AD3d 577, 578 (2018)",
+      "card_content_hash": "4e12c7bdc05f54f2608018d781769ba72caa3ec591a24209c7db97c2779b64ab",
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "People v Hernandez, 2023 NY Slip Op 00503, 213 AD3d 425 (1st Dept 2023)",
+          "decision_date": "2023-02-02",
+          "court": "Appellate Division, First Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_00503.htm",
+          "pinpoint": "213 AD3d at 425; NY Slip Op at *2",
+          "classification": "applied",
+          "proposition": "Hernandez cited Anonymous for the rule that a presentence incarceration period tolls the predicate-felony lookback period.",
+          "quote": "A presentence period of incarceration on his 1991 conviction tolled the 10-year lookback period",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "Hernandez applies the lookback tolling rule and cites Anonymous; it does not revisit Anonymous's assumed-without-deciding constitutional question.",
+          "evidence_text_sha256": "4f0cb57f3658f43207605bf6747c42b1b0f927c4de8832c2de5a68db5cc92090",
+          "quote_word_count": 14
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "6b1e65592ea192d44a17d415e1e3273d602218b20b6241f1b437a6fcb18032cc",
+      "card_citation": "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+      "card_content_hash": "225978288b8450f22c688a03257dcf329afdb53bb1663e505544e3f0da49d4d3",
+      "verified_treatment_status": "reissued_merits_decision_anonymized",
+      "treatments": [
+        {
+          "later_citation": "F.L. v J.M., 2022 NY Slip Op 05590, 209 AD3d 430 (1st Dept 2022)",
+          "decision_date": "2022-10-06",
+          "court": "Appellate Division, First Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2022/2022_05590.htm",
+          "pinpoint": "209 AD3d at 430; NY Slip Op at *1",
+          "classification": "same_merits_reissued_under_initials",
+          "proposition": "The court expressly states it recalled the March full-name edition to protect privacy and reissued the same merits decision under the initials caption; the June 173 AD3d card is the anonymized merits reissue and remains the citable merits authority.",
+          "quote": "reissuing the same decision using only the parties' initials",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "The June 6, 2019 opinion (2019 NY Slip Op 04453, 173 AD3d 428) itself says its simultaneous order recalled and vacated only the March 5, 2019 decision (170 AD3d 409). This is caption/anonymity replacement, not merits reversal or vacatur.",
+          "evidence_text_sha256": "5992714bf6f9bad7806bc3b13d4f1bb5c3e973ee1492971ee3d7ed7ecccf5359",
+          "quote_word_count": 9
+        },
+        {
+          "later_citation": "F.L. v J.M., 2019 NY Slip Op 04453, 173 AD3d 428 (1st Dept 2019)",
+          "decision_date": "2019-06-06",
+          "court": "Appellate Division, First Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2019/2019_04453.htm",
+          "pinpoint": "173 AD3d at 428–430; final paragraph",
+          "classification": "reissued_merits_and_recalled_superseded_caption",
+          "proposition": "The June 6 opinion contains the merits and identifies the exact superseded edition: the March 5 decision reported at 170 AD3d 409.",
+          "quote": "entered herein on March 5, 2019 (170 AD3d 409) is hereby recalled and vacated",
+          "source_basis": "Official New York State Law Reporting Bureau opinion; simultaneous anonymized reissue order is 2019 NY Slip Op 71984(U).",
+          "scope_note": "Only the earlier March full-name edition is recalled. Do not suppress the June anonymized 173 AD3d 428 card.",
+          "evidence_text_sha256": "176eed71d5c6886211e37ccee8710d226a26c230fedd2f582ecd69911a4e348a",
+          "quote_word_count": 14
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "f0065b98aaa11033406f65a85dd57f102262b7fd9b0b73f9eb0ae1c883249ac6",
+      "card_citation": "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+      "card_content_hash": "90894f631606a5b180548e3fedbeb147d76056537e37dfdbde793e0887100aac",
+      "verified_treatment_status": "applied_by_analogy_with_scope_limit",
+      "treatments": [
+        {
+          "later_citation": "Matter of Tony S.H. (Katrina F.), 2021 NY Slip Op 06238, 199 AD3d 1347, 1350 (4th Dept 2021)",
+          "decision_date": "2021-11-12",
+          "court": "Appellate Division, Fourth Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2021/2021_06238.htm",
+          "pinpoint": "199 AD3d at 1350",
+          "classification": "applied_by_analogy",
+          "proposition": "For remedy only, Tony S.H. cited Diana A. for the effect of revocation restoring parties to their pre-surrender positions.",
+          "quote": "such revocation restores the parties to their original positions",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "Tony S.H. concerns statutory timely revocation of an extra-judicial surrender under Social Services Law § 383-c(6)(a); Diana A. concerns failure of a material condition in a conditional judicial surrender under § 383-c(6)(c). This citation supports the remedy proposition by analogy, not identity of the statutory rule.",
+          "evidence_text_sha256": "2c4c174ea3f8f38160bc72fedfcd159a3219012406609e96f57442b3b1cdae27",
+          "quote_word_count": 9
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "9aceb2e1d544ae7f6c2b3114573bbe37ce8b1e4ba6fe06984b4ecc1389085fdf",
+      "card_citation": "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+      "card_content_hash": "b565a439dc42561c6c6b354326e37604343e60aab4846a566c104daa89b34bc0",
+      "verified_treatment_status": "applied_on_remittitur",
+      "treatments": [
+        {
+          "later_citation": "People v Romualdo, 2023 NY Slip Op 01806, 215 AD3d 692 (2d Dept 2023)",
+          "decision_date": "2023-04-05",
+          "court": "Appellate Division, Second Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_01806.htm",
+          "pinpoint": "215 AD3d at 692; NY Slip Op at *1",
+          "classification": "applied_and_completed_remittitur",
+          "proposition": "The Second Department states that the Court of Appeals reversed its 2020 dismissal, remitted for a new weight determination, and on remittitur affirmed the conviction; it found legal sufficiency and that the guilty verdict was not against the weight of the evidence.",
+          "quote": "The evidence in this case was legally sufficient to establish the defendant's guilt",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "The 2021 Court of Appeals opinion is officially cited as 37 NY3d 1091 (not 1092); the frozen card's `37 NY3d 1092` is a pinpoint/citation error. Official reporter metadata for 2021 NY Slip Op 06430 identifies 37 NY3d 1091. This remittitur is the same case and explains that procedural relationship.",
+          "evidence_text_sha256": "e024d81e1746262db6024407738a0171290504639d54ad2d18409e844a5c7ff2",
+          "quote_word_count": 13
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "1a5643524666b5aa1382b4ab704df6dd4003efb08e3558cc6dabb4e8640a9f7b",
+      "card_citation": "People v Worley, 40 NY3d 129, 131–132 (2023)",
+      "card_content_hash": "8484cf8c7a98f1cdb05afaa7b9a5926d877d17348d986d7457ec4cb975af62d1",
+      "verified_treatment_status": "applied",
+      "treatments": [
+        {
+          "later_citation": "People v Cutting, 2023 NY Slip Op 05524 (2d Dept 2023)",
+          "decision_date": "2023-11-01",
+          "court": "Appellate Division, Second Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2023/2023_05524.htm",
+          "pinpoint": "NY Slip Op at *2",
+          "classification": "applied",
+          "proposition": "Applied Worley's notice and opportunity rule and reversed/remitted where the court relied partly on unannounced grounds.",
+          "quote": "without affording the defendant notice or an opportunity to contest the basis",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "evidence_text_sha256": "651e0c41c3e114393c10dccc554526c14b3230e3d39c2516ce8a472bc6d22615",
+          "quote_word_count": 12
+        },
+        {
+          "later_citation": "People v Furgeson, 2024 NY Slip Op 04644, 230 AD3d 1488 (3d Dept 2024)",
+          "decision_date": "2024-09-26",
+          "court": "Appellate Division, Third Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2024/2024_04644.htm",
+          "pinpoint": "230 AD3d at 1490",
+          "classification": "applied",
+          "proposition": "Applied Worley to require a meaningful opportunity to respond to specific additional grounds for an upward departure.",
+          "quote": "defendant was entitled to a sufficient opportunity to consider and muster evidence in opposition",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "evidence_text_sha256": "be28af7bd67e85d1c1f83667d19b39527b7dcb98395d7d318ad43c616fe3284f",
+          "quote_word_count": 14
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    },
+    {
+      "card_id": "8bd10c6cfa12a747995e65f7b8198153816b0c8ed9eb07ac2f67148420eba666",
+      "card_citation": "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+      "card_content_hash": "24f5de85e98f59b1b934c19a8f53aa6487a1cef06e659c171fe2e2848dca0d61",
+      "verified_treatment_status": "distinguished_or_reserved",
+      "treatments": [
+        {
+          "later_citation": "People v Campanioni, 2021 NY Slip Op 06105, 199 AD3d 474, 475 (1st Dept 2021)",
+          "decision_date": "2021-11-09",
+          "court": "Appellate Division, First Department",
+          "source_url": "https://www.nycourts.gov/reporter/3dseries/2021/2021_06105.htm",
+          "pinpoint": "199 AD3d at 475",
+          "classification": "distinguished_or_reserved",
+          "proposition": "Campanioni held § 841(a)(1) not equivalent based on the federal knowledge element, then expressly reserved the separate accusatory-instrument question and compared Simmons.",
+          "quote": "whether defendant's federal conviction may nonetheless be an appropriate predicate felony based on the underlying accusatory instrument",
+          "source_basis": "Official New York State Law Reporting Bureau opinion.",
+          "scope_note": "The opinion does not reject Simmons's case-specific accusatory-instrument analysis; it identifies that question as not before it. Classification records a limitation/reservation, not overruling.",
+          "evidence_text_sha256": "ae053ecece76dfde4fb62c39d281b1da6ddf51c99939c0271b5ecfc3ad05f542",
+          "quote_word_count": 17
+        }
+      ],
+      "bounded_search_note": null,
+      "checked_source_scopes": []
+    }
+  ]
+}

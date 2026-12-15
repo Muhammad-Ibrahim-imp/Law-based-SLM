@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "purpose": "Blind evaluation shared by the native RLCD and binary-head intent-routing prototypes.",
+  "use_policy": "Test only. Do not use the prompts, labels, scenario groups, or evaluation outcomes for generation prompts, training, calibration, threshold selection, or iterative tuning.",
+  "artifact": {
+    "path": "challenge.tsv",
+    "sha256": "94fb52f8e0a539c9a15fb3d663457654878d1ff80c4c695fefd75081f0055c57",
+    "rows": 80,
+    "scenario_groups": 20
+  },
+  "schema": "TSV compatible with scripts/run_laya_router.py. Each row records id, label, format, prompt, scenario_id, category, provenance, split.",
+  "label_counts": {
+    "Criminal Law": 20,
+    "Family Law": 20,
+    "Both": 20,
+    "None": 20
+  },
+  "category_counts": {
+    "criminal_only_positive": 20,
+    "family_only_positive": 20,
+    "natural_both": 20,
+    "ordinary_nonlegal_keywords": 10,
+    "out_of_scope_legal": 10
+  },
+  "format_counts": {
+    "brief": 12,
+    "chat": 8,
+    "email": 16,
+    "intake": 12,
+    "message": 16,
+    "question": 16
+  },
+  "binary_targets": {
+    "order": [
+      "needs_criminal_specialist",
+      "needs_family_specialist"
+    ],
+    "mapping": {
+      "None": [
+        0,
+        0
+      ],
+      "Criminal Law": [
+        1,
+        0
+      ],
+      "Family Law": [
+        0,
+        1
+      ],
+      "Both": [
+        1,
+        1
+      ]
+    },
+    "yes_rows_per_target": [
+      40,
+      40
+    ],
+    "no_rows_per_target": [
+      40,
+      40
+    ]
+  },
+  "provenance": {
+    "method": "Authors wrote all prompts directly for this evaluation; no previous prediction outputs were used to draft them.",
+    "matched_design": "All four labels share a high-level scenario anchor. Requested actions change so included legal words or family relationships do not determine routing by themselves. Both prompts link both legal needs to the same event or resource.",
+    "specialist_scope": "Criminal law and family law only. The unsupported legal prompts concern other subject areas. Geography alone does not decide the label.",
+    "order": "Scenario groups and within-group route order were shuffled with deterministic xorshift32 seed 20261119. Keep groups intact for any subsequent scenario-level comparison."
+  },
+  "tokenizer": {
+    "revision": "85cc74ddae6109077ebe2853a9b3077fb6606a78",
+    "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "rule": "Count the original prompt and label independently without special tokens, truncation, or padding.",
+    "prompt_tokens": 2729,
+    "prompt_plus_label_tokens": 2869,
+    "minimum_prompt_tokens": 23,
+    "maximum_prompt_tokens": 57
+  },
+  "validation": {
+    "normalized_exact_method": "Unicode NFKC, casefold and collapsed whitespace",
+    "checked_previous_audit_rows": 106,
+    "checked_previous_pilot_rows": 176,
+    "normalized_exact_duplicates_within_challenge": 0,
+    "normalized_exact_overlaps_with_previous_audit_or_pilot": 0,
+    "scenario_id_overlaps_with_pilot": 0,
+    "compared_files": {
+      "evaluation/laya_format_audit.tsv": "cf66aa0d9c3ebeb4957ce77a832d222e97961646d6b9d55130c913600331d57b",
+      "evaluation/laya_intent_probes.tsv": "48f0d4a511ad92eab2c241e4a9a5fb3ac4c873a0ba6d88554036cdff4f5919b6",
+      "dataset/laya_routing/intent-pilot/pilot-20261119-01/train.jsonl": "467fc5399ea6223e6d242dee008316d883b10931c1c4081c9f8ca0a251ef04ae",
+      "dataset/laya_routing/intent-pilot/pilot-20261119-01/calibration.jsonl": "755fd5b4a9ebb442abb64263c7f82d730c85de2a30632d80c3cefc062348f892",
+      "dataset/laya_routing/intent-pilot/pilot-20261119-01/test.jsonl": "90ce5447bbb8497004041884e3b68c2dc7f48af02c7eae4dd6190e767d657229"
+    }
+  },
+  "limitations": [
+    "Authored challenge data represents deliberate stress cases, not deployment prevalence or independent human annotation.",
+    "The 80 prompts form 20 matched scenario groups, so row-level results are correlated; use grouped analysis for inference.",
+    "Topical vocabulary intentionally recurs. Exact duplicate checking against prior pilots does not detect every semantic overlap.",
+    "New prototype training exports must be checked against this held-out set and must exclude these scenario groups."
+  ]
+}

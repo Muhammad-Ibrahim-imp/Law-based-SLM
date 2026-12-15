@@ -1,0 +1,52 @@
+{
+  "model": "convaiinnovations/laya",
+  "revision": "85cc74ddae6109077ebe2853a9b3077fb6606a78",
+  "split": "test",
+  "complete_split": true,
+  "rows": 691466,
+  "loss": 1.0554873282861403,
+  "loss_name": "mean four-class cross-entropy",
+  "readout": "stock",
+  "accuracy": 0.5265493892685974,
+  "labels": [
+    "Criminal Law",
+    "Family Law",
+    "Both",
+    "None"
+  ],
+  "confusion_matrix_true_by_predicted": [
+    [
+      140360,
+      452,
+      23707,
+      3460
+    ],
+    [
+      3436,
+      85720,
+      71700,
+      7294
+    ],
+    [
+      78920,
+      41677,
+      52165,
+      9008
+    ],
+    [
+      1948,
+      819,
+      84954,
+      85846
+    ]
+  ],
+  "temperature": 1.7601518630981445,
+  "max_len": 512,
+  "truncated_rows": 0,
+  "dropped_state_tokens": 0,
+  "seconds": 2489.228362927,
+  "manifest_sha256": "3ae92dba73c9cfb26533aa88fd038ccc2ced00d7754bb39581fe330a16206dac",
+  "execution_seconds": 73.565978999,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "peak_vram_bytes": 4496293888
+}

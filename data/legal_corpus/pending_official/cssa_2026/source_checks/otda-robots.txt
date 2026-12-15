@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://childsupport.ny.gov
+
+# Sitemaps
+Sitemap: https://childsupport.ny.gov/sitemap.xml

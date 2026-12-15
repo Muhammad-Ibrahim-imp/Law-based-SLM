@@ -1,0 +1,68 @@
+{
+  "artifact_status": "inactive_separate_candidate_source_citation_corrected_not_promoted",
+  "candidate_path": "data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b_romualdo_correction/parent_plus_chart_and_ny_sos_2b.jsonl",
+  "candidate_sha256": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+  "candidate_rows": 7923,
+  "unique_chunk_ids": 7923,
+  "frozen_chart_input_path": "data/legal_corpus/pending_official/cssa_2026/parent_plus_chart_candidate.jsonl",
+  "frozen_chart_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+  "frozen_chart_rows": 7871,
+  "frozen_chart_bytes_preserved_as_prefix": true,
+  "supplement_input_path": "data/legal_corpus/pending_official/statute_expansion/stage/ny/child_safety_support_2b/reader_chunks.jsonl",
+  "supplement_sha256": "bb83a4aff0b82390a3537f80d70aa103216fbba4487520c9b081fb72a43b19d0",
+  "supplement_rows": 52,
+  "supplement_parent_sections": 11,
+  "supplement_status": "unknown; no good-law conclusion",
+  "supplement_version_verified_from": "2026-12-09",
+  "as_of": "2026-12-09",
+  "effective_date": null,
+  "tokenizer_path": "results/qwen-demo/tokenizer.json",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "supplement_token_bounds": [
+    131,
+    600
+  ],
+  "doc_type_counts": {
+    "statutes": 5924,
+    "rules": 597,
+    "opinions": 10,
+    "guides": 14,
+    "official_rule_summary": 1,
+    "official_guidance_summary": 1,
+    "court_rule_section": 114,
+    "guideline_section": 888,
+    "figures": 374
+  },
+  "domain_counts": {
+    "family": 2131,
+    "criminal": 5219,
+    "both": 573
+  },
+  "jurisdiction_counts": {
+    "NY": 4420,
+    "federal": 3503
+  },
+  "notices": [
+    "The 7,871-row chart candidate is unmodified and remains separately stored.",
+    "The 52 NY SOS chunks are a separate statutory authority supplement from the official current-law snapshot retrieved 2026-12-09.",
+    "Status is unknown and effective dates are unresolved; no good-law claim is asserted.",
+    "The source revision display is not an effective date. The 2026-12-09 verification date excludes these rows from earlier as-of retrieval.",
+    "Candidate stays inactive; no serving alias or SearchService collection was changed.",
+    "This refreshed candidate changes only the reporter citation field for the existing Romualdo card; the 7,871-row measured parent and prior 7,923-row assembled candidate remain untouched.",
+    "This is an inactive metadata correction, not a new retrieval policy or production activation."
+  ],
+  "source_assembled_candidate_path": "data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b/parent_plus_chart_and_ny_sos_2b.jsonl",
+  "source_assembled_candidate_sha256": "976a318bbc60c2176d96253dccf686d5fc635c449234970104178177ce229299",
+  "citation_correction": {
+    "card_id": "9aceb2e1d544ae7f6c2b3114573bbe37ce8b1e4ba6fe06984b4ecc1389085fdf",
+    "old_citation": "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+    "corrected_citation": "People v Romualdo, 37 NY3d 1091, 1093–1094 (2021)",
+    "text_content_hash_unchanged": "b565a439dc42561c6c6b354326e37604343e60aab4846a566c104daa89b34bc0",
+    "stable_chunk_id_preserved": true,
+    "gold_benchmark_scan": "evaluation/ny_expansion_200.jsonl contained no Romualdo citation; frozen gold was not modified",
+    "official_sources": [
+      "https://www.nycourts.gov/reporter/3dseries/2021/2021_06430.htm",
+      "https://www.nycourts.gov/reporter/3dseries/2023/2023_01806.htm"
+    ]
+  }
+}

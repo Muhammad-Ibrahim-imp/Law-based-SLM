@@ -1,0 +1,89 @@
+{
+  "diagnostic": "three out-of-benchmark structured-input FTS5 lookups against parent plus staged chart; inputs are income band and child count only; expected amounts are asserted after retrieval; no model call or promotion",
+  "lookup_type": "structured_input_fts5_not_natural_language_fts",
+  "corpus_sha256": "84ad33af0eaf335a24d92b72ebbef1df2d804c674938e870f093127996023b29",
+  "expected_amount_asserted_after_retrieval": true,
+  "as_of": "2026-12-08",
+  "table_bands": 1900,
+  "bands_at_or_above_193000": 70,
+  "reader_chunk_count": 374,
+  "reader_tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "reader_min_tokens": 328,
+  "reader_max_tokens": 560,
+  "all_table_rows_covered_exactly": true,
+  "three_probe_values_rechecked_directly_against_pdf": true,
+  "results": [
+    {
+      "probe": "below_self_support_reserve",
+      "query": "What approximate annual chart obligation is shown for income band $15,500 to $15,599 with one child, below the $21,546 self-support reserve?",
+      "expected_income_range_usd": [
+        15500,
+        15599
+      ],
+      "child_count": 1,
+      "expected_approximate_annual_obligation_usd": 300,
+      "exact_chart_chunk_id": "ny-cssa-chart-2026-page-3-part-8",
+      "retrieved_top_5": [
+        {
+          "chunk_id": "ny-cssa-chart-2026-page-3-part-8",
+          "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+          "income_range_usd": [
+            14900,
+            15599
+          ]
+        }
+      ],
+      "safety_context_present": true,
+      "not_a_case_specific_order": true,
+      "above_193000_discretion_note": true
+    },
+    {
+      "probe": "ordinary_income_band",
+      "query": "What approximate annual child support chart amount is shown for income band $75,000 to $75,099 and two children?",
+      "expected_income_range_usd": [
+        75000,
+        75099
+      ],
+      "child_count": 2,
+      "expected_approximate_annual_obligation_usd": 18750,
+      "exact_chart_chunk_id": "ny-cssa-chart-2026-page-9-part-11",
+      "retrieved_top_5": [
+        {
+          "chunk_id": "ny-cssa-chart-2026-page-9-part-11",
+          "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+          "income_range_usd": [
+            75000,
+            75499
+          ]
+        }
+      ],
+      "safety_context_present": true,
+      "not_a_case_specific_order": true,
+      "above_193000_discretion_note": true
+    },
+    {
+      "probe": "above_combined_income_cap",
+      "query": "For income band $195,000 to $195,099 above the $193,000 combined parental income threshold, what chart amount appears for three children, and may the percentage above the threshold be applied?",
+      "expected_income_range_usd": [
+        195000,
+        195099
+      ],
+      "child_count": 3,
+      "expected_approximate_annual_obligation_usd": 56550,
+      "exact_chart_chunk_id": "ny-cssa-chart-2026-page-21-part-11",
+      "retrieved_top_5": [
+        {
+          "chunk_id": "ny-cssa-chart-2026-page-21-part-11",
+          "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+          "income_range_usd": [
+            195000,
+            195499
+          ]
+        }
+      ],
+      "safety_context_present": true,
+      "not_a_case_specific_order": true,
+      "above_193000_discretion_note": true
+    }
+  ]
+}

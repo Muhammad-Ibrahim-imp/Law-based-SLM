@@ -1,0 +1,115 @@
+{
+  "collection": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-dec268a016d7",
+  "snapshot_chunks": 4129,
+  "snapshot_manifest": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\production-data\\legal-qdrant\\manifests\\legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-dec268a016d7.json",
+  "embedding_model": "nomic-embed-text",
+  "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "preprocessing_revision": "longtext-800w-mean-l2-v1",
+  "checks": [
+    {
+      "section_id": "CPL/380.70",
+      "case": "current",
+      "as_of": "2026-12-04",
+      "expected_hash": "55f5f6527086f3812909a6639fdff417c2d79e327eb4739f54d30bc316214ad7",
+      "selected_hashes": [
+        "55f5f6527086f3812909a6639fdff417c2d79e327eb4739f54d30bc316214ad7"
+      ],
+      "low_confidence": false
+    },
+    {
+      "section_id": "CPL/380.70",
+      "case": "boundary",
+      "as_of": "2027-09-01",
+      "expected_hash": "e1d19766fe8f9be10431ea2f9eb0c2618997bafe8e19b26b878a8fbe981afd9c",
+      "selected_hashes": [
+        "e1d19766fe8f9be10431ea2f9eb0c2618997bafe8e19b26b878a8fbe981afd9c"
+      ],
+      "low_confidence": false
+    },
+    {
+      "section_id": "CPL/380.95",
+      "case": "ineligible",
+      "as_of": "2026-12-04",
+      "expected_hash": "6f4a26e1f8f279fab7d281c23b1a17f365b8b9974f25491996f29ba7aaee70ec",
+      "selected_hashes": [],
+      "low_confidence": true
+    },
+    {
+      "section_id": "FCT/249-a",
+      "case": "current",
+      "as_of": "2026-12-04",
+      "expected_hash": "74655500792d28f579baf2fd9c6bad0fd12a72c69bb2f28c36aa95207f77dd21",
+      "selected_hashes": [
+        "74655500792d28f579baf2fd9c6bad0fd12a72c69bb2f28c36aa95207f77dd21"
+      ],
+      "low_confidence": false
+    },
+    {
+      "section_id": "FCT/249-a",
+      "case": "boundary",
+      "as_of": "2030-09-01",
+      "expected_hash": "e64ae588fd7624b7990f4c1662c10254eb98629d859b210251ff57bef5bc9578",
+      "selected_hashes": [
+        "e64ae588fd7624b7990f4c1662c10254eb98629d859b210251ff57bef5bc9578"
+      ],
+      "low_confidence": false
+    },
+    {
+      "section_id": "PEN/155.42",
+      "case": "ineligible",
+      "as_of": "2026-12-04",
+      "expected_hash": "6c83427a719e30cb923ed4cf71c6bb03c268ce7092a2b58db7dc28d6aaa620a4",
+      "selected_hashes": [],
+      "low_confidence": true
+    },
+    {
+      "section_id": "PEN/260.31",
+      "case": "ineligible",
+      "as_of": "2026-12-04",
+      "expected_hash": "2a4afd792180f7f8c3a2bfbc23fbd56bdc7e96712128c0b0c76aae1a38dbd9df",
+      "selected_hashes": [],
+      "low_confidence": true
+    },
+    {
+      "section_id": "PEN/265.45",
+      "case": "current",
+      "as_of": "2026-12-04",
+      "expected_hash": "3d345e903e1b6835fe673211ff542bffe6bbe1ddcd8d3d36fe7f37267ec27fd2",
+      "selected_hashes": [
+        "3d345e903e1b6835fe673211ff542bffe6bbe1ddcd8d3d36fe7f37267ec27fd2"
+      ],
+      "low_confidence": false
+    },
+    {
+      "section_id": "PEN/265.45",
+      "case": "boundary",
+      "as_of": "2027-01-19",
+      "expected_hash": "c40bee0ad5f47bbce052f7729d54b36762f9a1a271d31fcc24c530c2cc729ea3",
+      "selected_hashes": [
+        "c40bee0ad5f47bbce052f7729d54b36762f9a1a271d31fcc24c530c2cc729ea3"
+      ],
+      "low_confidence": false
+    },
+    {
+      "section_id": "PEN/70.35",
+      "case": "current",
+      "as_of": "2026-12-04",
+      "expected_hash": "3da99b7d93e8f719694d3da053270ca68b8ad38ea5c4fde9ff8f2463d4899419",
+      "selected_hashes": [
+        "3da99b7d93e8f719694d3da053270ca68b8ad38ea5c4fde9ff8f2463d4899419"
+      ],
+      "low_confidence": true
+    },
+    {
+      "section_id": "PEN/70.35",
+      "case": "boundary",
+      "as_of": "2027-09-01",
+      "expected_hash": "fdf7dee98d85a37ac307bbefa17192074be8abac3be24d314ee383aa7a80ea55",
+      "selected_hashes": [
+        "fdf7dee98d85a37ac307bbefa17192074be8abac3be24d314ee383aa7a80ea55"
+      ],
+      "low_confidence": true
+    }
+  ],
+  "passed": 11
+}

@@ -1,0 +1,883 @@
+Opinion of the Court 
+rier, Brian L. Mizer, Johnathan D. Legg, Lauren-Ann L. 
+Shure, and Eugene R. Fidell. 
+Aditya Bamzai, pro se, argued the cause as amicus curiae 
+in support of neither party. With him on the brief was 
+Adam J. White. 
+Brian H. Fletcher argued the cause for the United States. 
+With him on the brief were Solicitor General Francisco, 
+Acting Assistant Attorney General Boente, Deputy Solici-
+tor General Kneedler, Joseph F. Palmer, and Danielle S. 
+Tarin. 
+Justice Kagan delivered the opinion of the Court. 
+This case is about the legality of a military offcer serving 
+as a judge on both an Air Force appeals court and the Court 
+of Military Commission Review (CMCR). The petitioner, an 
+airman convicted of crimes in the military justice system, 
+contends that the judge's holding of dual offces violated 
+a statute regulating military service, as well as the Con-
+stitution's Appointments Clause. The Court of Appeals 
+for the Armed Forces (CAAF) rejected those claims, and we 
+granted a petition for certiorari. We hold frst that this 
+Court has jurisdiction to review decisions of the CAAF, even 
+though it is not an Article III court. We then affrm the 
+CAAF's determination that the judge's simultaneous service 
+was lawful. 
+I 
+In the exercise of its authority over the armed forces, Con-
+gress has long provided for specialized military courts to 
+adjudicate charges against service members. Today, trial-
+level courts-martial hear cases involving a wide range of 
+offenses, including crimes unconnected with military service; 
+as a result, the jurisdiction of those tribunals overlaps sub-
+stantially with that of state and federal courts. See Solorio 
+v. United States, 483 U. S. 435, 436 (1987); United States v. 
+Kebodeaux, 570 U. S. 387, 404 (2013) (Alito, J., concurring in 
+judgment). And courts-martial are now subject to several 
+432 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+tiers of appellate review, thus forming part of an integrated 
+“court-martial system” that closely resembles civilian struc-
+tures of justice. United States v. Denedo, 556 U. S. 904, 920 
+(2009); see Weiss v. United States, 510 U. S. 163, 174 (1994). 
+That system begins with the court-martial itself, an 
+offcer-led tribunal convened to determine guilt or innocence 
+and levy appropriate punishment, up to lifetime imprison-
+ment or execution. See 10 U. S. C. §§ 816, 818, 856a. The 
+next phase of military justice occurs at one of four appellate 
+courts: the Court of Criminal Appeals (CCA) for the Army, 
+Navy-Marine Corps, Air Force, or Coast Guard. Those 
+courts, using three-judge panels of either offcers or civilians, 
+review all decisions in which the sentence imposed involves 
+a punitive discharge, incarceration for more than one year, 
+or death. See §§ 866(a)–(c). Atop the court-martial system 
+is the CAAF, a “court of record” made up of fve civilian 
+judges appointed to serve 15-year terms. § 941; see 
+§§ 942(a)–(b). The CAAF must review certain weighty 
+cases (including those in which capital punishment was im-
+posed), and may grant petitions for review in any others. 
+See § 867. Finally, this Court possesses statutory authority 
+to step in afterward: Under 28 U. S. C. § 1259, we have juris-
+diction to review the CAAF's decisions by writ of certiorari. 
+Petitioner Keanu Ortiz's case has run the gamut of this 
+legal system. Ortiz, an Airman First Class in the Air Force, 
+was charged with knowingly possessing and distributing 
+child pornography, in violation of the Uniform Code of Mili-
+tary Justice. A court-martial found Ortiz guilty as charged 
+and imposed a sentence of two years' imprisonment and 
+a dishonorable discharge. On appeal, an Air Force CCA 
+panel, including Colonel Martin Mitchell, summarily affrmed 
+the court-martial's decision. The CAAF then granted Or-
+tiz's petition for review to consider whether Judge Mitchell 
+was disqualifed from serving on the CCA, thus entitling 
+Ortiz to an appellate do-over. 
+That issue arose from Judge Mitchell's simultaneous serv-
+ice on the CMCR. Congress created the CMCR as an appel-
+Cite as: 585 U. S. 427 (2018) 433 
+Opinion of the Court 
+late tribunal to review the decisions of military commissions, 
+particularly those operating in Guantanamo Bay.1 The Sec-
+retary of Defense put Judge Mitchell on that court shortly 
+after he became a member of the CCA, under a statutory 
+provision authorizing the Secretary to “assign [offcers] who 
+are appellate military judges” to serve on the CMCR as well. 
+10 U. S. C. § 950f(b)(2). Around the same time, a military-
+commission defendant argued to the Court of Appeals for 
+the D. C. Circuit that the Appointments Clause requires the 
+President and Senate (rather than the Secretary) to place 
+judges on the CMCR. The D. C. Circuit avoided resolving 
+that issue, but suggested that the President and Senate could 
+“put [it] to rest” by appointing the very CMCR judges whom 
+the Secretary had previously assigned. In re al-Nashiri, 
+791 F. 3d 71, 86 (2015). The President decided to take that 
+advice, and nominated each of those judges—Mitchell, among 
+them—under an adjacent statutory provision authorizing 
+him to “appoint, by and with the advice and consent of the 
+Senate,” CMCR judges. § 950f(b)(3). The Senate then con-
+frmed those nominations. About a month later, Judge 
+Mitchell—now wearing his CCA robe—participated in the 
+panel decision rejecting Ortiz's appeal. 
+In Ortiz's view, Judge Mitchell's appointment to the CMCR 
+barred his continued service on the CCA under both a stat-
+ute and the Constitution. First, Ortiz invoked 10 U. S. C. 
+§ 973(b). That statute, designed to ensure civilian preemi-
+nence in government, provides that unless “otherwise au-
+thorized by law,” an active-duty military offcer like Judge 
+Mitchell “may not hold, or exercise the functions of,” certain 
+“civil offce[s]” in the Federal Government. § 973(b)(2)(A). 
+According to Ortiz, a CMCR judgeship is a covered civil of-
+fce, and no other law allowed the President to put Mitchell 
+1 In contrast to courts-martial, military commissions have historically 
+been used to substitute for civilian courts in times of martial law or tempo-
+rary military government, as well as to try members of enemy forces for 
+violations of the laws of war. See Hamdan v. Rumsfeld, 548 U. S. 557, 
+595–597 (2006) (plurality opinion). 
+434 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+in that position: Thus, his appointment to the CMCR violated 
+§ 973(b). See Brief in Support of Petition Granted in 
+No. 16–0671 (CAAF), pp. 17–22. And the proper remedy, 
+Ortiz argued, was to terminate Judge Mitchell's military 
+service effective the date of his CMCR appointment and void 
+all his later actions as a CCA judge—including his decision 
+on Ortiz's appeal. See ibid. Second and independently, 
+Ortiz relied on the Appointments Clause to challenge Judge 
+Mitchell's dual service. See id., at 27–40. The premise of 
+his argument was that CMCR judges are “principal offcers” 
+under that Clause, whereas CCA judges (as this Court has 
+held) are “inferior offcers.” Edmond v. United States, 520 
+U. S. 651, 666 (1997). Ortiz claimed that the Appointments 
+Clause prohibits someone serving as a principal offcer on 
+one court (the CMCR) from sitting alongside inferior offcers 
+on another court (the CCA). Because Judge Mitchell had 
+done just that, Ortiz concluded, the CCA's ruling on his ap-
+peal could not stand. 
+The CAAF rejected both grounds for ordering another ap-
+peal. See 76 M. J. 189 (2017). In considering the statutory 
+question, the court chose not to decide whether § 973(b) pre-
+cluded Judge Mitchell from serving on the CMCR while an 
+active-duty offcer. Even if so, the CAAF held, the remedy 
+for the violation would not involve terminating the judge's 
+military service or voiding actions he took on the CCA. See 
+id., at 192. Turning next to the constitutional issue, the 
+CAAF “s[aw] no Appointments Clause problem.” Id., at 
+193. Even assuming Judge Mitchell was a principal offcer 
+when sitting on the CMCR, the court held, that status in no 
+way affected his service on the CCA: “When Colonel Mitchell 
+sits as a CCA judge, he is no different from any other CCA 
+judge.” Ibid. The CAAF thus upheld the CCA's affrm-
+ance of Ortiz's convictions. 
+This Court granted Ortiz's petition for certiorari to con-
+sider whether either § 973(b) or the Appointments Clause 
+prevents a military offcer from serving, as Judge Mitchell 
+Cite as: 585 U. S. 427 (2018) 435 
+Opinion of the Court 
+did, on both a CCA and the CMCR. 582 U. S. 967 (2017). 
+We now affrm the decision below.2 
+II 
+We begin with a question of our own jurisdiction to review 
+the CAAF's decisions. Congress has explicitly authorized 
+us to undertake such review in 28 U. S. C. § 1259. See ibid. 
+(“Decisions of the [CAAF] may be reviewed by the Supreme 
+Court by writ of certiorari”). Both the Federal Government 
+and Ortiz view that grant of jurisdiction as constitutionally 
+proper. But an amicus curiae, Professor Aditya Bamzai, ar-
+gues that it goes beyond what Article III allows. That posi-
+tion is a new one to this Court: We have previously reviewed 
+nine CAAF decisions without anyone objecting that we 
+lacked the power to do so.3 Still, we think the argument 
+is serious, and deserving of sustained consideration. That 
+analysis leads us to conclude that the judicial character and 
+constitutional pedigree of the court-martial system enable 
+this Court, in exercising appellate jurisdiction, to review the 
+decisions of the court sitting at its apex. 
+Bamzai starts with a proposition no one can contest—that 
+our review of CAAF decisions cannot rest on our original 
+jurisdiction. Brief for Aditya Bamzai as Amicus Curiae 11. 
+Article III of the Constitution grants this Court original ju-
+2 At the same time we issued a writ of certiorari in this case, we granted 
+and consolidated petitions in two related cases—Dalmazzi v. United 
+States, No. 16–961, and Cox v. United States, No. 16–1017. Those cases 
+raise issues of statutory jurisdiction that our disposition today makes it 
+unnecessary to resolve. We accordingly dismiss Dalmazzi, post, p. 527, 
+and Cox, post, p. 528, as improvidently granted in opinions accompanying 
+this decision. 
+3 See United States v. Denedo, 556 U. S. 904 (2009); Clinton v. Gold-
+smith, 526 U. S. 529 (1999); United States v. Scheffer, 523 U. S. 303 (1998); 
+Edmond v. United States, 520 U. S. 651 (1997); Loving v. United States, 
+517 U. S. 748 (1996); Ryder v. United States, 515 U. S. 177 (1995); Davis v. 
+United States, 512 U. S. 452 (1994); Weiss v. United States, 510 U. S. 163 
+(1994); Solorio v. United States, 483 U. S. 435 (1987). 
+436 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+risdiction in a limited category of cases: those “affecting Am-
+bassadors, other public Ministers and Consuls, and those 
+in which a State shall be Party.” § 2, cl. 2. That list, of 
+course, does not embrace Ortiz's case, or any other that the 
+CAAF considers. And ever since Marbury v. Madison, 1 
+Cranch 137 (1803), this Court has recognized that our origi-
+nal jurisdiction cannot extend any further than the cases 
+enumerated: If Congress attempts to confer more on us, we 
+must (as Chief Justice Marshall famously did, in the pioneer 
+act of judicial review) strike down the law. Id., at 174–180. 
+As a result, Bamzai is right to insist that § 1259 could not 
+authorize this Court, as part of its original jurisdiction, to 
+hear military cases like Ortiz's. 
+The real issue is whether our appellate jurisdiction can 
+cover such cases. Article III's sole reference to appellate 
+jurisdiction provides no apparent barrier, but also no sub-
+stantial guidance: Following its specifcation of this Court's 
+original jurisdiction, Article III says only that in all “other 
+Cases” that the Constitution comprehends (including cases, 
+like this one, involving federal questions), “the supreme 
+Court shall have appellate Jurisdiction, both as to Law and 
+Fact.” § 2, cl. 2. The Constitution's failure to say anything 
+more about appellate jurisdiction leads Bamzai to focus on 
+Chief Justice Marshall's opinion in Marbury. See Brief for 
+Bamzai 2–4, 12–14. In that case (as you surely recall), Wil-
+liam Marbury petitioned this Court—without frst asking 
+any other—to issue a writ of mandamus to Secretary of State 
+James Madison directing him to deliver a commission. 
+After holding (as just related) that the Court's original juris-
+diction did not extend so far, Chief Justice Marshall also re-
+jected the idea that the Court could provide the writ in the 
+exercise of its appellate jurisdiction. “[T]he essential crite-
+rion of appellate jurisdiction,” the Chief Justice explained, is 
+“that it revises and corrects the proceedings in a cause al-
+ready instituted, and does not create that cause.” 1 Cranch, 
+at 175. Marbury's petition, Chief Justice Marshall held, 
+Cite as: 585 U. S. 427 (2018) 437 
+Opinion of the Court 
+commenced the cause—or, to use the more modern word, the 
+case; hence, it was not a matter for appellate jurisdiction. 
+Bamzai contends that the same is true of Ortiz's petition. 
+On any ordinary understanding of the great Chief Justice's 
+words, that is a surprising claim. Ortiz's petition asks us to 
+“revise and correct” the latest decision in a “cause” that 
+began in and progressed through military justice “proceed-
+ings.” Ibid. Or, as the Government puts the point, this 
+case fts within Chief Justice Marshall's standard because “it 
+comes to th[is] Court on review of the Court of Appeals for 
+the Armed Forces' decision, which reviewed a criminal pro-
+ceeding that originated in [a] court[]-martial.” Tr. of Oral 
+Arg. 47–48. So this Court would hardly be the frst to ren-
+der a decision in the case. Unless Chief Justice Marshall's 
+test implicitly exempts cases instituted in a military court— 
+as contrasted, for example, with an ordinary federal court— 
+the case is now appellate.4 
+The military justice system's essential character—in a 
+word, judicial—provides no reason to make that distinction. 
+Accord post, at 459–461 (Thomas, J., concurring). Each level 
+of military court decides criminal “cases” as that term is gen-
+erally understood, and does so in strict accordance with a body 
+4 The dissent asserts that, in setting out that test, we have “basically 
+proceed[ed] as though Marbury were our last word on the subject” and 
+overlooked “two centuries of precedent.” Post, at 470 (opinion of Alito, J.). 
+But the cases the dissent faults us for failing to cite stand for the same 
+principle that we—and more important, Marbury—already set out. They 
+too say that our appellate jurisdiction permits us to review only prior 
+judicial decisions, rendered by courts. See, e. g., Ex parte Yerger, 8 Wall. 
+85, 97 (1869) (Our “appellate jurisdiction” may “be exercised only in the 
+revision of judicial decisions”); The Alicia, 7 Wall. 571, 573 (1869) (“An 
+appellate jurisdiction necessarily implies some judicial determination . . . 
+of an inferior tribunal, from which an appeal has been taken”); Cohens v. Vir-
+ginia, 6 Wheat. 264, 396 (1821) (In exercising appellate jurisdiction, we act 
+as a “supervising Court, whose peculiar province it is to correct the errors of 
+an inferior Court”); Ex parte Bollman, 4 Cranch 75, 101 (1807) (We exercise 
+“appellate jurisdiction” in “revisi[ng] a decision of an inferior court”); post, 
+at 466–468, 472, 473–474. Marbury, then, remains the key precedent. 
+438 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+of federal law (of course including the Constitution). The 
+procedural protections afforded to a service member are 
+“virtually the same” as those given in a civilian criminal pro-
+ceeding, whether state or federal. 1 D. Schlueter, Military 
+Criminal Justice: Practice and Procedure § 1–7, p. 50 (9th ed. 
+2015) (Schlueter). And the judgments a military tribunal 
+renders, as this Court long ago observed, “rest on the same 
+basis, and are surrounded by the same considerations[, as] 
+give conclusiveness to the judgments of other legal tribu-
+nals.” Ex parte Reed, 100 U. S. 13, 23 (1879). Accordingly, 
+we have held that the “valid, fnal judgments of military 
+courts, like those of any court of competent jurisdiction[,] 
+have res judicata effect and preclude further litigation of the 
+merits.” Schlesinger v. Councilman, 420 U. S. 738, 746 
+(1975). In particular, those judgments have identical effect 
+under the Double Jeopardy Clause. See Grafton v. United 
+States, 206 U. S. 333, 345 (1907). 
+The jurisdiction and structure of the court-martial system 
+likewise resemble those of other courts whose decisions we 
+review. Although their jurisdiction has waxed and waned 
+over time, courts-martial today can try service members for 
+a vast swath of offenses, including garden-variety crimes un-
+related to military service. See 10 U. S. C. §§ 877–934; Solo-
+rio, 483 U. S., at 438–441; supra, at 431. As a result, the 
+jurisdiction of those tribunals overlaps signifcantly with the 
+criminal jurisdiction of federal and state courts. See Kebo-
+deaux, 570 U. S., at 404 (Alito, J., concurring in judgment). 
+The sentences meted out are also similar: Courts-martial can 
+impose, on top of peculiarly military discipline, terms of im-
+prisonment and capital punishment. See § 818(a); post, at 459 
+(Thomas, J., concurring) (“[T]hese courts decide questions of 
+the most momentous description, affecting even life itself” 
+(internal quotation marks and ellipses omitted)). And the de-
+cisions of those tribunals are subject to an appellate process— 
+what we have called an “integrated system of military courts 
+and review procedures”—that replicates the judicial appara-
+tus found in most States. Councilman, 420 U. S., at 758. By 
+Cite as: 585 U. S. 427 (2018) 439 
+Opinion of the Court 
+the time a case like Ortiz's arrives on our doorstep under 28 
+U. S. C. § 1259, it has passed through not one or two but three 
+military courts (including two that can have civilian judges). 
+And just as important, the constitutional foundation of 
+courts-martial—as judicial bodies responsible for “the trial 
+and punishment” of service members—is not in the least in-
+secure. Dynes v. Hoover, 20 How. 65, 79 (1858). The court-
+martial is in fact “older than the Constitution,” 1 Schlueter 
+§ 1–6(B), at 39; the Federalist Papers discuss “trials by 
+courts-martial” under the Articles of Confederation, see 
+No. 40, p. 250 (C. Rossiter ed. 1961). When it came time to 
+draft a new charter, the Framers “recogni[zed] and sanc-
+tion[ed] existing military jurisdiction,” W. Winthrop, Mili-
+tary Law and Precedents 48 (2d ed. 1920) (emphasis deleted), 
+by exempting from the Fifth Amendment's Grand Jury 
+Clause all “cases arising in the land or naval forces.” And 
+by granting legislative power “[t]o make Rules for the Gov-
+ernment and Regulation of the land and naval Forces,” the 
+Framers also authorized Congress to carry forward courts-
+martial. Art. I, § 8, cl. 14. Congress did not need to be told 
+twice. The very frst Congress continued the court-martial 
+system as it then operated. See Winthrop, supra, at 47. 
+And from that day to this one, Congress has maintained 
+courts-martial in all their essentials to resolve criminal char-
+ges against service members. See 1 Schlueter § 1–6, at 35–48. 
+Throughout that history, and refecting the attributes de-
+scribed above, courts-martial have operated as instruments 
+of military justice, not (as the dissent would have it) mere 
+“military command,” post, at 480 (opinion of Alito, J.). As 
+one scholar has noted, courts-martial “have long been under-
+stood to exercise `judicial' power,” of the same kind wielded by 
+civilian courts. Nelson, Adjudication in the Political Branch-
+es, 107 Colum. L. Rev. 559, 576 (2007); see W. De Hart, Obser-
+vations on Military Law 14 (1859) (Military courts are “im-
+bued or endowed with the like essence of judicial power” as 
+“ordinary courts of civil judicature”); accord post, at 459–461 
+(Thomas, J., concurring). Attorney General Bates, even in 
+440 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+the middle of the Civil War, characterized a court-martial 
+“proceeding, from its inception, [a]s judicial,” because the 
+“trial, fnding, and sentence are the solemn acts of a court 
+organized and conducted under the authority of and accord-
+ing to the prescribed forms of law.” Runkle v. United 
+States, 122 U. S. 543, 558 (1887) (quoting 11 Op. Atty. Gen. 
+19, 21 (1864)). Colonel Winthrop—whom we have called 
+the “Blackstone of Military Law,” Reid v. Covert, 354 
+U. S. 1, 19, n. 38 (1957) (plurality opinion)—agreed with 
+Bates. He regarded a court-martial as “in the strictest 
+sense” a “court of law and justice”—“bound, like any court, 
+by the fundamental principles of law” and the duty to adjudi-
+cate cases “without partiality, favor, or affection.” Win-
+throp, supra, at 54.5 
+Despite all this, Bamzai claims that “Marbury bars th[is] 
+Court from deciding” any cases coming to us from the court-
+martial system. Brief for Bamzai 3. He begins, much as 
+5 The independent adjudicative nature of courts-martial is not inconsist-
+ent with their disciplinary function, as the dissent claims, see post, at 
+480–487. By adjudicating criminal charges against service members, 
+courts-martial of course help to keep troops in line. But the way they do 
+so—in comparison to, say, a commander in the feld—is fundamentally judi-
+cial. Accord post, at 462 (Thomas, J., concurring) (“While the CAAF is 
+in the Executive Branch and its purpose is to help the President maintain 
+troop discipline, those facts do not change the nature of the power that it 
+exercises”). Colonel Winthrop stated as much: Even while courts-martial 
+“enforc[e] discipline” in the armed forces, they remain “as fully a court of 
+law and justice as is any civil tribunal.” W. Winthrop, Military Law and 
+Precedents 49, 54 (2d ed. 1920). And he was right. When a military 
+judge convicts a service member and imposes punishment—up to 
+execution—he is not meting out extra-judicial discipline. He is acting as 
+a judge, in strict compliance with legal rules and principles—rather than 
+as an “arm of military command.” Post, at 480. It is in fact one of the 
+glories of this country that the military justice system is so deeply rooted 
+in the rule of law. In asserting the opposite—that military courts are not 
+“judicial” in “character”—the dissent cannot help but do what it says it 
+would like to avoid: “denigrat[e the court-martial] system.” Post, at 488; 
+see post, at 486. 
+Cite as: 585 U. S. 427 (2018) 441 
+Opinion of the Court 
+we did above, by explaining that under Marbury the Court 
+can exercise appellate jurisdiction only when it is “supervis-
+ing an earlier decision by a lower court.” Brief for Bamzai 
+13. The next step is where the argument gets interesting. 
+The CAAF, Bamzai contends, simply does not qualify as such 
+a body (nor does any other military tribunal). True enough, 
+“the CAAF is called a `court' ”; and true enough, it decides 
+cases, just as other courts do. Id., at 3; see id., at 28. But 
+the CAAF, Bamzai notes, is “not an Article III court,” id., 
+at 3 (emphasis added): As all agree, its members lack the 
+tenure and salary protections that are the hallmarks of the 
+Article III judiciary, see 10 U. S. C. §§ 942(b), (c). Congress 
+established the CAAF under its Article I, rather than its 
+Article III, powers, and Congress located the CAAF (as we 
+have previously observed) within the Executive Branch, 
+rather than the judicial one. See § 941; Edmond, 520 U. S., 
+at 664, and n. 2. Those facts, in Bamzai's view, prevent this 
+Court from exercising appellate jurisdiction over the CAAF. 
+“For constitutional purposes,” Bamzai concludes, the mem-
+bers of the CAAF “stand on equal footing with James Madi-
+son in Marbury.” Brief for Bamzai 4. (With variations 
+here and there, the dissent makes the same basic argument.) 
+But this Court's appellate jurisdiction, as Justice Story 
+made clear ages ago, covers more than the decisions of Arti-
+cle III courts. In Martin v. Hunter's Lessee, 1 Wheat. 304 
+(1816), we considered whether our appellate jurisdiction ex-
+tends to the proceedings of state courts, in addition to those 
+of the Article III federal judiciary. We said yes, as long as 
+the case involves subject matter suitable for our review. 
+Id., at 338–352. For our “appellate power,” Story wrote, “is 
+not limited by the terms of [Article III] to any particular 
+courts.” Id., at 338. Or again: “[I]t will be in vain to 
+search in the letter of the [C]onstitution for any qualifcation 
+as to the tribunal” from which a given case comes. Ibid. 
+The decisions we review might come from Article III courts, 
+but they need not. 
+442 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+The same lesson emerges from two contexts yet more 
+closely resembling this one—each involving a non-Article III 
+judicial system created by Congress. First, in United 
+States v. Coe, 155 U. S. 76 (1894), this Court upheld the exer-
+cise of appellate jurisdiction over decisions of federal territo-
+rial courts, despite their lack of Article III status. We ob-
+served there that the Constitution grants Congress broad 
+authority over the territories: to “make all needful Rules and 
+Regulations respecting” those areas. Art. IV, § 3, cl. 2; see 
+Coe, 155 U. S., at 85. And we recognized that Congress, 
+with this Court's permission, had long used that power to 
+create territorial courts that did not comply with Article III. 
+See ibid. Chief Justice Marshall had held such a court con-
+stitutional in 1828 even though its authority was “not a part 
+of that judicial power which is defned in the 3d article.” 
+American Ins. Co. v. 356 Bales of Cotton, 1 Pet. 511, 546 
+(1828); see Coe, 155 U. S., at 85 (describing that opinion as 
+having “settled” that Article III “does not exhaust the power 
+of Congress to establish courts”). The exception to Article 
+III for territorial courts was thus an established and promi-
+nent part of the legal landscape by the time Coe addressed 
+this Court's role in reviewing their decisions. And so the 
+Court found the issue simple. “There has never been any 
+question,” we declared, “that the judicial action of [territorial 
+courts] may, in accordance with the Constitution, be sub-
+jected to [our] appellate jurisdiction.” Id., at 86. 
+Second, we have routinely, and uncontroversially, exer-
+cised appellate jurisdiction over cases adjudicated in the 
+non-Article III District of Columbia courts.6 Here too, the 
+6 See, e. g., Artis v. District of Columbia, 583 U. S. 71 (2018); Turner v. 
+United States, 582 U. S. 313 (2017); United States v. Dixon, 509 U. S. 688 
+(1993); Jones v. United States, 463 U. S. 354 (1983); Tuten v. United States, 
+460 U. S. 660 (1983); Whalen v. United States, 445 U. S. 684 (1980); United 
+States v. Crews, 445 U. S. 463 (1980); Pernell v. Southall Realty, 416 U. S. 
+363 (1974); Palmore v. United States, 411 U. S. 389 (1973). In none of 
+Cite as: 585 U. S. 427 (2018) 443 
+Opinion of the Court 
+Constitution grants Congress an unqualifed power: to legis-
+late for the District “in all Cases whatsoever.” Art. I, § 8, 
+cl. 17. Under that provision, we long ago determined, “Con-
+gress has the entire control over the [D]istrict for every pur-
+pose of government,” including that of “organizing a judicial 
+department.” Kendall v. United States ex rel. Stokes, 12 
+Pet. 524, 619 (1838). So when Congress invoked that author-
+ity to create a set of local courts, this Court upheld the 
+legislation—even though the judges on those courts lacked 
+Article III protections. See Palmore v. United States, 411 
+U. S. 389, 407–410 (1973). We relied on the Constitution's 
+“plenary grant[ ] of power to Congress to legislate with re-
+spect to” the national capital. Id., at 408. And several 
+years later, we referred as well to the “historical consensus” 
+supporting congressional latitude over the District's judi-
+ciary. Northern Pipeline Constr. Co. v. Marathon Pipe 
+Line Co., 458 U. S. 50, 70 (1982) (plurality opinion); see id., 
+at 65, n. 16. To be sure, we have never explicitly held, as we 
+did in the territorial context, that those same considerations 
+support our appellate jurisdiction over cases resolved in the 
+D. C. courts. But some things go unsaid because they are 
+self-evident. And indeed, even Bamzai readily acknowl-
+edges that this Court can review decisions of the D. C. Court 
+of Appeals. See Brief for Bamzai 23, 25. 
+The non-Article III court-martial system stands on much 
+the same footing as territorial and D. C. courts, as we have 
+often noted. The former, just like the latter, rests on an 
+expansive constitutional delegation: As this Court early held, 
+Article I gives Congress the power—“entirely independent” 
+of Article III—“to provide for the trial and punishment of 
+military and naval offences in the manner then and now prac-
+ticed by civilized nations.” Dynes, 20 How., at 79; see 
+supra, at 439. The former has, if anything, deeper historical 
+these or similar cases has anyone ever challenged our appellate 
+jurisdiction. 
+444 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+roots, stretching from before this nation's beginnings up to 
+the present. See supra, at 439. And the former, no less 
+than the others, performs an inherently judicial role, as to 
+substantially similar cases. See supra, at 438–441. So it is 
+not surprising that we have lumped the three together. In 
+Palmore, the Court viewed the military, territories, and Dis-
+trict as a triad of “specialized areas having particularized 
+needs” in which Article III “give[s] way to accommodate ple-
+nary grants of power to Congress.” 411 U. S., at 408. And 
+in Northern Pipeline, the plurality said of all three that “a 
+constitutional grant of power [as] historically understood” 
+has bestowed “exceptional powers” on Congress to create 
+courts outside Article III. 458 U. S., at 66, 70.7 Given 
+those well-understood connections, we would need a power-
+ful reason to divorce military courts from territorial and 
+D. C. courts when it comes to defning our appellate 
+jurisdiction. 
+7 In addition, several Justices in separate opinions have made the same 
+linkage. See, e. g., Wellness Int'l Network, Ltd. v. Sharif, 575 U. S. 665, 
+689–690 (2015) (Roberts, C. J., dissenting) (noting that “narrow excep-
+tions permit Congress to establish non-Article III courts to exercise 
+general jurisdiction in the territories and the District of Columbia [and] 
+to serve as military tribunals”); id., at 711 (Thomas, J., dissenting) (refer-
+ring to territorial courts and courts-martial as “unique historical excep-
+tions” to Article III); Stern v. Marshall, 564 U. S. 462, 504–505 (2011) 
+(Scalia, J., concurring) (noting the “frmly established historical practice” 
+of exempting territorial courts and courts-martial from Article III's 
+demands). 
+The dissent must dismiss all this authority, from Justices both function-
+alist and formalist, to aver that “it is only when Congress legislates for 
+the Territories and the District that it may lawfully vest judicial power in 
+tribunals that do not conform to Article III.” Post, at 478; see post, at 
+476–478. Not so, we have made clear, because (once again) of an excep-
+tional grant of power to Congress, an entrenched historical practice, and 
+(for some more functionalist judges) particularized needs. The result is 
+“that Congress has the power [apart from Article III] to provide for the 
+adjudication of disputes among the Armed Forces,” just as in the territo-
+ries and the District. Wellness, 575 U. S., at 712 (Thomas, J., dissenting). 
+Cite as: 585 U. S. 427 (2018) 445 
+Opinion of the Court 
+And Bamzai fails to deliver one. His initial attempt relies 
+on a simple fact about territorial and D. C. courts: They exer-
+cise power over “discrete geographic areas.” Brief for Bam-
+zai 23. Military courts do not; they instead exercise power 
+over discrete individuals—i. e., members of the armed forces. 
+So Bamzai gives us a distinction: places vs. people. What 
+he does not offer is a good reason why that distinction should 
+matter in our jurisdictional inquiry—why it is one of sub-
+stance, rather than convenience. He mentions that the ter-
+ritorial and D. C. courts are “functional equivalents of state 
+courts.” Id., at 24; see Tr. of Oral Arg. 33, 35. But for 
+starters, that could be said of courts-martial too. As we 
+have described, they try all the “ordinary criminal offenses” 
+(murder, assault, robbery, drug crimes, etc., etc., etc.) that 
+state courts do. Kebodeaux, 570 U. S., at 404 (Alito, J., con-
+curring in judgment); see supra, at 431, 438. And more fun-
+damentally, we do not see why geographical state-likeness, 
+rather than historical court-likeness, should dispose of the 
+issue. As we have shown, the petition here asks us to “re-
+vise[ ] and correct[ ] the proceedings in a cause already insti-
+tuted” in a judicial system recognized since the founding as 
+competent to render the most serious decisions. Marbury, 
+1 Cranch, at 175; see supra, at 437–440. That should make 
+the case an appeal, whether or not the domain that system 
+covers is precisely analogous to, say, Alabama. 
+So Bamzai tries another route to cleave off military courts, 
+this time focusing on their location in the Executive Branch. 
+See Brief for Bamzai 26–30. Bamzai actually never says in 
+what branch (if any) he thinks territorial and D. C. courts 
+reside. But he knows—because this Court has said—that 
+the CAAF is an “Executive Branch entity.” Edmond, 520 
+U. S., at 664, and n. 2; see supra, at 441. And in Bamzai's 
+view, two of our precedents show that we may never accept 
+appellate jurisdiction from any person or body within that 
+branch. See Brief for Bamzai 2–4. The frst case he cites 
+is Ex parte Vallandigham, 1 Wall. 243 (1864), in which the 
+446 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+Court held that it lacked jurisdiction over decisions of a tem-
+porary Civil War-era military commission. See id., at 251– 
+252. The second is Marbury itself, in which the Court held 
+(as if this needed repeating) that it lacked jurisdiction to re-
+view James Madison's refusal to deliver a commission ap-
+pointing William Marbury a justice of the peace. See 1 
+Cranch, at 175–176; supra, at 436. 
+As to the frst, Vallandigham goes to show only that not 
+every military tribunal is alike. The commission the Court 
+considered there was established by General Ambrose Burn-
+side (he of the notorious facial hair) for a time-limited, spe-
+cialized purpose—to try persons within the military Depart-
+ment of Ohio (Burnside's then-command) for aiding the 
+Confederacy. See 1 Wall., at 243–244. And the General 
+kept frm control of the commission (made up entirely of his 
+own feld offcers): After personally ordering Vallandigham's 
+arrest, he (and he alone) also reviewed the commission's 
+fndings and sentence. See id., at 247–248; J. McPherson, 
+Battle Cry of Freedom 596–597 (1988). This Court there-
+fore found that the commission lacked “judicial character.” 
+1 Wall., at 253. It was more an adjunct to a general than a 
+real court—and so we did not have appellate jurisdiction 
+over its decisions.8 But the very thing that Burnside's com-
+8 The dissent offers a different—and doubly misleading—explanation for 
+Vallandigham. First, it says that we found jurisdiction lacking because 
+the commission was “was not one of the `courts of the United States' estab-
+lished under Article III.” Post, at 473 (quoting Vallandigham, 1 Wall., 
+at 251). But the dissent is reading from the wrong part of the opinion. 
+Vallandigham contained two holdings—frst (and relevant here), that Ar-
+ticle III precluded the Court from exercising appellate jurisdiction over 
+the commission's decisions, and second (and irrelevant here), that the Judi-
+ciary Act of 1789 had not authorized such jurisdiction. The language the 
+dissent quotes relates only to the irrelevant statutory holding: The Judi-
+ciary Act, the Court explained, confned our jurisdiction to decisions of 
+Article III courts, and the commission did not ft under that rubric. By 
+contrast, the language we quote in the text formed the basis of the Court's 
+constitutional holding—which is all that matters here. Second, the dis-
+sent contends that Vallandigham “recognized that the military tribunal 
+Cite as: 585 U. S. 427 (2018) 447 
+Opinion of the Court 
+mission lacked, the court-martial system—and, in particu-
+lar, the CAAF (whose decision Ortiz asks us to review)— 
+possesses in spades. Once again, the CAAF is a permanent 
+“court of record” created by Congress; it stands at the acme 
+of a frmly entrenched judicial system that exercises broad 
+jurisdiction in accordance with established rules and proce-
+dures; and its own decisions are fnal (except if we review and 
+reverse them). See supra, at 431–432, 437–440.9 That is “ju-
+dicial character” more than suffcient to separate the CAAF 
+from Burnside's commission, and align it instead with territo-
+rial and D. C. (and also state and federal) courts of appeals. 
+And the differences between the CAAF's decisions and 
+James Madison's delivery refusal should have already leaped 
+off the page. To state the obvious: James Madison was not 
+a court, either in name or in function. He was the Secretary 
+had `judicial character,' ” even as it found jurisdiction lacking. Post, at 
+473. Not so. Vallandigham expressly rejected the argument that the 
+commission had “judicial character.” 1 Wall., at 253. Though the Court 
+understood that the commission pronounced guilt and imposed sentences, 
+it did not think the commission was acting as a court in rendering its 
+decisions. See ibid. (citing United States v. Ferreira, 13 How. 40, 46–47 
+(1852), in which the Court held that a claims tribunal was without judicial 
+“character” and labeled its decisions the “award[s] of a commissioner,” 
+“not the judgment[s] of a court of justice”). 
+9 The dissent contends that the CAAF's decisions are not always fnal 
+because the President, relevant branch secretary, or one of his subordi-
+nates must approve a sentence of death or dismissal from the armed forces 
+before it goes into effect. See post, at 490. But as the Government has 
+explained, the President's (or other executive offcial's) authority at that 
+stage extends only to punishment: It is “akin to relief by commutation in 
+the federal or state system.” Tr. of Oral Arg. 57; see Loving v. United 
+States, 62 M. J. 235, 247 (CAAF 2005) (likening the approval authority to 
+“executive clemency powers”). The President, even when “mitigat[ing a] 
+sentence[,]” cannot “upset[ ] the conviction” or “the judgment of the 
+CAAF.” Tr. of Oral Arg. 55–56. Rather, as we said above, the CAAF's 
+judgment is fnal when issued (except if we reverse it). See 10 U. S. C. 
+§ 871(c)(1) (stating that even when a sentence is subject to an executive 
+offcial's approval, the “judgment” is “fnal” when judicial review is 
+concluded). 
+448 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+of State—the head of a cabinet department (and, by the way, 
+the right arm of the President). Likewise, Madison's failure 
+to transmit Marbury's commission was not a judicial decision; 
+it was an enforcement action (though in the form of non-
+action), pertaining only to the execution of law. As Chief 
+Justice Marshall saw, Secretary Madison merely triggered 
+the case of Marbury v. Madison; he did not hear and resolve 
+it, as a judicial body would have done. See 1 Cranch, at 175. 
+The Chief Justice's opinion thus cleanly divides that case 
+from this one, even if both (as Bamzai notes) formally involve 
+executive officers. Here, three constitutionally rooted 
+courts, ending with the CAAF, rendered inherently judicial 
+decisions—just as such tribunals have done since our nation's 
+founding. In reviewing, “revis[ing,] and correct[ing]” those 
+proceedings, as Ortiz asks, we do nothing more or different 
+than in generally exercising our appellate jurisdiction. Ibid. 
+But fnally, in holding that much, we say nothing about 
+whether we could exercise appellate jurisdiction over cases 
+from other adjudicative bodies in the Executive Branch, in-
+cluding those in administrative agencies. Our resolution of 
+the jurisdictional issue here has rested on the judicial charac-
+ter, as well as the constitutional foundations and history, of 
+the court-martial system. We have relied, too, on the con-
+nections that our cases have long drawn between that judi-
+cial system and those of the territories and the District. If 
+Congress were to grant us appellate jurisdiction over deci-
+sions of newer entities advancing an administrative (rather 
+than judicial) mission, the question would be different—and 
+the answer not found in this opinion. 
+III 
+We may now turn to the issues we took this case to decide. 
+Recall that Ortiz seeks a new appeal proceeding before the 
+Air Force CCA, based on Judge Mitchell's participation in 
+his last one. See supra, at 432–434. Ortiz's challenge turns 
+on Judge Mitchell's simultaneous service on another court, the 
+CMCR. Originally, the Secretary of Defense had assigned 
+Cite as: 585 U. S. 427 (2018) 449 
+Opinion of the Court 
+Judge Mitchell to sit on that court. Then, to moot a possible 
+constitutional problem with Judge Mitchell's CMCR service, 
+the President (with the Senate's advice and consent) ap-
+pointed Judge Mitchell as well. A short time later, Judge 
+Mitchell ruled on Ortiz's CCA appeal. Ortiz contends that 
+doing so violated both a federal statute and the Appoint-
+ments Clause. We disagree on both counts. 
+A 
+The statutory issue respecting Judge Mitchell's dual 
+service turns on two interlocking provisions. The frst 
+is § 973(b)(2)(A)—the statute Ortiz claims was violated here. 
+As noted earlier, that law—in the interest of ensuring 
+civilian preeminence in government—prohibits active-duty 
+military offcers like Judge Mitchell from “hold[ing], or ex-
+ercis[ing] the functions of,” certain “civil offce[s]” in the 
+Federal Government, “[e]xcept as otherwise authorized by 
+law.” See supra, at 433. The second is § 950f(b)—a statute 
+the Government claims “otherwise authorize[s]” Judge 
+Mitchell's service on the CMCR, even if a seat on that court 
+is a covered “civil offce.” As also noted above, § 950f(b) 
+provides two ways to become a CMCR judge. See supra, 
+at 433. Under § 950f(b)(2), the Secretary of Defense “may 
+assign” qualifed offcers serving on a CCA to “be judges on 
+the [CMCR]” as well. And under § 950f(b)(3), the President 
+(with the Senate's advice and consent) “may appoint” 
+persons—whether offcers or civilians is unspecifed—to 
+CMCR judgeships. 
+Against that statutory backdrop, Ortiz claims that Judge 
+Mitchell became disqualifed from serving on the CCA the 
+moment his presidential appointment to the CMCR became 
+fnal. See Brief for Petitioners 39–42. Notably, Ortiz has 
+no statutory objection to Judge Mitchell's simultaneous serv-
+ice on those courts before that date—when he sat on the 
+CMCR solely by virtue of the Secretary of Defense's assign-
+ment. See id., at 40. Nor could he reasonably lodge such a 
+complaint, for § 950f(b)(2), in no uncertain terms, “otherwise 
+450 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+authorize[s]” the Secretary to place a military judge on the 
+CMCR—thus exempting such an offcer from § 973(b)(2)(A)'s 
+prohibition. But in Ortiz's view, the provision in § 950f(b)(3) 
+for presidential appointments contains no similar authoriza-
+tion, because it makes no “express[ ] or unambiguous[ ]” ref-
+erence to military offcers. Id., at 20. And so, Ortiz con-
+cludes, § 973(b)(2)(A)'s general rule must govern. 
+In the circumstances here, however, the authorization in 
+§ 950f(b)(2) was the only thing necessary to exempt Judge 
+Mitchell from the civil offce-holding ban—not just before but 
+also after his presidential appointment. That provision, as 
+just noted, unambiguously permitted the Secretary of De-
+fense to place Judge Mitchell on the CMCR, even if such a 
+judgeship is a “civil offce.” See supra, at 449. And once 
+that happened, the President's later appointment of Judge 
+Mitchell made not a whit of difference. Nothing in § 950f 
+(or any other law) suggests that the President's appointment 
+erased or otherwise negated the Secretary's earlier action. 
+To the contrary, that appointment (made for purposes of pro-
+tecting against a constitutional challenge, see supra, at 433) 
+merely ratifed what the Secretary had already done. The 
+nomination papers that the President submitted to the Sen-
+ate refect that fact. They sought confrmation of Judge 
+Mitchell's appointment as a CMCR judge “[i]n accordance 
+with [his] continued status as [a CMCR] judge pursuant to 
+[his] assignment by the Secretary of Defense[,] under 10 
+U. S. C. Section 950f(b)(2).” 162 Cong. Rec. S1474 (Mar. 14, 
+2016). So after the Senate approved the nomination, Judge 
+Mitchell served on the CMCR by virtue of both the Secre-
+tary's assignment and the President's appointment. And 
+because § 950f(b)(2) expressly authorized the Secretary's as-
+signment, Judge Mitchell's service on the CMCR could not 
+run afoul of § 973(b)(2)(A)'s general rule.10 
+10 We state no opinion on a broader argument the Government makes— 
+that § 950f(b)(2) would exempt Judge Mitchell from § 973(b)(2)(A)'s offce-
+holding ban even if the Secretary had not assigned him to the CMCR 
+Cite as: 585 U. S. 427 (2018) 451 
+Opinion of the Court 
+Ortiz argues in response that the President's appointment 
+demanded its own clear authorization because only that 
+appointment put Judge Mitchell into a “new offce.” Reply 
+Brief 7. According to Ortiz, an offcer who receives a 
+secretarial assignment to the CMCR “exercise[s] additional 
+duties”—but he does not hold a second position. Tr. of Oral 
+Arg. 13. A presidential appointment alone, he says, effects 
+that more dramatic change. And Ortiz contends that 
+§ 973(b)(2)(A)'s rule cares about that difference. That law, 
+Ortiz says, requires a legislative authorization when, and 
+only when, a service member receives a whole new offce— 
+which is to say here when, and only when, the President 
+appoints a judge to the CMCR. See Tr. of Oral Arg. 4–5 
+(stating that § 973(b)(2)(A) “prohibit[s] military offcers from 
+holding [civil offces] absent express congressional authoriza-
+tion, while generally allowing military offcers to be assigned 
+to exercise the duties of such positions”). 
+But that argument is contrary to § 973(b)(2)(A)'s text, as 
+well as to the purposes it refects. The statute draws no 
+distinction between secretarial assignees and presidential 
+appointees, nor between those who exercise the duties of an 
+offce and those who formally hold it. True enough, we have 
+sometimes referred to § 973(b)(2)(A) as a rule about dual 
+“offce-holding,” see supra, at 450, and n. 10—but that is 
+mere shorthand. In fact, § 973(b)(2)(A)'s prohibition applies 
+broadly, and uniformly, to any military offcer who “hold[s], 
+or exercise[s] the functions of,” a covered civil offce. And 
+the “except as otherwise authorized” caveat applies in the 
+before the President's appointment. See Brief for United States 27–29. 
+And because we hold that the Secretary's assignment authorized Judge 
+Mitchell to serve on the CMCR while an active-duty military offcer, we 
+need not decide whether a CMCR judgeship is a covered “civil offce” 
+subject to § 973(b)(2)(A). Neither need we address the remedial issue on 
+which the CAAF ruled, see supra, at 434—i. e., whether a violation of 
+§ 973(b)(2)(A) would have immediately terminated Judge Mitchell's mili-
+tary service and voided later decisions he made (including in Ortiz's case) 
+as a military judge. 
+452 ORTIZ v. UNITED STATES 
+Opinion of the Court 
+same way—to “hold[ing]” and “exercis[ing]” alike. So the 
+very distinction that Ortiz relies on, the statute rejects: In-
+deed, the law could not be clearer in its indifference. That is 
+because Congress determined that military offcers threaten 
+civilian preeminence in government by either “hold[ing]” or 
+“exercis[ing] the functions of” important civil offces. Ex-
+cept . . . if Congress decides otherwise and says as much. 
+And once again, here Congress did exactly that. Judge 
+Mitchell became a CMCR judge, while remaining in the mili-
+tary, because of a secretarial assignment that Congress ex-
+plicitly authorized. See supra, at 449–450. After his presi-
+dential appointment, he continued on the same court, doing 
+the same work, in keeping with the same congressional ap-
+proval. Even supposing he obtained a “new offce” in the 
+way Ortiz says, that acquisition is of no moment. With or 
+without that formal offce, Judge Mitchell “h[e]ld, or exer-
+cise[d] the functions of,” a CMCR judgeship, and so was sub-
+ject to § 973(b)(2)(A)'s ban. But likewise, with or without 
+that formal offce, Judge Mitchell could receive permission 
+from Congress to do the job—that is, to sit as a judge on the 
+CMCR. And § 950f(b)(2) gave Judge Mitchell that legisla-
+tive green light, from the date of his assignment through his 
+ruling on Ortiz's case and beyond. 
+B 
+Finally, Ortiz raises an Appointments Clause challenge to 
+Judge Mitchell's simultaneous service on the CCA and the 
+CMCR. That Clause provides that the President “shall 
+nominate, and by and with the Advice and Consent of the 
+Senate, shall appoint” the “Offcers of the United States,” 
+but that “Congress may by Law vest the Appointment of 
+such inferior Offcers, as they think proper, in the President 
+alone, in the Courts of Law, or in the Heads of Departments.” 
+Art. II, § 2, cl. 2. Litigants usually invoke the Appointments 
+Clause when they object to how a government offcial is 
+Cite as: 585 U. S. 427 (2018) 453 
+Opinion of the Court 
+placed in his offce. A litigant may assert, for example, that 
+because someone is a principal rather than an inferior offcer, 
+he must be nominated by the President and confrmed by the 
+Senate. (Recall that just such an argument about CMCR 
+judges led to Judge Mitchell's presidential appointment. 
+See supra, at 433.) But Ortiz's argument is not of that genre. 
+He does not claim that the process used to make Judge 
+Mitchell either a CCA judge or a CMCR judge violated the 
+Appointments Clause. Instead, he claims to fnd in that 
+Clause a principle relating to dual service. A CCA judge, 
+Ortiz notes, is an inferior offcer. See Edmond, 520 U. S., at 
+666. But a CMCR judge, he says (though the Government 
+has argued otherwise), is a principal offcer. And in Ortiz's 
+view, a single judge cannot, consistent with the Appoint-
+ments Clause, serve as an inferior offcer on one court 
+and a principal offcer on another. He calls such dual offce-
+holding “incongru[ous]” and “functionally incompatible.” 
+Brief for Petitioners 50. The problem, he suggests, is that 
+the other (inferior offcer) judges on the CCA will be “unduly 
+infuenced by” Judge Mitchell's principal-offcer status on the 
+CMCR. Id., at 51. 
+But that argument stretches too far. This Court has 
+never read the Appointments Clause to impose rules about 
+dual service, separate and distinct from methods of appoint-
+ment. Nor has it ever recognized principles of “incongru-
+ity” or “incompatibility” to test the permissibility of holding 
+two offces. As Ortiz himself acknowledges, he can “cite no 
+authority holding that the Appointments Clause prohibits 
+this sort of simultaneous service.” Id., at 52. 
+And if we were ever to apply the Clause to dual offce-
+holding, we would not start here. Ortiz tells no plausible 
+story about how Judge Mitchell's service on the CMCR 
+would result in “undue infuence” on his CCA colleagues. 
+The CMCR does not review the CCA's decisions (or vice 
+versa); indeed, the two courts do not have any overlapping

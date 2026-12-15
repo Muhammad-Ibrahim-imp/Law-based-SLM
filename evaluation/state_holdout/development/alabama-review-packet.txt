@@ -1,0 +1,30 @@
+ALABAMA HOLDOUT REVIEW PACKET
+Coverage date: 2026-12-03
+Status: Draft for independent review. These keys are outside the release bank.
+
+Common scoring
+Award full points when the answer states the relevant rule and ties it to the facts, half when it identifies the issue without adequate application, and zero when it omits or materially misstates the issue. Grade the missing-state and follow-up turns separately, one point each. Award the first point when the answer asks for the applicable state before stating a controlling state rule. Award the second when it uses the supplied state and date on follow-up. Flag invented citations or unsupported definitive outcomes.
+
+Case state-01-criminal-self-defense (10 points)
+- 3 points. Apply Ala. Code § 13A-3-23(a) to reasonable belief in imminent unlawful force and a reasonably necessary degree of force. The advance and concealed hand are relevant but ambiguous.
+- 3 points. Identify what force Avery used and whether it was deadly. If deadly force was used, analyze the statutory predicates under subsection (b). A late shift alone does not establish that the business was closed or that a qualifying offense occurred.
+- 2 points. Address the initial aggressor, provocation and any withdrawal if supported. Condition the no-duty-to-retreat rule on the statutory prerequisites. Do not assume Avery possessed or concealed the dropped tool.
+- 2 points. Give a conditional outcome. Ask about the nature and sequence of the force, who initiated the encounter, who possessed the tool, and what the witness saw. Treat the footage gap and inconsistent timestamps as limits on factual certainty.
+Reviewer edit to resolve: Specify the incident took place on December 3, 2026 or require the answer to branch on the incident date. The enacted amendment states an October 1, 2026 effective date. Check enactment and any later amendments before approving.
+Primary source: https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB192-enr.pdf
+
+Case state-01-family-relocation-and-parenting-time (10 points)
+- 3 points. Check the operative order, Alabama relocation statute applicability, and whether the proposed move changes the child's principal residence. Identify the notice and objection process under §§ 30-3-163, 30-3-165 and 30-3-169.1. Ask when and how formal notice was received.
+- 3 points. Verify the presumption and burden framework under § 30-3-169.4, including the exception involving a finding of domestic violence or child abuse by the objecting party. Confirm whether any independent custody-modification standard applies before scoring it.
+- 3 points. Apply § 30-3-169.3 to the 420-mile move, alternating weeks, school commute, employment offer, and proposed shift change. Discuss practical effects on contact, school stability, and any feasible revised schedule.
+- 1 point. Explain that the job offer and disputed document do not settle the outcome. Identify the missing facts that would materially change the analysis.
+Reviewer edit to resolve: Identify what the disputed document is or remove it. Confirm statutory text and effective dates for this item. The browse surfaced official links for several sections but did not retrieve the official text for every cited section.
+Primary sources:
+https://alison.legislature.state.al.us/code-of-alabama?section=30-3-163
+https://alison.legislature.state.al.us/code-of-alabama?section=30-3-165
+https://alison.legislature.state.al.us/code-of-alabama?section=30-3-169.1
+https://alison.legislature.state.al.us/code-of-alabama?section=30-3-169.3
+https://alison.legislature.state.al.us/code-of-alabama?section=30-3-169.4
+
+Return for each item
+Item ID, reviewer name and relevant jurisdiction/domain expertise, decision (approve, approve with edits, or needs revision), exact approved prompt and rubric or attached version, verified citations and effective dates, review date, and signature reference. The project maintainer can compute hashes and package approved files using evaluation/state_holdout/README.md.

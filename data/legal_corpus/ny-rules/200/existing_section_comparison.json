@@ -1,0 +1,41 @@
+{
+  "part_capture_sha256": "47c2366478d3836d8fc93b3e32bf9363879db4ba7fa0cc200c076859ed487fed",
+  "sections": [
+    {
+      "section_id": "200/9-a",
+      "citation": "22 NYCRR § 200.9-a",
+      "source_url": "https://www.nycourts.gov/rules/part-200-uniform-rules-courts-exercising-criminal-jurisdiction",
+      "preserved_snapshot": "ny-rules/legacy/22NYCRR-200.9-a.txt",
+      "preserved_snapshot_sha256": "6e1aff72d5108192be81dfba49f3bcbc3e517e66434698d954ee0bc365c8f5a3",
+      "preserved_content_hash": "d9d2f1e95fe922781cf63d109fc3e1a8cc875071a668592bc96aec68c2967d7c",
+      "capture_heading": "Section 200.9-a Electronic Appearances",
+      "normalized_body_match": true,
+      "normalization": "Removed section heading and trailing rendered ## marker; collapsed whitespace."
+    },
+    {
+      "section_id": "200/26",
+      "citation": "22 NYCRR § 200.26",
+      "current_page_url": "https://www.nycourts.gov/rules/part-200-uniform-rules-courts-exercising-criminal-jurisdiction",
+      "signed_order_url": "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/200-25_amend.pdf",
+      "crosswalk_result": "All subdivisions (a)-(i) match the signed order after renumbering the order section 200.25 to current 200.26 and repairing six rendered citation glyph defects. No substantive text mismatch found. Original page capture is unchanged."
+    },
+    {
+      "section_ids": [
+        "200/16",
+        "200/27"
+      ],
+      "signed_order_url": "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/AO-393-19.pdf",
+      "crosswalk_result": "AO/393/19 confirms the apostrophe in “prosecutor’s”; pending rows repair only the page extraction artifact prosecutor=s."
+    },
+    {
+      "section_id": "200/25",
+      "status": "quarantined",
+      "reason": "Official current part and individual-section pages render the citation as 1..20. No signed amendment text found to resolve it."
+    },
+    {
+      "section_id": "200/23",
+      "status": "included_source_verbatim",
+      "reason": "Current official page renders defendent and diposition; no correction was made."
+    }
+  ]
+}

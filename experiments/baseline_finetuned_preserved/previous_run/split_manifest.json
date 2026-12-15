@@ -1,0 +1,537 @@
+{
+  "status": "complete",
+  "requested_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "method": "Deterministic seeded source-bucket assignment, optimized jointly for per-label row and token proportions; source groups kept intact. Ratios are approximate to prevent source leakage.",
+  "seed": 42,
+  "bucket_assignment": {
+    "0": "train",
+    "1": "train",
+    "2": "train",
+    "3": "train",
+    "4": "train",
+    "5": "train",
+    "6": "train",
+    "7": "train",
+    "8": "train",
+    "9": "train",
+    "10": "train",
+    "11": "train",
+    "12": "test",
+    "13": "train",
+    "14": "test",
+    "15": "train",
+    "16": "train",
+    "17": "test",
+    "18": "train",
+    "19": "validation",
+    "20": "train",
+    "21": "train",
+    "22": "train",
+    "23": "train",
+    "24": "train",
+    "25": "train",
+    "26": "test",
+    "27": "test",
+    "28": "test",
+    "29": "validation",
+    "30": "test",
+    "31": "validation",
+    "32": "validation",
+    "33": "train",
+    "34": "train",
+    "35": "validation",
+    "36": "train",
+    "37": "train",
+    "38": "train",
+    "39": "train",
+    "40": "test",
+    "41": "test",
+    "42": "train",
+    "43": "validation",
+    "44": "train",
+    "45": "train",
+    "46": "train",
+    "47": "validation",
+    "48": "test",
+    "49": "validation",
+    "50": "train",
+    "51": "validation",
+    "52": "train",
+    "53": "train",
+    "54": "train",
+    "55": "validation",
+    "56": "train",
+    "57": "train",
+    "58": "train",
+    "59": "train",
+    "60": "validation",
+    "61": "train",
+    "62": "train",
+    "63": "train",
+    "64": "train",
+    "65": "train",
+    "66": "train",
+    "67": "train",
+    "68": "train",
+    "69": "test",
+    "70": "train",
+    "71": "train",
+    "72": "train",
+    "73": "validation",
+    "74": "train",
+    "75": "test",
+    "76": "train",
+    "77": "train",
+    "78": "train",
+    "79": "train",
+    "80": "test",
+    "81": "train",
+    "82": "train",
+    "83": "train",
+    "84": "validation",
+    "85": "train",
+    "86": "train",
+    "87": "train",
+    "88": "train",
+    "89": "train",
+    "90": "validation",
+    "91": "train",
+    "92": "train",
+    "93": "train",
+    "94": "test",
+    "95": "train",
+    "96": "train",
+    "97": "train",
+    "98": "test",
+    "99": "validation"
+  },
+  "splits": {
+    "train": {
+      "rows": 3226905,
+      "tokens": 700015765,
+      "labels": {
+        "Criminal Law": {
+          "rows": 783882,
+          "tokens": 174993097
+        },
+        "Family Law": {
+          "rows": 785021,
+          "tokens": 174994585
+        },
+        "None": {
+          "rows": 810026,
+          "tokens": 175017138
+        },
+        "Both": {
+          "rows": 847976,
+          "tokens": 175010945
+        }
+      },
+      "files": [
+        {
+          "path": "splits/train/part-0000.csv",
+          "provenance": "provenance/splits/train/part-0000.csv",
+          "rows": 112657,
+          "tokens": 25000180,
+          "sha256": "3e58efb82888ef8fc21e05104a74b25f59a94afd4250b7718b4d2884ab971287",
+          "provenance_sha256": "578e8c6b28d6a82b7dba2e04429eec6706370f87ef97938985e9854a82b2bf80"
+        },
+        {
+          "path": "splits/train/part-0001.csv",
+          "provenance": "provenance/splits/train/part-0001.csv",
+          "rows": 115958,
+          "tokens": 25000145,
+          "sha256": "7ff65a953c2e04fdc2180bb694b6b607707798624afbe274b2fa1439c16b776f",
+          "provenance_sha256": "849e0f1ecb015ab1161dd42726d8765e00fd0b07c8b1880b036bf1fc4761f836"
+        },
+        {
+          "path": "splits/train/part-0002.csv",
+          "provenance": "provenance/splits/train/part-0002.csv",
+          "rows": 115838,
+          "tokens": 25000059,
+          "sha256": "aed9b098b21068cb365b8585a3ddfce3901ab150efa7a91653ce5634824a7b94",
+          "provenance_sha256": "7afa162b9c0dd3b11f66d659d687c7d7f23e920dc8485bdc9b8622ccc91d6d02"
+        },
+        {
+          "path": "splits/train/part-0003.csv",
+          "provenance": "provenance/splits/train/part-0003.csv",
+          "rows": 116058,
+          "tokens": 25000066,
+          "sha256": "384cb6f2fef2da6d5e9ae52cca0f8182de184154a8ce870bf213e61a831fe0bf",
+          "provenance_sha256": "ca2328ebeb5d5fa04308eea362c807cb2334f11d6cc9ac513be8679a352ccf44"
+        },
+        {
+          "path": "splits/train/part-0004.csv",
+          "provenance": "provenance/splits/train/part-0004.csv",
+          "rows": 114825,
+          "tokens": 25000053,
+          "sha256": "a24644d1992a0de6127a2169f74e79c4443944c6add161ca940cf7ea9716bf21",
+          "provenance_sha256": "7beb3dd4a20a8db4ac2965ffba1e98afd937cc421c7b7332dbce9f547232ff01"
+        },
+        {
+          "path": "splits/train/part-0005.csv",
+          "provenance": "provenance/splits/train/part-0005.csv",
+          "rows": 114795,
+          "tokens": 25000167,
+          "sha256": "a15d606602706bb193e1858acd23b15401c76c05b3be7a5beec98d5c29a8d13b",
+          "provenance_sha256": "93e6ccb04bd5641acbd1115d091b7e3112d87145a22abd4739d8c46dc44c33ab"
+        },
+        {
+          "path": "splits/train/part-0006.csv",
+          "provenance": "provenance/splits/train/part-0006.csv",
+          "rows": 115966,
+          "tokens": 25000090,
+          "sha256": "ba5fc365d323ebdc8c0872b88f71cba29912c4221e2468d30b41da0ecc6c5db8",
+          "provenance_sha256": "bb75b8a37cff082b1bf40cfa22bb9878a808dd2398f80c4217b014be890ca296"
+        },
+        {
+          "path": "splits/train/part-0007.csv",
+          "provenance": "provenance/splits/train/part-0007.csv",
+          "rows": 115071,
+          "tokens": 25000087,
+          "sha256": "cbeef0b0d770a0e93bf9159da0f786c16ef9580682d82c6949143b2001a0cc35",
+          "provenance_sha256": "e188fd3d7923f0c5b02060717a89acb54341e81da7172db3cabc0bf67dae370f"
+        },
+        {
+          "path": "splits/train/part-0008.csv",
+          "provenance": "provenance/splits/train/part-0008.csv",
+          "rows": 113262,
+          "tokens": 25000033,
+          "sha256": "0ad0720b7165b3bd7c1661d5de86b697aaf1b5db5abf1c1d58b6b1d834425a12",
+          "provenance_sha256": "bf2850ec51bac54fcd751d002b7a49d9e1c715190c492e2772b75c5496b0b034"
+        },
+        {
+          "path": "splits/train/part-0009.csv",
+          "provenance": "provenance/splits/train/part-0009.csv",
+          "rows": 115430,
+          "tokens": 25000157,
+          "sha256": "b198094fd6d8a7e8f02a19222821fee45f10a1181fad5db4c8bd2c2ec31c01d2",
+          "provenance_sha256": "b3a3f9d20271b84f6dbfab78601db8cde1dfbcd803cf693d6de68fc426b930e0"
+        },
+        {
+          "path": "splits/train/part-0010.csv",
+          "provenance": "provenance/splits/train/part-0010.csv",
+          "rows": 115424,
+          "tokens": 25000010,
+          "sha256": "3770b27a5ed4cf2429fdfc1df77d1d4b6da26194aa6d0290021570dc9bd048ef",
+          "provenance_sha256": "ea895b268cddd65a94bf52a69f9165b9f4800a86a1ebbc437377e7dcb586a75e"
+        },
+        {
+          "path": "splits/train/part-0011.csv",
+          "provenance": "provenance/splits/train/part-0011.csv",
+          "rows": 114824,
+          "tokens": 25000083,
+          "sha256": "74f91fb6b859543f83d1b2812be6d675e8b1f9841d633d75604f2c3a106c14ab",
+          "provenance_sha256": "3a0c3660a093474c7207015682a3acfb44b28e01e294c8938b4e68cfb019978e"
+        },
+        {
+          "path": "splits/train/part-0012.csv",
+          "provenance": "provenance/splits/train/part-0012.csv",
+          "rows": 114705,
+          "tokens": 25000046,
+          "sha256": "c62b0f6ea126503718c90fafeee419261a13ba9ceec127b1ed1b4ccae3d3ce45",
+          "provenance_sha256": "b337ee3faf0976eafad6ceae697d4f9ac33eb6c405064875b4db0fbcc84517a8"
+        },
+        {
+          "path": "splits/train/part-0013.csv",
+          "provenance": "provenance/splits/train/part-0013.csv",
+          "rows": 115086,
+          "tokens": 25000015,
+          "sha256": "862f17200547b348db40c8ee5d38d76a593e9521a4e58db398053739ee21811c",
+          "provenance_sha256": "13f67bd74f288ae2933fe98cfac6bf0672a998b2267adab99b1ebdc1846a8936"
+        },
+        {
+          "path": "splits/train/part-0014.csv",
+          "provenance": "provenance/splits/train/part-0014.csv",
+          "rows": 115523,
+          "tokens": 25000097,
+          "sha256": "0a5ba7cc2f3fb8d36aae43fd52b754ed0cd1a3bf6275709f43b38f0178fa8145",
+          "provenance_sha256": "6978f0c1b8e51ffaade9fa47b167d009e34820b7bee7c026317ed03a52484a23"
+        },
+        {
+          "path": "splits/train/part-0015.csv",
+          "provenance": "provenance/splits/train/part-0015.csv",
+          "rows": 115432,
+          "tokens": 25000141,
+          "sha256": "baa7593bfb82a4c60108f377a4cc5331fc62fc7373049d94e0ad2e5b8a069df2",
+          "provenance_sha256": "332a356dfe1efee2ba35968471fac3c606e027e5bf927bf8b63f533e50fb0b37"
+        },
+        {
+          "path": "splits/train/part-0016.csv",
+          "provenance": "provenance/splits/train/part-0016.csv",
+          "rows": 115920,
+          "tokens": 25000146,
+          "sha256": "65a609750d9bd87c8ad381325f5d0064bcedfcaf0a43f51f40d142f4f34e6ba5",
+          "provenance_sha256": "716f24292e3dfbf9f39e87b391f0f3e1302ea3ab9f8925a30da942a9ab79cd5a"
+        },
+        {
+          "path": "splits/train/part-0017.csv",
+          "provenance": "provenance/splits/train/part-0017.csv",
+          "rows": 115825,
+          "tokens": 25000147,
+          "sha256": "f42ee8e65d779292a84558150fe4a720405b180b5b1155c8f59bc624d75bff11",
+          "provenance_sha256": "e0baa693cbcf32bf10915bc2622615a6073ebc0b0795a49a00ce94299c247551"
+        },
+        {
+          "path": "splits/train/part-0018.csv",
+          "provenance": "provenance/splits/train/part-0018.csv",
+          "rows": 115538,
+          "tokens": 25000246,
+          "sha256": "d8811e4ea280ed75d2d98547d1ed791156400b03005f5e9dc9503f2f3fcc6844",
+          "provenance_sha256": "4d93a2f637d22e28d72ecb5a9d2e3e29e8d22745441319a78bd89a4a1b077192"
+        },
+        {
+          "path": "splits/train/part-0019.csv",
+          "provenance": "provenance/splits/train/part-0019.csv",
+          "rows": 115104,
+          "tokens": 25000163,
+          "sha256": "3fb5ce292f24c1691bbdce6563737e900e1956ff8261266390506fd5bb8cf824",
+          "provenance_sha256": "a3cd26ec89d43fbab7a34502d62876137122ff6317b00f48769208f9830057a9"
+        },
+        {
+          "path": "splits/train/part-0020.csv",
+          "provenance": "provenance/splits/train/part-0020.csv",
+          "rows": 115815,
+          "tokens": 25000152,
+          "sha256": "71797b568f928b8ec3db1062b0a721b6bcd18d95971372e74b65d9e52f0a8881",
+          "provenance_sha256": "0961d3de0284d82bed27c38b1473bdbd0b9afed469a251f1dc5226d2f9c127d1"
+        },
+        {
+          "path": "splits/train/part-0021.csv",
+          "provenance": "provenance/splits/train/part-0021.csv",
+          "rows": 115558,
+          "tokens": 25000114,
+          "sha256": "87c71e8fbe77525f47d7d9f076dae7b42e40d44aa16f0f731ae20359b0b57627",
+          "provenance_sha256": "28c7c45ce2369c9e429eccee71f4d5f1e0a5243857da82b49075977c51d92fc3"
+        },
+        {
+          "path": "splits/train/part-0022.csv",
+          "provenance": "provenance/splits/train/part-0022.csv",
+          "rows": 116067,
+          "tokens": 25000106,
+          "sha256": "0e65159cf768e35a56a984027b17b4a8c2eacbab9e4d8ee8810fa6f7e22074b9",
+          "provenance_sha256": "df9720f875164eeb868466ace1ed8daee5ffaa7f4a42c794b8905789bba7805c"
+        },
+        {
+          "path": "splits/train/part-0023.csv",
+          "provenance": "provenance/splits/train/part-0023.csv",
+          "rows": 115460,
+          "tokens": 25000021,
+          "sha256": "80956b8782831a70318929aa773f0081788fbf77302cb7a6ff735a3485a7935c",
+          "provenance_sha256": "48d1c68a8d8b55f222f15475db8ded987ffa38c11b4dcd906bd6be08854a71bd"
+        },
+        {
+          "path": "splits/train/part-0024.csv",
+          "provenance": "provenance/splits/train/part-0024.csv",
+          "rows": 115587,
+          "tokens": 25000130,
+          "sha256": "c8174916774fe76a1ca4d100c7fa3b3a9e7754eb6b1fad97a3d3ffa192f18ceb",
+          "provenance_sha256": "f0902c1b5ef2d2511810dbd890868090936dee55b50c0c6f712dc406c7e0a629"
+        },
+        {
+          "path": "splits/train/part-0025.csv",
+          "provenance": "provenance/splits/train/part-0025.csv",
+          "rows": 114479,
+          "tokens": 25000127,
+          "sha256": "65d5c853c16fc0b3670275953cb620427c07dc3e79d2d72c55662896adf23a35",
+          "provenance_sha256": "17e69b0d417e897c9cda4c3755fcde612bdd2a87e46e08380a6b4650256c28bf"
+        },
+        {
+          "path": "splits/train/part-0026.csv",
+          "provenance": "provenance/splits/train/part-0026.csv",
+          "rows": 115215,
+          "tokens": 25000076,
+          "sha256": "38ba5f9816f94a3372aeb1b3195487890572333382dc9498c923982d59d15cd7",
+          "provenance_sha256": "a446989d0fe6fa521af4bfcb2d8833112674c2189671ddf5f6b58dd6824f9fc9"
+        },
+        {
+          "path": "splits/train/part-0027.csv",
+          "provenance": "provenance/splits/train/part-0027.csv",
+          "rows": 115426,
+          "tokens": 25000085,
+          "sha256": "92728ef2e64a84f046342e9c88f36e9ffcd0ccb7baed04b60e2ce05491ff36d9",
+          "provenance_sha256": "0fed7aa39835b61fe79084a3c9b74f72e29a19ab06575572d8f002c2cd123095"
+        },
+        {
+          "path": "splits/train/part-0028.csv",
+          "provenance": "provenance/splits/train/part-0028.csv",
+          "rows": 57,
+          "tokens": 12823,
+          "sha256": "31f58bd61cb8d9eff5c00041ae7509f49ba161b6f5fdaa15e160ab86e195914c",
+          "provenance_sha256": "559e72ec0423bb9d830499a0a4e5d4fb1d2ee89643c888a53138158136973ad7"
+        }
+      ],
+      "row_percentage": 69.99992841445169,
+      "token_percentage": 70.0015765
+    },
+    "validation": {
+      "rows": 691498,
+      "tokens": 150001015,
+      "labels": {
+        "Criminal Law": {
+          "rows": 167975,
+          "tokens": 37497213
+        },
+        "Family Law": {
+          "rows": 168300,
+          "tokens": 37501897
+        },
+        "None": {
+          "rows": 173462,
+          "tokens": 37502182
+        },
+        "Both": {
+          "rows": 181761,
+          "tokens": 37499723
+        }
+      },
+      "files": [
+        {
+          "path": "splits/validation/part-0000.csv",
+          "provenance": "provenance/splits/validation/part-0000.csv",
+          "rows": 113311,
+          "tokens": 25000126,
+          "sha256": "c07bf2508d2f47e0baa940696ade5b852cbdd0bee50cce206783492aab63a407",
+          "provenance_sha256": "7163b1bd5c68a253f3c5bd9c680dc4675cd36615b656ea1eb7867f45ca479465"
+        },
+        {
+          "path": "splits/validation/part-0001.csv",
+          "provenance": "provenance/splits/validation/part-0001.csv",
+          "rows": 116370,
+          "tokens": 25000237,
+          "sha256": "ec90f9c7836bc449072152eec64c5ec1f9eb150858b5d633a9eb1a31359e363b",
+          "provenance_sha256": "d7f303ad083facc8fca2f008ea4c13b6b3e4571f023d152cc5b875be18deb252"
+        },
+        {
+          "path": "splits/validation/part-0002.csv",
+          "provenance": "provenance/splits/validation/part-0002.csv",
+          "rows": 116315,
+          "tokens": 25000131,
+          "sha256": "2af740713f94b28a925b06d59e2472dee751dbb913efd5f24e58c1871e158dc5",
+          "provenance_sha256": "36a91ceff04a4ac57cfc7ca3f5e5a0358539268f772c942bf6974a1acaec1f79"
+        },
+        {
+          "path": "splits/validation/part-0003.csv",
+          "provenance": "provenance/splits/validation/part-0003.csv",
+          "rows": 115024,
+          "tokens": 25000129,
+          "sha256": "e4e8eea42779de2577daec74611e67fdbbbfb5017e6bcf22d83dbceeee0fda49",
+          "provenance_sha256": "292272540d96f59cae55353762419f4304a250dbfe25bf86f5af311e27c38985"
+        },
+        {
+          "path": "splits/validation/part-0004.csv",
+          "provenance": "provenance/splits/validation/part-0004.csv",
+          "rows": 115023,
+          "tokens": 25000140,
+          "sha256": "5792fa55aea86beb6233d1338d2a059e466e7b1249ed89c3588f7f66602f7c36",
+          "provenance_sha256": "0aa4d1638a15b78e2ec60bbd91fd9940808a257fb602615b16bf3d7bdc03784e"
+        },
+        {
+          "path": "splits/validation/part-0005.csv",
+          "provenance": "provenance/splits/validation/part-0005.csv",
+          "rows": 115454,
+          "tokens": 25000058,
+          "sha256": "d201bd76cd02ad8336319b171c7da66be6c80be896303dca49ffdab91b6ba49c",
+          "provenance_sha256": "beece10deb6752ac987b62513e7238bead4f6e9742f1531775cfc0735223464f"
+        },
+        {
+          "path": "splits/validation/part-0006.csv",
+          "provenance": "provenance/splits/validation/part-0006.csv",
+          "rows": 1,
+          "tokens": 194,
+          "sha256": "66cbcf366787dd686ba37c28e0e255ed78cc7a44017a4546261ed8c924860024",
+          "provenance_sha256": "94212a9f6bc7c0859672474d90fdfc0285590d852336edfcd2d4b1a13a28c6a8"
+        }
+      ],
+      "row_percentage": 15.000382874220504,
+      "token_percentage": 15.0001015
+    },
+    "test": {
+      "rows": 691466,
+      "tokens": 149983220,
+      "labels": {
+        "Criminal Law": {
+          "rows": 167979,
+          "tokens": 37509690
+        },
+        "Family Law": {
+          "rows": 168150,
+          "tokens": 37503518
+        },
+        "None": {
+          "rows": 173567,
+          "tokens": 37480680
+        },
+        "Both": {
+          "rows": 181770,
+          "tokens": 37489332
+        }
+      },
+      "files": [
+        {
+          "path": "splits/test/part-0000.csv",
+          "provenance": "provenance/splits/test/part-0000.csv",
+          "rows": 114591,
+          "tokens": 25000241,
+          "sha256": "86f5f9115a7c5345b305b6a6c794c64db4958987edfd18e73a0d112a87f7342f",
+          "provenance_sha256": "14663ef40abc082b4b17ae73534c8dc2ab7b59dc1c18f9a69c3213a109de9e50"
+        },
+        {
+          "path": "splits/test/part-0001.csv",
+          "provenance": "provenance/splits/test/part-0001.csv",
+          "rows": 116653,
+          "tokens": 25000131,
+          "sha256": "aa77d871504b0800d66c81882b0ce8690b5623cb0678a5698a72b8d658120ed9",
+          "provenance_sha256": "99b60b6b468abb84fc65bfcedbc1c775854b835f2c13e0ca0c9355e499f002ea"
+        },
+        {
+          "path": "splits/test/part-0002.csv",
+          "provenance": "provenance/splits/test/part-0002.csv",
+          "rows": 115479,
+          "tokens": 25000143,
+          "sha256": "0d7a73532ac2c569d7cf0d1eaa7885fcba1bcc9efef33d6f9f26531c4964721c",
+          "provenance_sha256": "24865fb88d1a7fcae984ae2424ee9fa4068bf002f1ff9c472491905e6ef12ac3"
+        },
+        {
+          "path": "splits/test/part-0003.csv",
+          "provenance": "provenance/splits/test/part-0003.csv",
+          "rows": 114335,
+          "tokens": 25000070,
+          "sha256": "8a55f8020e66ce545d4b82c7b6c77a055a84f54c2a2d9b937360c849467f2fdd",
+          "provenance_sha256": "fb670c075b38503eb2f688832895ae0c2cafadf68c02a98d7a8bcc4c6e477ad8"
+        },
+        {
+          "path": "splits/test/part-0004.csv",
+          "provenance": "provenance/splits/test/part-0004.csv",
+          "rows": 114812,
+          "tokens": 25000050,
+          "sha256": "62dc0ccfb1cf98c74fc25fd9ece923cafd9a09442c0e98236f37f04519233ae6",
+          "provenance_sha256": "5f61275f118db61451ccd9ba93b1f2fe72e0a14c6e61858bf1635f3ca5168b64"
+        },
+        {
+          "path": "splits/test/part-0005.csv",
+          "provenance": "provenance/splits/test/part-0005.csv",
+          "rows": 115596,
+          "tokens": 24982585,
+          "sha256": "0d064714812c0c26ca0b108009f804201db6cd8e7d6428529e522c729050bad4",
+          "provenance_sha256": "003c938dccab4e67d183cd3be12d27efc3286c99fc46e5a57349381638ebeb3e"
+        }
+      ],
+      "row_percentage": 14.999688711327806,
+      "token_percentage": 14.998322
+    }
+  },
+  "validation": {
+    "total_rows": 4609869,
+    "total_tokens": 1000000000,
+    "source_documents": 759217,
+    "cross_split_source_documents": 0,
+    "duplicate_prompts": 0,
+    "output_csvs_reread": true
+  },
+  "usage": "Train using splits/train only, tune using splits/validation, evaluate once using splits/test. Original batches and mixed files contain all examples and must not be added to the training split. Preserve None as a string label (pandas: keep_default_na=False)."
+}

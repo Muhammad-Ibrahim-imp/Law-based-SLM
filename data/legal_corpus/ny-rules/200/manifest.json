@@ -1,0 +1,85 @@
+{
+  "publisher": "New York Courts",
+  "retrieved_at_utc": "2026-12-05T11:08:23Z",
+  "retrieval_method": "Full rendered text captured with web search/open extraction from the official Part 200 page. Direct HTTPS retrieval from the workstation hit the official site's Cloudflare JavaScript/cookie challenge; no challenge bypass attempted.",
+  "page_url": "https://www.nycourts.gov/rules/part-200-uniform-rules-courts-exercising-criminal-jurisdiction",
+  "file": "22NYCRR-Part-200.txt",
+  "sha256": "47c2366478d3836d8fc93b3e32bf9363879db4ba7fa0cc200c076859ed487fed",
+  "bytes": 41447,
+  "capture_type": "Complete text rendering of official Part 200 page, extracted line-by-line from the search/browser tool; not raw HTML or PDF.",
+  "rights_and_access": "Public official legal text. Bulk reuse/robots policy not confirmed. Direct HTTP retrieval was blocked by Cloudflare challenge; no bypass.",
+  "completeness": "All text from the official page's 268 extracted lines was captured. Current page renders sections 200.1-200.16, 200.20-200.26, 200.27, 200.28-200.40. It does not render 200.17-200.19. Reserved labels: 200.27 (duplicate with active .27 below), 200.28-.29, 200.34-.39. The current page also repeats active 200.27 after a [Reserved] label; active section retained for chunking, both preserved in capture.",
+  "effective_date_notes": [
+    {
+      "sections": [
+        "200.4"
+      ],
+      "amendment": "Amended Dec. 20, 2019; effective Jan. 1, 2020.",
+      "source": "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/AO%20389-2019%20Amendment%20to%2022%20NYCRR%20Part%20200.4.pdf"
+    },
+    {
+      "sections": [
+        "200.16",
+        "200.27"
+      ],
+      "amendment": "Added Nov. 6, 2017, effective Jan. 1, 2018; amended Dec. 20, 2019, effective Jan. 1, 2020.",
+      "sources": [
+        "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/AO-291-17.pdf",
+        "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/AO-393-19.pdf",
+        "https://www.nycourts.gov/rules/rules-amendments-archive"
+      ]
+    },
+    {
+      "sections": [
+        "200.25",
+        "200.26"
+      ],
+      "amendment": "The official 2003 annual report says current 200.25 was added effective Mar. 7, 2003. The amendments archive reports 200.25 revised and 200.26 added Aug. 1, 2005, without effective dates. The official 2005 annual report says 200.26 was added effective Mar. 25, 2005; the official order PDF adds a new section numbered 200.25 effective immediately. These numbering/effective-date records conflict, so no single latest effective date is assigned here.",
+      "sources": [
+        "https://www.nycourts.gov/rules/rules-amendments-archive",
+        "https://www.nycourts.gov/legacyPDFS/reports/annual/2003AnnualReport.pdf#page=87",
+        "https://www.nycourts.gov/legacyPDFS/reports/annual/2005AnnualReport.pdf#page=52",
+        "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/200-25_amend.pdf"
+      ]
+    },
+    {
+      "sections": [
+        "200.9-a"
+      ],
+      "amendment": "Provisional rule effective July 8, 2025 under AO/163/25; revised under AO/295/25, dated Nov. 17, 2025. AO/295/25 and the Dec. 10, 2025 NYS Register notice both expressly state effective Jan. 5, 2026; the amendments index says Jan. 6, 2026. The corpus follows the order and Register; index discrepancy recorded.",
+      "sources": [
+        "https://www.nycourts.gov/legacypdfs/press/pdfs/AdministrativeOrder-CAJ-163-2025-CPLSection182-ElectronicAppearances-070725.pdf",
+        "https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-A.O.295.25.pdf",
+        "https://www.nycourts.gov/rules/rules-amendments"
+      ]
+    }
+  ],
+  "caveats": [
+    "The page capture contains visible rendering defects. Section 200.26 was repaired only against the official signed order; §200.16/.27 apostrophes were repaired against AO/393/19. Section 200.23 misspellings remain source-verbatim; §200.25 is quarantined due an unresolved 1..20 citation.",
+    "The current page is primary for displayed text; amendment archive and linked orders supply amendment history. No effective date is inferred where sources provide only action dates."
+  ],
+  "text_reconciliation": [
+    {
+      "section": "200.26",
+      "finding": "All subdivisions (a)-(i) in the captured section match the official signed order text after renumbering the order's §200.25 to current §200.26. Corrected only damaged captured glyphs in CPL references and County Law citation; no substantive mismatch found.",
+      "source": "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/200-25_amend.pdf"
+    },
+    {
+      "sections": [
+        "200.16",
+        "200.27"
+      ],
+      "finding": "Replaced captured prosecutor equals artifact with apostrophe; AO/393/19 final text supports the spelling. Source capture remains unchanged.",
+      "source": "https://www.nycourts.gov/LegacyPDFS/rules/trialcourts/AO-393-19.pdf"
+    },
+    {
+      "section": "200.23",
+      "finding": "Current official page renders defendent and diposition; these are retained source-verbatim without normalization."
+    },
+    {
+      "section": "200.25",
+      "finding": "Current official page and standalone section page render 1..20; no signed amendment text was found to resolve the apparent citation defect. Section quarantined and omitted from pending chunks.",
+      "source": "https://www.nycourts.gov/rules/rule/section-20025-procedure-accepting-guilty-pleas-mail-new-york-city-criminal-court"
+    }
+  ]
+}

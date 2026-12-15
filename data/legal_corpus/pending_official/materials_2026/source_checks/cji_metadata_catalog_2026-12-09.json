@@ -1,0 +1,1039 @@
+{
+  "snapshot_date": "2026-12-09",
+  "scope": "Metadata only: court-listed CJI2d Penal Law article indexes, current and former VTL charge links, and Model Colloquy titles/official PDF URLs. No instruction or colloquy body retained.",
+  "official_portal": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+  "metadata_only": true,
+  "gold_full_text_hit": false,
+  "rights": {
+    "express_reuse_license_found": false,
+    "status": "No explicit reuse license located; copyright/reuse remains unresolved. Metadata catalog only; no body downloaded or retained.",
+    "official_copyright_guidance": "https://www.nycourts.gov/office-legal-information/library-services",
+    "official_current_publication_note": "The Unified Court System describes its internet edition as the current and official CJI2d/Model Colloquies publication.",
+    "robots_access_note": "Direct local HTTPS requests to nycourts.gov previously returned HTTP 403; current direct Python request also returned HTTP 403. Index and link metadata were checked through web search/open of public official pages."
+  },
+  "counts": {
+    "penal_law_article_index_pages_verified": 50,
+    "vtl_current_charge_pdf_links_verified": 26,
+    "vtl_former_dwi_pdf_links_verified": 3,
+    "model_colloquy_pdf_links_verified": 28,
+    "verified_metadata_records": 107,
+    "unresolved_metadata_records": 0,
+    "retired_or_historic_records": 4
+  },
+  "records": [
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 20 — Criminal Liability of Corporations",
+      "statute": "Penal Law art. 20",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-20",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 20"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 100 — Criminal Solicitation",
+      "statute": "Penal Law art. 100",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-100",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 100"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 105 — Conspiracy",
+      "statute": "Penal Law art. 105",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-105",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 105"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 110 — Attempt to Commit a Crime",
+      "statute": "Penal Law art. 110",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-110",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 110"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 115 — Criminal Facilitation",
+      "statute": "Penal Law art. 115",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-115",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 115"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 120 — Assault and Related Offenses",
+      "statute": "Penal Law art. 120",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-120",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 120"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 121 — Strangulation",
+      "statute": "Penal Law art. 121",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-121",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 121"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 125 — Homicide",
+      "statute": "Penal Law art. 125",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-125",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 125"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 130 — Sex Offenses, pre-September 1, 2024",
+      "statute": "Penal Law art. 130 (former charges)",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-130-pre",
+      "current_or_historic": "historic_pre_2024",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 130 (former charges)"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 130 — Sex Offenses, current charges",
+      "statute": "Penal Law art. 130",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-130",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 130"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 135 — Kidnapping and Coercion",
+      "statute": "Penal Law art. 135",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-135",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 135"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 140 — Criminal Trespass and Burglary",
+      "statute": "Penal Law art. 140",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-140",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 140"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 145 — Criminal Mischief",
+      "statute": "Penal Law art. 145",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-145",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 145"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 150 — Arson",
+      "statute": "Penal Law art. 150",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-150",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 150"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 155 — Larceny",
+      "statute": "Penal Law art. 155",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-155",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 155"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 156 — Computer Offenses",
+      "statute": "Penal Law art. 156",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-156",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 156"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 158 — Welfare Fraud",
+      "statute": "Penal Law art. 158",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-158",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 158"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 160 — Robbery",
+      "statute": "Penal Law art. 160",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-160",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 160"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 165 — Offenses Relating to Theft",
+      "statute": "Penal Law art. 165",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-165",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 165"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 170 — Forgery and Related Offenses",
+      "statute": "Penal Law art. 170",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-170",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 170"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 175 — False Written Statements",
+      "statute": "Penal Law art. 175",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-175",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 175"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 176 — Insurance Fraud",
+      "statute": "Penal Law art. 176",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-176",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 176"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 177 — Health Care Fraud",
+      "statute": "Penal Law art. 177",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-177",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 177"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 178 — Criminal Diversion of Prescription Medications",
+      "statute": "Penal Law art. 178",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-178",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 178"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 180 — Bribery Not Involving Public Servants",
+      "statute": "Penal Law art. 180",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-180",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 180"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 187 — Residential Mortgage Fraud",
+      "statute": "Penal Law art. 187",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-187",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 187"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 190 — Other Frauds",
+      "statute": "Penal Law art. 190",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-190",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 190"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 195 — Official Misconduct and Obstruction of Public Servants",
+      "statute": "Penal Law art. 195",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-195",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 195"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 200 — Bribery Involving Public Servants",
+      "statute": "Penal Law art. 200",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-200",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 200"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 205 — Escape and Related Offenses",
+      "statute": "Penal Law art. 205",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-205",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 205"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 210 — Perjury and Related Offenses",
+      "statute": "Penal Law art. 210",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-210",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 210"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 215 — Other Judicial Offenses",
+      "statute": "Penal Law art. 215",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-215",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 215"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 220 — Controlled Substances",
+      "statute": "Penal Law art. 220",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-220",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 220"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 222 — Cannabis",
+      "statute": "Penal Law art. 222",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-222",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 222"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 225 — Gambling Offenses",
+      "statute": "Penal Law art. 225",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-225",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 225"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 230 — Prostitution Offenses",
+      "statute": "Penal Law art. 230",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-230",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 230"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 235 — Obscenity",
+      "statute": "Penal Law art. 235",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-235",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 235"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 240 — Offenses Against Public Order",
+      "statute": "Penal Law art. 240",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-240",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 240"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 245 — Offenses Against Sensibilities",
+      "statute": "Penal Law art. 245",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-245",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 245"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 250 — Offenses Against the Right to Privacy",
+      "statute": "Penal Law art. 250",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-250",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 250"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 255 — Marital Relationship Offenses",
+      "statute": "Penal Law art. 255",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-255",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 255"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 260 — Offenses Relating to Children, Disabled Persons, and Vulnerable Elderly Persons",
+      "statute": "Penal Law art. 260",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-260",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 260"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 263 — Sexual Performance by a Child",
+      "statute": "Penal Law art. 263",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-263",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 263"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 265 — Firearms and Other Dangerous Weapons",
+      "statute": "Penal Law art. 265",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-265",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 265"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 270 — Public Safety Offenses",
+      "statute": "Penal Law art. 270",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-270",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 270"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 460 — Enterprise Corruption",
+      "statute": "Penal Law art. 460",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-460",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 460"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 470 — Money Laundering",
+      "statute": "Penal Law art. 470",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-470",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 470"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 485 — Hate Crimes",
+      "statute": "Penal Law art. 485",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-485",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 485"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 490 — Terrorism",
+      "statute": "Penal Law art. 490",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-490",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 490"
+    },
+    {
+      "kind": "penal_law_article_index",
+      "title": "Penal Law Article 496 — Corrupting the Government",
+      "statute": "Penal Law art. 496",
+      "url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-496",
+      "current_or_historic": "current_index",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "CJI2d[NY] Penal Law art. 496"
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Unlicensed Operation of a Motor Vehicle",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 509(1)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_509/VTL-509(1).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated Unlicensed Operation 3",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 511(1)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_511/511-1-a.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated Unlicensed Operation 2 — Prior Conviction",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 511(2)(a)(i)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_511/511-2-a-i.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated Unlicensed Operation 2 — Refusal or DWI Suspension",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 511(2)(a)(ii)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_511/511-2-a-ii.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated Unlicensed Operation 1 — DWI",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 511(3)(a)(i)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_511/511-3-a-i..pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated Unlicensed Operation 1 — Ten or More Suspensions",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 511(3)(a)(ii)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_511/511-3-a-ii.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Leaving Scene — Property Damage",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 600(1)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_600/VTL-600-1.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Leaving Scene — Personal Injury",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 600(2)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_600/VTL-600-2a-injury.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Leaving Scene — Serious Physical Injury",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 600(2)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_600/VTL-600-2a-spi.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Leaving Scene — Death",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 600(2)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_600/VTL-600-2a-death.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Driving While Ability Impaired by Alcohol",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(1)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(1).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Driving While Intoxicated Per Se",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(2)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated DWI Per Se",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(2-a)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2-a)(a).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated DWI with Child Passenger — .08",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(2-a)(b)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2-a)(b)-.08.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated DWI with Child Passenger — Intoxicated",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(2-a)(b)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2-a)(b)-intox.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated DWI with Child Passenger — Drugs",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(2-a)(b)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2-a)(b)-drugs.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Aggravated DWI with Child Passenger — Combined Alcohol and Drugs",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(2-a)(b)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2-a)(b)-combo.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Driving While Intoxicated",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(3)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(3).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Driving While Ability Impaired by Drugs",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(4)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(4).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Driving While Ability Impaired by Combined Influence",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1192(4-a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(4-a).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Interlock Device Bypassed",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1198(7)(b)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1198/VTL%201198((7)(b).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Circumvention of Interlock Device — Request, Solicit, or Allow Another to Blow",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1198(9)(a)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1198/VTL%201198(9)(a).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Circumvention of Interlock Device — Blow into Another's Device",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1198(9)(b)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1198/VTL%201198(9)(b).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Circumvention of Interlock Device — Tamper or Circumvent",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1198(9)(c)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1198/VTL%201198(9)(c).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Operate Without Interlock Device",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1198(9)(d)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1198/VTL%201198(9)(d).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Reckless Driving",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law § 1212",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1212/1212.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Former Driving While Ability Impaired by Alcohol",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law former § 1192(1)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192pre2003/1192(1).pdf",
+      "current_or_historic": "historic_before_2003-07-01",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Former Driving While Intoxicated Per Se",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law former § 1192(2)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192pre2003/1192(2).pdf",
+      "current_or_historic": "historic_before_2003-07-01",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "vtl_charge_pdf",
+      "title": "Former Driving While Intoxicated",
+      "citation": "CJI2d[NY] Vehicle & Traffic Law former § 1192(3)",
+      "url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192pre2003/1192(3).pdf",
+      "current_or_historic": "historic_before_2003-07-01",
+      "metadata_status": "verified_official_link",
+      "body_stored": false
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Defendant’s Right to be Present (Parker Warning)",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Admonition-Parker.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Defendant’s Right to be Present (Parker Warning)"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Witness Tampering",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Admonition-Witness%20Tampering.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Witness Tampering"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Arraignment for Sentence on a Domestic Violence Misdemeanor",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Arraignment%20for%20Sentence%20on%20DV%20NOTICE.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Arraignment for Sentence on a Domestic Violence Misdemeanor"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Felony Complaint Arraignment",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Arraignment-Felony-Complaint.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Felony Complaint Arraignment"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Fugitive Arraignment",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Arraignment-Fugitive.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Fugitive Arraignment"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Arraignment of Defendant on Predicate Felony Statement",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Arraignment-Predicate%20Statement.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Arraignment of Defendant on Predicate Felony Statement"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Special Information Charging Previous Conviction",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Arraignment-Special_Information.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Special Information Charging Previous Conviction"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Violation of Probation",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Arraignment-Violation_of_Probation.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Violation of Probation"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Reasons for a Securing Order",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Reasons_for_Securing_Order.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Reasons for a Securing Order"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Inquiry on Ready for Trial Statement",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Inquiry_on_Readiness.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Inquiry on Ready for Trial Statement"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Plea of Guilty",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Plea_of_Guilty.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Plea of Guilty"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Plea of Guilty (Abbreviated for Non-Felony)",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Plea%20of%20Guilty%20Abbreaviated%20for%20Non-felony.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Plea of Guilty (Abbreviated for Non-Felony)"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Plea of Not Responsible by Reason of Mental Disease or Defect",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Plea_of_Not_%20Responsible.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Plea of Not Responsible by Reason of Mental Disease or Defect"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Alford Plea",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Plea-Alford.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Alford Plea"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Voir Dire Suggested Questions",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Voir%20Dire%20QUESTIONS.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Voir Dire Suggested Questions"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Defendant’s Presence and Conduct at Hearing or Trial",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Defendant_Presence-Conduct.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Defendant’s Presence and Conduct at Hearing or Trial"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Defendant’s Right to Testify at Trial",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Defendant_Right_to_Testify.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Defendant’s Right to Testify at Trial"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Responding to Jury Note",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/JURY_NOTE.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Responding to Jury Note"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Taking a Partial Verdict",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Taking%20Partial_Verdict.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Taking a Partial Verdict"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Taking of a Verdict",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Taking%20of%20Verdict.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Taking of a Verdict"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Conflict of Interest (Joint Representation of Defendants)",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver_of_Conflict.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Conflict of Interest (Joint Representation of Defendants)"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Conflict of Interest (Counsel Charged with a Crime)",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver_of_Conflict_with_Indicted_Counsel.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Conflict of Interest (Counsel Charged with a Crime)"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Counsel",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver_of_Counsel.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Counsel"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Discovery",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver_of_Discovery.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Discovery"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Indictment (Superior Court Information)",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver%20of%20Indictment%20(SCI).pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Indictment (Superior Court Information)"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Presence at Voir Dire (Antommarchi Waiver)",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Antommachi-Waiver_Presence_at_Voir_Dire.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Presence at Voir Dire (Antommarchi Waiver)"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Right to Appeal",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver_of_Right_to_Appeal.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Right to Appeal"
+    },
+    {
+      "kind": "model_colloquy_pdf",
+      "title": "Waiver of Trial by Jury",
+      "url": "https://www.nycourts.gov/judges/cji/8-Colloquies/Waiver%20of%20Jury%20Trial.pdf",
+      "current_or_historic": "current",
+      "metadata_status": "verified_official_link",
+      "body_stored": false,
+      "citation": "NY Model Colloquies, Waiver of Trial by Jury"
+    }
+  ],
+  "coverage_note": "All 50 Penal Law article index landing pages are cataloged; individual Penal Law charge-document links beneath those article pages remain unenumerated because direct local HTTPS returned HTTP 403. Current VTL charge PDFs and all Model Colloquy PDFs listed by the portal are cataloged; former pre-July 2003 VTL PDFs are separated as historic."
+}

@@ -20,3 +20,5 @@ logs/
 .vscode/
 .idea/
 .DS_Store
+/.env.production
+/production-data/

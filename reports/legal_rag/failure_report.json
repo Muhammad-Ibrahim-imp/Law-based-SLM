@@ -1,0 +1,1590 @@
+{
+  "generated_at": "2026-12-07T12:03:59.519286+00:00",
+  "failures": [
+    {
+      "state": "AL",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://alison.legislature.state.al.us/"
+    },
+    {
+      "state": "AL",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://alison.legislature.state.al.us/"
+    },
+    {
+      "state": "AL",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://alison.legislature.state.al.us/"
+    },
+    {
+      "state": "AL",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://alison.legislature.state.al.us/"
+    },
+    {
+      "state": "AK",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://akleg.gov/"
+    },
+    {
+      "state": "AK",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://akleg.gov/"
+    },
+    {
+      "state": "AK",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://akleg.gov/"
+    },
+    {
+      "state": "AK",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://akleg.gov/"
+    },
+    {
+      "state": "AZ",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.azleg.gov/"
+    },
+    {
+      "state": "AZ",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.azleg.gov/"
+    },
+    {
+      "state": "AZ",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.azleg.gov/"
+    },
+    {
+      "state": "AZ",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.azleg.gov/"
+    },
+    {
+      "state": "AR",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.arkleg.state.ar.us/"
+    },
+    {
+      "state": "AR",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.arkleg.state.ar.us/"
+    },
+    {
+      "state": "AR",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.arkleg.state.ar.us/"
+    },
+    {
+      "state": "AR",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.arkleg.state.ar.us/"
+    },
+    {
+      "state": "CA",
+      "layer": "statutes",
+      "what_tried": "Verified the official California Legislative Information codes portal via web search and attempted a direct HTTPS request; local Python network returned WinError 10013.",
+      "why_failed": "The sandbox blocked the request before source content could be fetched; reuse and bulk-access terms remain unverified.",
+      "suggested_fix": "Retry from a network-enabled environment after verifying the source's reuse terms or obtaining permission."
+    },
+    {
+      "state": "CA",
+      "layer": "rules",
+      "what_tried": "Verified the official Judicial Branch source page through web search; direct page opening was unavailable and no document fetch was attempted.",
+      "why_failed": "Reuse and bulk-access terms remain unverified, and no layer-specific collection adapter has been cleared.",
+      "suggested_fix": "Verify the terms and current document format, then implement and run a source-specific adapter."
+    },
+    {
+      "state": "CA",
+      "layer": "opinions",
+      "what_tried": "Verified the official Judicial Branch source page through web search; direct page opening was unavailable and no document fetch was attempted.",
+      "why_failed": "Reuse and bulk-access terms remain unverified, and no layer-specific collection adapter has been cleared.",
+      "suggested_fix": "Verify the terms and current document format, then implement and run a source-specific adapter."
+    },
+    {
+      "state": "CA",
+      "layer": "guides",
+      "what_tried": "Verified the official Judicial Branch source page through web search; direct page opening was unavailable and no document fetch was attempted.",
+      "why_failed": "Reuse and bulk-access terms remain unverified, and no layer-specific collection adapter has been cleared.",
+      "suggested_fix": "Verify the terms and current document format, then implement and run a source-specific adapter."
+    },
+    {
+      "state": "CO",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.colorado.gov/"
+    },
+    {
+      "state": "CO",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.colorado.gov/"
+    },
+    {
+      "state": "CO",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.colorado.gov/"
+    },
+    {
+      "state": "CO",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.colorado.gov/"
+    },
+    {
+      "state": "CT",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.cga.ct.gov/"
+    },
+    {
+      "state": "CT",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.cga.ct.gov/"
+    },
+    {
+      "state": "CT",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.cga.ct.gov/"
+    },
+    {
+      "state": "CT",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.cga.ct.gov/"
+    },
+    {
+      "state": "DE",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.delaware.gov/"
+    },
+    {
+      "state": "DE",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.delaware.gov/"
+    },
+    {
+      "state": "DE",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.delaware.gov/"
+    },
+    {
+      "state": "DE",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.delaware.gov/"
+    },
+    {
+      "state": "FL",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.fl.us/"
+    },
+    {
+      "state": "FL",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.fl.us/"
+    },
+    {
+      "state": "FL",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.fl.us/"
+    },
+    {
+      "state": "FL",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.fl.us/"
+    },
+    {
+      "state": "GA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.ga.gov/"
+    },
+    {
+      "state": "GA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.ga.gov/"
+    },
+    {
+      "state": "GA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.ga.gov/"
+    },
+    {
+      "state": "GA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.ga.gov/"
+    },
+    {
+      "state": "HI",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.hawaii.gov/"
+    },
+    {
+      "state": "HI",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.hawaii.gov/"
+    },
+    {
+      "state": "HI",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.hawaii.gov/"
+    },
+    {
+      "state": "HI",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.hawaii.gov/"
+    },
+    {
+      "state": "ID",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.idaho.gov/"
+    },
+    {
+      "state": "ID",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.idaho.gov/"
+    },
+    {
+      "state": "ID",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.idaho.gov/"
+    },
+    {
+      "state": "ID",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.idaho.gov/"
+    },
+    {
+      "state": "IL",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ilga.gov/"
+    },
+    {
+      "state": "IL",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ilga.gov/"
+    },
+    {
+      "state": "IL",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ilga.gov/"
+    },
+    {
+      "state": "IL",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ilga.gov/"
+    },
+    {
+      "state": "IN",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://iga.in.gov/"
+    },
+    {
+      "state": "IN",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://iga.in.gov/"
+    },
+    {
+      "state": "IN",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://iga.in.gov/"
+    },
+    {
+      "state": "IN",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://iga.in.gov/"
+    },
+    {
+      "state": "IA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.iowa.gov/"
+    },
+    {
+      "state": "IA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.iowa.gov/"
+    },
+    {
+      "state": "IA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.iowa.gov/"
+    },
+    {
+      "state": "IA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legis.iowa.gov/"
+    },
+    {
+      "state": "KS",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.kslegislature.org/li/"
+    },
+    {
+      "state": "KS",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.kslegislature.org/li/"
+    },
+    {
+      "state": "KS",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.kslegislature.org/li/"
+    },
+    {
+      "state": "KS",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.kslegislature.org/li/"
+    },
+    {
+      "state": "KY",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.ky.gov/"
+    },
+    {
+      "state": "KY",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.ky.gov/"
+    },
+    {
+      "state": "KY",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.ky.gov/"
+    },
+    {
+      "state": "KY",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.ky.gov/"
+    },
+    {
+      "state": "LA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legis.la.gov/legis/"
+    },
+    {
+      "state": "LA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legis.la.gov/legis/"
+    },
+    {
+      "state": "LA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legis.la.gov/legis/"
+    },
+    {
+      "state": "LA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legis.la.gov/legis/"
+    },
+    {
+      "state": "ME",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.maine.gov/"
+    },
+    {
+      "state": "ME",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.maine.gov/"
+    },
+    {
+      "state": "ME",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.maine.gov/"
+    },
+    {
+      "state": "ME",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://legislature.maine.gov/"
+    },
+    {
+      "state": "MD",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://mgaleg.maryland.gov/mgawebsite/"
+    },
+    {
+      "state": "MD",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://mgaleg.maryland.gov/mgawebsite/"
+    },
+    {
+      "state": "MD",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://mgaleg.maryland.gov/mgawebsite/"
+    },
+    {
+      "state": "MD",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://mgaleg.maryland.gov/mgawebsite/"
+    },
+    {
+      "state": "MA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.mass.gov/legis/"
+    },
+    {
+      "state": "MA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.mass.gov/legis/"
+    },
+    {
+      "state": "MA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.mass.gov/legis/"
+    },
+    {
+      "state": "MA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.mass.gov/legis/"
+    },
+    {
+      "state": "MI",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legislature.mi.gov"
+    },
+    {
+      "state": "MI",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legislature.mi.gov"
+    },
+    {
+      "state": "MI",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legislature.mi.gov"
+    },
+    {
+      "state": "MI",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legislature.mi.gov"
+    },
+    {
+      "state": "MN",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.mn.us/"
+    },
+    {
+      "state": "MN",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.mn.us/"
+    },
+    {
+      "state": "MN",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.mn.us/"
+    },
+    {
+      "state": "MN",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.mn.us/"
+    },
+    {
+      "state": "MS",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://billstatus.ls.state.ms.us/"
+    },
+    {
+      "state": "MS",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://billstatus.ls.state.ms.us/"
+    },
+    {
+      "state": "MS",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://billstatus.ls.state.ms.us/"
+    },
+    {
+      "state": "MS",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://billstatus.ls.state.ms.us/"
+    },
+    {
+      "state": "MO",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.mo.gov/government/legislative-branch/"
+    },
+    {
+      "state": "MO",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.mo.gov/government/legislative-branch/"
+    },
+    {
+      "state": "MO",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.mo.gov/government/legislative-branch/"
+    },
+    {
+      "state": "MO",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.mo.gov/government/legislative-branch/"
+    },
+    {
+      "state": "MT",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.mt.gov/"
+    },
+    {
+      "state": "MT",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.mt.gov/"
+    },
+    {
+      "state": "MT",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.mt.gov/"
+    },
+    {
+      "state": "MT",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://leg.mt.gov/"
+    },
+    {
+      "state": "NE",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://nebraskalegislature.gov/"
+    },
+    {
+      "state": "NE",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://nebraskalegislature.gov/"
+    },
+    {
+      "state": "NE",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://nebraskalegislature.gov/"
+    },
+    {
+      "state": "NE",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://nebraskalegislature.gov/"
+    },
+    {
+      "state": "NV",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.nv.us/"
+    },
+    {
+      "state": "NV",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.nv.us/"
+    },
+    {
+      "state": "NV",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.nv.us/"
+    },
+    {
+      "state": "NV",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.nv.us/"
+    },
+    {
+      "state": "NH",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.gencourt.state.nh.us/"
+    },
+    {
+      "state": "NH",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.gencourt.state.nh.us/"
+    },
+    {
+      "state": "NH",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.gencourt.state.nh.us/"
+    },
+    {
+      "state": "NH",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.gencourt.state.nh.us/"
+    },
+    {
+      "state": "NJ",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.njleg.state.nj.us/"
+    },
+    {
+      "state": "NJ",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.njleg.state.nj.us/"
+    },
+    {
+      "state": "NJ",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.njleg.state.nj.us/"
+    },
+    {
+      "state": "NJ",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.njleg.state.nj.us/"
+    },
+    {
+      "state": "NM",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.nmlegis.gov/lcs/"
+    },
+    {
+      "state": "NM",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.nmlegis.gov/lcs/"
+    },
+    {
+      "state": "NM",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.nmlegis.gov/lcs/"
+    },
+    {
+      "state": "NM",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.nmlegis.gov/lcs/"
+    },
+    {
+      "state": "NY",
+      "layer": "rules",
+      "what_tried": "Captured and SHA-256 bound the rendered official Part 200 and Part 205 pages; inventoried every displayed heading; cross-checked available amendments against official orders, the amendment archive, public-comment history, and State Register. Direct requests met a Cloudflare JavaScript/cookie challenge; no challenge bypass was attempted.",
+      "why_failed": "The rules layer is not complete statewide: Part 200 has no current-page headings for 200.17-200.19 and \u00a7 200.25 is quarantined due to an unresolved citation defect; Part 202 matrimonial sections and the Guide to New York Evidence are uncollected. Some historical Part 205 effective dates remain unknown where official archives list action dates only.",
+      "suggested_fix": "Obtain a clean official source for \u00a7 200.25 and collect the relevant Part 202 rules and evidence guide through authorized retrieval; verify effective dates from signed orders before using them as date filters."
+    },
+    {
+      "state": "NC",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ncga.state.nc.us/"
+    },
+    {
+      "state": "NC",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ncga.state.nc.us/"
+    },
+    {
+      "state": "NC",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ncga.state.nc.us/"
+    },
+    {
+      "state": "NC",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.ncga.state.nc.us/"
+    },
+    {
+      "state": "ND",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.nd.gov/"
+    },
+    {
+      "state": "ND",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.nd.gov/"
+    },
+    {
+      "state": "ND",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.nd.gov/"
+    },
+    {
+      "state": "ND",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.nd.gov/"
+    },
+    {
+      "state": "OH",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legislature.ohio.gov/"
+    },
+    {
+      "state": "OH",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legislature.ohio.gov/"
+    },
+    {
+      "state": "OH",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legislature.ohio.gov/"
+    },
+    {
+      "state": "OH",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.legislature.ohio.gov/"
+    },
+    {
+      "state": "OK",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.okhouse.gov/"
+    },
+    {
+      "state": "OK",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.okhouse.gov/"
+    },
+    {
+      "state": "OK",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.okhouse.gov/"
+    },
+    {
+      "state": "OK",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.okhouse.gov/"
+    },
+    {
+      "state": "OR",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.oregonlegislature.gov/"
+    },
+    {
+      "state": "OR",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.oregonlegislature.gov/"
+    },
+    {
+      "state": "OR",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.oregonlegislature.gov/"
+    },
+    {
+      "state": "OR",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.oregonlegislature.gov/"
+    },
+    {
+      "state": "PA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.pa.us/"
+    },
+    {
+      "state": "PA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.pa.us/"
+    },
+    {
+      "state": "PA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.pa.us/"
+    },
+    {
+      "state": "PA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.pa.us/"
+    },
+    {
+      "state": "RI",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.rilin.state.ri.us/"
+    },
+    {
+      "state": "RI",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.rilin.state.ri.us/"
+    },
+    {
+      "state": "RI",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.rilin.state.ri.us/"
+    },
+    {
+      "state": "RI",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.rilin.state.ri.us/"
+    },
+    {
+      "state": "SC",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.scstatehouse.gov/"
+    },
+    {
+      "state": "SC",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.scstatehouse.gov/"
+    },
+    {
+      "state": "SC",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.scstatehouse.gov/"
+    },
+    {
+      "state": "SC",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.scstatehouse.gov/"
+    },
+    {
+      "state": "SD",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.state.sd.us/"
+    },
+    {
+      "state": "SD",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.state.sd.us/"
+    },
+    {
+      "state": "SD",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.state.sd.us/"
+    },
+    {
+      "state": "SD",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.state.sd.us/"
+    },
+    {
+      "state": "TN",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.capitol.tn.gov/"
+    },
+    {
+      "state": "TN",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.capitol.tn.gov/"
+    },
+    {
+      "state": "TN",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.capitol.tn.gov/"
+    },
+    {
+      "state": "TN",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.capitol.tn.gov/"
+    },
+    {
+      "state": "TX",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.state.tx.us/"
+    },
+    {
+      "state": "TX",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.state.tx.us/"
+    },
+    {
+      "state": "TX",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.state.tx.us/"
+    },
+    {
+      "state": "TX",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.capitol.state.tx.us/"
+    },
+    {
+      "state": "UT",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://le.utah.gov/"
+    },
+    {
+      "state": "UT",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://le.utah.gov/"
+    },
+    {
+      "state": "UT",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://le.utah.gov/"
+    },
+    {
+      "state": "UT",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://le.utah.gov/"
+    },
+    {
+      "state": "VT",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.vt.us/"
+    },
+    {
+      "state": "VT",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.vt.us/"
+    },
+    {
+      "state": "VT",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.vt.us/"
+    },
+    {
+      "state": "VT",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.leg.state.vt.us/"
+    },
+    {
+      "state": "VA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://virginia.generalassembly.gov/"
+    },
+    {
+      "state": "VA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://virginia.generalassembly.gov/"
+    },
+    {
+      "state": "VA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://virginia.generalassembly.gov/"
+    },
+    {
+      "state": "VA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://virginia.generalassembly.gov/"
+    },
+    {
+      "state": "WA",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.leg.wa.gov/"
+    },
+    {
+      "state": "WA",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.leg.wa.gov/"
+    },
+    {
+      "state": "WA",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.leg.wa.gov/"
+    },
+    {
+      "state": "WA",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "https://www.leg.wa.gov/"
+    },
+    {
+      "state": "WV",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.wv.us/"
+    },
+    {
+      "state": "WV",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.wv.us/"
+    },
+    {
+      "state": "WV",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.wv.us/"
+    },
+    {
+      "state": "WV",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://www.legis.state.wv.us/"
+    },
+    {
+      "state": "WI",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.wisconsin.gov/"
+    },
+    {
+      "state": "WI",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.wisconsin.gov/"
+    },
+    {
+      "state": "WI",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.wisconsin.gov/"
+    },
+    {
+      "state": "WI",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legis.wisconsin.gov/"
+    },
+    {
+      "state": "WY",
+      "layer": "statutes",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legisweb.state.wy.us/"
+    },
+    {
+      "state": "WY",
+      "layer": "rules",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legisweb.state.wy.us/"
+    },
+    {
+      "state": "WY",
+      "layer": "opinions",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legisweb.state.wy.us/"
+    },
+    {
+      "state": "WY",
+      "layer": "guides",
+      "what_tried": "No collection attempted; pilot is California-first.",
+      "why_failed": "No jurisdiction-specific source has been independently confirmed or registered yet. A directory-listed legislature portal candidate is available but has not been primary-source verified.",
+      "suggested_fix": "Verify the candidate's official status and current statute landing page, check reuse terms, then register a source adapter.",
+      "discovery_candidate_url": "http://legisweb.state.wy.us/"
+    },
+    {
+      "state": "federal",
+      "layer": "statutes",
+      "what_tried": "Downloaded OLRC Title 18 release point 119-149 and Title 22, 28 and 42 XML archives; segmented 1,397 Title 18 sections and the specifically requested 14 family-law sections.",
+      "why_failed": "The federal statutes layer remains selective; other U.S. Code titles and provisions are not covered, and Title 18's 34 unparseable/short XML elements were omitted.",
+      "suggested_fix": "Register additional relevant provisions and verify source completeness before treating this as a complete federal criminal/family code collection."
+    },
+    {
+      "state": "federal",
+      "layer": "guides",
+      "what_tried": "No collection attempted for guides; registered source layer(s): rules, statutes.",
+      "why_failed": "No verified source is registered for the guides layer in federal.",
+      "suggested_fix": "Verify a primary source and its reuse terms, then register a layer-specific adapter."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "run_date": "2026-12-04",
+  "engine": "Qdrant embedded local engine",
+  "index_collection": "legal_federal-uscode-119-149-smoke-20261204",
+  "index_alias": "legal_chunks",
+  "corpus_rows": 1397,
+  "probe_count": 5,
+  "fixture_encoder": true,
+  "passed": true,
+  "results": [
+    {
+      "probe_id": "title18-principals",
+      "expected_citation": "18 U.S.C. § 2",
+      "returned_citations": [
+        "18 U.S.C. § 2",
+        "18 U.S.C. § 6005",
+        "18 U.S.C. § 6004",
+        "18 U.S.C. § 6003",
+        "18 U.S.C. § 6002"
+      ],
+      "hit": true,
+      "low_confidence": false
+    },
+    {
+      "probe_id": "title18-accessory-after",
+      "expected_citation": "18 U.S.C. § 3",
+      "returned_citations": [
+        "18 U.S.C. § 3",
+        "18 U.S.C. § 6005",
+        "18 U.S.C. § 6004",
+        "18 U.S.C. § 6003",
+        "18 U.S.C. § 6002"
+      ],
+      "hit": true,
+      "low_confidence": false
+    },
+    {
+      "probe_id": "title18-misprision",
+      "expected_citation": "18 U.S.C. § 4",
+      "returned_citations": [
+        "18 U.S.C. § 4",
+        "18 U.S.C. § 6005",
+        "18 U.S.C. § 6004",
+        "18 U.S.C. § 6003",
+        "18 U.S.C. § 6002"
+      ],
+      "hit": true,
+      "low_confidence": false
+    },
+    {
+      "probe_id": "title18-usc-definition",
+      "expected_citation": "18 U.S.C. § 5",
+      "returned_citations": [
+        "18 U.S.C. § 5",
+        "18 U.S.C. § 6005",
+        "18 U.S.C. § 6004",
+        "18 U.S.C. § 6003",
+        "18 U.S.C. § 6002"
+      ],
+      "hit": true,
+      "low_confidence": false
+    },
+    {
+      "probe_id": "title18-insanity-defense",
+      "expected_citation": "18 U.S.C. § 17",
+      "returned_citations": [
+        "18 U.S.C. § 17",
+        "18 U.S.C. § 6005",
+        "18 U.S.C. § 6004",
+        "18 U.S.C. § 4242",
+        "18 U.S.C. § 6003"
+      ],
+      "hit": true,
+      "low_confidence": false
+    }
+  ],
+  "limitations": [
+    "Deterministic fixture encoder; no semantic quality measured.",
+    "Citation/chunk retrieval is smoke coverage, not reviewer-approved legal-answer gold.",
+    "Expected citations have unknown current status."
+  ]
+}

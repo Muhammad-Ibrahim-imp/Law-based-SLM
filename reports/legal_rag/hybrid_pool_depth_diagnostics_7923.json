@@ -1,0 +1,89 @@
+{
+  "scope": "historical evaluation/ny_expansion_200.jsonl only",
+  "as_of": "2026-12-09",
+  "deep_fts_passage_limit": 20000,
+  "deep_dense_point_limit": 2000,
+  "interpretation": "A null deep rank means absent within the diagnostic retrieval cap; ranks are distinct eligible citations after the same state/domain/date/version checks.",
+  "pool_absent_in_corpus_misses": [
+    {
+      "id": "ny-exp-007",
+      "query": "Can I bring a support case for a child I am caring for?",
+      "gold": [
+        {
+          "gold_citation": "n.y. fam. ct. act \u00a7422",
+          "guarded_fts_rank_top80": null,
+          "guarded_dense_rank_top80": null,
+          "title_rank_all_queries_top80": null,
+          "deep_fts_distinct_citation_rank": 145,
+          "deep_dense_distinct_citation_rank": 252,
+          "bm25_rank_limit_distinct_candidates": 920,
+          "dense_rank_limit_distinct_candidates": 1055
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-065",
+      "query": "Can a court stop my ex from moving our child again while a Hague petition is pending?",
+      "gold": [
+        {
+          "gold_citation": "22 u.s.c. \u00a79004",
+          "guarded_fts_rank_top80": null,
+          "guarded_dense_rank_top80": null,
+          "title_rank_all_queries_top80": null,
+          "deep_fts_distinct_citation_rank": 206,
+          "deep_dense_distinct_citation_rank": 103,
+          "bm25_rank_limit_distinct_candidates": 1229,
+          "dense_rank_limit_distinct_candidates": 1331
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-068",
+      "query": "Can the other parent object to my Hague application papers solely because they lack certification?",
+      "gold": [
+        {
+          "gold_citation": "22 u.s.c. \u00a79005",
+          "guarded_fts_rank_top80": null,
+          "guarded_dense_rank_top80": null,
+          "title_rank_all_queries_top80": null,
+          "deep_fts_distinct_citation_rank": 391,
+          "deep_dense_distinct_citation_rank": 119,
+          "bm25_rank_limit_distinct_candidates": 1486,
+          "dense_rank_limit_distinct_candidates": 1295
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-135",
+      "query": "Can I be convicted in federal court for helping another person commit the offense?",
+      "gold": [
+        {
+          "gold_citation": "18 u.s.c. \u00a72",
+          "guarded_fts_rank_top80": null,
+          "guarded_dense_rank_top80": null,
+          "title_rank_all_queries_top80": 48,
+          "deep_fts_distinct_citation_rank": 563,
+          "deep_dense_distinct_citation_rank": 508,
+          "bm25_rank_limit_distinct_candidates": 3619,
+          "dense_rank_limit_distinct_candidates": 1584
+        }
+      ]
+    },
+    {
+      "id": "ny-exp-145",
+      "query": "Could deliberately lying to a federal investigator be a crime even outside a courtroom?",
+      "gold": [
+        {
+          "gold_citation": "18 u.s.c. \u00a71001",
+          "guarded_fts_rank_top80": null,
+          "guarded_dense_rank_top80": null,
+          "title_rank_all_queries_top80": null,
+          "deep_fts_distinct_citation_rank": 1648,
+          "deep_dense_distinct_citation_rank": 331,
+          "bm25_rank_limit_distinct_candidates": 3371,
+          "dense_rank_limit_distinct_candidates": 1670
+        }
+      ]
+    }
+  ]
+}

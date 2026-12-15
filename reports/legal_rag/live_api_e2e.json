@@ -1,0 +1,146 @@
+{
+  "ollama_version": "0.40.19",
+  "model_id": "qwen3.5:2b",
+  "model_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+  "embedding_model": "nomic-embed-text",
+  "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "qdrant_path": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\production-data\\legal-qdrant",
+  "collection": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-dec268a016d7",
+  "snapshot_manifest": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\production-data\\legal-qdrant\\manifests\\legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-dec268a016d7.json",
+  "embedding_revision": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "preprocessing_revision": "longtext-800w-mean-l2-v1",
+  "snapshot_chunks": 4129,
+  "corpus_sha256": "dec268a016d70c9f4dc2cc45b8da911fe75553545134025103d16fb5e9dee8e1",
+  "checks": [
+    {
+      "name": "ny_statute",
+      "route": "Family Law",
+      "selected": [
+        {
+          "state": "NY",
+          "layer": "statutes",
+          "citation": "N.Y. Fam. Ct. Act § 249"
+        },
+        {
+          "state": "NY",
+          "layer": "statutes",
+          "citation": "N.Y. Fam. Ct. Act § 249-a"
+        },
+        {
+          "state": "NY",
+          "layer": "statutes",
+          "citation": "N.Y. Fam. Ct. Act § 241"
+        }
+      ],
+      "low_confidence": false,
+      "retrieval_status": "passed",
+      "api_status": 200,
+      "reply": "family: The retrieved text's legal status or effective date is not fully verified; it is not confirmed current law. Source snapshot checked from 2026-12-04.\n\nVerified source excerpts only; no synthesized legal answer is provided.\n\n[Source 1] N.Y. Fam. Ct. Act § 249 | https://www.nysenate.gov/legislation/laws/FCT/249\nStatus: unknown; effective period: unknown to unknown.\nVerbatim excerpt: § 249. Appointment of attorney for child. * (a) In a proceeding under article three, seven, ten, ten-A or ten-C of this act or where a revocation of an adoption consent is opposed under section one hundred fifteen-b of the domestic relations law or in any proceeding under section three hundred fifty-eight-a, three hundred eighty-three-c, three hundred eighty-four or three hundred eighty-four-b of the social services law or when a minor is sought to be placed in protective custody under section o\n\n[Source 2] N.Y. Fam. Ct. Act § 249-a | https://www.nysenate.gov/legislation/laws/FCT/249-a\nStatus: unknown; effective period: unknown to 2030-09-01.\nVerbatim excerpt: * § 249-a. Waiver of counsel. A minor who is a subject of a juvenile delinquency or person in need of supervision proceeding or in any proceeding where a minor is detained under or governed by the interstate compact for juveniles established pursuant to section five hundred one-e of the executive law shall be presumed to lack the requisite knowledge and maturity to waive the appointment of an attorney.\n\nI couldn't verify a generated summary against these sources. This is legal information, not legal advice.",
+      "generation_status": "evidence_only_fallback"
+    },
+    {
+      "name": "ny_rules_only",
+      "route": "Family Law",
+      "selected": [
+        {
+          "state": "NY",
+          "layer": "rules",
+          "citation": "22 NYCRR § 205.43"
+        },
+        {
+          "state": "NY",
+          "layer": "rules",
+          "citation": "22 NYCRR § 205.19"
+        }
+      ],
+      "low_confidence": false,
+      "retrieval_status": "passed",
+      "api_status": 200,
+      "reply": "family: Rule\n\n**Section 205.43 Hearings to Determine Willful Non-payment of Child Support**\n[Source 1]\n\nHow it applies\nNY Rule 205.43 establishes the specific procedures for scheduling and conducting hearings to determine whether a parent willfully fails to pay child support. Key procedural requirements include:\n*   **Scheduling:** Petitions alleging willful non-payment must be scheduled within 60 days of filing (not more than 60 days from the violation date, or 90 days from summons notice; [Source 1](a)).\n*   **Duration:** Hearings generally must be concluded within 90 days of commencement, unless a continuance is granted by the court for good cause. A continued adjournment cannot exceed 30 days, and an adjusted date must be scheduled within 14 court days after the original [Source 1](e).\n*   **Continuity:** If counsel is assigned, it continues automatically through the confirmation proceeding without a new order, as long as counsel remains assigned [Source 1](i).\n*   **Adjournments and Extensions:** Successive adjournments to secure counsel are prohibited except for good cause. The court may extend deadlines for good cause shown; however, these extensions could not be verified due to the unconfirmed effective date of the rule [Source 1].\n*   **Magistrate Findings:** Support magistrates must issue written findings within 14 court days of a willfulness hearing. These findings include specific facts, the amount of arrears, an award of fees if warranted, a recommendation on sanctions (including potential incarceration), and recommendations for repayment amounts [Source 1](h).\n*   **Confirmation:** A Family Court judge may adopt the magistrate's findings as final or modify/refuse them, potentially conducting an evidentiary hearing to resolve disputes [Source 1](j).\n\nNext steps\nA party seeking enforcement or determination of willfulness should file the petition within the 60-day window, ensure adequate notice regarding counsel assignment if applicable, and prepare for a hearing that concludes within the statutory timeframe while adhering to any specific continuation or extension orders issued by the magistrate [Source 1].\n\nCitations\n*   New York Rules of Criminal Procedure, Chapter 205 (specifically 22 NYCRR § 205.43) [Source 1]",
+      "generation_status": "answered"
+    },
+    {
+      "name": "federal_statute",
+      "route": "Criminal Law",
+      "selected": [
+        {
+          "state": "federal",
+          "layer": "statutes",
+          "citation": "18 U.S.C. § 111"
+        },
+        {
+          "state": "federal",
+          "layer": "statutes",
+          "citation": "18 U.S.C. § 3362"
+        },
+        {
+          "state": "federal",
+          "layer": "statutes",
+          "citation": "18 U.S.C. § 2293"
+        },
+        {
+          "state": "federal",
+          "layer": "statutes",
+          "citation": "18 U.S.C. § 3282"
+        }
+      ],
+      "low_confidence": false,
+      "retrieval_status": "passed",
+      "api_status": 200,
+      "reply": "criminal: The retrieved text's legal status or effective date is not fully verified; it is not confirmed current law.\n\nVerified source excerpts only; no synthesized legal answer is provided.\n\n[Source 1] 18 U.S.C. § 111 | https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc18@119-149.zip\nStatus: unknown; effective period: unknown to unknown.\nVerbatim excerpt: § 111. Assaulting, resisting, or impeding certain officers or employees (a) In General.—Whoever—(1) forcibly assaults, resists, opposes, impedes, intimidates, or interferes with any person designated in section 1114 of this title while engaged in or on account of the performance of official duties; or (2) forcibly assaults or intimidates any person who formerly served as a person designated in section 1114 on account of the performance of official duties during such person’s term of service, sha\n\n[Source 2] 18 U.S.C. § 3362 | https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc18@119-149.zip\nStatus: unknown; effective period: unknown to unknown.\nVerbatim excerpt: § 3362. Waiver of indictment and prosecution on information—(Rule) See Federal Rules of Criminal Procedure Waiver of indictment for offenses not punishable by death, Rule 7(b).\n\n[Source 3] 18 U.S.C. § 2293 | https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc18@119-149.zip\nStatus: unknown; effective period: unknown to unknown.\nVerbatim excerpt: § 2293. Bar to prosecution (a) In General.—It is a bar to prosecution under this chapter if—(1) the conduct in question occurred within the United States in relation to a labor dispute, and such conduct is prohibited as a felony under the law of the State in which it was committed; or (2) such conduct is prohibited as a misdemeanor, and not as a felony, under the law of the State in which it was committed. (b) Definitions.—In this section:(1) Labor dispute.\n\nI couldn't verify a generated summary against these sources. This is legal information, not legal advice.",
+      "generation_status": "evidence_only_fallback"
+    },
+    {
+      "name": "federal_rules_only",
+      "route": "Criminal Law",
+      "selected": [
+        {
+          "state": "federal",
+          "layer": "rules",
+          "citation": "Fed. R. Evid. 801 (effective 2026-12-01)"
+        },
+        {
+          "state": "federal",
+          "layer": "rules",
+          "citation": "Fed. R. Evid. 802"
+        },
+        {
+          "state": "federal",
+          "layer": "rules",
+          "citation": "Fed. R. Evid. 803"
+        },
+        {
+          "state": "federal",
+          "layer": "rules",
+          "citation": "Fed. R. Evid. 805"
+        }
+      ],
+      "low_confidence": false,
+      "retrieval_status": "passed",
+      "api_status": 200,
+      "reply": "criminal: The retrieved text's legal status or effective date is not fully verified; it is not confirmed current law.\n\nVerified source excerpts only; no synthesized legal answer is provided.\n\n[Source 1] Fed. R. Evid. 801 (effective 2026-12-01) | https://uscode.house.gov/us/usc/t28a/courtRules/Evid/aVIII/rule801/\nStatus: good_law; effective period: 2026-12-01 to unknown.\nVerbatim excerpt: Rule 801. Definitions That Apply to This Article; Exclusions from Hearsay\n\n(a) Statement.\n\n“Statement” means a person’s oral assertion, written assertion, or nonverbal conduct, if the person intended it as an assertion.\n\n(b) Declarant.\n\n“Declarant” means the person who made the statement.\n\n(c) Hearsay.\n\n[Source 2] Fed. R. Evid. 802 | https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf\nStatus: unknown; effective period: 2025-12-01 to unknown.\nVerbatim excerpt: Rule 802. The Rule Against Hearsay\r\n\r\n   Hearsay is not admissible unless any of the following provides\r\notherwise:\r\n\r\n         • a federal statute;\r\n         • these rules; or\r\n         • other rules prescribed by the Supreme Court.\r\n\r\n(As amended Apr. 26, 2011, eff. Dec. 1, 2011.\n\n[Source 3] Fed. R. Evid. 803 | https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf\nStatus: unknown; effective period: 2025-12-01 to unknown.\nVerbatim excerpt: (source characters 1224-1491) to—medical\r\n            diagnosis or treatment; and\r\n\n19  FEDERAL RULES OF EVIDENCE  Rule 803\r\n\r\n             (B) describes medical history; past or present symptoms\r\n          or sensations; their inception; or their general cause.\r\n       (5) Recorded Recollection.\n\nI couldn't verify a generated summary against these sources. This is legal information, not legal advice.",
+      "generation_status": "evidence_only_fallback"
+    },
+    {
+      "name": "no_coverage_refusal",
+      "route": "Criminal Law",
+      "selected": [
+        {
+          "state": "federal",
+          "layer": "statutes",
+          "citation": "18 U.S.C. § 3559"
+        },
+        {
+          "state": "federal",
+          "layer": "statutes",
+          "citation": "18 U.S.C. § 4042"
+        }
+      ],
+      "low_confidence": true,
+      "retrieval_status": "passed",
+      "api_status": 200,
+      "reply": "criminal: Limited material available for this state. This is legal information, not legal advice.",
+      "generation_status": "refused_insufficient_coverage"
+    }
+  ]
+}

@@ -1,0 +1,2454 @@
+{
+  "method": "standalone SQLite FTS5; OR terms; BM25 weights citation=4, heading=2, body=1",
+  "not_searchservice_score": true,
+  "corpus_path": "data\\legal_corpus\\pending_official\\scotus_2018_2026_reextracted\\parent_rules_plus_scotus_alternate_candidate.jsonl",
+  "corpus_sha256": "e3919194ce36e269b233715caa3d62a1201ed88f92a71c9adea346add3972c8b",
+  "corpus_rows": 8933,
+  "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+  "gold_rows": 200,
+  "as_of": "2026-12-08",
+  "scores": {
+    "overall": {
+      "n": 200,
+      "recall_at_5": 0.525
+    },
+    "family": {
+      "n": 100,
+      "recall_at_5": 0.53
+    },
+    "statutes": {
+      "n": 128,
+      "recall_at_5": 0.484375
+    },
+    "rules": {
+      "n": 48,
+      "recall_at_5": 0.625
+    },
+    "opinions": {
+      "n": 8,
+      "recall_at_5": 0.75
+    },
+    "figures": {
+      "n": 2,
+      "recall_at_5": 1.0
+    },
+    "guides": {
+      "n": 8,
+      "recall_at_5": 0.5
+    },
+    "criminal": {
+      "n": 100,
+      "recall_at_5": 0.52
+    },
+    "jury_instructions": {
+      "n": 4,
+      "recall_at_5": 0.0
+    },
+    "sentencing_guidelines": {
+      "n": 2,
+      "recall_at_5": 0.5
+    }
+  },
+  "results": [
+    {
+      "id": "ny-exp-001",
+      "query_terms": "\"my\" OR \"teenager\" OR \"s\" OR \"other\" OR \"parent\" OR \"have\" OR \"to\" OR \"help\" OR \"pay\" OR \"basic\" OR \"living\" OR \"expenses\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-002",
+      "query_terms": "\"new\" OR \"york\" OR \"support\" OR \"court\" OR \"figure\" OR \"out\" OR \"my\" OR \"share\" OR \"we\" OR \"have\" OR \"two\" OR \"children\"",
+      "returned": [
+        "N.Y. Soc. Serv. Law \u00a7 111-d",
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 232"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-003",
+      "query_terms": "\"the\" OR \"support\" OR \"order\" OR \"require\" OR \"me\" OR \"to\" OR \"put\" OR \"my\" OR \"child\" OR \"health\" OR \"insurance\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 416",
+        "N.Y. Fam. Ct. Act \u00a7 416",
+        "N.Y. Fam. Ct. Act \u00a7 416",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-004",
+      "query_terms": "\"ordered\" OR \"to\" OR \"pay\" OR \"my\" OR \"daughter\" OR \"s\" OR \"medical\" OR \"coverage\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-005",
+      "query_terms": "\"the\" OR \"support\" OR \"court\" OR \"ask\" OR \"dna\" OR \"test\" OR \"if\" OR \"father\" OR \"denies\" OR \"he\" OR \"parent\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 418",
+        "N.Y. Fam. Ct. Act \u00a7 532",
+        "N.Y. Fam. Ct. Act \u00a7 542",
+        "N.Y. Fam. Ct. Act \u00a7 519",
+        "N.Y. Fam. Ct. Act \u00a7 439"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-006",
+      "query_terms": "\"there\" OR \"situations\" OR \"the\" OR \"support\" OR \"judge\" OR \"should\" OR \"refuse\" OR \"genetic\" OR \"test\"",
+      "returned": [
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Fam. Ct. Act \u00a7 418",
+        "N.Y. Fam. Ct. Act \u00a7 532",
+        "N.Y. Fam. Ct. Act \u00a7 542",
+        "22 NYCRR \u00a7 205.43"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-007",
+      "query_terms": "\"i\" OR \"bring\" OR \"support\" OR \"case\" OR \"child\" OR \"am\" OR \"caring\"",
+      "returned": [
+        "42 U.S.C. \u00a7 669a",
+        "N.Y. Fam. Ct. Act \u00a7 413-b",
+        "N.Y. Fam. Ct. Act \u00a7 1083",
+        "N.Y. Fam. Ct. Act \u00a7 1040",
+        "N.Y. Dom. Rel. Law \u00a7 240-d"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-008",
+      "query_terms": "\"allowed\" OR \"to\" OR \"start\" OR \"proceeding\" OR \"get\" OR \"parent\" OR \"pay\" OR \"support\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 438",
+        "N.Y. Fam. Ct. Act \u00a7 545",
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-009",
+      "query_terms": "\"support\" OR \"magistrate\" OR \"decide\" OR \"my\" OR \"case\" OR \"without\" OR \"judge\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.43",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "Fed. R. Civ. P. 72",
+        "Fed. R. Civ. P. 54"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-010",
+      "query_terms": "\"i\" OR \"disagree\" OR \"the\" OR \"support\" OR \"magistrate\" OR \"s\" OR \"decision\" OR \"do\" OR \"object\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.43",
+        "22 NYCRR \u00a7 205.32",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.43"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-011",
+      "query_terms": "\"i\" OR \"lost\" OR \"my\" OR \"job\" OR \"months\" OR \"ago\" OR \"the\" OR \"court\" OR \"erase\" OR \"support\" OR \"owed\" OR \"applied\"",
+      "returned": [
+        "42 U.S.C. \u00a7 664",
+        "N.Y. Fam. Ct. Act \u00a7 580-102",
+        "N.Y. Fam. Ct. Act \u00a7 437-a",
+        "42 U.S.C. \u00a7 665",
+        "42 U.S.C. \u00a7 658a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-012",
+      "query_terms": "\"new\" OR \"york\" OR \"judge\" OR \"change\" OR \"support\" OR \"order\" OR \"that\" OR \"already\" OR \"place\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.20",
+        "22 NYCRR \u00a7 205.33",
+        "N.Y. Fam. Ct. Act \u00a7 581-203",
+        "22 NYCRR \u00a7 205.32",
+        "N.Y. Fam. Ct. Act \u00a7 466"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-013",
+      "query_terms": "\"the\" OR \"family\" OR \"court\" OR \"do\" OR \"if\" OR \"my\" OR \"ex\" OR \"deliberately\" OR \"ignores\" OR \"support\" OR \"order\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 580-205",
+        "N.Y. Fam. Ct. Act \u00a7 153-c",
+        "N.Y. Fam. Ct. Act \u00a7 462",
+        "N.Y. Fam. Ct. Act \u00a7 461",
+        "N.Y. Soc. Serv. Law \u00a7 111-z"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-014",
+      "query_terms": "\"the\" OR \"judge\" OR \"jail\" OR \"parent\" OR \"willfully\" OR \"missing\" OR \"support\" OR \"payments\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1072",
+        "42 U.S.C. \u00a7 654b",
+        "42 U.S.C. \u00a7 665",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "42 U.S.C. \u00a7 666"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-015",
+      "query_terms": "\"parentage\" OR \"court\" OR \"order\" OR \"genetic\" OR \"testing\" OR \"both\" OR \"possible\" OR \"parents\" OR \"the\" OR \"child\"",
+      "returned": [
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Dom. Rel. Law \u00a7 124",
+        "N.Y. Fam. Ct. Act \u00a7 580-401",
+        "N.Y. Fam. Ct. Act \u00a7 581-204",
+        "N.Y. Fam. Ct. Act \u00a7 581-407"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-016",
+      "query_terms": "\"weight\" OR \"high\" OR \"probability\" OR \"dna\" OR \"result\" OR \"carry\" OR \"my\" OR \"parentage\" OR \"case\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 516-a",
+        "N.Y. Fam. Ct. Act \u00a7 418",
+        "N.Y. Fam. Ct. Act \u00a7 516-a",
+        "N.Y. Fam. Ct. Act \u00a7 532",
+        "N.Y. Fam. Ct. Act \u00a7 581-102"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-017",
+      "query_terms": "\"i\" OR \"go\" OR \"to\" OR \"family\" OR \"court\" OR \"if\" OR \"the\" OR \"person\" OR \"threatening\" OR \"me\" OR \"someone\" OR \"used\" OR \"date\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 581-202",
+        "N.Y. Fam. Ct. Act \u00a7 759",
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "42 U.S.C. \u00a7 657",
+        "N.Y. Dom. Rel. Law \u00a7 252"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-018",
+      "query_terms": "\"the\" OR \"same\" OR \"attack\" OR \"between\" OR \"spouses\" OR \"heard\" OR \"both\" OR \"family\" OR \"court\" OR \"criminal\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 821-a",
+        "N.Y. Fam. Ct. Act \u00a7 925",
+        "N.Y. Fam. Ct. Act \u00a7 926",
+        "42 U.S.C. \u00a7 659"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-019",
+      "query_terms": "\"i\" OR \"get\" OR \"protection\" OR \"the\" OR \"other\" OR \"person\" OR \"appears\" OR \"family\" OR \"offense\" OR \"hearing\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 153-c",
+        "N.Y. Fam. Ct. Act \u00a7 821-a",
+        "N.Y. Fam. Ct. Act \u00a7 154-d"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-020",
+      "query_terms": "\"family\" OR \"judge\" OR \"give\" OR \"me\" OR \"temporary\" OR \"stay\" OR \"away\" OR \"order\" OR \"while\" OR \"the\" OR \"petition\" OR \"pending\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 252",
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "Fed. R. Civ. P. 62",
+        "22 NYCRR \u00a7 205.52",
+        "Fed. R. App. P. 8"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-021",
+      "query_terms": "\"restrictions\" OR \"the\" OR \"final\" OR \"family\" OR \"court\" OR \"protection\" OR \"order\" OR \"put\" OR \"my\" OR \"former\" OR \"partner\"",
+      "returned": [
+        "18 U.S.C. \u00a7 2266",
+        "N.Y. Fam. Ct. Act \u00a7 551",
+        "N.Y. Fam. Ct. Act \u00a7 656",
+        "N.Y. Fam. Ct. Act \u00a7 759",
+        "N.Y. Fam. Ct. Act \u00a7 1091-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-022",
+      "query_terms": "\"long\" OR \"final\" OR \"protection\" OR \"order\" OR \"last\" OR \"new\" OR \"york\" OR \"family\" OR \"offense\" OR \"case\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 126",
+        "N.Y. Dom. Rel. Law \u00a7 252",
+        "N.Y. Fam. Ct. Act \u00a7 847",
+        "22 NYCRR \u00a7 205.28",
+        "22 NYCRR \u00a7 205.70"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-023",
+      "query_terms": "\"poor\" OR \"supervision\" OR \"count\" OR \"neglect\" OR \"new\" OR \"york\" OR \"s\" OR \"child\" OR \"protection\" OR \"law\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.7",
+        "22 NYCRR \u00a7 205.83",
+        "N.Y. Dom. Rel. Law \u00a7 75-a",
+        "N.Y. Fam. Ct. Act \u00a7 235",
+        "N.Y. Fam. Ct. Act \u00a7 1013"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-024",
+      "query_terms": "\"counts\" OR \"person\" OR \"legally\" OR \"responsible\" OR \"my\" OR \"child\" OR \"abuse\" OR \"case\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1037",
+        "N.Y. Fam. Ct. Act \u00a7 1034",
+        "N.Y. Fam. Ct. Act \u00a7 1021",
+        "N.Y. Fam. Ct. Act \u00a7 1046",
+        "N.Y. Fam. Ct. Act \u00a7 1042"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-025",
+      "query_terms": "\"officials\" OR \"take\" OR \"my\" OR \"child\" OR \"away\" OR \"emergency\" OR \"without\" OR \"first\" OR \"getting\" OR \"judge\" OR \"s\" OR \"order\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 718",
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "22 NYCRR \u00a7 202.16-b",
+        "N.Y. Dom. Rel. Law \u00a7 77-i",
+        "N.Y. Fam. Ct. Act \u00a7 812"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-026",
+      "query_terms": "\"hospital\" OR \"keep\" OR \"child\" OR \"overnight\" OR \"protection\" OR \"without\" OR \"the\" OR \"parent\" OR \"s\" OR \"consent\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "N.Y. Fam. Ct. Act \u00a7 1024",
+        "N.Y. Fam. Ct. Act \u00a7 1089",
+        "N.Y. Dom. Rel. Law \u00a7 115-b",
+        "N.Y. Fam. Ct. Act \u00a7 581-306"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-027",
+      "query_terms": "\"i\" OR \"ask\" OR \"immediate\" OR \"hearing\" OR \"to\" OR \"have\" OR \"my\" OR \"child\" OR \"returned\" OR \"removal\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1026",
+        "N.Y. Fam. Ct. Act \u00a7 1022",
+        "N.Y. Fam. Ct. Act \u00a7 1028",
+        "N.Y. Fam. Ct. Act \u00a7 1022",
+        "N.Y. Fam. Ct. Act \u00a7 1089"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-028",
+      "query_terms": "\"danger\" OR \"the\" OR \"judge\" OR \"look\" OR \"deciding\" OR \"whether\" OR \"my\" OR \"child\" OR \"come\" OR \"home\" OR \"while\" OR \"case\" OR \"continues\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 756-a",
+        "N.Y. Fam. Ct. Act \u00a7 1089",
+        "N.Y. Fam. Ct. Act \u00a7 1034",
+        "N.Y. Fam. Ct. Act \u00a7 728",
+        "N.Y. Fam. Ct. Act \u00a7 1022"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-029",
+      "query_terms": "\"child\" OR \"s\" OR \"earlier\" OR \"statements\" OR \"used\" OR \"evidence\" OR \"neglect\" OR \"hearing\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1046",
+        "N.Y. Fam. Ct. Act \u00a7 1046",
+        "N.Y. Fam. Ct. Act \u00a7 1051",
+        "N.Y. Fam. Ct. Act \u00a7 1038",
+        "N.Y. Fam. Ct. Act \u00a7 413-a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-030",
+      "query_terms": "\"much\" OR \"proof\" OR \"the\" OR \"agency\" OR \"need\" OR \"child\" OR \"protective\" OR \"fact\" OR \"finding\" OR \"hearing\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 331.4",
+        "N.Y. Fam. Ct. Act \u00a7 1095",
+        "22 NYCRR \u00a7 205.83",
+        "N.Y. Fam. Ct. Act \u00a7 330.1",
+        "N.Y. Fam. Ct. Act \u00a7 622"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-031",
+      "query_terms": "\"i\" OR \"get\" OR \"divorced\" OR \"new\" OR \"york\" OR \"if\" OR \"our\" OR \"relationship\" OR \"has\" OR \"been\" OR \"broken\" OR \"six\" OR \"months\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 581-402",
+        "N.Y. Dom. Rel. Law \u00a7 170",
+        "N.Y. Fam. Ct. Act \u00a7 581-402",
+        "N.Y. Fam. Ct. Act \u00a7 581-202",
+        "N.Y. Dom. Rel. Law \u00a7 200"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-032",
+      "query_terms": "\"grounds\" OR \"i\" OR \"give\" OR \"the\" OR \"court\" OR \"ending\" OR \"my\" OR \"marriage\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Dom. Rel. Law \u00a7 243",
+        "22 NYCRR \u00a7 205.22",
+        "Fed. R. Civ. P. 23",
+        "42 U.S.C. \u00a7 652"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-033",
+      "query_terms": "\"we\" OR \"recently\" OR \"moved\" OR \"here\" OR \"long\" OR \"must\" OR \"live\" OR \"new\" OR \"york\" OR \"to\" OR \"file\" OR \"divorce\"",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "589 U.S. 68",
+        "N.Y. Fam. Ct. Act \u00a7 422",
+        "N.Y. Dom. Rel. Law \u00a7 20",
+        "N.Y. Dom. Rel. Law \u00a7 237"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-034",
+      "query_terms": "\"i\" OR \"file\" OR \"new\" OR \"york\" OR \"if\" OR \"we\" OR \"married\" OR \"here\" OR \"but\" OR \"my\" OR \"spouse\" OR \"now\" OR \"lives\" OR \"elsewhere\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 231",
+        "N.Y. Fam. Ct. Act \u00a7 581-402",
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Fam. Ct. Act \u00a7 581-402",
+        "N.Y. Dom. Rel. Law \u00a7 52"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-035",
+      "query_terms": "\"house\" OR \"owned\" OR \"the\" OR \"wedding\" OR \"count\" OR \"divorce\" OR \"court\" OR \"divides\" OR \"property\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 233",
+        "N.Y. Dom. Rel. Law \u00a7 50",
+        "N.Y. Dom. Rel. Law \u00a7 170-a",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 170"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-036",
+      "query_terms": "\"the\" OR \"judge\" OR \"decide\" OR \"whether\" OR \"to\" OR \"award\" OR \"maintenance\" OR \"divorce\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 239"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-037",
+      "query_terms": "\"divorce\" OR \"judge\" OR \"order\" OR \"custody\" OR \"arrangements\" OR \"our\" OR \"children\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 170",
+        "N.Y. Fam. Ct. Act \u00a7 467",
+        "N.Y. Fam. Ct. Act \u00a7 438",
+        "42 U.S.C. \u00a7 654",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-038",
+      "query_terms": "\"the\" OR \"divorce\" OR \"judge\" OR \"have\" OR \"to\" OR \"consider\" OR \"domestic\" OR \"violence\" OR \"deciding\" OR \"custody\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 76-f",
+        "22 NYCRR \u00a7 202.16",
+        "22 NYCRR \u00a7 202.16-d",
+        "N.Y. Fam. Ct. Act \u00a7 467"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-039",
+      "query_terms": "\"grandparents\" OR \"petition\" OR \"visits\" OR \"their\" OR \"adult\" OR \"child\" OR \"dies\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1081",
+        "N.Y. Dom. Rel. Law \u00a7 72",
+        "N.Y. Dom. Rel. Law \u00a7 113-a",
+        "N.Y. Dom. Rel. Law \u00a7 115-e",
+        "N.Y. Fam. Ct. Act \u00a7 1081"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-040",
+      "query_terms": "\"grandparent\" OR \"ask\" OR \"new\" OR \"york\" OR \"court\" OR \"to\" OR \"award\" OR \"custody\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 72",
+        "N.Y. Fam. Ct. Act \u00a7 431",
+        "N.Y. Fam. Ct. Act \u00a7 527",
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law \u00a7 124"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-041",
+      "query_terms": "\"relatives\" OR \"sit\" OR \"the\" OR \"courtroom\" OR \"my\" OR \"new\" OR \"york\" OR \"family\" OR \"hearing\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Fam. Ct. Act \u00a7 431",
+        "N.Y. Fam. Ct. Act \u00a7 527",
+        "N.Y. Fam. Ct. Act \u00a7 118",
+        "22 NYCRR \u00a7 205.20"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-042",
+      "query_terms": "\"the\" OR \"judge\" OR \"consider\" OR \"closing\" OR \"family\" OR \"court\" OR \"hearing\" OR \"to\" OR \"visitors\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.27",
+        "N.Y. Fam. Ct. Act \u00a7 340.2",
+        "N.Y. Fam. Ct. Act \u00a7 152",
+        "22 NYCRR \u00a7 205.43",
+        "N.Y. Fam. Ct. Act \u00a7 728"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-043",
+      "query_terms": "\"stranger\" OR \"inspect\" OR \"the\" OR \"papers\" OR \"my\" OR \"new\" OR \"york\" OR \"family\" OR \"case\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Dom. Rel. Law \u00a7 114",
+        "22 NYCRR \u00a7 205.7",
+        "N.Y. Dom. Rel. Law \u00a7 272",
+        "N.Y. Fam. Ct. Act \u00a7 254"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-044",
+      "query_terms": "\"may\" OR \"see\" OR \"confidential\" OR \"records\" OR \"kept\" OR \"the\" OR \"family\" OR \"court\" OR \"clerk\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.5",
+        "N.Y. Dom. Rel. Law \u00a7 19",
+        "Fed. R. Civ. P. 79",
+        "N.Y. Dom. Rel. Law \u00a7 20",
+        "N.Y. Dom. Rel. Law \u00a7 19"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-045",
+      "query_terms": "\"there\" OR \"time\" OR \"limit\" OR \"getting\" OR \"custody\" OR \"visitation\" OR \"case\" OR \"heard\" OR \"family\" OR \"court\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 651",
+        "N.Y. Fam. Ct. Act \u00a7 467",
+        "N.Y. Fam. Ct. Act \u00a7 652",
+        "N.Y. Fam. Ct. Act \u00a7 1030",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-046",
+      "query_terms": "\"the\" OR \"scheduling\" OR \"deadlines\" OR \"my\" OR \"parenting\" OR \"time\" OR \"proceeding\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1121",
+        "N.Y. Dom. Rel. Law \u00a7 124",
+        "N.Y. Fam. Ct. Act \u00a7 1049",
+        "22 NYCRR \u00a7 205.17",
+        "Fed. R. Civ. P. 16"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-047",
+      "query_terms": "\"family\" OR \"court\" OR \"decide\" OR \"whether\" OR \"i\" OR \"qualify\" OR \"publicly\" OR \"paid\" OR \"lawyer\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.71",
+        "22 NYCRR \u00a7 205.72",
+        "22 NYCRR \u00a7 205.40",
+        "22 NYCRR \u00a7 205.7-b",
+        "22 NYCRR \u00a7 205.62"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-048",
+      "query_terms": "\"financial\" OR \"information\" OR \"matters\" OR \"i\" OR \"ask\" OR \"assigned\" OR \"counsel\" OR \"family\" OR \"court\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.12",
+        "22 NYCRR \u00a7 205.3",
+        "22 NYCRR \u00a7 202.16",
+        "42 U.S.C. \u00a7 657",
+        "22 NYCRR \u00a7 202.16-c"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-049",
+      "query_terms": "\"there\" OR \"recording\" OR \"happened\" OR \"my\" OR \"support\" OR \"magistrate\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.37",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.32",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.43"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-050",
+      "query_terms": "\"i\" OR \"find\" OR \"the\" OR \"family\" OR \"court\" OR \"procedure\" OR \"recording\" OR \"support\" OR \"hearing\" OR \"objecting\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.37",
+        "N.Y. Fam. Ct. Act \u00a7 1055-b",
+        "N.Y. Fam. Ct. Act \u00a7 1089-a",
+        "42 U.S.C. \u00a7 659a",
+        "N.Y. Fam. Ct. Act \u00a7 439"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-051",
+      "query_terms": "\"should\" OR \"happen\" OR \"hearing\" OR \"whether\" OR \"i\" OR \"intentionally\" OR \"failed\" OR \"to\" OR \"pay\" OR \"support\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 454",
+        "42 U.S.C. \u00a7 665",
+        "N.Y. Fam. Ct. Act \u00a7 442",
+        "22 NYCRR \u00a7 205.43",
+        "18 U.S.C. \u00a7 228"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-052",
+      "query_terms": "\"procedure\" OR \"applies\" OR \"support\" OR \"magistrate\" OR \"hears\" OR \"claim\" OR \"willful\" OR \"nonpayment\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.43",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "22 NYCRR \u00a7 205.32",
+        "N.Y. Fam. Ct. Act \u00a7 439",
+        "N.Y. Fam. Ct. Act \u00a7 439"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-053",
+      "query_terms": "\"i\" OR \"testify\" OR \"phone\" OR \"new\" OR \"york\" OR \"child\" OR \"support\" OR \"hearing\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 433",
+        "N.Y. Fam. Ct. Act \u00a7 235",
+        "N.Y. Fam. Ct. Act \u00a7 531-a",
+        "N.Y. Fam. Ct. Act \u00a7 581-202",
+        "N.Y. Fam. Ct. Act \u00a7 581-203"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-054",
+      "query_terms": "\"i\" OR \"live\" OR \"far\" OR \"the\" OR \"court\" OR \"appear\" OR \"video\" OR \"to\" OR \"give\" OR \"support\" OR \"testimony\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 435",
+        "N.Y. Fam. Ct. Act \u00a7 343.3",
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Fam. Ct. Act \u00a7 343.3",
+        "22 NYCRR \u00a7 205.44"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-055",
+      "query_terms": "\"family\" OR \"court\" OR \"procedure\" OR \"applies\" OR \"to\" OR \"custody\" OR \"proceedings\" OR \"involving\" OR \"native\" OR \"american\" OR \"child\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.51",
+        "N.Y. Fam. Ct. Act \u00a7 115",
+        "N.Y. Dom. Rel. Law \u00a7 75-a",
+        "22 NYCRR \u00a7 205.3",
+        "599 U.S. 255"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-056",
+      "query_terms": "\"there\" OR \"special\" OR \"new\" OR \"york\" OR \"court\" OR \"rule\" OR \"my\" OR \"tribal\" OR \"child\" OR \"s\" OR \"custody\" OR \"proceeding\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "22 NYCRR \u00a7 205.21",
+        "22 NYCRR \u00a7 205.7",
+        "22 NYCRR \u00a7 205.20",
+        "N.Y. Fam. Ct. Act \u00a7 581-202"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-057",
+      "query_terms": "\"new\" OR \"york\" OR \"family\" OR \"court\" OR \"should\" OR \"receive\" OR \"my\" OR \"adoption\" OR \"petition\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.53",
+        "N.Y. Dom. Rel. Law \u00a7 115-a",
+        "N.Y. Dom. Rel. Law \u00a7 113",
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 115"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-058",
+      "query_terms": "\"do\" OR \"i\" OR \"need\" OR \"to\" OR \"file\" OR \"the\" OR \"paperwork\" OR \"start\" OR \"adoption\" OR \"proceeding\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 113",
+        "22 NYCRR \u00a7 205.7",
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 113",
+        "N.Y. Dom. Rel. Law \u00a7 115-b"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-059",
+      "query_terms": "\"documents\" OR \"should\" OR \"we\" OR \"include\" OR \"the\" OR \"family\" OR \"court\" OR \"adoption\" OR \"packet\"",
+      "returned": [
+        "22 NYCRR \u00a7 205.52",
+        "Fed. R. Evid. 803",
+        "N.Y. Dom. Rel. Law \u00a7 113",
+        "599 U.S. 255",
+        "22 NYCRR \u00a7 205.59"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-060",
+      "query_terms": "\"supporting\" OR \"papers\" OR \"the\" OR \"judge\" OR \"expect\" OR \"adoption\" OR \"application\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 115",
+        "N.Y. Dom. Rel. Law \u00a7 114",
+        "N.Y. Dom. Rel. Law \u00a7 115-a",
+        "22 NYCRR \u00a7 205.52",
+        "N.Y. Dom. Rel. Law \u00a7 115-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-061",
+      "query_terms": "\"financial\" OR \"disclosures\" OR \"do\" OR \"we\" OR \"exchange\" OR \"contested\" OR \"new\" OR \"york\" OR \"divorce\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 425",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law \u00a7 238",
+        "N.Y. Dom. Rel. Law \u00a7 237",
+        "N.Y. Fam. Ct. Act \u00a7 120"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-062",
+      "query_terms": "\"happens\" OR \"the\" OR \"preliminary\" OR \"conference\" OR \"contested\" OR \"matrimonial\" OR \"case\"",
+      "returned": [
+        "22 NYCRR \u00a7 202.16",
+        "22 NYCRR \u00a7 202.16",
+        "22 NYCRR \u00a7 202.19",
+        "22 NYCRR \u00a7 202.11",
+        "22 NYCRR \u00a7 202.16-d"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-063",
+      "query_terms": "\"my\" OR \"child\" OR \"was\" OR \"brought\" OR \"here\" OR \"abroad\" OR \"i\" OR \"file\" OR \"hague\" OR \"return\" OR \"petition\"",
+      "returned": [
+        "596 U.S. 666",
+        "589 U.S. 68",
+        "589 U.S. 68",
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "N.Y. Dom. Rel. Law \u00a7 77-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-064",
+      "query_terms": "\"has\" OR \"to\" OR \"prove\" OR \"wrongful\" OR \"removal\" OR \"hague\" OR \"child\" OR \"return\" OR \"case\"",
+      "returned": [
+        "589 U.S. 68",
+        "22 U.S.C. \u00a7 9001",
+        "589 U.S. 68",
+        "22 U.S.C. \u00a7 9003",
+        "596 U.S. 666"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-065",
+      "query_terms": "\"court\" OR \"stop\" OR \"my\" OR \"ex\" OR \"moving\" OR \"our\" OR \"child\" OR \"again\" OR \"while\" OR \"hague\" OR \"petition\" OR \"pending\"",
+      "returned": [
+        "589 U.S. 68",
+        "N.Y. Dom. Rel. Law \u00a7 77-n",
+        "589 U.S. 68",
+        "589 U.S. 68",
+        "N.Y. Dom. Rel. Law \u00a7 77-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-066",
+      "query_terms": "\"the\" OR \"hague\" OR \"court\" OR \"take\" OR \"temporary\" OR \"steps\" OR \"to\" OR \"protect\" OR \"my\" OR \"child\" OR \"deciding\" OR \"return\"",
+      "returned": [
+        "589 U.S. 68",
+        "596 U.S. 666",
+        "N.Y. Dom. Rel. Law \u00a7 77-n",
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "N.Y. Dom. Rel. Law \u00a7 77-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-067",
+      "query_terms": "\"must\" OR \"overseas\" OR \"documents\" OR \"my\" OR \"hague\" OR \"child\" OR \"return\" OR \"case\" OR \"authenticated\" OR \"first\"",
+      "returned": [
+        "596 U.S. 666",
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "589 U.S. 68",
+        "596 U.S. 666"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-068",
+      "query_terms": "\"the\" OR \"other\" OR \"parent\" OR \"object\" OR \"to\" OR \"my\" OR \"hague\" OR \"application\" OR \"papers\" OR \"solely\" OR \"because\" OR \"they\" OR \"lack\" OR \"certification\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 1028-a",
+        "N.Y. Dom. Rel. Law \u00a7 115-d",
+        "N.Y. Dom. Rel. Law \u00a7 115-d",
+        "N.Y. Dom. Rel. Law \u00a7 115-c",
+        "589 U.S. 68"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-069",
+      "query_terms": "\"pays\" OR \"the\" OR \"travel\" OR \"expenses\" OR \"if\" OR \"hague\" OR \"court\" OR \"orders\" OR \"my\" OR \"child\" OR \"s\" OR \"return\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "N.Y. Dom. Rel. Law \u00a7 77-a",
+        "596 U.S. 666",
+        "589 U.S. 68",
+        "22 U.S.C. \u00a7 9007"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-070",
+      "query_terms": "\"i\" OR \"recover\" OR \"attorney\" OR \"fees\" OR \"winning\" OR \"my\" OR \"international\" OR \"child\" OR \"return\" OR \"case\"",
+      "returned": [
+        "589 U.S. 68",
+        "N.Y. Dom. Rel. Law \u00a7 77",
+        "18 U.S.C. \u00a7 922",
+        "42 U.S.C. \u00a7 663",
+        "589 U.S. 68"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-071",
+      "query_terms": "\"do\" OR \"other\" OR \"states\" OR \"have\" OR \"to\" OR \"honor\" OR \"our\" OR \"new\" OR \"york\" OR \"custody\" OR \"determination\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 431",
+        "N.Y. Fam. Ct. Act \u00a7 527",
+        "N.Y. Fam. Ct. Act \u00a7 120",
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "N.Y. Fam. Ct. Act \u00a7 581-206"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-072",
+      "query_terms": "\"another\" OR \"state\" OR \"change\" OR \"custody\" OR \"while\" OR \"the\" OR \"first\" OR \"s\" OR \"court\" OR \"still\" OR \"has\" OR \"jurisdiction\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 76-f",
+        "N.Y. Fam. Ct. Act \u00a7 1085",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 75-h",
+        "28 U.S.C. \u00a7 1738A"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-073",
+      "query_terms": "\"must\" OR \"new\" OR \"state\" OR \"enforce\" OR \"the\" OR \"child\" OR \"support\" OR \"order\" OR \"issued\" OR \"we\" OR \"used\" OR \"to\" OR \"live\"",
+      "returned": [
+        "28 U.S.C. \u00a7 1738B",
+        "N.Y. Fam. Ct. Act \u00a7 580-609",
+        "N.Y. Fam. Ct. Act \u00a7 580-206",
+        "N.Y. Fam. Ct. Act \u00a7 580-207",
+        "N.Y. Fam. Ct. Act \u00a7 580-610"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-074",
+      "query_terms": "\"different\" OR \"state\" OR \"s\" OR \"court\" OR \"modify\" OR \"my\" OR \"existing\" OR \"child\" OR \"support\" OR \"order\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 580-205",
+        "N.Y. Fam. Ct. Act \u00a7 580-615",
+        "N.Y. Fam. Ct. Act \u00a7 580-711",
+        "N.Y. Fam. Ct. Act \u00a7 580-611",
+        "28 U.S.C. \u00a7 1738B"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-075",
+      "query_terms": "\"there\" OR \"federal\" OR \"service\" OR \"that\" OR \"locate\" OR \"missing\" OR \"parent\" OR \"child\" OR \"support\"",
+      "returned": [
+        "42 U.S.C. \u00a7 663",
+        "42 U.S.C. \u00a7 663",
+        "42 U.S.C. \u00a7 652",
+        "42 U.S.C. \u00a7 654",
+        "N.Y. Fam. Ct. Act \u00a7 1052-c"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-076",
+      "query_terms": "\"ask\" OR \"the\" OR \"federal\" OR \"parent\" OR \"locator\" OR \"program\" OR \"information\"",
+      "returned": [
+        "22 U.S.C. \u00a7 9008",
+        "42 U.S.C. \u00a7 654a",
+        "42 U.S.C. \u00a7 653",
+        "42 U.S.C. \u00a7 653",
+        "42 U.S.C. \u00a7 663"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-077",
+      "query_terms": "\"do\" OR \"payments\" OR \"go\" OR \"child\" OR \"support\" OR \"withheld\" OR \"my\" OR \"paycheck\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 241",
+        "N.Y. Soc. Serv. Law \u00a7 111-j",
+        "N.Y. Fam. Ct. Act \u00a7 580-502",
+        "42 U.S.C. \u00a7 665",
+        "N.Y. Fam. Ct. Act \u00a7 424-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-078",
+      "query_terms": "\"the\" OR \"statewide\" OR \"child\" OR \"support\" OR \"payment\" OR \"unit\" OR \"do\" OR \"money\" OR \"receives\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 546",
+        "N.Y. Fam. Ct. Act \u00a7 413-a",
+        "N.Y. Dom. Rel. Law \u00a7 240-c",
+        "N.Y. Fam. Ct. Act \u00a7 413-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-079",
+      "query_terms": "\"child\" OR \"support\" OR \"withheld\" OR \"federal\" OR \"employee\" OR \"s\" OR \"pay\"",
+      "returned": [
+        "42 U.S.C. \u00a7 666",
+        "42 U.S.C. \u00a7 664",
+        "42 U.S.C. \u00a7 666",
+        "42 U.S.C. \u00a7 659",
+        "42 U.S.C. \u00a7 665"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-080",
+      "query_terms": "\"someone\" OR \"garnish\" OR \"federal\" OR \"paycheck\" OR \"alimony\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 424-a",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "22 NYCRR \u00a7 202.16",
+        "42 U.S.C. \u00a7 659",
+        "N.Y. Dom. Rel. Law \u00a7 239"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-081",
+      "query_terms": "\"the\" OR \"government\" OR \"use\" OR \"my\" OR \"federal\" OR \"tax\" OR \"refund\" OR \"to\" OR \"pay\" OR \"overdue\" OR \"child\" OR \"support\"",
+      "returned": [
+        "42 U.S.C. \u00a7 666",
+        "42 U.S.C. \u00a7 664",
+        "42 U.S.C. \u00a7 664",
+        "42 U.S.C. \u00a7 666",
+        "42 U.S.C. \u00a7 654"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-082",
+      "query_terms": "\"past\" OR \"due\" OR \"support\" OR \"debt\" OR \"get\" OR \"collected\" OR \"federal\" OR \"refunds\"",
+      "returned": [
+        "42 U.S.C. \u00a7 664",
+        "42 U.S.C. \u00a7 664",
+        "42 U.S.C. \u00a7 664",
+        "N.Y. Soc. Serv. Law \u00a7 111-y",
+        "N.Y. Soc. Serv. Law \u00a7 111-z"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-083",
+      "query_terms": "\"must\" OR \"my\" OR \"state\" OR \"use\" OR \"guidelines\" OR \"to\" OR \"set\" OR \"child\" OR \"support\" OR \"amounts\"",
+      "returned": [
+        "42 U.S.C. \u00a7 667",
+        "42 U.S.C. \u00a7 666",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "42 U.S.C. \u00a7 666"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-084",
+      "query_terms": "\"the\" OR \"judge\" OR \"depart\" OR \"state\" OR \"s\" OR \"standard\" OR \"child\" OR \"support\" OR \"amount\"",
+      "returned": [
+        "N.Y. Fam. Ct. Act \u00a7 412",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "42 U.S.C. \u00a7 666",
+        "42 U.S.C. \u00a7 665"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-085",
+      "query_terms": "\"federal\" OR \"grants\" OR \"pay\" OR \"supervised\" OR \"visitation\" OR \"programs\"",
+      "returned": [
+        "42 U.S.C. \u00a7 669b",
+        "42 U.S.C. \u00a7 652",
+        "N.Y. Fam. Ct. Act \u00a7 249-b",
+        "N.Y. Fam. Ct. Act \u00a7 1030",
+        "42 U.S.C. \u00a7 653"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-086",
+      "query_terms": "\"federal\" OR \"law\" OR \"fund\" OR \"mediation\" OR \"to\" OR \"help\" OR \"parents\" OR \"arrange\" OR \"visitation\"",
+      "returned": [
+        "42 U.S.C. \u00a7 669b",
+        "N.Y. Fam. Ct. Act \u00a7 1089",
+        "N.Y. Fam. Ct. Act \u00a7 1018",
+        "N.Y. Fam. Ct. Act \u00a7 447",
+        "N.Y. Fam. Ct. Act \u00a7 1081"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-087",
+      "query_terms": "\"state\" OR \"divorce\" OR \"court\" OR \"divide\" OR \"service\" OR \"member\" OR \"s\" OR \"retired\" OR \"pay\"",
+      "returned": [
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-088",
+      "query_terms": "\"former\" OR \"spouse\" OR \"get\" OR \"part\" OR \"military\" OR \"retired\" OR \"pay\" OR \"directly\" OR \"divorce\"",
+      "returned": [
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408",
+        "10 U.S.C. \u00a7 1408"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-089",
+      "query_terms": "\"court\" OR \"override\" OR \"fit\" OR \"parent\" OR \"s\" OR \"choice\" OR \"visits\" OR \"just\" OR \"because\" OR \"the\" OR \"judge\" OR \"would\" OR \"decide\" OR \"differently\"",
+      "returned": [
+        "Troxel v. Granville, 530 U.S. 57, 65\u201373 (2000)",
+        "N.Y. Fam. Ct. Act \u00a7 1089",
+        "N.Y. Fam. Ct. Act \u00a7 1052",
+        "N.Y. Fam. Ct. Act \u00a7 141",
+        "N.Y. Fam. Ct. Act \u00a7 1089"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-090",
+      "query_terms": "\"did\" OR \"the\" OR \"supreme\" OR \"court\" OR \"say\" OR \"weight\" OR \"given\" OR \"fit\" OR \"parent\" OR \"s\" OR \"decision\" OR \"grandparent\" OR \"visits\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 72",
+        "Troxel v. Granville, 530 U.S. 57, 65\u201373 (2000)",
+        "N.Y. Fam. Ct. Act \u00a7 1081",
+        "N.Y. Dom. Rel. Law \u00a7 71",
+        "N.Y. Fam. Ct. Act \u00a7 1089"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-091",
+      "query_terms": "\"i\" OR \"want\" OR \"to\" OR \"move\" OR \"away\" OR \"my\" OR \"child\" OR \"new\" OR \"york\" OR \"use\" OR \"single\" OR \"automatic\" OR \"rule\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "NY Courts: 11: Real & Demonstrative Evidence",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 5: Privileges",
+        "N.Y. Fam. Ct. Act \u00a7 1092"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-092",
+      "query_terms": "\"factors\" OR \"did\" OR \"new\" OR \"york\" OR \"s\" OR \"highest\" OR \"court\" OR \"say\" OR \"matter\" OR \"relocation\" OR \"would\" OR \"disrupt\" OR \"the\" OR \"other\" OR \"parent\" OR \"visits\"",
+      "returned": [
+        "Matter of Tropea v Tropea, 87 NY2d 727, 738\u2013739 (1996)",
+        "N.Y. Fam. Ct. Act \u00a7 581-202",
+        "N.Y. Fam. Ct. Act \u00a7 235",
+        "N.Y. Fam. Ct. Act \u00a7 581-202",
+        "22 NYCRR \u00a7 205.20"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-093",
+      "query_terms": "\"combined\" OR \"parental\" OR \"income\" OR \"cap\" OR \"applies\" OR \"to\" OR \"child\" OR \"support\" OR \"the\" OR \"march\" OR \"adjustment\"",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Soc. Serv. Law \u00a7 111-i",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Dom. Rel. Law \u00a7 240"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-094",
+      "query_terms": "\"payor\" OR \"income\" OR \"cap\" OR \"used\" OR \"maintenance\" OR \"the\" OR \"new\" OR \"march\" OR \"2026\" OR \"figures\"",
+      "returned": [
+        "NY Courts: March 1, 2026 income caps",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 236"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-095",
+      "query_terms": "\"the\" OR \"court\" OR \"s\" OR \"guide\" OR \"to\" OR \"starting\" OR \"uncontested\" OR \"divorce\" OR \"new\" OR \"york\"",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR \u00a7 202.6",
+        "22 NYCRR \u00a7 202.44",
+        "N.Y. Fam. Ct. Act \u00a7 466",
+        "22 NYCRR \u00a7 202.16-d"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-096",
+      "query_terms": "\"we\" OR \"agree\" OR \"ending\" OR \"our\" OR \"marriage\" OR \"court\" OR \"guide\" OR \"explains\" OR \"to\" OR \"file\"",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "22 NYCRR \u00a7 202.16",
+        "N.Y. Dom. Rel. Law \u00a7 13",
+        "N.Y. Dom. Rel. Law \u00a7 14-a",
+        "N.Y. Dom. Rel. Law \u00a7 19-a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-097",
+      "query_terms": "\"i\" OR \"read\" OR \"the\" OR \"state\" OR \"court\" OR \"s\" OR \"guide\" OR \"to\" OR \"secondhand\" OR \"statements\" OR \"my\" OR \"family\" OR \"hearing\"",
+      "returned": [
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "Fed. R. Evid. 803",
+        "22 NYCRR \u00a7 202.20-i",
+        "22 NYCRR \u00a7 205.71",
+        "N.Y. Exec. Law \u00a7 214-b"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-098",
+      "query_terms": "\"part\" OR \"the\" OR \"new\" OR \"york\" OR \"evidence\" OR \"guide\" OR \"discusses\" OR \"testimony\" OR \"someone\" OR \"else\" OR \"said\"",
+      "returned": [
+        "NY Courts: Filing for an Uncontested Divorce",
+        "N.Y. Dom. Rel. Law \u00a7 14",
+        "NY Courts: 8: Hearsay",
+        "N.Y. Dom. Rel. Law \u00a7 115-a",
+        "N.Y. Dom. Rel. Law \u00a7 19"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-099",
+      "query_terms": "\"i\" OR \"look\" OR \"up\" OR \"confidential\" OR \"communications\" OR \"the\" OR \"new\" OR \"york\" OR \"courts\" OR \"evidence\" OR \"guide\"",
+      "returned": [
+        "NY Courts: 5: Privileges",
+        "NY Courts: Filing for an Uncontested Divorce",
+        "NY Courts: 10: Best Evidence Rules",
+        "NY Courts: 7: Opinion Evidence",
+        "NY Courts: 11: Real & Demonstrative Evidence"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-100",
+      "query_terms": "\"state\" OR \"court\" OR \"evidence\" OR \"guide\" OR \"covers\" OR \"whether\" OR \"private\" OR \"conversations\" OR \"kept\" OR \"out\" OR \"my\" OR \"family\" OR \"case\"",
+      "returned": [
+        "42 U.S.C. \u00a7 654a",
+        "596 U.S. 666",
+        "N.Y. Exec. Law \u00a7 523-e",
+        "N.Y. Dom. Rel. Law \u00a7 115-a",
+        "N.Y. Exec. Law \u00a7 528"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-101",
+      "query_terms": "\"mean\" OR \"to\" OR \"act\" OR \"recklessly\" OR \"new\" OR \"york\" OR \"criminal\" OR \"law\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 241.00",
+        "22 NYCRR \u00a7 200.7",
+        "N.Y. Penal Law \u00a7 265.40",
+        "602 U.S. 680",
+        "N.Y. Penal Law \u00a7 10.00"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-102",
+      "query_terms": "\"criminal\" OR \"negligence\" OR \"different\" OR \"knowing\" OR \"you\" OR \"doing\"",
+      "returned": [
+        "Fed. R. App. P. Form 4 (effective 2026-12-01)",
+        "N.Y. Crim. Proc. Law \u00a7 530.11",
+        "N.Y. Crim. Proc. Law \u00a7 530.11",
+        "N.Y. Penal Law \u00a7 15.15",
+        "N.Y. Crim. Proc. Law \u00a7 100.25"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-103",
+      "query_terms": "\"if\" OR \"i\" OR \"raise\" OR \"affirmative\" OR \"defense\" OR \"new\" OR \"york\" OR \"has\" OR \"to\" OR \"prove\"",
+      "returned": [
+        "18 U.S.C. \u00a7 3600",
+        "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+        "N.Y. Penal Law \u00a7 265.20",
+        "N.Y. Penal Law \u00a7 25.00",
+        "N.Y. Penal Law \u00a7 220.78"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-104",
+      "query_terms": "\"the\" OR \"prosecutor\" OR \"have\" OR \"to\" OR \"disprove\" OR \"every\" OR \"ordinary\" OR \"defense\" OR \"beyond\" OR \"reasonable\" OR \"doubt\"",
+      "returned": [
+        "597 U.S. 450",
+        "N.Y. Penal Law \u00a7 25.00",
+        "593 U.S. 503",
+        "N.Y. Crim. Proc. Law \u00a7 70.20",
+        "N.Y. C.P.L.R. \u00a7 4502"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-105",
+      "query_terms": "\"mental\" OR \"illness\" OR \"excuse\" OR \"responsibility\" OR \"crime\" OR \"new\" OR \"york\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 60.55",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "N.Y. Penal Law \u00a7 400.00",
+        "N.Y. C.P.L.R. \u00a7 4519",
+        "N.Y. Crim. Proc. Law \u00a7 216.00"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-106",
+      "query_terms": "\"did\" OR \"i\" OR \"have\" OR \"to\" OR \"unable\" OR \"understand\" OR \"the\" OR \"time\" OR \"insanity\" OR \"defense\"",
+      "returned": [
+        "18 U.S.C. \u00a7 17",
+        "18 U.S.C. \u00a7 4241",
+        "602 U.S. 526",
+        "18 U.S.C. \u00a7 4242",
+        "Fed. R. Crim. P. 12.2"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-107",
+      "query_terms": "\"someone\" OR \"use\" OR \"force\" OR \"to\" OR \"defend\" OR \"another\" OR \"person\" OR \"attack\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 35.30",
+        "N.Y. Penal Law \u00a7 35.15",
+        "N.Y. Penal Law \u00a7 35.30",
+        "604 U.S. 423",
+        "N.Y. Crim. Proc. Law \u00a7 690.50"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-108",
+      "query_terms": "\"new\" OR \"york\" OR \"require\" OR \"me\" OR \"to\" OR \"retreat\" OR \"using\" OR \"deadly\" OR \"force\" OR \"self\" OR \"defense\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 35.15",
+        "N.Y. Penal Law \u00a7 35.30",
+        "N.Y. Penal Law \u00a7 265.20",
+        "N.Y. Penal Law \u00a7 35.20",
+        "N.Y. Penal Law \u00a7 265.20"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-109",
+      "query_terms": "\"i\" OR \"charged\" OR \"if\" OR \"tried\" OR \"to\" OR \"commit\" OR \"crime\" OR \"but\" OR \"never\" OR \"finished\"",
+      "returned": [
+        "586 U.S. 392",
+        "599 U.S. 236",
+        "N.Y. Penal Law \u00a7 265.07",
+        "18 U.S.C. \u00a7 841",
+        "18 U.S.C. \u00a7 3502"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-110",
+      "query_terms": "\"far\" OR \"must\" OR \"someone\" OR \"s\" OR \"conduct\" OR \"go\" OR \"becomes\" OR \"criminal\" OR \"attempt\"",
+      "returned": [
+        "601 U.S. 124",
+        "584 U.S. 148",
+        "599 U.S. 110",
+        "18 U.S.C. \u00a7 1583",
+        "18 U.S.C. \u00a7 241"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-111",
+      "query_terms": "\"could\" OR \"accidentally\" OR \"injuring\" OR \"someone\" OR \"dangerous\" OR \"instrument\" OR \"amount\" OR \"to\" OR \"third\" OR \"degree\" OR \"assault\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 120.00",
+        "N.Y. Penal Law \u00a7 120.10",
+        "N.Y. Penal Law \u00a7 160.15",
+        "N.Y. Penal Law \u00a7 265.00",
+        "N.Y. Penal Law \u00a7 140.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-112",
+      "query_terms": "\"the\" OR \"state\" OR \"have\" OR \"to\" OR \"show\" OR \"basic\" OR \"new\" OR \"york\" OR \"assault\" OR \"charge\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 265.20",
+        "N.Y. Penal Law \u00a7 120.05",
+        "N.Y. Crim. Proc. Law \u00a7 570.30",
+        "N.Y. Crim. Proc. Law \u00a7 160.57",
+        "N.Y. Crim. Proc. Law \u00a7 1.20"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-113",
+      "query_terms": "\"the\" OR \"model\" OR \"charge\" OR \"tell\" OR \"jurors\" OR \"deciding\" OR \"whether\" OR \"someone\" OR \"drove\" OR \"while\" OR \"intoxicated\"",
+      "returned": [
+        "588 U.S. 284",
+        "N.Y. Penal Law \u00a7 60.21",
+        "588 U.S. 284",
+        "599 U.S. 635",
+        "608 U.S. 772"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-114",
+      "query_terms": "\"the\" OR \"new\" OR \"york\" OR \"jury\" OR \"instruction\" OR \"alcohol\" OR \"impairment\" OR \"charged\" OR \"common\" OR \"law\" OR \"dwi\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 125.12",
+        "N.Y. Penal Law \u00a7 120.03",
+        "599 U.S. 635",
+        "USSG \u00a72D2.3",
+        "N.Y. Penal Law \u00a7 125.14"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-115",
+      "query_terms": "\"simply\" OR \"remaining\" OR \"somewhere\" OR \"without\" OR \"permission\" OR \"new\" OR \"york\" OR \"trespass\" OR \"offense\"",
+      "returned": [
+        "587 U.S. 645",
+        "18 U.S.C. \u00a7 1793",
+        "18 U.S.C. \u00a7 1863",
+        "609 U.S. 185",
+        "N.Y. Penal Law \u00a7 140.00"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-116",
+      "query_terms": "\"do\" OR \"prosecutors\" OR \"have\" OR \"to\" OR \"show\" OR \"i\" OR \"knew\" OR \"had\" OR \"no\" OR \"right\" OR \"stay\" OR \"basic\" OR \"trespass\"",
+      "returned": [
+        "608 U.S. 411",
+        "584 U.S. 148",
+        "593 U.S. 503",
+        "593 U.S. 486",
+        "593 U.S. 503"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-117",
+      "query_terms": "\"entering\" OR \"building\" OR \"planning\" OR \"to\" OR \"steal\" OR \"something\" OR \"burglary\" OR \"even\" OR \"if\" OR \"i\" OR \"take\" OR \"nothing\"",
+      "returned": [
+        "USSG \u00a72B2.1",
+        "586 U.S. 27",
+        "587 U.S. 645",
+        "587 U.S. 645",
+        "596 U.S. 845"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-118",
+      "query_terms": "\"must\" OR \"the\" OR \"state\" OR \"prove\" OR \"third\" OR \"degree\" OR \"burglary\" OR \"new\" OR \"york\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 140.20",
+        "N.Y. Penal Law \u00a7 485.05",
+        "N.Y. Penal Law \u00a7 240.75",
+        "N.Y. Penal Law \u00a7 140.30",
+        "587 U.S. 645"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-119",
+      "query_terms": "\"must\" OR \"new\" OR \"york\" OR \"jury\" OR \"told\" OR \"the\" OR \"elements\" OR \"petit\" OR \"larceny\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 155.25",
+        "N.Y. Penal Law \u00a7 496.06",
+        "18 U.S.C. \u00a7 1508",
+        "604 U.S. 423",
+        "588 U.S. 284"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-120",
+      "query_terms": "\"do\" OR \"i\" OR \"find\" OR \"the\" OR \"model\" OR \"jury\" OR \"charge\" OR \"stealing\" OR \"property\" OR \"any\" OR \"value\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 450.10",
+        "N.Y. Crim. Proc. Law \u00a7 310.50",
+        "N.Y. Penal Law \u00a7 145.05",
+        "N.Y. Penal Law \u00a7 155.35",
+        "N.Y. Crim. Proc. Law \u00a7 400.27"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-121",
+      "query_terms": "\"turns\" OR \"theft\" OR \"into\" OR \"robbery\" OR \"new\" OR \"york\" OR \"law\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 400.10",
+        "608 U.S. 713",
+        "604 U.S. 423",
+        "599 U.S. 236",
+        "596 U.S. 845"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-122",
+      "query_terms": "\"threatening\" OR \"immediate\" OR \"physical\" OR \"force\" OR \"to\" OR \"keep\" OR \"stolen\" OR \"property\" OR \"count\" OR \"forcible\" OR \"stealing\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 160.00",
+        "USSG \u00a72L2",
+        "N.Y. Penal Law \u00a7 35.30",
+        "USSG \u00a74B1.2",
+        "584 U.S. 1"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-123",
+      "query_terms": "\"deliberately\" OR \"disobeying\" OR \"judge\" OR \"s\" OR \"order\" OR \"second\" OR \"degree\" OR \"criminal\" OR \"contempt\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 530.20",
+        "N.Y. Penal Law \u00a7 215.51",
+        "N.Y. Crim. Proc. Law \u00a7 510.10",
+        "N.Y. Penal Law \u00a7 240.75",
+        "Fed. R. Crim. P. 42"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-124",
+      "query_terms": "\"new\" OR \"york\" OR \"charge\" OR \"covers\" OR \"intentionally\" OR \"disrupting\" OR \"court\" OR \"proceeding\"",
+      "returned": [
+        "604 U.S. 423",
+        "604 U.S. 423",
+        "596 U.S. 528",
+        "N.Y. Penal Law \u00a7 130.52",
+        "N.Y. Penal Law \u00a7 165.16"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-125",
+      "query_terms": "\"long\" OR \"the\" OR \"new\" OR \"york\" OR \"prosecutor\" OR \"have\" OR \"to\" OR \"ready\" OR \"trial\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 30.30",
+        "22 NYCRR \u00a7 202.22",
+        "N.Y. Penal Law \u00a7 120.05",
+        "N.Y. Crim. Proc. Law \u00a7 440.10",
+        "N.Y. Penal Law \u00a7 120.05"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-126",
+      "query_terms": "\"delays\" OR \"left\" OR \"out\" OR \"counting\" OR \"the\" OR \"prosecutor\" OR \"s\" OR \"trial\" OR \"readiness\" OR \"time\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 30.30",
+        "22 NYCRR \u00a7 202.22",
+        "588 U.S. 284",
+        "N.Y. Crim. Proc. Law \u00a7 30.30",
+        "606 U.S. 185"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-127",
+      "query_terms": "\"police\" OR \"officer\" OR \"stop\" OR \"me\" OR \"public\" OR \"ask\" OR \"to\" OR \"explain\" OR \"i\" OR \"am\" OR \"doing\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 140.50",
+        "N.Y. Penal Law \u00a7 270.25",
+        "USSG \u00a75B1.3",
+        "N.Y. Crim. Proc. Law \u00a7 530.11",
+        "584 U.S. 148"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-128",
+      "query_terms": "\"during\" OR \"new\" OR \"york\" OR \"street\" OR \"stop\" OR \"may\" OR \"officer\" OR \"check\" OR \"me\" OR \"weapon\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 400.00",
+        "USSG \u00a72B3.1",
+        "N.Y. Penal Law \u00a7 265.01-a",
+        "N.Y. Penal Law \u00a7 120.05",
+        "N.Y. Penal Law \u00a7 400.00"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-129",
+      "query_terms": "\"my\" OR \"new\" OR \"york\" OR \"misdemeanor\" OR \"case\" OR \"put\" OR \"hold\" OR \"eventually\" OR \"dismissed\"",
+      "returned": [
+        "N.Y. Penal Law \u00a7 265.10",
+        "N.Y. Crim. Proc. Law \u00a7 100.55",
+        "N.Y. Penal Law \u00a7 265.10",
+        "598 U.S. 264",
+        "608 U.S. 772"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-130",
+      "query_terms": "\"happens\" OR \"if\" OR \"no\" OR \"one\" OR \"restores\" OR \"my\" OR \"case\" OR \"adjournment\" OR \"contemplation\" OR \"dismissal\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 170.55",
+        "N.Y. Crim. Proc. Law \u00a7 170.55",
+        "N.Y. Crim. Proc. Law \u00a7 170.56",
+        "N.Y. Crim. Proc. Law \u00a7 170.56",
+        "N.Y. Crim. Proc. Law \u00a7 215.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-131",
+      "query_terms": "\"evidence\" OR \"must\" OR \"the\" OR \"new\" OR \"york\" OR \"prosecutor\" OR \"automatically\" OR \"turn\" OR \"over\" OR \"to\" OR \"defense\"",
+      "returned": [
+        "609 U.S. 185",
+        "NY Courts: 1: General Rules & Court's Role",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "597 U.S. 134",
+        "598 U.S. 319"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-132",
+      "query_terms": "\"recordings\" OR \"witness\" OR \"statements\" OR \"part\" OR \"automatic\" OR \"criminal\" OR \"discovery\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "18 U.S.C. app., Pub. L. 96-456, \u00a7 8",
+        "N.Y. Crim. Proc. Law \u00a7 245.20"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-133",
+      "query_terms": "\"i\" OR \"ask\" OR \"the\" OR \"new\" OR \"york\" OR \"trial\" OR \"judge\" OR \"to\" OR \"undo\" OR \"my\" OR \"conviction\" OR \"judgment\"",
+      "returned": [
+        "Fed. R. Crim. P. 58",
+        "N.Y. Crim. Proc. Law \u00a7 460.50",
+        "Fed. R. Crim. P. 32",
+        "598 U.S. 319",
+        "Fed. R. Crim. P. 29"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-134",
+      "query_terms": "\"newly\" OR \"discovered\" OR \"evidence\" OR \"support\" OR \"motion\" OR \"to\" OR \"vacate\" OR \"my\" OR \"criminal\" OR \"judgment\"",
+      "returned": [
+        "Fed. R. Crim. P. 33",
+        "N.Y. Crim. Proc. Law \u00a7 440.10",
+        "Fed. R. Civ. P. 60",
+        "N.Y. Crim. Proc. Law \u00a7 440.10",
+        "Fed. R. App. P. 4"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-135",
+      "query_terms": "\"i\" OR \"convicted\" OR \"federal\" OR \"court\" OR \"helping\" OR \"another\" OR \"person\" OR \"commit\" OR \"the\" OR \"offense\"",
+      "returned": [
+        "18 U.S.C. \u00a7 521",
+        "596 U.S. 845",
+        "18 U.S.C. \u00a7 1030",
+        "N.Y. Penal Law \u00a7 195.15",
+        "18 U.S.C. \u00a7 982"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-136",
+      "query_terms": "\"if\" OR \"i\" OR \"deliberately\" OR \"caused\" OR \"another\" OR \"person\" OR \"to\" OR \"do\" OR \"the\" OR \"illegal\" OR \"act\" OR \"me\"",
+      "returned": [
+        "USSG \u00a72B3.1",
+        "604 U.S. 423",
+        "598 U.S. 264",
+        "584 U.S. 148",
+        "USSG \u00a72J1.2"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-137",
+      "query_terms": "\"has\" OR \"the\" OR \"burden\" OR \"proving\" OR \"insanity\" OR \"federal\" OR \"criminal\" OR \"case\"",
+      "returned": [
+        "18 U.S.C. \u00a7 17",
+        "18 U.S.C. \u00a7 4243",
+        "18 U.S.C. \u00a7 4242",
+        "596 U.S. 845",
+        "597 U.S. 450"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-138",
+      "query_terms": "\"level\" OR \"proof\" OR \"must\" OR \"federal\" OR \"defendant\" OR \"offer\" OR \"the\" OR \"insanity\" OR \"defense\"",
+      "returned": [
+        "18 U.S.C. \u00a7 17",
+        "Fed. R. Crim. P. 12.2",
+        "18 U.S.C. \u00a7 4242",
+        "602 U.S. 526",
+        "602 U.S. 526"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-139",
+      "query_terms": "\"unpaid\" OR \"child\" OR \"support\" OR \"become\" OR \"federal\" OR \"crime\" OR \"if\" OR \"the\" OR \"lives\" OR \"another\" OR \"state\"",
+      "returned": [
+        "18 U.S.C. \u00a7 228",
+        "N.Y. Penal Law \u00a7 60.35",
+        "N.Y. Penal Law \u00a7 260.06",
+        "N.Y. Crim. Proc. Law \u00a7 530.20",
+        "596 U.S. 591"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-140",
+      "query_terms": "\"deliberately\" OR \"crossing\" OR \"state\" OR \"lines\" OR \"to\" OR \"avoid\" OR \"paying\" OR \"child\" OR \"support\" OR \"lead\" OR \"federal\" OR \"charges\"",
+      "returned": [
+        "USSG \u00a75D1.3",
+        "593 U.S. 486",
+        "USSG \u00a75B1.3",
+        "589 U.S. 93",
+        "604 U.S. 423"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-141",
+      "query_terms": "\"agreement\" OR \"to\" OR \"commit\" OR \"federal\" OR \"crime\" OR \"lead\" OR \"charges\" OR \"the\" OR \"succeeds\"",
+      "returned": [
+        "USSG \u00a76B1.2",
+        "N.Y. Penal Law \u00a7 190.42",
+        "584 U.S. 148",
+        "USSG \u00a77C1.1",
+        "N.Y. Penal Law \u00a7 125.27"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-142",
+      "query_terms": "\"someone\" OR \"have\" OR \"to\" OR \"take\" OR \"step\" OR \"toward\" OR \"the\" OR \"plan\" OR \"federal\" OR \"conspiracy\" OR \"charge\"",
+      "returned": [
+        "596 U.S. 845",
+        "596 U.S. 845",
+        "608 U.S. 597",
+        "18 U.S.C. \u00a7 24",
+        "593 U.S. 486"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-143",
+      "query_terms": "\"i\" OR \"possess\" OR \"gun\" OR \"federal\" OR \"law\" OR \"while\" OR \"qualifying\" OR \"domestic\" OR \"violence\" OR \"order\" OR \"place\"",
+      "returned": [
+        "18 U.S.C. \u00a7 921",
+        "602 U.S. 680",
+        "608 U.S. 772",
+        "18 U.S.C. \u00a7 922",
+        "587 U.S. 678"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-144",
+      "query_terms": "\"could\" OR \"my\" OR \"misdemeanor\" OR \"domestic\" OR \"violence\" OR \"conviction\" OR \"affect\" OR \"right\" OR \"to\" OR \"possess\" OR \"firearm\" OR \"federal\" OR \"law\"",
+      "returned": [
+        "18 U.S.C. \u00a7 921",
+        "USSG \u00a72K2.1",
+        "18 U.S.C. \u00a7 3563",
+        "18 U.S.C. \u00a7 922",
+        "18 U.S.C. \u00a7 921"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-145",
+      "query_terms": "\"could\" OR \"deliberately\" OR \"lying\" OR \"to\" OR \"federal\" OR \"investigator\" OR \"crime\" OR \"even\" OR \"outside\" OR \"courtroom\"",
+      "returned": [
+        "591 U. S. 894",
+        "604 U.S. 423",
+        "605 U.S. 395",
+        "588 U.S. 225",
+        "18 U.S.C. \u00a7 1518"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-146",
+      "query_terms": "\"knowingly\" OR \"submitting\" OR \"materially\" OR \"false\" OR \"document\" OR \"to\" OR \"federal\" OR \"agency\" OR \"lead\" OR \"charges\"",
+      "returned": [
+        "18 U.S.C. \u00a7 1035",
+        "18 U.S.C. \u00a7 1515",
+        "18 U.S.C. \u00a7 1040",
+        "18 U.S.C. \u00a7 1001",
+        "18 U.S.C. \u00a7 1028"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-147",
+      "query_terms": "\"interstate\" OR \"phone\" OR \"call\" OR \"used\" OR \"scam\" OR \"support\" OR \"federal\" OR \"fraud\" OR \"charge\"",
+      "returned": [
+        "18 U.S.C. \u00a7 1039",
+        "585 U.S. 296",
+        "604 U.S. 408",
+        "18 U.S.C. \u00a7 2314",
+        "N.Y. Crim. Proc. Law \u00a7 140.20"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-148",
+      "query_terms": "\"federal\" OR \"crime\" OR \"covers\" OR \"using\" OR \"interstate\" OR \"electronic\" OR \"communications\" OR \"to\" OR \"carry\" OR \"out\" OR \"scheme\" OR \"money\"",
+      "returned": [
+        "18 U.S.C. \u00a7 2703",
+        "18 U.S.C. \u00a7 2510",
+        "18 U.S.C. \u00a7 2512",
+        "18 U.S.C. \u00a7 2512",
+        "18 U.S.C. \u00a7 875"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-149",
+      "query_terms": "\"pressuring\" OR \"witness\" OR \"to\" OR \"stay\" OR \"silent\" OR \"federal\" OR \"offense\"",
+      "returned": [
+        "Fed. R. Crim. P. 38",
+        "18 U.S.C. \u00a7 2336",
+        "Fed. R. Civ. P. 62",
+        "USSG \u00a73E1.1",
+        "18 U.S.C. \u00a7 1513"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-150",
+      "query_terms": "\"trying\" OR \"to\" OR \"scare\" OR \"someone\" OR \"out\" OR \"reporting\" OR \"federal\" OR \"crime\" OR \"lead\" OR \"witness\" OR \"tampering\" OR \"charges\"",
+      "returned": [
+        "584 U.S. 148",
+        "595 U.S. 302",
+        "N.Y. Penal Law \u00a7 230.45",
+        "N.Y. Penal Law \u00a7 215.10",
+        "599 U.S. 600"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-151",
+      "query_terms": "\"traveling\" OR \"across\" OR \"state\" OR \"lines\" OR \"to\" OR \"harm\" OR \"intimate\" OR \"partner\" OR \"lead\" OR \"federal\" OR \"charge\"",
+      "returned": [
+        "18 U.S.C. \u00a7 2261",
+        "18 U.S.C. \u00a7 113",
+        "18 U.S.C. \u00a7 922",
+        "18 U.S.C. \u00a7 922",
+        "602 U.S. 680"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-152",
+      "query_terms": "\"forcing\" OR \"partner\" OR \"across\" OR \"state\" OR \"line\" OR \"during\" OR \"domestic\" OR \"violence\" OR \"come\" OR \"federal\" OR \"law\"",
+      "returned": [
+        "18 U.S.C. \u00a7 2261",
+        "18 U.S.C. \u00a7 3561",
+        "18 U.S.C. \u00a7 2266",
+        "602 U.S. 680",
+        "18 U.S.C. \u00a7 117"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-153",
+      "query_terms": "\"crossing\" OR \"state\" OR \"lines\" OR \"to\" OR \"violate\" OR \"protection\" OR \"order\" OR \"become\" OR \"federal\" OR \"crime\"",
+      "returned": [
+        "18 U.S.C. \u00a7 2262",
+        "N.Y. Crim. Proc. Law \u00a7 530.12",
+        "589 U.S. 93",
+        "18 U.S.C. \u00a7 799",
+        "N.Y. Crim. Proc. Law \u00a7 530.12"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-154",
+      "query_terms": "\"federal\" OR \"offense\" OR \"addresses\" OR \"interstate\" OR \"violations\" OR \"protection\" OR \"orders\"",
+      "returned": [
+        "USSG \u00a72B3.2",
+        "18 U.S.C. \u00a7 1594",
+        "18 U.S.C. \u00a7 2262",
+        "USSG \u00a76B1.4",
+        "USSG \u00a72B4.1"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-155",
+      "query_terms": "\"federal\" OR \"judge\" OR \"release\" OR \"me\" OR \"trial\" OR \"subject\" OR \"to\" OR \"conditions\"",
+      "returned": [
+        "18 U.S.C. \u00a7 3145",
+        "18 U.S.C. \u00a7 3142",
+        "18 U.S.C. \u00a7 3626",
+        "N.Y. Crim. Proc. Law \u00a7 530.40",
+        "18 U.S.C. \u00a7 3265"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-156",
+      "query_terms": "\"factors\" OR \"federal\" OR \"judge\" OR \"look\" OR \"deciding\" OR \"pretrial\" OR \"detention\"",
+      "returned": [
+        "18 U.S.C. \u00a7 3168",
+        "587 U.S. 514",
+        "587 U.S. 514",
+        "584 U.S. 381",
+        "587 U.S. 514"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-157",
+      "query_terms": "\"must\" OR \"federal\" OR \"judge\" OR \"consider\" OR \"deciding\" OR \"my\" OR \"sentence\"",
+      "returned": [
+        "597 U.S. 481",
+        "597 U.S. 481",
+        "597 U.S. 481",
+        "Fed. R. Crim. P. 26.1",
+        "606 U.S. 185"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-158",
+      "query_terms": "\"the\" OR \"judge\" OR \"consider\" OR \"my\" OR \"background\" OR \"setting\" OR \"federal\" OR \"sentence\"",
+      "returned": [
+        "USSG \u00a78C2.8",
+        "USSG \u00a71B1.4",
+        "597 U.S. 481",
+        "18 U.S.C. \u00a7 3661",
+        "USSG \u00a71A1.1"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-159",
+      "query_terms": "\"federal\" OR \"judge\" OR \"send\" OR \"me\" OR \"back\" OR \"to\" OR \"prison\" OR \"violating\" OR \"supervised\" OR \"release\"",
+      "returned": [
+        "607 U.S. 609",
+        "607 U.S. 609",
+        "607 U.S. 609",
+        "607 U.S. 609",
+        "Fed. R. Crim. P. 32.1"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-160",
+      "query_terms": "\"sets\" OR \"the\" OR \"conditions\" OR \"i\" OR \"must\" OR \"follow\" OR \"my\" OR \"federal\" OR \"prison\" OR \"term\"",
+      "returned": [
+        "607 U.S. 609",
+        "18 U.S.C. \u00a7 3583",
+        "607 U.S. 609",
+        "18 U.S.C. \u00a7 3626",
+        "607 U.S. 609"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-161",
+      "query_terms": "\"federal\" OR \"sentencing\" OR \"judge\" OR \"work\" OR \"out\" OR \"restitution\" OR \"payments\"",
+      "returned": [
+        "607 U.S. 163",
+        "18 U.S.C. \u00a7 3664",
+        "USSG \u00a78B1.1",
+        "N.Y. Penal Law \u00a7 60.27",
+        "18 U.S.C. \u00a7 3612"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-162",
+      "query_terms": "\"victim\" OR \"tell\" OR \"the\" OR \"court\" OR \"much\" OR \"money\" OR \"crime\" OR \"cost\" OR \"them\" OR \"restitution\" OR \"set\"",
+      "returned": [
+        "18 U.S.C. \u00a7 3663",
+        "USSG \u00a78C2.9",
+        "N.Y. Penal Law \u00a7 60.27",
+        "USSG \u00a75E1.1",
+        "USSG \u00a78B1.1"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-163",
+      "query_terms": "\"possession\" OR \"intent\" OR \"to\" OR \"distribute\" OR \"controlled\" OR \"substance\" OR \"federal\" OR \"crime\"",
+      "returned": [
+        "USSG \u00a74B1.2",
+        "602 U.S. 101",
+        "18 U.S.C. \u00a7 3632",
+        "593 U.S. 486",
+        "589 U.S. 154"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-164",
+      "query_terms": "\"the\" OR \"amount\" OR \"drugs\" OR \"affect\" OR \"federal\" OR \"penalty\" OR \"distributing\" OR \"them\"",
+      "returned": [
+        "597 U.S. 450",
+        "21 U.S.C. \u00a7 856",
+        "21 U.S.C. \u00a7 861",
+        "21 U.S.C. \u00a7 841",
+        "21 U.S.C. \u00a7 844a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-165",
+      "query_terms": "\"returning\" OR \"to\" OR \"the\" OR \"us\" OR \"removal\" OR \"lead\" OR \"federal\" OR \"criminal\" OR \"charge\"",
+      "returned": [
+        "584 U.S. 148",
+        "586 U.S. 392",
+        "605 U.S. 395",
+        "605 U.S. 395",
+        "N.Y. Crim. Proc. Law \u00a7 170.20"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-166",
+      "query_terms": "\"earlier\" OR \"conviction\" OR \"affect\" OR \"the\" OR \"possible\" OR \"sentence\" OR \"unlawful\" OR \"reentry\"",
+      "returned": [
+        "USSG \u00a72L1.2",
+        "USSG \u00a72L1.2",
+        "593 U.S. 321",
+        "593 U.S. 321",
+        "18 U.S.C. \u00a7 3624"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-167",
+      "query_terms": "\"happens\" OR \"the\" OR \"first\" OR \"time\" OR \"i\" OR \"am\" OR \"brought\" OR \"federal\" OR \"judge\" OR \"arrest\"",
+      "returned": [
+        "Fed. R. Crim. P. 4",
+        "18 U.S.C. \u00a7 3501",
+        "Fed. R. Crim. P. 5",
+        "N.Y. Penal Law \u00a7 190.72",
+        "N.Y. Crim. Proc. Law \u00a7 570.24"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-168",
+      "query_terms": "\"soon\" OR \"should\" OR \"i\" OR \"see\" OR \"magistrate\" OR \"federal\" OR \"arrest\"",
+      "returned": [
+        "18 U.S.C. \u00a7 3048",
+        "Fed. R. Crim. P. 4",
+        "Fed. R. Crim. P. 5",
+        "18 U.S.C. \u00a7 3116",
+        "Fed. R. Crim. P. 40"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-169",
+      "query_terms": "\"federal\" OR \"grand\" OR \"jury\" OR \"proceedings\" OR \"normally\" OR \"secret\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 190.25",
+        "N.Y. Crim. Proc. Law \u00a7 190.25",
+        "N.Y. Penal Law \u00a7 215.70",
+        "N.Y. Crim. Proc. Law \u00a7 190.50",
+        "Fed. R. Crim. P. 6"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-170",
+      "query_terms": "\"allowed\" OR \"the\" OR \"room\" OR \"while\" OR \"federal\" OR \"grand\" OR \"jurors\" OR \"deliberate\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 190.25",
+        "18 U.S.C. \u00a7 3321",
+        "N.Y. Crim. Proc. Law \u00a7 270.45",
+        "Fed. R. Crim. P. 6",
+        "N.Y. Crim. Proc. Law \u00a7 270.15"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-171",
+      "query_terms": "\"should\" OR \"the\" OR \"federal\" OR \"judge\" OR \"ask\" OR \"me\" OR \"accepting\" OR \"my\" OR \"guilty\" OR \"plea\"",
+      "returned": [
+        "599 U.S. 635",
+        "N.Y. Crim. Proc. Law \u00a7 220.50",
+        "USSG \u00a72B3.1",
+        "N.Y. Crim. Proc. Law \u00a7 220.15",
+        "598 U.S. 264"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-172",
+      "query_terms": "\"i\" OR \"withdraw\" OR \"plea\" OR \"federal\" OR \"sentencing\"",
+      "returned": [
+        "Fed. R. Crim. P. 11",
+        "USSG \u00a76B1.1",
+        "584 U.S. 675",
+        "N.Y. Crim. Proc. Law \u00a7 216.05",
+        "Fed. R. Crim. P. 11"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-173",
+      "query_terms": "\"i\" OR \"ask\" OR \"the\" OR \"federal\" OR \"prosecutor\" OR \"to\" OR \"let\" OR \"me\" OR \"inspect\" OR \"test\" OR \"results\" OR \"trial\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "Fed. R. Crim. P. 16",
+        "Fed. R. Crim. P. 16",
+        "18 U.S.C. \u00a7 4014",
+        "18 U.S.C. \u00a7 3600"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-174",
+      "query_terms": "\"records\" OR \"must\" OR \"each\" OR \"side\" OR \"share\" OR \"during\" OR \"federal\" OR \"criminal\" OR \"discovery\"",
+      "returned": [
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Civ. P. 33",
+        "Fed. R. Crim. P. 24",
+        "18 U.S.C. app., Pub. L. 96-456, \u00a7 4",
+        "18 U.S.C. \u00a7 923"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-175",
+      "query_terms": "\"do\" OR \"i\" OR \"require\" OR \"witness\" OR \"to\" OR \"appear\" OR \"my\" OR \"federal\" OR \"criminal\" OR \"trial\"",
+      "returned": [
+        "Fed. R. Crim. P. 17",
+        "Fed. R. Civ. P. 26",
+        "Fed. R. Crim. P. 32.1",
+        "Fed. R. Crim. P. 15",
+        "18 U.S.C. \u00a7 1699"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-176",
+      "query_terms": "\"federal\" OR \"criminal\" OR \"subpoena\" OR \"require\" OR \"someone\" OR \"to\" OR \"bring\" OR \"documents\"",
+      "returned": [
+        "Fed. R. Crim. P. 17",
+        "18 U.S.C. \u00a7 3484",
+        "N.Y. Crim. Proc. Law \u00a7 610.10",
+        "18 U.S.C. \u00a7 986",
+        "Fed. R. Civ. P. 45"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-177",
+      "query_terms": "\"i\" OR \"ask\" OR \"the\" OR \"judge\" OR \"to\" OR \"acquit\" OR \"me\" OR \"federal\" OR \"prosecutor\" OR \"s\" OR \"evidence\" OR \"insufficient\"",
+      "returned": [
+        "584 U.S. 148",
+        "N.Y. Crim. Proc. Law \u00a7 190.70",
+        "588 U.S. 284",
+        "599 U.S. 635",
+        "18 U.S.C. \u00a7 2518"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-178",
+      "query_terms": "\"defendant\" OR \"ask\" OR \"acquittal\" OR \"the\" OR \"federal\" OR \"jury\" OR \"has\" OR \"returned\" OR \"its\" OR \"verdict\"",
+      "returned": [
+        "Fed. R. Crim. P. 29",
+        "N.Y. Crim. Proc. Law \u00a7 310.50",
+        "Fed. R. Crim. P. 31",
+        "N.Y. Crim. Proc. Law \u00a7 310.70",
+        "Fed. R. Civ. P. 48"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-179",
+      "query_terms": "\"i\" OR \"object\" OR \"to\" OR \"the\" OR \"presentence\" OR \"report\" OR \"my\" OR \"federal\" OR \"case\"",
+      "returned": [
+        "Fed. R. Crim. P. 32",
+        "Fed. R. Crim. P. 32",
+        "18 U.S.C. \u00a7 3552",
+        "585 U.S. 129",
+        "USSG \u00a76A1.2"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-180",
+      "query_terms": "\"do\" OR \"i\" OR \"get\" OR \"to\" OR \"speak\" OR \"personally\" OR \"federal\" OR \"judge\" OR \"imposes\" OR \"sentence\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 530.11",
+        "Fed. R. Crim. P. 11",
+        "Fed. R. Crim. P. 32",
+        "606 U.S. 185",
+        "607 U.S. 609"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-181",
+      "query_terms": "\"may\" OR \"issue\" OR \"federal\" OR \"search\" OR \"warrant\"",
+      "returned": [
+        "18 U.S.C. \u00a7 3102",
+        "Fed. R. Crim. P. 41",
+        "N.Y. Crim. Proc. Law \u00a7 690.05",
+        "18 U.S.C. \u00a7 3512",
+        "N.Y. Crim. Proc. Law \u00a7 690.40"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-182",
+      "query_terms": "\"paperwork\" OR \"should\" OR \"officers\" OR \"leave\" OR \"executing\" OR \"federal\" OR \"search\" OR \"warrant\"",
+      "returned": [
+        "N.Y. Crim. Proc. Law \u00a7 690.50",
+        "N.Y. Crim. Proc. Law \u00a7 690.35",
+        "Fed. R. Crim. P. 41",
+        "18 U.S.C. \u00a7 2234",
+        "N.Y. Crim. Proc. Law \u00a7 690.45"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-183",
+      "query_terms": "\"the\" OR \"judge\" OR \"exclude\" OR \"relevant\" OR \"evidence\" OR \"because\" OR \"would\" OR \"unfairly\" OR \"prejudice\" OR \"jury\"",
+      "returned": [
+        "Fed. R. Evid. 403",
+        "595 U.S. 302",
+        "18 U.S.C. \u00a7 3593",
+        "N.Y. Crim. Proc. Law \u00a7 245.80",
+        "595 U.S. 302"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-184",
+      "query_terms": "\"federal\" OR \"judge\" OR \"keep\" OR \"out\" OR \"evidence\" OR \"that\" OR \"would\" OR \"confuse\" OR \"the\" OR \"issues\" OR \"waste\" OR \"time\"",
+      "returned": [
+        "595 U.S. 302",
+        "Fed. R. Evid. 403",
+        "595 U.S. 302",
+        "Fed. R. Civ. P. 15",
+        "18 U.S.C. \u00a7 3116"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-185",
+      "query_terms": "\"the\" OR \"prosecutor\" OR \"use\" OR \"my\" OR \"past\" OR \"acts\" OR \"just\" OR \"to\" OR \"say\" OR \"i\" OR \"am\" OR \"type\" OR \"committed\" OR \"this\" OR \"crime\"",
+      "returned": [
+        "584 U.S. 148",
+        "584 U.S. 148",
+        "18 U.S.C. \u00a7 922",
+        "602 U.S. 821",
+        "584 U.S. 148"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-186",
+      "query_terms": "\"may\" OR \"federal\" OR \"jury\" OR \"hear\" OR \"different\" OR \"act\" OR \"to\" OR \"show\" OR \"motive\" OR \"identity\"",
+      "returned": [
+        "Fed. R. Evid. 404",
+        "Fed. R. Civ. P. 43",
+        "N.Y. Crim. Proc. Law \u00a7 730.30",
+        "602 U.S. 821",
+        "598 U.S. 264"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-187",
+      "query_terms": "\"my\" OR \"earlier\" OR \"conviction\" OR \"used\" OR \"to\" OR \"attack\" OR \"credibility\" OR \"federal\" OR \"witness\"",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "Fed. R. Evid. 610",
+        "Fed. R. Evid. 608",
+        "Fed. R. Evid. 609",
+        "Fed. R. Evid. 611"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-188",
+      "query_terms": "\"there\" OR \"extra\" OR \"limits\" OR \"using\" OR \"old\" OR \"conviction\" OR \"to\" OR \"impeach\" OR \"witness\"",
+      "returned": [
+        "Fed. R. Evid. 607",
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Civ. P. 32",
+        "601 U.S. 124",
+        "601 U.S. 124"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-189",
+      "query_terms": "\"federal\" OR \"judge\" OR \"decide\" OR \"if\" OR \"expert\" OR \"testify\"",
+      "returned": [
+        "NY Courts: 6: Witnesses & Impeachment",
+        "Fed. R. Evid. 702",
+        "N.Y. Crim. Proc. Law \u00a7 65.20",
+        "18 U.S.C. \u00a7 3509",
+        "Fed. R. Evid. 706"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-190",
+      "query_terms": "\"must\" OR \"expert\" OR \"s\" OR \"method\" OR \"reliable\" OR \"the\" OR \"federal\" OR \"jury\" OR \"hear\" OR \"opinion\"",
+      "returned": [
+        "Fed. R. Evid. 702",
+        "602 U.S. 526",
+        "Fed. R. Evid. 703",
+        "N.Y. Penal Law \u00a7 263.25",
+        "Fed. R. Evid. 706"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-191",
+      "query_terms": "\"out\" OR \"court\" OR \"statement\" OR \"generally\" OR \"barred\" OR \"hearsay\" OR \"federal\"",
+      "returned": [
+        "NY Courts: 8: Hearsay",
+        "Fed. R. Evid. 801",
+        "Fed. R. Evid. 807",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "Fed. R. Evid. 804"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-192",
+      "query_terms": "\"another\" OR \"federal\" OR \"rule\" OR \"create\" OR \"exception\" OR \"to\" OR \"the\" OR \"hearsay\" OR \"ban\"",
+      "returned": [
+        "Fed. R. Evid. 805",
+        "Fed. R. Evid. 807",
+        "Fed. R. Evid. 804",
+        "Fed. R. Evid. 802",
+        "NY Courts: 6: Witnesses & Impeachment"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-193",
+      "query_terms": "\"supreme\" OR \"court\" OR \"case\" OR \"explains\" OR \"officer\" OR \"pat\" OR \"someone\" OR \"down\" OR \"during\" OR \"investigative\" OR \"stop\"",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21\u201327, 30\u201331 (1968)",
+        "593 U.S. 503",
+        "601 U.S. 100",
+        "595 U.S. 302",
+        "N.Y. Crim. Proc. Law \u00a7 140.50"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-194",
+      "query_terms": "\"did\" OR \"the\" OR \"supreme\" OR \"court\" OR \"allow\" OR \"limited\" OR \"protective\" OR \"frisk\" OR \"without\" OR \"arrest\"",
+      "returned": [
+        "Terry v. Ohio, 392 U.S. 1, 21\u201327, 30\u201331 (1968)",
+        "22 NYCRR \u00a7 202.13",
+        "N.Y. Exec. Law \u00a7 214-i",
+        "N.Y. Crim. Proc. Law \u00a7 140.27",
+        "N.Y. Crim. Proc. Law \u00a7 230.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-195",
+      "query_terms": "\"new\" OR \"york\" OR \"decision\" OR \"describes\" OR \"different\" OR \"levels\" OR \"police\" OR \"encounters\" OR \"the\" OR \"street\"",
+      "returned": [
+        "604 U.S. 423",
+        "N.Y. Crim. Proc. Law \u00a7 2.10",
+        "N.Y. Crim. Proc. Law \u00a7 2.10",
+        "N.Y. Crim. Proc. Law \u00a7 140.15",
+        "N.Y. Crim. Proc. Law \u00a7 1.20"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-196",
+      "query_terms": "\"new\" OR \"york\" OR \"case\" OR \"distinguishes\" OR \"officer\" OR \"requesting\" OR \"information\" OR \"more\" OR \"intrusive\" OR \"stop\"",
+      "returned": [
+        "People v De Bour, 40 NY2d 210, 213 (1976)",
+        "602 U.S. 680",
+        "N.Y. Penal Law \u00a7 400.00",
+        "N.Y. Crim. Proc. Law \u00a7 140.50",
+        "N.Y. Penal Law \u00a7 400.00"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-197",
+      "query_terms": "\"accepting\" OR \"responsibility\" OR \"lower\" OR \"my\" OR \"federal\" OR \"sentencing\" OR \"guideline\" OR \"level\"",
+      "returned": [
+        "USSG \u00a73E1.1",
+        "USSG \u00a75G1.3",
+        "USSG \u00a73D1.1",
+        "USSG \u00a71B1.1",
+        "584 U.S. 675"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-198",
+      "query_terms": "\"pleading\" OR \"guilty\" OR \"automatically\" OR \"qualify\" OR \"me\" OR \"reduction\" OR \"my\" OR \"federal\" OR \"sentencing\" OR \"range\"",
+      "returned": [
+        "584 U.S. 700",
+        "USSG \u00a72B3.1",
+        "USSG \u00a71B1.10",
+        "USSG \u00a71B1.10",
+        "585 U.S. 109"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-199",
+      "query_terms": "\"the\" OR \"new\" OR \"york\" OR \"evidence\" OR \"guide\" OR \"proving\" OR \"exhibit\" OR \"i\" OR \"claim\"",
+      "returned": [
+        "Fed. R. Evid. 408",
+        "N.Y. C.P.L.R. \u00a7 4547",
+        "591 U. S. 894",
+        "Fed. R. Evid. 405",
+        "N.Y. C.P.L.R. \u00a7 4532-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-200",
+      "query_terms": "\"court\" OR \"guide\" OR \"i\" OR \"consult\" OR \"identifying\" OR \"exhibit\" OR \"my\" OR \"criminal\" OR \"hearing\"",
+      "returned": [
+        "N.Y. C.P.L.R. \u00a7 4532-a",
+        "18 U.S.C. \u00a7 1699",
+        "Fed. R. Civ. P. 26",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "22 NYCRR \u00a7 200.3"
+      ],
+      "recall_at_5": 0.0
+    }
+  ]
+}

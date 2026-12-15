@@ -1,0 +1,39 @@
+{
+  "publisher": "New York State Unified Court System (official New York Courts)",
+  "sources": [
+    {
+      "url": "https://www.nycourts.gov/rules/rules-amendments",
+      "scope": "Current amendments page; entries for §§ 205.3(c), 205.27, 205.37(c), and 205.43.",
+      "retrieved_at_utc": "2026-12-05"
+    },
+    {
+      "url": "https://www.nycourts.gov/rules/rules-amendments-archive",
+      "scope": "Official archive; every Part 205 entry found on the page, 2003–2016.",
+      "retrieved_at_utc": "2026-12-05"
+    },
+    {
+      "url": "https://www.nycourts.gov/rules/requests-public-comment",
+      "scope": "Official proposals/adoption records for §§ 205.19, 205.3, 205.27, 205.37, and 205.43.",
+      "retrieved_at_utc": "2026-12-05"
+    }
+  ],
+  "events": [
+    {"sections":["205.7-b"],"change":"added","action_date":"2016-03-28","effective_date":"2016-04-01","source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205.7-b > Added on Mar. 28, effective April 1, 2016","date_semantics":"archive states effective date"},
+    {"sections":["205.32"],"change":"amended subdivision (c)(1)(i)","action_date":"2013-11-21","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205.32 > Amended (c)(1)(i) on Nov 21","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.7-a","205.12","205.29"],"change":"amended §§ 205.7-a and 205.12; added § 205.29","action_date":"2011-05-25","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205 > Amended 205.7a & 205.12 and added 205.29 on May 25","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.4","205.5","205.16","205.17","205.26","205.28","205.49","205.50","205.52","205.53","205.64","205.67","205.80","205.81"],"change":"amended (subsections unspecified)","action_date":"2010-10-05","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205 > Amended 205.4; 205.5; 205.16; 205.17; 205.26; 205.28; 205.49; 205.50; 205.52; 205.53; 205.64; 205.67; 205.80; and 205.81 on Oct. 5","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.48","205.53"],"change":"amended (subsections unspecified)","action_date":"2008-09-24","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205 > Amended 205.48 & 205.53 on Sept 24","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.66"],"change":"amended subdivision (a)","action_date":"2007-11-16","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205.66 > Amended (a) on Nov. 16","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.7-a"],"change":"added","action_date":"2007-10-16","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205.7 > Added 7-a on Oct. 16","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.5"],"change":"amended subdivision (b)(5)","action_date":"2007-08-06","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205.5 > Amended (b)(5) on Aug. 6","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.3","205.17","205.48","205.49","205.52","205.53","205.81","205.86"],"change":"amended (subsections unspecified)","action_date":"2007-02-13","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205 > Amended 205.3, 205.17, 205.48, 205.49, 205.52, 205.53, 205.81 & 205.86 on Feb. 13","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.5"],"change":"amended subdivision (b)(5)","action_date":"2006-02-28","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205.5 > Amended (b)(5) on Feb. 28","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.7","205.15","205.16","205.17","205.28","205.50","205.53","205.62","205.63","205.67","205.81","205.83"],"change":"amended (subsections unspecified)","action_date":"2005-10-26","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205 > Amended 205.7, 205.15, 205.16, 205.17, 205.28, 205.50, 205.53, 205.62, 205.63, 205.67, 205.81 & 205.83 on Oct. 26","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.3","205.32","205.33","205.34","205.35","205.36","205.37","205.43"],"change":"amended (subsections unspecified)","action_date":"2003-08-11","effective_date":null,"source_url":"https://www.nycourts.gov/rules/rules-amendments-archive","source_text":"205 > Amended 205.3, 205.32, 205.33, 205.34, 205.35, 205.36, 205.37 & 205.43 on Aug. 11","date_semantics":"archive action date; effective date not stated"},
+    {"sections":["205.19"],"change":"added","action_date":"2022-09-28","effective_date":"2022-09-28","order":"https://www.nycourts.gov/LegacyPDFS/rules/comments/orders/AO220.pdf","source_url":"https://www.nycourts.gov/rules/requests-public-comment","source_text":"This measure was adopted September 28, 2022 and effective immediately.","date_semantics":"adopted/effective date per official public-comment listing and order"},
+    {"sections":["205.37"],"change":"amended subdivision (c) to remove 'poor person' terminology","action_date":"2025-09-30","effective_date":"2025-11-10","order":"https://www.nycourts.gov/LegacyPDFS/RULES/chiefadmin/AO%20278.25-Signed%20Letter%20to%20DOS.pdf","source_url":"https://www.nycourts.gov/rules/requests-public-comment","source_text":"This measure was adopted on September 30, 2025, effective November 10, 2025.","date_semantics":"adopted/effective dates per official public-comment listing"},
+    {"sections":["205.43"],"change":"amended time deadlines for child support violation proceedings","action_date":"2025-11-17","effective_date":"2026-01-05","order":"https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-AO.294.25.pdf","source_url":"https://www.nycourts.gov/rules/requests-public-comment","source_text":"This measure was adopted on November 17, 2025, effective January 5, 2026.","other_official_date_label":{"date":"2025-11-19","label":"amendments page entry date","source_url":"https://www.nycourts.gov/rules/rules-amendments"},"date_semantics":"keep public-comment adoption date distinct from amendments-page date label"},
+    {"sections":["205.3","205.27"],"change":"amended in case-transfer/assignment rule changes","action_date":"2026-01-07","effective_date":"2026-01-20","order":"https://www.nycourts.gov/LegacyPDFS/RULES/trialcourts/Signed%20Letter%20to%20DOS-AO.13.26.pdf","source_url":"https://www.nycourts.gov/rules/requests-public-comment","source_text":"This measure was adopted on January 7, 2026, effective January 20, 2026.","date_semantics":"adopted/effective dates per official public-comment listing and order"}
+  ],
+  "coverage": "Coverage summaries should be generated from events: latest verified effective date only when an official source states it; latest action date is separately retained. Absence of a listed event is not evidence that a section has never been amended. The archive page yielded 11 entries from 2003–2016; the current page/comment records yielded the listed 2022–2026 entries."
+}

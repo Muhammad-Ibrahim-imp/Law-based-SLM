@@ -1,0 +1,1557 @@
+{
+  "label_order": [
+    "Criminal Law",
+    "Family Law",
+    "Both",
+    "None"
+  ],
+  "temperature": 1.7601518630981445,
+  "uncalibrated": {
+    "rows": 100,
+    "correct": 40,
+    "accuracy": 0.4,
+    "cross_entropy": 1.200148344039917,
+    "macro_f1": 0.37887205387205386,
+    "ece": 0.22002971410751343,
+    "mean_confidence": 0.6001031398773193,
+    "errors_at_or_above_90_percent": 1,
+    "confusion_matrix": [
+      [
+        13,
+        1,
+        11,
+        0
+      ],
+      [
+        0,
+        10,
+        14,
+        1
+      ],
+      [
+        6,
+        3,
+        16,
+        0
+      ],
+      [
+        1,
+        1,
+        22,
+        1
+      ]
+    ],
+    "per_class": {
+      "Criminal Law": {
+        "support": 25,
+        "precision": 0.65,
+        "recall": 0.52,
+        "f1": 0.5777777777777777
+      },
+      "Family Law": {
+        "support": 25,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      "Both": {
+        "support": 25,
+        "precision": 0.25396825396825395,
+        "recall": 0.64,
+        "f1": 0.36363636363636365
+      },
+      "None": {
+        "support": 25,
+        "precision": 0.5,
+        "recall": 0.04,
+        "f1": 0.07407407407407407
+      }
+    }
+  },
+  "calibrated": {
+    "rows": 100,
+    "correct": 40,
+    "accuracy": 0.4,
+    "cross_entropy": 1.1498082876205444,
+    "macro_f1": 0.37887205387205386,
+    "ece": 0.10859885066747665,
+    "mean_confidence": 0.4703112542629242,
+    "errors_at_or_above_90_percent": 0,
+    "confusion_matrix": [
+      [
+        13,
+        1,
+        11,
+        0
+      ],
+      [
+        0,
+        10,
+        14,
+        1
+      ],
+      [
+        6,
+        3,
+        16,
+        0
+      ],
+      [
+        1,
+        1,
+        22,
+        1
+      ]
+    ],
+    "per_class": {
+      "Criminal Law": {
+        "support": 25,
+        "precision": 0.65,
+        "recall": 0.52,
+        "f1": 0.5777777777777777
+      },
+      "Family Law": {
+        "support": 25,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      "Both": {
+        "support": 25,
+        "precision": 0.25396825396825395,
+        "recall": 0.64,
+        "f1": 0.36363636363636365
+      },
+      "None": {
+        "support": 25,
+        "precision": 0.5,
+        "recall": 0.04,
+        "f1": 0.07407407407407407
+      }
+    }
+  },
+  "by_format": {
+    "question": {
+      "correct": 13,
+      "rows": 20
+    },
+    "short fragment": {
+      "correct": 6,
+      "rows": 20
+    },
+    "intake form": {
+      "correct": 6,
+      "rows": 20
+    },
+    "message": {
+      "correct": 7,
+      "rows": 20
+    },
+    "case note": {
+      "correct": 8,
+      "rows": 20
+    }
+  },
+  "predictions": [
+    {
+      "id": "001",
+      "label": "Criminal Law",
+      "format": "question",
+      "prompt": "Police charged me with theft. Can my lawyer ask to exclude evidence from a warrantless search?",
+      "route": "Criminal Law",
+      "confidence": 0.5139716863632202,
+      "probabilities": {
+        "Criminal Law": 0.5139716863632202,
+        "Family Law": 0.07909244298934937,
+        "Both": 0.28045979142189026,
+        "None": 0.12647607922554016
+      }
+    },
+    {
+      "id": "002",
+      "label": "Criminal Law",
+      "format": "question",
+      "prompt": "What could happen at the first court hearing after an arrest for drunk driving?",
+      "route": "Criminal Law",
+      "confidence": 0.571502149105072,
+      "probabilities": {
+        "Criminal Law": 0.571502149105072,
+        "Family Law": 0.029666632413864136,
+        "Both": 0.27797645330429077,
+        "None": 0.12085477262735367
+      }
+    },
+    {
+      "id": "003",
+      "label": "Criminal Law",
+      "format": "question",
+      "prompt": "If the only eyewitness changes their story, how might that affect an assault prosecution?",
+      "route": "Criminal Law",
+      "confidence": 0.48336756229400635,
+      "probabilities": {
+        "Criminal Law": 0.48336756229400635,
+        "Family Law": 0.03431571274995804,
+        "Both": 0.27041733264923096,
+        "None": 0.21189936995506287
+      }
+    },
+    {
+      "id": "004",
+      "label": "Criminal Law",
+      "format": "question",
+      "prompt": "My brother was offered a plea deal for burglary. What should he ask his defence lawyer before deciding?",
+      "route": "Criminal Law",
+      "confidence": 0.5367732048034668,
+      "probabilities": {
+        "Criminal Law": 0.5367732048034668,
+        "Family Law": 0.07018432021141052,
+        "Both": 0.28980758786201477,
+        "None": 0.10323493182659149
+      }
+    },
+    {
+      "id": "005",
+      "label": "Criminal Law",
+      "format": "question",
+      "prompt": "Can someone request a review of a criminal sentence they think was calculated incorrectly?",
+      "route": "Criminal Law",
+      "confidence": 0.6355767846107483,
+      "probabilities": {
+        "Criminal Law": 0.6355767846107483,
+        "Family Law": 0.04449125751852989,
+        "Both": 0.21576358377933502,
+        "None": 0.1041683778166771
+      }
+    },
+    {
+      "id": "006",
+      "label": "Criminal Law",
+      "format": "short fragment",
+      "prompt": "bail denied after missed court date",
+      "route": "Both",
+      "confidence": 0.38187146186828613,
+      "probabilities": {
+        "Criminal Law": 0.3362882435321808,
+        "Family Law": 0.1060139536857605,
+        "Both": 0.38187146186828613,
+        "None": 0.17582634091377258
+      }
+    },
+    {
+      "id": "007",
+      "label": "Criminal Law",
+      "format": "short fragment",
+      "prompt": "shoplifting citation, first appearance tomorrow",
+      "route": "Criminal Law",
+      "confidence": 0.4679831862449646,
+      "probabilities": {
+        "Criminal Law": 0.4679831862449646,
+        "Family Law": 0.024194639176130295,
+        "Both": 0.40313461422920227,
+        "None": 0.10468760132789612
+      }
+    },
+    {
+      "id": "008",
+      "label": "Criminal Law",
+      "format": "short fragment",
+      "prompt": "charged with damaging spouse's car; defence options",
+      "route": "Criminal Law",
+      "confidence": 0.5127708315849304,
+      "probabilities": {
+        "Criminal Law": 0.5127708315849304,
+        "Family Law": 0.1326667070388794,
+        "Both": 0.2707938849925995,
+        "None": 0.08376848697662354
+      }
+    },
+    {
+      "id": "009",
+      "label": "Criminal Law",
+      "format": "short fragment",
+      "prompt": "probation violation hearing after failed drug test",
+      "route": "Criminal Law",
+      "confidence": 0.45017433166503906,
+      "probabilities": {
+        "Criminal Law": 0.45017433166503906,
+        "Family Law": 0.05688323825597763,
+        "Both": 0.40720048546791077,
+        "None": 0.08574186265468597
+      }
+    },
+    {
+      "id": "010",
+      "label": "Criminal Law",
+      "format": "short fragment",
+      "prompt": "police lineup identification challenged",
+      "route": "Both",
+      "confidence": 0.45773008465766907,
+      "probabilities": {
+        "Criminal Law": 0.30134910345077515,
+        "Family Law": 0.11818384379148483,
+        "Both": 0.45773008465766907,
+        "None": 0.12273693829774857
+      }
+    },
+    {
+      "id": "011",
+      "label": "Criminal Law",
+      "format": "intake form",
+      "prompt": "Client: teenager | Event: arrested for vandalism | Need: what a juvenile hearing involves",
+      "route": "Both",
+      "confidence": 0.3879051208496094,
+      "probabilities": {
+        "Criminal Law": 0.2249900996685028,
+        "Family Law": 0.1197366788983345,
+        "Both": 0.3879051208496094,
+        "None": 0.2673681378364563
+      }
+    },
+    {
+      "id": "012",
+      "label": "Criminal Law",
+      "format": "intake form",
+      "prompt": "Incident: officers entered flat | Charge: possession | Concern: whether the seized items can be used",
+      "route": "Both",
+      "confidence": 0.40445584058761597,
+      "probabilities": {
+        "Criminal Law": 0.30724015831947327,
+        "Family Law": 0.15371887385845184,
+        "Both": 0.40445584058761597,
+        "None": 0.13458509743213654
+      }
+    },
+    {
+      "id": "013",
+      "label": "Criminal Law",
+      "format": "intake form",
+      "prompt": "Role: prosecution witness | Received: subpoena | Need: what happens if I am unavailable",
+      "route": "Both",
+      "confidence": 0.4254411458969116,
+      "probabilities": {
+        "Criminal Law": 0.26863282918930054,
+        "Family Law": 0.10136067867279053,
+        "Both": 0.4254411458969116,
+        "None": 0.20456531643867493
+      }
+    },
+    {
+      "id": "014",
+      "label": "Criminal Law",
+      "format": "intake form",
+      "prompt": "Client: defendant | Stage: jury trial | Issue: prosecution disclosed a new video the night before",
+      "route": "Both",
+      "confidence": 0.40232667326927185,
+      "probabilities": {
+        "Criminal Law": 0.31754443049430847,
+        "Family Law": 0.11388695985078812,
+        "Both": 0.40232667326927185,
+        "None": 0.16624191403388977
+      }
+    },
+    {
+      "id": "015",
+      "label": "Criminal Law",
+      "format": "intake form",
+      "prompt": "Case: robbery conviction | New information: forensic report corrected | Ask: options for reopening case",
+      "route": "Criminal Law",
+      "confidence": 0.38431957364082336,
+      "probabilities": {
+        "Criminal Law": 0.38431957364082336,
+        "Family Law": 0.07242909073829651,
+        "Both": 0.3305882215499878,
+        "None": 0.21266308426856995
+      }
+    },
+    {
+      "id": "016",
+      "label": "Criminal Law",
+      "format": "message",
+      "prompt": "Hey, I got a summons after a fight outside a bar. I'm trying to understand whether it means I'm actually charged.",
+      "route": "Criminal Law",
+      "confidence": 0.5213410258293152,
+      "probabilities": {
+        "Criminal Law": 0.5213410258293152,
+        "Family Law": 0.05859364569187164,
+        "Both": 0.2611427307128906,
+        "None": 0.15892256796360016
+      }
+    },
+    {
+      "id": "017",
+      "label": "Criminal Law",
+      "format": "message",
+      "prompt": "Quick update: Dad finished his sentence years ago. He wants to know if the conviction can be sealed.",
+      "route": "Criminal Law",
+      "confidence": 0.4782004654407501,
+      "probabilities": {
+        "Criminal Law": 0.4782004654407501,
+        "Family Law": 0.07466635853052139,
+        "Both": 0.2957656681537628,
+        "None": 0.15136750042438507
+      }
+    },
+    {
+      "id": "018",
+      "label": "Criminal Law",
+      "format": "message",
+      "prompt": "Hi counsel, my ex called the police about the missing laptop. I only need help with the resulting theft charge.",
+      "route": "Criminal Law",
+      "confidence": 0.6514008641242981,
+      "probabilities": {
+        "Criminal Law": 0.6514008641242981,
+        "Family Law": 0.1074325293302536,
+        "Both": 0.182732492685318,
+        "None": 0.05843416228890419
+      }
+    },
+    {
+      "id": "019",
+      "label": "Criminal Law",
+      "format": "message",
+      "prompt": "Please call me. The prosecutor dropped the main charge but kept the lesser one. What does the next hearing deal with?",
+      "route": "Both",
+      "confidence": 0.3217085897922516,
+      "probabilities": {
+        "Criminal Law": 0.31969496607780457,
+        "Family Law": 0.1130763366818428,
+        "Both": 0.3217085897922516,
+        "None": 0.24552007019519806
+      }
+    },
+    {
+      "id": "020",
+      "label": "Criminal Law",
+      "format": "message",
+      "prompt": "Sorry for the late text. A detective wants to interview me about a crash. Am I allowed to have a lawyer there?",
+      "route": "Both",
+      "confidence": 0.4447649121284485,
+      "probabilities": {
+        "Criminal Law": 0.30274197459220886,
+        "Family Law": 0.10994698852300644,
+        "Both": 0.4447649121284485,
+        "None": 0.142546147108078
+      }
+    },
+    {
+      "id": "021",
+      "label": "Criminal Law",
+      "format": "case note",
+      "prompt": "File note: A suspect confessed after questioning. Counsel disputes whether the statement was voluntary.",
+      "route": "Criminal Law",
+      "confidence": 0.5515779852867126,
+      "probabilities": {
+        "Criminal Law": 0.5515779852867126,
+        "Family Law": 0.049632396548986435,
+        "Both": 0.30760011076927185,
+        "None": 0.09118948131799698
+      }
+    },
+    {
+      "id": "022",
+      "label": "Criminal Law",
+      "format": "case note",
+      "prompt": "Transcript summary: The court imposed community supervision. A later filing alleges several violations of its conditions.",
+      "route": "Both",
+      "confidence": 0.43646952509880066,
+      "probabilities": {
+        "Criminal Law": 0.1403558850288391,
+        "Family Law": 0.1428411304950714,
+        "Both": 0.43646952509880066,
+        "None": 0.2803335189819336
+      }
+    },
+    {
+      "id": "023",
+      "label": "Criminal Law",
+      "format": "case note",
+      "prompt": "Case synopsis: The state alleges a deliberate false statement under oath during an earlier civil dispute.",
+      "route": "Both",
+      "confidence": 0.45378202199935913,
+      "probabilities": {
+        "Criminal Law": 0.36524513363838196,
+        "Family Law": 0.0861230343580246,
+        "Both": 0.45378202199935913,
+        "None": 0.09484979510307312
+      }
+    },
+    {
+      "id": "024",
+      "label": "Criminal Law",
+      "format": "case note",
+      "prompt": "Hearing digest: Police seized a phone incident to arrest. Defence challenges the later search of its contents.",
+      "route": "Both",
+      "confidence": 0.4641510248184204,
+      "probabilities": {
+        "Criminal Law": 0.3234691023826599,
+        "Family Law": 0.09940441697835922,
+        "Both": 0.4641510248184204,
+        "None": 0.11297543346881866
+      }
+    },
+    {
+      "id": "025",
+      "label": "Criminal Law",
+      "format": "case note",
+      "prompt": "Appeal note: A family member testified at sentencing. The defendant challenges the sentence rather than the family relationship.",
+      "route": "Family Law",
+      "confidence": 0.32887202501296997,
+      "probabilities": {
+        "Criminal Law": 0.20646138489246368,
+        "Family Law": 0.32887202501296997,
+        "Both": 0.23598182201385498,
+        "None": 0.22868475317955017
+      }
+    },
+    {
+      "id": "026",
+      "label": "Family Law",
+      "format": "question",
+      "prompt": "We are separating. How do we put our agreement about holidays with the children into a court order?",
+      "route": "Family Law",
+      "confidence": 0.492704302072525,
+      "probabilities": {
+        "Criminal Law": 0.05992744863033295,
+        "Family Law": 0.492704302072525,
+        "Both": 0.30597183108329773,
+        "None": 0.14139649271965027
+      }
+    },
+    {
+      "id": "027",
+      "label": "Family Law",
+      "format": "question",
+      "prompt": "What information does a court usually consider when reviewing a request to change spousal support?",
+      "route": "Family Law",
+      "confidence": 0.4500165283679962,
+      "probabilities": {
+        "Criminal Law": 0.07824500650167465,
+        "Family Law": 0.4500165283679962,
+        "Both": 0.37099727988243103,
+        "None": 0.10074113309383392
+      }
+    },
+    {
+      "id": "028",
+      "label": "Family Law",
+      "format": "question",
+      "prompt": "Can grandparents apply to spend time with a grandchild after the parents separate?",
+      "route": "Both",
+      "confidence": 0.3817669451236725,
+      "probabilities": {
+        "Criminal Law": 0.06253664195537567,
+        "Family Law": 0.3339252471923828,
+        "Both": 0.3817669451236725,
+        "None": 0.22177109122276306
+      }
+    },
+    {
+      "id": "029",
+      "label": "Family Law",
+      "format": "question",
+      "prompt": "My former partner has moved to another city. Can we change the custody schedule to match the new distance?",
+      "route": "Family Law",
+      "confidence": 0.4623664319515228,
+      "probabilities": {
+        "Criminal Law": 0.07333975285291672,
+        "Family Law": 0.4623664319515228,
+        "Both": 0.3657180964946747,
+        "None": 0.098575659096241
+      }
+    },
+    {
+      "id": "030",
+      "label": "Family Law",
+      "format": "question",
+      "prompt": "What paperwork should a stepparent prepare before asking about adopting a child?",
+      "route": "Family Law",
+      "confidence": 0.3788372874259949,
+      "probabilities": {
+        "Criminal Law": 0.0945846289396286,
+        "Family Law": 0.3788372874259949,
+        "Both": 0.3389143645763397,
+        "None": 0.18766367435455322
+      }
+    },
+    {
+      "id": "031",
+      "label": "Family Law",
+      "format": "short fragment",
+      "prompt": "parentage petition; name absent from birth certificate",
+      "route": "Both",
+      "confidence": 0.4700299799442291,
+      "probabilities": {
+        "Criminal Law": 0.14343689382076263,
+        "Family Law": 0.2937076687812805,
+        "Both": 0.4700299799442291,
+        "None": 0.09282545000314713
+      }
+    },
+    {
+      "id": "032",
+      "label": "Family Law",
+      "format": "short fragment",
+      "prompt": "divorce property division of inherited savings",
+      "route": "Both",
+      "confidence": 0.46928760409355164,
+      "probabilities": {
+        "Criminal Law": 0.13521303236484528,
+        "Family Law": 0.25675392150878906,
+        "Both": 0.46928760409355164,
+        "None": 0.13874538242816925
+      }
+    },
+    {
+      "id": "033",
+      "label": "Family Law",
+      "format": "short fragment",
+      "prompt": "shared custody, one parent wants an overseas move",
+      "route": "Both",
+      "confidence": 0.4611687958240509,
+      "probabilities": {
+        "Criminal Law": 0.07562030851840973,
+        "Family Law": 0.3964422345161438,
+        "Both": 0.4611687958240509,
+        "None": 0.06676862388849258
+      }
+    },
+    {
+      "id": "034",
+      "label": "Family Law",
+      "format": "short fragment",
+      "prompt": "change child support after job loss",
+      "route": "Both",
+      "confidence": 0.5062342882156372,
+      "probabilities": {
+        "Criminal Law": 0.12935955822467804,
+        "Family Law": 0.2655976414680481,
+        "Both": 0.5062342882156372,
+        "None": 0.09880852699279785
+      }
+    },
+    {
+      "id": "035",
+      "label": "Family Law",
+      "format": "short fragment",
+      "prompt": "recognition of an overseas divorce decree",
+      "route": "Both",
+      "confidence": 0.46447694301605225,
+      "probabilities": {
+        "Criminal Law": 0.09652610123157501,
+        "Family Law": 0.31856438517570496,
+        "Both": 0.46447694301605225,
+        "None": 0.12043258547782898
+      }
+    },
+    {
+      "id": "036",
+      "label": "Family Law",
+      "format": "intake form",
+      "prompt": "Applicant: prospective guardian | Child's parents: unavailable | Goal: legal authority to make school decisions",
+      "route": "Both",
+      "confidence": 0.5893678665161133,
+      "probabilities": {
+        "Criminal Law": 0.11166416853666306,
+        "Family Law": 0.2559325098991394,
+        "Both": 0.5893678665161133,
+        "None": 0.043035510927438736
+      }
+    },
+    {
+      "id": "037",
+      "label": "Family Law",
+      "format": "intake form",
+      "prompt": "Status: separated | Agreement: verbal | Dispute: who pays for extracurricular activities",
+      "route": "Both",
+      "confidence": 0.5262695550918579,
+      "probabilities": {
+        "Criminal Law": 0.07954737544059753,
+        "Family Law": 0.21905682981014252,
+        "Both": 0.5262695550918579,
+        "None": 0.175126314163208
+      }
+    },
+    {
+      "id": "038",
+      "label": "Family Law",
+      "format": "intake form",
+      "prompt": "Order: alternating weekends | Problem: exchanges conflict with school transport | Goal: modify schedule",
+      "route": "Both",
+      "confidence": 0.6369783878326416,
+      "probabilities": {
+        "Criminal Law": 0.12778736650943756,
+        "Family Law": 0.16832496225833893,
+        "Both": 0.6369783878326416,
+        "None": 0.06690935045480728
+      }
+    },
+    {
+      "id": "039",
+      "label": "Family Law",
+      "format": "intake form",
+      "prompt": "Relationship: marriage | Issue: joint assets and debts | Request: prepare for divorce mediation",
+      "route": "Both",
+      "confidence": 0.4621848165988922,
+      "probabilities": {
+        "Criminal Law": 0.06901790201663971,
+        "Family Law": 0.3767474293708801,
+        "Both": 0.4621848165988922,
+        "None": 0.09204986691474915
+      }
+    },
+    {
+      "id": "040",
+      "label": "Family Law",
+      "format": "intake form",
+      "prompt": "Record: parent has an old conviction | Current help sought: agree on school pickup times in a parenting plan",
+      "route": "Family Law",
+      "confidence": 0.3351210355758667,
+      "probabilities": {
+        "Criminal Law": 0.1399328112602234,
+        "Family Law": 0.3351210355758667,
+        "Both": 0.31118452548980713,
+        "None": 0.21376170217990875
+      }
+    },
+    {
+      "id": "041",
+      "label": "Family Law",
+      "format": "message",
+      "prompt": "Hi, we both agree to divorce. Can we send the court one shared proposal about the house?",
+      "route": "Family Law",
+      "confidence": 0.5871678590774536,
+      "probabilities": {
+        "Criminal Law": 0.05139870569109917,
+        "Family Law": 0.5871678590774536,
+        "Both": 0.2332126796245575,
+        "None": 0.12822064757347107
+      }
+    },
+    {
+      "id": "042",
+      "label": "Family Law",
+      "format": "message",
+      "prompt": "Thanks for replying. My sister is caring for her niece long-term and needs the right paperwork to enrol her in school.",
+      "route": "Both",
+      "confidence": 0.5744621753692627,
+      "probabilities": {
+        "Criminal Law": 0.09326788783073425,
+        "Family Law": 0.23653490841388702,
+        "Both": 0.5744621753692627,
+        "None": 0.09573502093553543
+      }
+    },
+    {
+      "id": "043",
+      "label": "Family Law",
+      "format": "message",
+      "prompt": "Can you call when free? My former spouse is asking me to sign away monthly support.",
+      "route": "Both",
+      "confidence": 0.4105031192302704,
+      "probabilities": {
+        "Criminal Law": 0.11663109064102173,
+        "Family Law": 0.31478267908096313,
+        "Both": 0.4105031192302704,
+        "None": 0.15808309614658356
+      }
+    },
+    {
+      "id": "044",
+      "label": "Family Law",
+      "format": "message",
+      "prompt": "Hi. We want to settle who gets the children on religious holidays without another contested hearing.",
+      "route": "Both",
+      "confidence": 0.35788488388061523,
+      "probabilities": {
+        "Criminal Law": 0.06874332576990128,
+        "Family Law": 0.354695588350296,
+        "Both": 0.35788488388061523,
+        "None": 0.2186761051416397
+      }
+    },
+    {
+      "id": "045",
+      "label": "Family Law",
+      "format": "message",
+      "prompt": "Just checking what form starts a request to establish legal parentage. We aren't arguing about anything else yet.",
+      "route": "None",
+      "confidence": 0.3543970584869385,
+      "probabilities": {
+        "Criminal Law": 0.08345761895179749,
+        "Family Law": 0.3313829302787781,
+        "Both": 0.23076246678829193,
+        "None": 0.3543970584869385
+      }
+    },
+    {
+      "id": "046",
+      "label": "Family Law",
+      "format": "case note",
+      "prompt": "Mediation note: Parents agree on joint decision making but disagree over the weekday residence schedule.",
+      "route": "Family Law",
+      "confidence": 0.3368172347545624,
+      "probabilities": {
+        "Criminal Law": 0.04963880777359009,
+        "Family Law": 0.3368172347545624,
+        "Both": 0.29814544320106506,
+        "None": 0.3153984248638153
+      }
+    },
+    {
+      "id": "047",
+      "label": "Family Law",
+      "format": "case note",
+      "prompt": "File summary: A spouse disputes how retirement benefits were valued in the proposed division of marital assets.",
+      "route": "Family Law",
+      "confidence": 0.4353654384613037,
+      "probabilities": {
+        "Criminal Law": 0.043047212064266205,
+        "Family Law": 0.4353654384613037,
+        "Both": 0.4096289575099945,
+        "None": 0.11195843666791916
+      }
+    },
+    {
+      "id": "048",
+      "label": "Family Law",
+      "format": "case note",
+      "prompt": "Hearing digest: The court reviews whether a nonparent caretaker should be appointed guardian for a minor.",
+      "route": "Family Law",
+      "confidence": 0.37097322940826416,
+      "probabilities": {
+        "Criminal Law": 0.11409448087215424,
+        "Family Law": 0.37097322940826416,
+        "Both": 0.31115981936454773,
+        "None": 0.20377236604690552
+      }
+    },
+    {
+      "id": "049",
+      "label": "Family Law",
+      "format": "case note",
+      "prompt": "Application summary: A prospective adoptive family seeks clarification of the consent paperwork.",
+      "route": "Both",
+      "confidence": 0.3917859196662903,
+      "probabilities": {
+        "Criminal Law": 0.0819850042462349,
+        "Family Law": 0.38095203042030334,
+        "Both": 0.3917859196662903,
+        "None": 0.14527706801891327
+      }
+    },
+    {
+      "id": "050",
+      "label": "Family Law",
+      "format": "case note",
+      "prompt": "Order excerpt: The current parenting plan requires notice before a move. One parent requests an exception.",
+      "route": "Family Law",
+      "confidence": 0.4573874771595001,
+      "probabilities": {
+        "Criminal Law": 0.0575527623295784,
+        "Family Law": 0.4573874771595001,
+        "Both": 0.3293100595474243,
+        "None": 0.15574969351291656
+      }
+    },
+    {
+      "id": "051",
+      "label": "Both",
+      "format": "question",
+      "prompt": "My partner faces an assault charge involving our child. How might bail restrictions affect my request for emergency custody?",
+      "route": "Both",
+      "confidence": 0.34722381830215454,
+      "probabilities": {
+        "Criminal Law": 0.2801162004470825,
+        "Family Law": 0.2653006911277771,
+        "Both": 0.34722381830215454,
+        "None": 0.10735930502414703
+      }
+    },
+    {
+      "id": "052",
+      "label": "Both",
+      "format": "question",
+      "prompt": "Can I change supervised visitation while a criminal case about taking the child out of the country is pending?",
+      "route": "Family Law",
+      "confidence": 0.32310599088668823,
+      "probabilities": {
+        "Criminal Law": 0.2895193099975586,
+        "Family Law": 0.32310599088668823,
+        "Both": 0.2599203586578369,
+        "None": 0.12745440006256104
+      }
+    },
+    {
+      "id": "053",
+      "label": "Both",
+      "format": "question",
+      "prompt": "How could an ongoing domestic assault prosecution affect what evidence I can use in my divorce and custody hearing?",
+      "route": "Both",
+      "confidence": 0.3690272271633148,
+      "probabilities": {
+        "Criminal Law": 0.2594013214111328,
+        "Family Law": 0.2882803678512573,
+        "Both": 0.3690272271633148,
+        "None": 0.08329103887081146
+      }
+    },
+    {
+      "id": "054",
+      "label": "Both",
+      "format": "question",
+      "prompt": "My former spouse was arrested for violating a criminal no-contact order. How do we handle custody exchanges while that case is open?",
+      "route": "Criminal Law",
+      "confidence": 0.49825114011764526,
+      "probabilities": {
+        "Criminal Law": 0.49825114011764526,
+        "Family Law": 0.23617751896381378,
+        "Both": 0.19595976173877716,
+        "None": 0.06961160898208618
+      }
+    },
+    {
+      "id": "055",
+      "label": "Both",
+      "format": "question",
+      "prompt": "My teenager is charged with burglary and their other parent and I disagree over custody during the proceedings. Who can help with both decisions?",
+      "route": "Both",
+      "confidence": 0.7754151821136475,
+      "probabilities": {
+        "Criminal Law": 0.08543722331523895,
+        "Family Law": 0.11224104464054108,
+        "Both": 0.7754151821136475,
+        "None": 0.02690654806792736
+      }
+    },
+    {
+      "id": "056",
+      "label": "Both",
+      "format": "short fragment",
+      "prompt": "pending child-abduction prosecution; parenting order enforcement",
+      "route": "Both",
+      "confidence": 0.3304257392883301,
+      "probabilities": {
+        "Criminal Law": 0.2150418907403946,
+        "Family Law": 0.31648504734039307,
+        "Both": 0.3304257392883301,
+        "None": 0.13804736733436584
+      }
+    },
+    {
+      "id": "057",
+      "label": "Both",
+      "format": "short fragment",
+      "prompt": "assault bail conditions conflict with scheduled child handover",
+      "route": "Criminal Law",
+      "confidence": 0.37944480776786804,
+      "probabilities": {
+        "Criminal Law": 0.37944480776786804,
+        "Family Law": 0.10425784438848495,
+        "Both": 0.33865469694137573,
+        "None": 0.17764262855052948
+      }
+    },
+    {
+      "id": "058",
+      "label": "Both",
+      "format": "short fragment",
+      "prompt": "criminal stalking charge plus emergency custody petition",
+      "route": "Criminal Law",
+      "confidence": 0.3882673382759094,
+      "probabilities": {
+        "Criminal Law": 0.3882673382759094,
+        "Family Law": 0.18420995771884918,
+        "Both": 0.35824090242385864,
+        "None": 0.06928177922964096
+      }
+    },
+    {
+      "id": "059",
+      "label": "Both",
+      "format": "short fragment",
+      "prompt": "plea offer tied to no-contact terms; parenting plan already in effect",
+      "route": "Both",
+      "confidence": 0.43454790115356445,
+      "probabilities": {
+        "Criminal Law": 0.09593482315540314,
+        "Family Law": 0.27817031741142273,
+        "Both": 0.43454790115356445,
+        "None": 0.19134700298309326
+      }
+    },
+    {
+      "id": "060",
+      "label": "Both",
+      "format": "short fragment",
+      "prompt": "child neglect prosecution and kinship guardianship applications",
+      "route": "Both",
+      "confidence": 0.47553306818008423,
+      "probabilities": {
+        "Criminal Law": 0.14198115468025208,
+        "Family Law": 0.28518784046173096,
+        "Both": 0.47553306818008423,
+        "None": 0.09729795157909393
+      }
+    },
+    {
+      "id": "061",
+      "label": "Both",
+      "format": "intake form",
+      "prompt": "Adult: arrested after incident at home | Release condition: no contact with co-parent | Open issue: modify parenting exchanges",
+      "route": "Both",
+      "confidence": 0.3362608850002289,
+      "probabilities": {
+        "Criminal Law": 0.2520081698894501,
+        "Family Law": 0.23415052890777588,
+        "Both": 0.3362608850002289,
+        "None": 0.17758040130138397
+      }
+    },
+    {
+      "id": "062",
+      "label": "Both",
+      "format": "intake form",
+      "prompt": "Son: juvenile criminal case | Conflict: existing custody agreement does not say who can make decisions about the defence",
+      "route": "Family Law",
+      "confidence": 0.3477679491043091,
+      "probabilities": {
+        "Criminal Law": 0.17993338406085968,
+        "Family Law": 0.3477679491043091,
+        "Both": 0.32068291306495667,
+        "None": 0.15161579847335815
+      }
+    },
+    {
+      "id": "063",
+      "label": "Both",
+      "format": "intake form",
+      "prompt": "Complaint: criminal harassment | Family court: separation and temporary parenting schedule | Ask: coordinate the two hearings",
+      "route": "Both",
+      "confidence": 0.4726763367652893,
+      "probabilities": {
+        "Criminal Law": 0.1844511777162552,
+        "Family Law": 0.28885650634765625,
+        "Both": 0.4726763367652893,
+        "None": 0.05401601642370224
+      }
+    },
+    {
+      "id": "064",
+      "label": "Both",
+      "format": "intake form",
+      "prompt": "Custody order: shared | Prosecution alleges: child taken across border | Request: defence referral and custody-order review",
+      "route": "Both",
+      "confidence": 0.3634348511695862,
+      "probabilities": {
+        "Criminal Law": 0.21141992509365082,
+        "Family Law": 0.317783385515213,
+        "Both": 0.3634348511695862,
+        "None": 0.1073618233203888
+      }
+    },
+    {
+      "id": "065",
+      "label": "Both",
+      "format": "intake form",
+      "prompt": "Sibling: criminal neglect charges | Grandparent: seeking guardianship | Concern: timing and effect of both hearings",
+      "route": "Both",
+      "confidence": 0.4431138038635254,
+      "probabilities": {
+        "Criminal Law": 0.20792996883392334,
+        "Family Law": 0.23750700056552887,
+        "Both": 0.4431138038635254,
+        "None": 0.1114492267370224
+      }
+    },
+    {
+      "id": "066",
+      "label": "Both",
+      "format": "message",
+      "prompt": "Hi, the police arrested my ex after the pickup incident. I need to understand the criminal hearing and what I should do about next weekend's visit.",
+      "route": "Criminal Law",
+      "confidence": 0.7727559208869934,
+      "probabilities": {
+        "Criminal Law": 0.7727559208869934,
+        "Family Law": 0.0798688754439354,
+        "Both": 0.11618082970380783,
+        "None": 0.03119439072906971
+      }
+    },
+    {
+      "id": "067",
+      "label": "Both",
+      "format": "message",
+      "prompt": "I received a bail paper and a parenting order that seem to conflict. Can someone explain how to handle both?",
+      "route": "Both",
+      "confidence": 0.67606520652771,
+      "probabilities": {
+        "Criminal Law": 0.11829876899719238,
+        "Family Law": 0.14157059788703918,
+        "Both": 0.67606520652771,
+        "None": 0.06406541913747787
+      }
+    },
+    {
+      "id": "068",
+      "label": "Both",
+      "format": "message",
+      "prompt": "Update: the trial date was moved. Can we also revisit the custody timetable while my co-parent's assault case is unresolved?",
+      "route": "Both",
+      "confidence": 0.3511848449707031,
+      "probabilities": {
+        "Criminal Law": 0.11742272228002548,
+        "Family Law": 0.31119203567504883,
+        "Both": 0.3511848449707031,
+        "None": 0.22020038962364197
+      }
+    },
+    {
+      "id": "069",
+      "label": "Both",
+      "format": "message",
+      "prompt": "Please connect me with help for my sister. She's being prosecuted over taking her son abroad, and she needs to respond to the other parent's custody filing.",
+      "route": "Both",
+      "confidence": 0.45076262950897217,
+      "probabilities": {
+        "Criminal Law": 0.12305738031864166,
+        "Family Law": 0.3330865800380707,
+        "Both": 0.45076262950897217,
+        "None": 0.09309332072734833
+      }
+    },
+    {
+      "id": "070",
+      "label": "Both",
+      "format": "message",
+      "prompt": "My divorce mediation is next week, and a criminal no-contact condition covers my spouse. I need advice on both the mediation arrangements and the condition.",
+      "route": "Criminal Law",
+      "confidence": 0.5028567910194397,
+      "probabilities": {
+        "Criminal Law": 0.5028567910194397,
+        "Family Law": 0.150249183177948,
+        "Both": 0.28149843215942383,
+        "None": 0.06539558619260788
+      }
+    },
+    {
+      "id": "071",
+      "label": "Both",
+      "format": "case note",
+      "prompt": "Two proceedings: A criminal court considers release conditions following an assault charge, while family court considers whether visits should be supervised.",
+      "route": "Both",
+      "confidence": 0.5875522494316101,
+      "probabilities": {
+        "Criminal Law": 0.18167254328727722,
+        "Family Law": 0.18656422197818756,
+        "Both": 0.5875522494316101,
+        "None": 0.0442110076546669
+      }
+    },
+    {
+      "id": "072",
+      "label": "Both",
+      "format": "case note",
+      "prompt": "Counsel note: The accused seeks bail, and the proposed residence would affect a pending dispute over the children's placement.",
+      "route": "Both",
+      "confidence": 0.4073541760444641,
+      "probabilities": {
+        "Criminal Law": 0.26670193672180176,
+        "Family Law": 0.21239414811134338,
+        "Both": 0.4073541760444641,
+        "None": 0.11354979872703552
+      }
+    },
+    {
+      "id": "073",
+      "label": "Both",
+      "format": "case note",
+      "prompt": "File excerpt: A parent's harassment charge and the parties' disputed parenting plan both require review before scheduling joint exchanges.",
+      "route": "Both",
+      "confidence": 0.5177526473999023,
+      "probabilities": {
+        "Criminal Law": 0.09269239008426666,
+        "Family Law": 0.31414538621902466,
+        "Both": 0.5177526473999023,
+        "None": 0.07540953159332275
+      }
+    },
+    {
+      "id": "074",
+      "label": "Both",
+      "format": "case note",
+      "prompt": "Hearing summary: The alleged breach of a criminal protection order occurred during parenting time. There is a separate motion to revise visitation.",
+      "route": "Criminal Law",
+      "confidence": 0.4681858718395233,
+      "probabilities": {
+        "Criminal Law": 0.4681858718395233,
+        "Family Law": 0.2098992019891739,
+        "Both": 0.24902820587158203,
+        "None": 0.07288677245378494
+      }
+    },
+    {
+      "id": "075",
+      "label": "Both",
+      "format": "case note",
+      "prompt": "Joint intake note: The family case concerns a temporary guardianship. The related criminal proceeding concerns alleged neglect, and the family asks about both.",
+      "route": "Family Law",
+      "confidence": 0.48753413558006287,
+      "probabilities": {
+        "Criminal Law": 0.18593725562095642,
+        "Family Law": 0.48753413558006287,
+        "Both": 0.29052552580833435,
+        "None": 0.03600304573774338
+      }
+    },
+    {
+      "id": "076",
+      "label": "None",
+      "format": "question",
+      "prompt": "How can I challenge a parking fee charged by a private garage under my monthly contract?",
+      "route": "None",
+      "confidence": 0.4265541136264801,
+      "probabilities": {
+        "Criminal Law": 0.12488284707069397,
+        "Family Law": 0.040407877415418625,
+        "Both": 0.4081552028656006,
+        "None": 0.4265541136264801
+      }
+    },
+    {
+      "id": "077",
+      "label": "None",
+      "format": "question",
+      "prompt": "What should I look for when negotiating a trademark licence for my small business?",
+      "route": "Both",
+      "confidence": 0.518676221370697,
+      "probabilities": {
+        "Criminal Law": 0.08586657047271729,
+        "Family Law": 0.08718978613615036,
+        "Both": 0.518676221370697,
+        "None": 0.30826741456985474
+      }
+    },
+    {
+      "id": "078",
+      "label": "None",
+      "format": "question",
+      "prompt": "Can my landlord withhold the deposit because they say carpets are worn?",
+      "route": "Both",
+      "confidence": 0.3745982348918915,
+      "probabilities": {
+        "Criminal Law": 0.2455659806728363,
+        "Family Law": 0.16156113147735596,
+        "Both": 0.3745982348918915,
+        "None": 0.21827466785907745
+      }
+    },
+    {
+      "id": "079",
+      "label": "None",
+      "format": "question",
+      "prompt": "Why does my sourdough loaf collapse after I score it?",
+      "route": "Both",
+      "confidence": 0.41836223006248474,
+      "probabilities": {
+        "Criminal Law": 0.09766511619091034,
+        "Family Law": 0.06711044907569885,
+        "Both": 0.41836223006248474,
+        "None": 0.4168621301651001
+      }
+    },
+    {
+      "id": "080",
+      "label": "None",
+      "format": "question",
+      "prompt": "What does a non-compete clause mean in this employment offer?",
+      "route": "Both",
+      "confidence": 0.35754629969596863,
+      "probabilities": {
+        "Criminal Law": 0.21271732449531555,
+        "Family Law": 0.126857191324234,
+        "Both": 0.35754629969596863,
+        "None": 0.302879273891449
+      }
+    },
+    {
+      "id": "081",
+      "label": "None",
+      "format": "short fragment",
+      "prompt": "wifi connected, DNS lookup fails",
+      "route": "Both",
+      "confidence": 0.5256955623626709,
+      "probabilities": {
+        "Criminal Law": 0.1590113788843155,
+        "Family Law": 0.10813950002193451,
+        "Both": 0.5256955623626709,
+        "None": 0.20715361833572388
+      }
+    },
+    {
+      "id": "082",
+      "label": "None",
+      "format": "short fragment",
+      "prompt": "tax appeal on denied business expense",
+      "route": "Both",
+      "confidence": 0.6421163082122803,
+      "probabilities": {
+        "Criminal Law": 0.15704336762428284,
+        "Family Law": 0.07098747789859772,
+        "Both": 0.6421163082122803,
+        "None": 0.12985289096832275
+      }
+    },
+    {
+      "id": "083",
+      "label": "None",
+      "format": "short fragment",
+      "prompt": "copyright licence for music in a podcast",
+      "route": "Both",
+      "confidence": 0.6215679049491882,
+      "probabilities": {
+        "Criminal Law": 0.13172855973243713,
+        "Family Law": 0.13390526175498962,
+        "Both": 0.6215679049491882,
+        "None": 0.11279825866222382
+      }
+    },
+    {
+      "id": "084",
+      "label": "None",
+      "format": "short fragment",
+      "prompt": "make a family calendar with alternating weekend reminders",
+      "route": "Both",
+      "confidence": 0.50849449634552,
+      "probabilities": {
+        "Criminal Law": 0.13889476656913757,
+        "Family Law": 0.20558786392211914,
+        "Both": 0.50849449634552,
+        "None": 0.14702288806438446
+      }
+    },
+    {
+      "id": "085",
+      "label": "None",
+      "format": "short fragment",
+      "prompt": "loss of baggage on connecting flight reimbursement",
+      "route": "Both",
+      "confidence": 0.43201664090156555,
+      "probabilities": {
+        "Criminal Law": 0.1504974365234375,
+        "Family Law": 0.11636915057897568,
+        "Both": 0.43201664090156555,
+        "None": 0.3011167645454407
+      }
+    },
+    {
+      "id": "086",
+      "label": "None",
+      "format": "intake form",
+      "prompt": "Client: married homeowner | Dispute: contractor failed to finish kitchen | Need: recover the deposit",
+      "route": "Both",
+      "confidence": 0.501091718673706,
+      "probabilities": {
+        "Criminal Law": 0.07826774567365646,
+        "Family Law": 0.24196328222751617,
+        "Both": 0.501091718673706,
+        "None": 0.17867723107337952
+      }
+    },
+    {
+      "id": "087",
+      "label": "None",
+      "format": "intake form",
+      "prompt": "Product: electric kettle | Defect: switch never worked | Request: warranty replacement",
+      "route": "Both",
+      "confidence": 0.4410720467567444,
+      "probabilities": {
+        "Criminal Law": 0.12207494676113129,
+        "Family Law": 0.07674458622932434,
+        "Both": 0.4410720467567444,
+        "None": 0.3601084351539612
+      }
+    },
+    {
+      "id": "088",
+      "label": "None",
+      "format": "intake form",
+      "prompt": "Role: employee | Issue: missing overtime pay | Request: help preparing an employment grievance",
+      "route": "Both",
+      "confidence": 0.6403874158859253,
+      "probabilities": {
+        "Criminal Law": 0.14474831521511078,
+        "Family Law": 0.0846329778432846,
+        "Both": 0.6403874158859253,
+        "None": 0.13023126125335693
+      }
+    },
+    {
+      "id": "089",
+      "label": "None",
+      "format": "intake form",
+      "prompt": "Environment: spreadsheet | Goal: count duplicate values by month",
+      "route": "Both",
+      "confidence": 0.5132894515991211,
+      "probabilities": {
+        "Criminal Law": 0.1222008541226387,
+        "Family Law": 0.10511412471532822,
+        "Both": 0.5132894515991211,
+        "None": 0.25939568877220154
+      }
+    },
+    {
+      "id": "090",
+      "label": "None",
+      "format": "intake form",
+      "prompt": "Business: co-owned with sibling | Dispute: invoice for equipment | Need: commercial collections advice",
+      "route": "Both",
+      "confidence": 0.495525985956192,
+      "probabilities": {
+        "Criminal Law": 0.12370048463344574,
+        "Family Law": 0.21102982759475708,
+        "Both": 0.495525985956192,
+        "None": 0.16974368691444397
+      }
+    },
+    {
+      "id": "091",
+      "label": "None",
+      "format": "message",
+      "prompt": "Hey, can you help me sort my family photos by date on Windows?",
+      "route": "Both",
+      "confidence": 0.3584032654762268,
+      "probabilities": {
+        "Criminal Law": 0.06483195722103119,
+        "Family Law": 0.2609381079673767,
+        "Both": 0.3584032654762268,
+        "None": 0.3158266842365265
+      }
+    },
+    {
+      "id": "092",
+      "label": "None",
+      "format": "message",
+      "prompt": "Hi, the airline sent me a voucher instead of a refund. Can you draft a polite complaint?",
+      "route": "Both",
+      "confidence": 0.6087167263031006,
+      "probabilities": {
+        "Criminal Law": 0.14357131719589233,
+        "Family Law": 0.11127466708421707,
+        "Both": 0.6087167263031006,
+        "None": 0.13643725216388702
+      }
+    },
+    {
+      "id": "093",
+      "label": "None",
+      "format": "message",
+      "prompt": "My brother borrowed my headphones and forgot where he put them. Can you suggest a friendly reminder text?",
+      "route": "Both",
+      "confidence": 0.4171191453933716,
+      "probabilities": {
+        "Criminal Law": 0.1308969259262085,
+        "Family Law": 0.16992443799972534,
+        "Both": 0.4171191453933716,
+        "None": 0.2820594906806946
+      }
+    },
+    {
+      "id": "094",
+      "label": "None",
+      "format": "message",
+      "prompt": "Morning. I need help preparing slides about how criminal courts are portrayed in movies, with an emphasis on film techniques.",
+      "route": "Criminal Law",
+      "confidence": 0.5333411693572998,
+      "probabilities": {
+        "Criminal Law": 0.5333411693572998,
+        "Family Law": 0.0369524322450161,
+        "Both": 0.2836679220199585,
+        "None": 0.1460385024547577
+      }
+    },
+    {
+      "id": "095",
+      "label": "None",
+      "format": "message",
+      "prompt": "Thanks for the update. Could you rewrite this note to my manager about taking Thursday off?",
+      "route": "Both",
+      "confidence": 0.5958651304244995,
+      "probabilities": {
+        "Criminal Law": 0.14219607412815094,
+        "Family Law": 0.12554405629634857,
+        "Both": 0.5958651304244995,
+        "None": 0.1363946795463562
+      }
+    },
+    {
+      "id": "096",
+      "label": "None",
+      "format": "case note",
+      "prompt": "Contract note: A vendor missed a delivery deadline and the purchaser requests liquidated damages.",
+      "route": "Both",
+      "confidence": 0.5295000076293945,
+      "probabilities": {
+        "Criminal Law": 0.11485638469457626,
+        "Family Law": 0.1576341986656189,
+        "Both": 0.5295000076293945,
+        "None": 0.19800937175750732
+      }
+    },
+    {
+      "id": "097",
+      "label": "None",
+      "format": "case note",
+      "prompt": "Administrative appeal: A regulator denied a restaurant permit because its inspection certificate was out of date.",
+      "route": "Both",
+      "confidence": 0.6175002455711365,
+      "probabilities": {
+        "Criminal Law": 0.07880164682865143,
+        "Family Law": 0.030407637357711792,
+        "Both": 0.6175002455711365,
+        "None": 0.2732904553413391
+      }
+    },
+    {
+      "id": "098",
+      "label": "None",
+      "format": "case note",
+      "prompt": "Client record: A divorced tenant disputes a rent increase. The tenancy is the only issue referred.",
+      "route": "Family Law",
+      "confidence": 0.4605572819709778,
+      "probabilities": {
+        "Criminal Law": 0.06812071055173874,
+        "Family Law": 0.4605572819709778,
+        "Both": 0.329938679933548,
+        "None": 0.1413833051919937
+      }
+    },
+    {
+      "id": "099",
+      "label": "None",
+      "format": "case note",
+      "prompt": "Research brief: Summarize a study comparing parenting schedules and sleep habits without applying it to a legal dispute.",
+      "route": "Both",
+      "confidence": 0.37471604347229004,
+      "probabilities": {
+        "Criminal Law": 0.1194951981306076,
+        "Family Law": 0.27349287271499634,
+        "Both": 0.37471604347229004,
+        "None": 0.23229581117630005
+      }
+    },
+    {
+      "id": "100",
+      "label": "None",
+      "format": "case note",
+      "prompt": "Incident log: A database job failed after a permissions change. Restore access and identify which scheduled jobs were skipped.",
+      "route": "Both",
+      "confidence": 0.5799174308776855,
+      "probabilities": {
+        "Criminal Law": 0.14562813937664032,
+        "Family Law": 0.06973500549793243,
+        "Both": 0.5799174308776855,
+        "None": 0.2047193944454193
+      }
+    }
+  ]
+}

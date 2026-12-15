@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legal RAG architecture</title>
+<style>
+:root{color-scheme:light}body{margin:0;padding:clamp(16px,4vw,48px);background:#f8f6f0;color:#162333;font:16px/1.55 Geist,system-ui,sans-serif}
+main{max-width:1060px;margin:auto} h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.15}h1{font-size:clamp(36px,6vw,64px);margin:0 0 12px}h2{font-size:34px;margin:0 0 16px}
+p{max-width:76ch} section{margin-top:36px} figure{margin:0}.diagram,.alert{border:1px solid #dcd5c8;background:#fffcf7;border-radius:6px}.alert{padding:12px 16px;margin:20px 0}
+.diagram{overflow-x:auto}svg{display:block;width:100%;min-width:960px}g rect{fill:#fffcf7;stroke:#8e8373}g rect.focus{fill:#efebe2;stroke:#795326;stroke-width:2}
+text{fill:#162333;font:600 16px Geist,system-ui,sans-serif}text.sub{fill:#53606c;font:12px ui-monospace,monospace}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 24px}dl div{border-top:1px solid #dcd5c8;padding-top:10px}dt{font-weight:650}dd{margin:4px 0 0;color:#43515e}li{margin-bottom:8px}
+</style></head><body><main>
+<h1>Legal RAG architecture</h1>
+<p>The system finds relevant legal material before the language model writes a reply. Its focus is New York family and criminal law, with selected federal material.</p>
+<div class="alert"><strong>Current status</strong> · 4,284 indexed records in a verified local candidate awaiting promotion. Production validation remains open.</div>
+<section><h2>Build the legal index</h2><figure><div class="diagram"><svg viewBox="0 0 960 252" role="img" aria-labelledby="rag-architecture-title rag-architecture-desc">
+<title id="rag-architecture-title">Build the legal index</title><desc id="rag-architecture-desc">Official sources pass through collection, verification, and indexing so each saved record can be traced back to its source.</desc>
+<defs><marker id="rag-architecture-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#53606c"/></marker></defs>
+<g stroke="#53606c" stroke-width="1.5" marker-end="url(#rag-architecture-arrow)">
+<line x1="288" y1="56" x2="328" y2="56"/>
+<line x1="592" y1="56" x2="632" y2="56"/>
+<line x1="764" y1="92" x2="764" y2="156"/>
+<line x1="632" y1="192" x2="592" y2="192"/>
+<line x1="328" y1="192" x2="288" y2="192"/>
+</g>
+<g transform="translate(24 20)"><rect width="264" height="72" rx="6"/><text x="16" y="30">Official publishers</text><text class="sub" x="16" y="52">Laws, rules and cases</text></g>
+<g transform="translate(328 20)"><rect width="264" height="72" rx="6"/><text x="16" y="30">Collection scripts</text><text class="sub" x="16" y="52">Capture and identify</text></g>
+<g transform="translate(632 20)"><rect width="264" height="72" rx="6" class="focus"/><text x="16" y="30">Ingestion checks</text><text class="sub" x="16" y="52">Clean, label and hash</text></g>
+<g transform="translate(632 156)"><rect width="264" height="72" rx="6"/><text x="16" y="30">Corpus and snapshots</text><text class="sub" x="16" y="52">4,284 records · 44 snapshots</text></g>
+<g transform="translate(328 156)"><rect width="264" height="72" rx="6"/><text x="16" y="30">Embedding model</text><text class="sub" x="16" y="52">Nomic via Ollama</text></g>
+<g transform="translate(24 156)"><rect width="264" height="72" rx="6"/><text x="16" y="30">Qdrant candidate</text><text class="sub" x="16" y="52">Keyword and meaning search</text></g>
+</svg></div></figure>
+<dl><div><dt>Official publishers</dt><dd>Provide New York and federal source material. Hugging Face and CourtListener IDs help locate cases for independent verification.</dd></div>
+<div><dt>Collection scripts</dt><dd>Fetch bulk files or capture official browser pages. Case imports match the citation and opinion body against Official Reports.</dd></div>
+<div><dt>Ingestion checks</dt><dd>Split text into sections, label jurisdiction and topic, preserve known effective dates and hold ambiguous versions back.</dd></div>
+<div><dt>Corpus and snapshots</dt><dd>Store clean records as JSONL with citations and fingerprints of the saved sources. Coverage reports expose missing material.</dd></div>
+<div><dt>Embedding model</dt><dd>Converts text into numbers for meaning-based search. An embedding cache lets rebuilds reuse previously computed results.</dd></div>
+<div><dt>Qdrant candidate</dt><dd>Stores searchable records with metadata. The latest candidate matches the exact corpus. A temporary alias switch tested rollback.</dd></div></dl></section>
+<section><h2>Answer a question</h2><figure><div class="diagram"><svg viewBox="0 0 960 252" role="img" aria-labelledby="rag-request-title rag-request-desc">
+<title id="rag-request-title">Answer a question</title><desc id="rag-request-desc">The API routes the question and searches the legal index before drafting a reply or returning evidence or insufficient coverage.</desc>
+<defs><marker id="rag-request-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#53606c"/></marker></defs>
+<g stroke="#53606c" stroke-width="1.5" marker-end="url(#rag-request-arrow)">
+<line x1="224" y1="56" x2="256" y2="56"/>
+<line x1="456" y1="56" x2="488" y2="56"/>
+<line x1="688" y1="56" x2="720" y2="56"/>
+<line x1="820" y1="92" x2="820" y2="156"/>
+<line x1="720" y1="192" x2="688" y2="192"/>
+<line x1="488" y1="192" x2="456" y2="192"/>
+</g>
+<g transform="translate(24 20)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Chat and FastAPI</text><text class="sub" x="16" y="52">Question · New York scope</text></g>
+<g transform="translate(256 20)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Laya router</text><text class="sub" x="16" y="52">Family or criminal law</text></g>
+<g transform="translate(488 20)"><rect width="200" height="72" rx="6" class="focus"/><text x="16" y="30">Hybrid search</text><text class="sub" x="16" y="52">Words + meaning + citations</text></g>
+<g transform="translate(720 20)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Evidence selection</text><text class="sub" x="16" y="52">Cited excerpts</text></g>
+<g transform="translate(720 156)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Qwen draft</text><text class="sub" x="16" y="52">Local Ollama model</text></g>
+<g transform="translate(488 156)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Response checks</text><text class="sub" x="16" y="52">Verify before sending</text></g>
+<g transform="translate(256 156)"><rect width="200" height="72" rx="6"/><text x="16" y="30">Response to user</text><text class="sub" x="16" y="52">Answer, excerpts or refusal</text></g>
+</svg></div></figure>
+<dl><div><dt>Chat and FastAPI</dt><dd>Accepts a question with New York as the fixed scope. The API checks input and manages concurrent requests.</dd></div>
+<div><dt>Laya router</dt><dd>Classifies the topic, including questions that touch both areas, to guide which legal sources to search. The None route skips retrieval.</dd></div>
+<div><dt>Hybrid search</dt><dd>Combines exact terms and semantic similarity. It applies jurisdiction, domain, and supported date checks to the Qdrant results.</dd></div>
+<div><dt>Evidence selection</dt><dd>Ranks usable material and prepares a small packet. For long sources it can use verbatim passages with offsets.</dd></div>
+<div><dt>Qwen draft</dt><dd>The configured Qwen3.5 2B model drafts from the evidence packet when sufficient material is available.</dd></div>
+<div><dt>Response checks</dt><dd>Checks structure and references against retrieved material. A successful check does not establish legal correctness.</dd></div>
+<div><dt>Response to user</dt><dd>Returns a cited draft that passed the checks, verbatim evidence if the draft fails, or a coverage refusal if retrieval falls short.</dd></div></dl></section>
+<section><h2>What’s available today</h2><ul>
+<li><strong>New York · 2,556 records.</strong> 2,425 statute records, 110 court rules, 8 opinion records, and 13 guide summaries or referrals.</li>
+<li><strong>Federal · 1,728 records.</strong> 1,436 statute records, 290 rules and forms, and 2 opinion records.</li>
+<li><strong>Local checks.</strong> The latest index matched every record and its content hash. Switching a temporary alias to the new snapshot and back passed. An earlier API smoke test demonstrated cited answers, evidence fallback, and refusal on a smaller snapshot.</li></ul></section>
+<section><h2>What remains</h2><ul>
+<li>Review more cases and verify what later courts did with the specific propositions the system cites.</li>
+<li>Clear reuse for full guide and form text. The evidence guide catalog currently links to 178 documents.</li>
+<li>Filter local rules by the specific court. Verify unresolved historical dates and versions.</li>
+<li>Test on a staging server and run retrieval and lawyer-reviewed answer evaluation with the intended model before promotion.</li></ul></section>
+</main></body></html>

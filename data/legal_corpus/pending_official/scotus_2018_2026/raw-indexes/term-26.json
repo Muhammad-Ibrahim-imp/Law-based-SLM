@@ -1,0 +1,28 @@
+[
+  {
+    "term": 26,
+    "rank": "2",
+    "decision_date": "2026-11-09",
+    "docket_number": "26A560",
+    "case_name": "Mullin v. Friends of the Ruidosa Church",
+    "justice_initials": "PC",
+    "citation": "610 U.S. 7",
+    "pdf_url": "https://www.supremecourt.gov/opinions/26pdf/610us1r02_g3bi.pdf",
+    "pdf_index_url": "https://www.supremecourt.gov/opinions/26pdf/610us1r02_g3bi.pdf",
+    "start_page": null,
+    "index_retrieved_at": "2026-12-09T11:40:18.767085+00:00"
+  },
+  {
+    "term": 26,
+    "rank": "1",
+    "decision_date": "2026-10-14",
+    "docket_number": "26A476",
+    "case_name": "FCC v. Brown",
+    "justice_initials": "PC",
+    "citation": "610 U.S. 1",
+    "pdf_url": "https://www.supremecourt.gov/opinions/26pdf/610us1r01_gebh.pdf",
+    "pdf_index_url": "https://www.supremecourt.gov/opinions/26pdf/610us1r01_gebh.pdf",
+    "start_page": null,
+    "index_retrieved_at": "2026-12-09T11:40:18.767085+00:00"
+  }
+]

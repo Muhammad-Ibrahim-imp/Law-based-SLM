@@ -1,0 +1,63 @@
+{
+  "paired_correctness": {
+    "stock right, finetuned right": 23,
+    "stock wrong, finetuned right": 47,
+    "stock right, finetuned wrong": 17,
+    "stock wrong, finetuned wrong": 13
+  },
+  "stock_fixed_finetuned_misses": {
+    "Criminal Law": [],
+    "Family Law": [
+      "040"
+    ],
+    "Both": [
+      "051",
+      "053",
+      "055",
+      "056",
+      "059",
+      "060",
+      "061",
+      "063",
+      "064",
+      "065",
+      "067",
+      "068",
+      "069",
+      "071",
+      "072",
+      "073"
+    ],
+    "None": []
+  },
+  "equal_probability_blend": {
+    "correct": 69,
+    "loss": 0.8165395351849165,
+    "recall_counts": {
+      "Criminal Law": 24,
+      "Family Law": 23,
+      "Both": 0,
+      "None": 22
+    }
+  },
+  "review_below_90_percent": {
+    "reviewed": 10,
+    "errors_caught": 6,
+    "non_both_errors_caught": 0,
+    "unreviewed_accuracy": 0.7333333333333333
+  },
+  "review_on_disagreement": {
+    "reviewed": 72,
+    "errors_caught": 25,
+    "non_both_errors_caught": 3,
+    "unreviewed_accuracy": 0.8214285714285714
+  },
+  "mask_both_double_if_top_two_are_specialists": {
+    "true_both": 22,
+    "unnecessary_double": 17
+  },
+  "mask_both_double_if_both_specialists_at_least_10_percent": {
+    "true_both": 2,
+    "unnecessary_double": 1
+  }
+}

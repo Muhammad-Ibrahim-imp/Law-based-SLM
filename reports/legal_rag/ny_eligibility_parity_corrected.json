@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-08",
+  "eligibility_revision": "distinct parent_chunk_id/original chunk_id; infer law_id from section_id prefix; normalize null/empty metadata",
+  "corpora": {
+    "parent": {
+      "path": "data/legal_corpus/expansion-rules/chunks.jsonl",
+      "sha256": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+      "rows": 7497,
+      "ny_missing_or_empty_eligibility": 2226,
+      "ny_missing_law_id_but_inferable_prefix": 2226,
+      "legacy_missing_law_exclusions": 2226,
+      "corrected_eligible": 2225,
+      "corrected_ineligible": 1,
+      "section_keys_with_multiple_distinct_sources": 8
+    },
+    "expanded": {
+      "path": "data/legal_corpus/expansion-cap-majority/chunks.jsonl",
+      "sha256": "2bbe8bf427d49042efd402abca6b0f491defcfd19d01a129679221a1a65700ba",
+      "rows": 18782,
+      "ny_missing_or_empty_eligibility": 2226,
+      "ny_missing_law_id_but_inferable_prefix": 2226,
+      "legacy_missing_law_exclusions": 2226,
+      "corrected_eligible": 2225,
+      "corrected_ineligible": 1,
+      "section_keys_with_multiple_distinct_sources": 8
+    }
+  }
+}

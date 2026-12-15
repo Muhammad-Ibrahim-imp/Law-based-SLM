@@ -1,0 +1,34 @@
+{
+  "source": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\results\\laya_routing\\c-20261115-finalist-02\\final\\final-inference",
+  "backup": "D:\\3rd Sem\\Projects\\AI\\Law-based-SLM\\experiments\\baseline_stage_c_epoch3_preserved\\final-inference",
+  "method": "Offline local CPU rerun of scripts/run_laya.cmd with backup checkpoint and exact 100-prompt audit",
+  "offline": true,
+  "audit_examples": 100,
+  "prediction_and_metric_sections_match_exactly": [
+    "label_order",
+    "temperature",
+    "uncalibrated",
+    "calibrated",
+    "by_format",
+    "predictions"
+  ],
+  "accuracy": 0.7,
+  "macro_f1": 0.6126728644911038,
+  "inference_sha256_rechecked_after_load": {
+    "encoder/config.json": "a56af00b9a5fb01e046d4b62ccb357767f27df5a20d05716e88090a4aca6bdb6",
+    "model.safetensors": "ea69d918e1a8b7bc7548f3782b534b9d35d03c734afdcb130e7989597d589d65",
+    "rl_agent_config.json": "e592b86c91db60f460816297006c1e6a08310b0d09d4ba9f43198df9de93dbdc",
+    "tokenizer/tokenizer.json": "0b3214f8efe1327290428b84e5d344ff3f2442686c1b89fb7b42c13a79ce6779",
+    "tokenizer/tokenizer_config.json": "f62f705e0f10a59085049862458a3876b752fc331e9f205aeca92bf2f97209df"
+  },
+  "inference_bytes": 846195589,
+  "selected_epoch": 3,
+  "selected_optimizer_step": 151263,
+  "full_run_optimizer_steps": 201684,
+  "selected_optimizer_and_scheduler_state_available": false,
+  "unmatched_local_resume_steps": [
+    50421,
+    110251,
+    191500
+  ]
+}

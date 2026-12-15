@@ -1,0 +1,1067 @@
+{
+  "index_schema": "hybrid-fts-v6",
+  "corpus_sha256": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+  "snapshot": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-distinct-parent-section-v1-901aa6c2aa24",
+  "qwen_tokenizer": "results/qwen-demo/tokenizer.json",
+  "context_budget": 1500,
+  "groups": {
+    "positive": {
+      "title_off": {
+        "n": 27,
+        "mrr_at_5": 0.6882716049382717,
+        "hit_rate_at_5": 0.7777777777777778,
+        "recall_at_1": 0.6296296296296297
+      },
+      "title_top10": {
+        "n": 27,
+        "mrr_at_5": 0.6481481481481481,
+        "hit_rate_at_5": 0.8148148148148148,
+        "recall_at_1": 0.5555555555555556
+      },
+      "title_full": {
+        "n": 27,
+        "mrr_at_5": 0.6697530864197532,
+        "hit_rate_at_5": 0.8148148148148148,
+        "recall_at_1": 0.5925925925925926
+      }
+    }
+  },
+  "changes_vs_title_off": {
+    "title_top10": {
+      "top1": 9,
+      "hit_at5": 3
+    },
+    "title_full": {
+      "top1": 8,
+      "hit_at5": 3
+    }
+  },
+  "queries": [
+    {
+      "query": "What does Federal Rule of Evidence 805 say about hearsay within hearsay?",
+      "domain": "criminal",
+      "gold": "Fed. R. Evid. 805",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "Fed. R. Evid. 805",
+          "Fed. R. Evid. 802",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "Fed. R. Evid. 807",
+          "Fed. R. Evid. 806"
+        ],
+        "title_top10": [
+          "Fed. R. Evid. 805",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "NY Courts: 8: Hearsay",
+          "Fed. R. Evid. 802",
+          "Fed. R. Evid. 807"
+        ],
+        "title_full": [
+          "Fed. R. Evid. 805",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "NY Courts: 8: Hearsay",
+          "Fed. R. Evid. 802",
+          "Fed. R. Evid. 807"
+        ]
+      }
+    },
+    {
+      "query": "What grounds does New York Criminal Procedure Law section 710.20 list for suppressing evidence?",
+      "domain": "criminal",
+      "gold": "N.Y. Crim. Proc. Law \u00a7 710.20",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Crim. Proc. Law \u00a7 710.20",
+          "N.Y. Crim. Proc. Law \u00a7 710.60",
+          "N.Y. Crim. Proc. Law \u00a7 710.70",
+          "N.Y. Crim. Proc. Law \u00a7 705.35",
+          "N.Y. Crim. Proc. Law \u00a7 710.40"
+        ],
+        "title_top10": [
+          "N.Y. Crim. Proc. Law \u00a7 710.20",
+          "N.Y. Crim. Proc. Law \u00a7 710.60",
+          "N.Y. Crim. Proc. Law \u00a7 710.70",
+          "N.Y. Crim. Proc. Law \u00a7 450.50",
+          "N.Y. Crim. Proc. Law \u00a7 710.40"
+        ],
+        "title_full": [
+          "N.Y. Crim. Proc. Law \u00a7 710.20",
+          "N.Y. Crim. Proc. Law \u00a7 710.60",
+          "N.Y. Crim. Proc. Law \u00a7 710.70",
+          "N.Y. Crim. Proc. Law \u00a7 450.50",
+          "N.Y. Crim. Proc. Law \u00a7 710.40"
+        ]
+      }
+    },
+    {
+      "query": "What does Federal Rule of Evidence 613 govern?",
+      "domain": "criminal",
+      "gold": "Fed. R. Evid. 613",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "Fed. R. Evid. 613",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "18 U.S.C. \u00a7 3482",
+          "Fed. R. Evid. 1103",
+          "Fed. R. Evid. 402"
+        ],
+        "title_top10": [
+          "Fed. R. Evid. 613",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "18 U.S.C. \u00a7 3483",
+          "18 U.S.C. \u00a7 3114",
+          "18 U.S.C. \u00a7 3003"
+        ],
+        "title_full": [
+          "Fed. R. Evid. 613",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "18 U.S.C. \u00a7 3483",
+          "18 U.S.C. \u00a7 3114",
+          "18 U.S.C. \u00a7 3737"
+        ]
+      }
+    },
+    {
+      "query": "What does 18 U.S.C. \u00a7 4241 provide for determining competency to stand trial?",
+      "domain": "criminal",
+      "gold": "18 U.S.C. \u00a7 4241",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "18 U.S.C. \u00a7 4241",
+          "18 U.S.C. \u00a7 3509",
+          "18 U.S.C. \u00a7 3481",
+          "18 U.S.C. \u00a7 3482",
+          "18 U.S.C. \u00a7 3161"
+        ],
+        "title_top10": [
+          "18 U.S.C. \u00a7 4241",
+          "N.Y. C.P.L.R. \u00a7 4513",
+          "N.Y. C.P.L.R. \u00a7 4512",
+          "18 U.S.C. \u00a7 3446",
+          "18 U.S.C. \u00a7 3509"
+        ],
+        "title_full": [
+          "18 U.S.C. \u00a7 4241",
+          "N.Y. C.P.L.R. \u00a7 4513",
+          "N.Y. C.P.L.R. \u00a7 4512",
+          "18 U.S.C. \u00a7 3446",
+          "18 U.S.C. \u00a7 3509"
+        ]
+      }
+    },
+    {
+      "query": "When is discovery due under New York Criminal Procedure Law section 245.10?",
+      "domain": "criminal",
+      "gold": "N.Y. Crim. Proc. Law \u00a7 245.10",
+      "ranks": {
+        "title_off": null,
+        "title_top10": null,
+        "title_full": null
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Crim. Proc. Law \u00a7 245.10",
+          "N.Y. Crim. Proc. Law \u00a7 245.20",
+          "N.Y. Crim. Proc. Law \u00a7 245.50",
+          "N.Y. Crim. Proc. Law \u00a7 245.85",
+          "N.Y. Crim. Proc. Law \u00a7 245.75"
+        ],
+        "title_top10": [
+          "N.Y. Crim. Proc. Law \u00a7 245.10",
+          "N.Y. Crim. Proc. Law \u00a7 245.50",
+          "N.Y. Crim. Proc. Law \u00a7 245.20",
+          "N.Y. Crim. Proc. Law \u00a7 245.85",
+          "N.Y. Crim. Proc. Law \u00a7 245.75"
+        ],
+        "title_full": [
+          "N.Y. Crim. Proc. Law \u00a7 245.10",
+          "N.Y. Crim. Proc. Law \u00a7 245.50",
+          "N.Y. Crim. Proc. Law \u00a7 245.20",
+          "N.Y. Crim. Proc. Law \u00a7 245.85",
+          "N.Y. Crim. Proc. Law \u00a7 245.75"
+        ]
+      }
+    },
+    {
+      "query": "What does New York Penal Law section 125.25 define?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 125.25",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 125.25",
+          "N.Y. Penal Law \u00a7 265.00",
+          "N.Y. Penal Law \u00a7 130.91",
+          "N.Y. Penal Law \u00a7 125.27",
+          "N.Y. Penal Law \u00a7 460.10"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 125.25",
+          "N.Y. Penal Law \u00a7 125.27",
+          "N.Y. Penal Law \u00a7 125.00",
+          "N.Y. Penal Law \u00a7 125.05",
+          "N.Y. Penal Law \u00a7 125.10"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 125.25",
+          "N.Y. Penal Law \u00a7 125.27",
+          "N.Y. Penal Law \u00a7 125.00",
+          "N.Y. Penal Law \u00a7 125.05",
+          "N.Y. Penal Law \u00a7 125.10"
+        ]
+      }
+    },
+    {
+      "query": "Which federal sentencing guideline covers acceptance of responsibility?",
+      "domain": "criminal",
+      "gold": "USSG \u00a73E1.1",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "USSG \u00a73E1.1",
+          "USSG \u00a76B1.2",
+          "USSG \u00a75K1.1",
+          "USSG \u00a78A1.2",
+          "USSG \u00a75G1.3"
+        ],
+        "title_top10": [
+          "USSG \u00a73E1.1",
+          "USSG \u00a76B1.2",
+          "USSG \u00a71B1.3",
+          "USSG \u00a75K1.1",
+          "USSG \u00a78A1.2"
+        ],
+        "title_full": [
+          "USSG \u00a73E1.1",
+          "USSG \u00a76B1.2",
+          "USSG \u00a71B1.3",
+          "USSG \u00a71B1.12",
+          "USSG \u00a71B1.10"
+        ]
+      }
+    },
+    {
+      "query": "What does New York Domestic Relations Law section 236 cover in divorce?",
+      "domain": "family",
+      "gold": "N.Y. Dom. Rel. Law \u00a7 236",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "N.Y. Exec. Law \u00a7 575",
+          "22 NYCRR \u00a7 202.16-d",
+          "22 NYCRR \u00a7 202.16",
+          "N.Y. Dom. Rel. Law \u00a7 1"
+        ],
+        "title_top10": [
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "N.Y. Fam. Ct. Act \u00a7 581-703",
+          "N.Y. Dom. Rel. Law \u00a7 170",
+          "N.Y. Dom. Rel. Law \u00a7 8",
+          "N.Y. Dom. Rel. Law \u00a7 210"
+        ],
+        "title_full": [
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "22 NYCRR \u00a7 202.16",
+          "N.Y. Exec. Law \u00a7 575",
+          "N.Y. Fam. Ct. Act \u00a7 581-703",
+          "NY Courts: Filing for an Uncontested Divorce"
+        ]
+      }
+    },
+    {
+      "query": "What does New York Family Court Act section 413 provide for child support?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 413",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "N.Y. Fam. Ct. Act \u00a7 235",
+          "22 NYCRR \u00a7 205.7",
+          "N.Y. Fam. Ct. Act \u00a7 141"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "N.Y. Fam. Ct. Act \u00a7 413-b",
+          "N.Y. Fam. Ct. Act \u00a7 235",
+          "N.Y. Fam. Ct. Act \u00a7 434"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "N.Y. Fam. Ct. Act \u00a7 413-b",
+          "N.Y. Fam. Ct. Act \u00a7 235",
+          "N.Y. Fam. Ct. Act \u00a7 817"
+        ]
+      }
+    },
+    {
+      "query": "Which New York court has jurisdiction over a custody petition under Family Court Act 651?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 651",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 1013",
+          "N.Y. Fam. Ct. Act \u00a7 115",
+          "N.Y. Fam. Ct. Act \u00a7 411",
+          "N.Y. Soc. Serv. Law \u00a7 384-b"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 652",
+          "N.Y. Fam. Ct. Act \u00a7 115",
+          "N.Y. Fam. Ct. Act \u00a7 641",
+          "N.Y. Fam. Ct. Act \u00a7 728"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 652",
+          "N.Y. Fam. Ct. Act \u00a7 115",
+          "N.Y. Fam. Ct. Act \u00a7 1013",
+          "N.Y. Fam. Ct. Act \u00a7 411"
+        ]
+      }
+    },
+    {
+      "query": "A couple lives in Texas. What does New York Family Court Act section 651 say about custody?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 651",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 581-206",
+          "22 NYCRR \u00a7 205.14",
+          "N.Y. Fam. Ct. Act \u00a7 112",
+          "N.Y. Fam. Ct. Act \u00a7 581-402"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 1096",
+          "N.Y. Fam. Ct. Act \u00a7 581-206",
+          "22 NYCRR \u00a7 205.14",
+          "N.Y. Fam. Ct. Act \u00a7 112"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 115",
+          "N.Y. Fam. Ct. Act \u00a7 812",
+          "N.Y. Fam. Ct. Act \u00a7 113",
+          "N.Y. Fam. Ct. Act \u00a7 652"
+        ]
+      }
+    },
+    {
+      "query": "How does New York define stealing property for a lower-level theft charge?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 155.25",
+      "ranks": {
+        "title_off": null,
+        "title_top10": null,
+        "title_full": null
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 450.10",
+          "N.Y. Penal Law \u00a7 160.00",
+          "N.Y. Penal Law \u00a7 155.35",
+          "N.Y. Penal Law \u00a7 155.40",
+          "N.Y. Penal Law \u00a7 190.80"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 450.10",
+          "USSG \u00a72B1.1",
+          "N.Y. Penal Law \u00a7 160.00",
+          "N.Y. Crim. Proc. Law \u00a7 300.10",
+          "N.Y. Penal Law \u00a7 155.35"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 450.10",
+          "N.Y. Penal Law \u00a7 190.78",
+          "N.Y. Penal Law \u00a7 190.80",
+          "N.Y. Penal Law \u00a7 400.10",
+          "N.Y. Penal Law \u00a7 165.15"
+        ]
+      }
+    },
+    {
+      "query": "What kinds of intent or injury can make an attack a third-degree assault?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 120.00",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 120.00",
+          "N.Y. Penal Law \u00a7 120.10",
+          "N.Y. Penal Law \u00a7 120.06",
+          "N.Y. Penal Law \u00a7 120.05",
+          "N.Y. Penal Law \u00a7 120.07"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 120.00",
+          "N.Y. Penal Law \u00a7 120.10",
+          "N.Y. Penal Law \u00a7 120.05",
+          "N.Y. Penal Law \u00a7 120.06",
+          "N.Y. Penal Law \u00a7 120.07"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 120.00",
+          "N.Y. Penal Law \u00a7 120.10",
+          "N.Y. Penal Law \u00a7 120.05",
+          "N.Y. Penal Law \u00a7 120.06",
+          "N.Y. Penal Law \u00a7 120.07"
+        ]
+      }
+    },
+    {
+      "query": "When can taking property by force amount to robbery in the third degree?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 160.05",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 160.05",
+          "N.Y. Penal Law \u00a7 160.00",
+          "N.Y. Penal Law \u00a7 145.05",
+          "N.Y. Penal Law \u00a7 160.15",
+          "N.Y. Penal Law \u00a7 165.50"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 160.05",
+          "N.Y. Penal Law \u00a7 165.50",
+          "N.Y. Penal Law \u00a7 160.15",
+          "N.Y. Penal Law \u00a7 160.10",
+          "N.Y. Penal Law \u00a7 225.70"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 160.05",
+          "N.Y. Penal Law \u00a7 165.50",
+          "N.Y. Penal Law \u00a7 160.15",
+          "N.Y. Penal Law \u00a7 160.10",
+          "N.Y. Penal Law \u00a7 225.70"
+        ]
+      }
+    },
+    {
+      "query": "What must someone intend when entering a building unlawfully to commit another crime?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 140.20",
+      "ranks": {
+        "title_off": 2,
+        "title_top10": 4,
+        "title_full": 4
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 140.25",
+          "N.Y. Penal Law \u00a7 140.20",
+          "N.Y. Penal Law \u00a7 140.17",
+          "N.Y. Penal Law \u00a7 140.00",
+          "N.Y. Penal Law \u00a7 140.30"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 110.00",
+          "USSG \u00a72L1.2",
+          "N.Y. Penal Law \u00a7 140.25",
+          "N.Y. Penal Law \u00a7 140.20",
+          "N.Y. Penal Law \u00a7 140.17"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 110.00",
+          "USSG \u00a72L1.2",
+          "N.Y. Penal Law \u00a7 140.25",
+          "N.Y. Penal Law \u00a7 140.20",
+          "N.Y. Penal Law \u00a7 140.17"
+        ]
+      }
+    },
+    {
+      "query": "When does damaging someone else's property count as criminal mischief?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 145.00",
+      "ranks": {
+        "title_off": 4,
+        "title_top10": 4,
+        "title_full": 4
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 145.12",
+          "N.Y. Penal Law \u00a7 145.05",
+          "N.Y. Penal Law \u00a7 145.10",
+          "N.Y. Penal Law \u00a7 145.00",
+          "N.Y. Penal Law \u00a7 460.30"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 145.05",
+          "N.Y. Penal Law \u00a7 145.12",
+          "N.Y. Penal Law \u00a7 145.10",
+          "N.Y. Penal Law \u00a7 145.00",
+          "N.Y. Penal Law \u00a7 35.25"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 145.05",
+          "N.Y. Penal Law \u00a7 145.12",
+          "N.Y. Penal Law \u00a7 145.10",
+          "N.Y. Penal Law \u00a7 145.00",
+          "N.Y. Penal Law \u00a7 35.25"
+        ]
+      }
+    },
+    {
+      "query": "What conduct can amount to criminal impersonation rather than ordinary misrepresentation?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 190.25",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 190.25",
+          "USSG \u00a72J1.4",
+          "N.Y. Penal Law \u00a7 190.26",
+          "N.Y. Penal Law \u00a7 165.20",
+          "N.Y. Crim. Proc. Law \u00a7 185.30"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 190.25",
+          "N.Y. Penal Law \u00a7 190.26",
+          "USSG \u00a72J1.4",
+          "N.Y. Penal Law \u00a7 260.35",
+          "USSG \u00a72L2"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 190.25",
+          "N.Y. Penal Law \u00a7 190.26",
+          "USSG \u00a72J1.4",
+          "N.Y. Penal Law \u00a7 260.35",
+          "USSG \u00a72L2"
+        ]
+      }
+    },
+    {
+      "query": "What conduct can lead to a criminal contempt charge for defying a court directive?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 215.50",
+      "ranks": {
+        "title_off": 3,
+        "title_top10": null,
+        "title_full": 2
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 215.66",
+          "Fed. R. Crim. P. 42",
+          "N.Y. Penal Law \u00a7 215.50",
+          "N.Y. Penal Law \u00a7 215.54",
+          "N.Y. Penal Law \u00a7 215.51"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 215.66",
+          "N.Y. Penal Law \u00a7 215.54",
+          "18 U.S.C. \u00a7 3499",
+          "N.Y. Penal Law \u00a7 215.52",
+          "N.Y. Penal Law \u00a7 215.60"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 215.66",
+          "N.Y. Penal Law \u00a7 215.50",
+          "N.Y. Penal Law \u00a7 215.54",
+          "18 U.S.C. \u00a7 3499",
+          "N.Y. Penal Law \u00a7 215.52"
+        ]
+      }
+    },
+    {
+      "query": "When is possessing or presenting a forged writing with intent to deceive a crime?",
+      "domain": "criminal",
+      "gold": "N.Y. Penal Law \u00a7 170.20",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Penal Law \u00a7 170.20",
+          "N.Y. Penal Law \u00a7 170.27",
+          "N.Y. Penal Law \u00a7 170.30",
+          "N.Y. Penal Law \u00a7 170.25",
+          "18 U.S.C. \u00a7 495"
+        ],
+        "title_top10": [
+          "N.Y. Penal Law \u00a7 170.20",
+          "N.Y. Penal Law \u00a7 170.27",
+          "N.Y. Penal Law \u00a7 170.30",
+          "N.Y. Penal Law \u00a7 170.25",
+          "USSG \u00a72D1.13"
+        ],
+        "title_full": [
+          "N.Y. Penal Law \u00a7 170.20",
+          "N.Y. Penal Law \u00a7 170.27",
+          "N.Y. Penal Law \u00a7 170.30",
+          "N.Y. Penal Law \u00a7 170.25",
+          "N.Y. Penal Law \u00a7 170.35"
+        ]
+      }
+    },
+    {
+      "query": "How does the court determine each parent's share of routine financial support for a child?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 413",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 4,
+        "title_full": 3
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Dom. Rel. Law \u00a7 240",
+          "N.Y. Fam. Ct. Act \u00a7 545",
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "N.Y. Fam. Ct. Act \u00a7 443"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 443",
+          "N.Y. Fam. Ct. Act \u00a7 546",
+          "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Dom. Rel. Law \u00a7 240"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 443",
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 546",
+          "N.Y. Dom. Rel. Law \u00a7 240-b"
+        ]
+      }
+    },
+    {
+      "query": "What does a New York judge weigh when deciding where a child will live and how parents share time?",
+      "domain": "family",
+      "gold": "N.Y. Dom. Rel. Law \u00a7 240",
+      "ranks": {
+        "title_off": null,
+        "title_top10": 1,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": true,
+        "title_top10": true,
+        "title_full": true
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 141",
+          "N.Y. Fam. Ct. Act \u00a7 121",
+          "N.Y. Fam. Ct. Act \u00a7 728",
+          "22 NYCRR \u00a7 205.20",
+          "N.Y. Dom. Rel. Law \u00a7 113"
+        ],
+        "title_top10": [
+          "N.Y. Dom. Rel. Law \u00a7 240",
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 137",
+          "N.Y. Fam. Ct. Act \u00a7 141",
+          "N.Y. Fam. Ct. Act \u00a7 121"
+        ],
+        "title_full": [
+          "N.Y. Dom. Rel. Law \u00a7 240",
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 728",
+          "N.Y. Dom. Rel. Law \u00a7 76",
+          "N.Y. Dom. Rel. Law \u00a7 114"
+        ]
+      }
+    },
+    {
+      "query": "Which disputes involving family or household members can be handled as family offenses?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 812",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 4,
+        "title_full": 1
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 812",
+          "N.Y. Exec. Law \u00a7 214-b",
+          "22 NYCRR \u00a7 205.72",
+          "22 NYCRR \u00a7 205.74",
+          "N.Y. Dom. Rel. Law \u00a7 240"
+        ],
+        "title_top10": [
+          "22 NYCRR \u00a7 205.72",
+          "22 NYCRR \u00a7 205.74",
+          "22 NYCRR \u00a7 205.71",
+          "N.Y. Fam. Ct. Act \u00a7 812",
+          "22 NYCRR \u00a7 202.20-f"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 812",
+          "22 NYCRR \u00a7 205.72",
+          "N.Y. Exec. Law \u00a7 214-b",
+          "22 NYCRR \u00a7 205.74",
+          "22 NYCRR \u00a7 205.71"
+        ]
+      }
+    },
+    {
+      "query": "How can a parent request a periodic cost-of-living review for a support order handled through public assistance or collection services?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 413-a",
+      "ranks": {
+        "title_off": 2,
+        "title_top10": 2,
+        "title_full": 2
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Soc. Serv. Law \u00a7 111-n",
+          "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "N.Y. Dom. Rel. Law \u00a7 240-c",
+          "N.Y. Fam. Ct. Act \u00a7 545",
+          "N.Y. Dom. Rel. Law \u00a7 240"
+        ],
+        "title_top10": [
+          "N.Y. Soc. Serv. Law \u00a7 111-n",
+          "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "N.Y. Dom. Rel. Law \u00a7 240-c",
+          "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "N.Y. Fam. Ct. Act \u00a7 443"
+        ],
+        "title_full": [
+          "N.Y. Soc. Serv. Law \u00a7 111-n",
+          "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "N.Y. Dom. Rel. Law \u00a7 240-c",
+          "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "N.Y. Fam. Ct. Act \u00a7 443"
+        ]
+      }
+    },
+    {
+      "query": "When may Family Court decide custody or visitation after a higher court sends it the case?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 651",
+      "ranks": {
+        "title_off": null,
+        "title_top10": 2,
+        "title_full": 4
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 549",
+          "N.Y. Fam. Ct. Act \u00a7 447",
+          "22 NYCRR \u00a7 205.14",
+          "N.Y. Fam. Ct. Act \u00a7 652",
+          "28 U.S.C. \u00a7 1738A"
+        ],
+        "title_top10": [
+          "22 NYCRR \u00a7 205.14",
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Dom. Rel. Law \u00a7 72",
+          "N.Y. Fam. Ct. Act \u00a7 549",
+          "N.Y. Fam. Ct. Act \u00a7 658"
+        ],
+        "title_full": [
+          "22 NYCRR \u00a7 205.14",
+          "N.Y. Fam. Ct. Act \u00a7 549",
+          "N.Y. Fam. Ct. Act \u00a7 447",
+          "N.Y. Fam. Ct. Act \u00a7 651",
+          "N.Y. Fam. Ct. Act \u00a7 1081"
+        ]
+      }
+    },
+    {
+      "query": "How may a divorcing court divide marital property or provide support between spouses?",
+      "domain": "family",
+      "gold": "N.Y. Dom. Rel. Law \u00a7 236",
+      "ranks": {
+        "title_off": 1,
+        "title_top10": 2,
+        "title_full": null
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "N.Y. Dom. Rel. Law \u00a7 170",
+          "N.Y. Fam. Ct. Act \u00a7 464",
+          "N.Y. Fam. Ct. Act \u00a7 412",
+          "10 U.S.C. \u00a7 1408"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 914",
+          "N.Y. Dom. Rel. Law \u00a7 236",
+          "N.Y. Fam. Ct. Act \u00a7 581-305",
+          "N.Y. Dom. Rel. Law \u00a7 170",
+          "N.Y. Fam. Ct. Act \u00a7 464"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 914",
+          "N.Y. Fam. Ct. Act \u00a7 412",
+          "N.Y. Dom. Rel. Law \u00a7 234",
+          "N.Y. Fam. Ct. Act \u00a7 413",
+          "N.Y. Fam. Ct. Act \u00a7 429"
+        ]
+      }
+    },
+    {
+      "query": "What can happen if a parent fails to comply with an order to provide support?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 454",
+      "ranks": {
+        "title_off": null,
+        "title_top10": null,
+        "title_full": null
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": false,
+        "title_full": false
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "N.Y. Fam. Ct. Act \u00a7 443",
+          "N.Y. Fam. Ct. Act \u00a7 548-a",
+          "42 U.S.C. \u00a7 666",
+          "N.Y. Fam. Ct. Act \u00a7 548-c"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 443",
+          "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "N.Y. Fam. Ct. Act \u00a7 1072",
+          "N.Y. Fam. Ct. Act \u00a7 546",
+          "N.Y. Fam. Ct. Act \u00a7 780"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 443",
+          "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "N.Y. Fam. Ct. Act \u00a7 1072",
+          "N.Y. Fam. Ct. Act \u00a7 1071",
+          "N.Y. Fam. Ct. Act \u00a7 545"
+        ]
+      }
+    },
+    {
+      "query": "What enforcement options apply when someone breaches a family court protection order?",
+      "domain": "family",
+      "gold": "N.Y. Fam. Ct. Act \u00a7 846-a",
+      "ranks": {
+        "title_off": null,
+        "title_top10": null,
+        "title_full": null
+      },
+      "low_confidence": {
+        "title_off": false,
+        "title_top10": true,
+        "title_full": true
+      },
+      "top5": {
+        "title_off": [
+          "N.Y. Fam. Ct. Act \u00a7 812",
+          "N.Y. Fam. Ct. Act \u00a7 154-d",
+          "22 NYCRR \u00a7 205.7-a",
+          "N.Y. Fam. Ct. Act \u00a7 842",
+          "N.Y. Fam. Ct. Act \u00a7 171"
+        ],
+        "title_top10": [
+          "N.Y. Fam. Ct. Act \u00a7 154-e",
+          "N.Y. Fam. Ct. Act \u00a7 1056",
+          "N.Y. Fam. Ct. Act \u00a7 551",
+          "N.Y. Fam. Ct. Act \u00a7 759",
+          "N.Y. Fam. Ct. Act \u00a7 656"
+        ],
+        "title_full": [
+          "N.Y. Fam. Ct. Act \u00a7 154-e",
+          "N.Y. Fam. Ct. Act \u00a7 1056",
+          "N.Y. Fam. Ct. Act \u00a7 842",
+          "N.Y. Fam. Ct. Act \u00a7 551",
+          "N.Y. Fam. Ct. Act \u00a7 759"
+        ]
+      }
+    }
+  ]
+}

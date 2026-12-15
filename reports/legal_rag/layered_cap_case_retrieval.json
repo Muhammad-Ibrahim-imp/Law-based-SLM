@@ -1,0 +1,5673 @@
+{
+  "policy_version": "fixed-v1",
+  "not_production_score": true,
+  "candidate": {
+    "corpus_path": "data\\legal_corpus\\expansion-cap-majority\\chunks.jsonl",
+    "corpus_sha256": "2bbe8bf427d49042efd402abca6b0f491defcfd19d01a129679221a1a65700ba",
+    "corpus_rows": 18782,
+    "case_rows": 11295,
+    "authority_rows": 7487,
+    "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+    "gold_rows": 200,
+    "as_of": "2026-12-08",
+    "policy": "Independent FTS5 pools; explicit case/precedent/opinion/holding requests use top 5 cases; explicit statute/rule/code/guidance requests use top 5 non-case authorities; otherwise top 1 case plus top 4 non-case authorities. No tuned threshold or query-specific IDs.",
+    "method": "SQLite FTS5 BM25 weights citation=4, heading=2, body=1; same eligibility and domain filters as baseline scorer.",
+    "scores": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.41
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.4
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.375
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.5
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.5
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.375
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.42
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    },
+    "results": [
+      {
+        "id": "ny-exp-001",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "108 A.D.3d 612 (2013)",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-002",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "110 A.D.3d 1176 (2013)",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 115-a"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-003",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "79 A.D.3d 1130 (2010)",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 416",
+          "N.Y. Fam. Ct. Act § 416",
+          "N.Y. Fam. Ct. Act § 416"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-004",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "79 A.D.3d 1130 (2010)",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-005",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "152 A.D.3d 582 (2017)",
+          "N.Y. Fam. Ct. Act § 418",
+          "N.Y. Fam. Ct. Act § 439",
+          "N.Y. C.P.L.R. § 4518",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-006",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "129 A.D.3d 729 (2015)",
+          "42 U.S.C. § 666",
+          "N.Y. Fam. Ct. Act § 418",
+          "22 NYCRR § 205.43",
+          "N.Y. C.P.L.R. § 4518"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-007",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "87 A.D.3d 1008 (2011)",
+          "132 A.D.3d 1096 (2015)",
+          "104 A.D.3d 845 (2013)",
+          "144 A.D.3d 680 (2016)",
+          "77 A.D.3d 1097 (2010)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-008",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "128 A.D.3d 1524 (2015)",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-009",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "75 A.D.3d 639 (2010)",
+          "77 A.D.3d 1121 (2010)",
+          "111 A.D.3d 413 (2013)",
+          "156 A.D.3d 634 (2017)",
+          "127 A.D.3d 1192 (2015)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-010",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "152 A.D.3d 1097 (2017)",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.43",
+          "22 NYCRR § 205.32",
+          "N.Y. Fam. Ct. Act § 439"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-011",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "83 A.D.3d 1477 (2011)",
+          "42 U.S.C. § 664",
+          "N.Y. Fam. Ct. Act § 580-102",
+          "42 U.S.C. § 665",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-012",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "107 A.D.3d 60 (2013)",
+          "22 NYCRR § 205.20",
+          "N.Y. Fam. Ct. Act § 581-203",
+          "22 NYCRR § 205.32",
+          "22 NYCRR § 205.32"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-013",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "154 A.D.3d 1110 (2017)",
+          "N.Y. Fam. Ct. Act § 153-c",
+          "22 NYCRR § 205.7-b",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 812"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-014",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "91 A.D.3d 1322 (2012)",
+          "42 U.S.C. § 654b",
+          "42 U.S.C. § 665",
+          "N.Y. Dom. Rel. Law § 240",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-015",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "145 A.D.3d 727 (2016)",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 666",
+          "N.Y. Fam. Ct. Act § 516-a",
+          "N.Y. Fam. Ct. Act § 581-202"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-016",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "139 A.D.3d 90 (2016)",
+          "93 A.D.3d 1185 (2012)",
+          "109 A.D.3d 787 (2013)",
+          "118 A.D.3d 665 (2014)",
+          "112 A.D.3d 1108 (2013)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-017",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "148 A.D.3d 912 (2017)",
+          "N.Y. Dom. Rel. Law § 14",
+          "Fed. R. Evid. 611",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "N.Y. Fam. Ct. Act § 812"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-018",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "134 A.D.3d 939 (2015)",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 821-a",
+          "N.Y. Dom. Rel. Law § 236",
+          "42 U.S.C. § 659"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-019",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "137 A.D.3d 1715 (2016)",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 153-c",
+          "N.Y. Fam. Ct. Act § 821-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-020",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "137 A.D.3d 910 (2016)",
+          "Fed. R. Civ. P. 62",
+          "N.Y. Dom. Rel. Law § 252",
+          "N.Y. Fam. Ct. Act § 812",
+          "Fed. R. App. P. 8"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-021",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "150 A.D.3d 1231 (2017)",
+          "18 U.S.C. § 2266",
+          "N.Y. Fam. Ct. Act § 551",
+          "N.Y. Fam. Ct. Act § 656",
+          "N.Y. Fam. Ct. Act § 1091-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-022",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "123 A.D.3d 1123 (2014)",
+          "100 A.D.3d 904 (2012)",
+          "135 A.D.3d 1000 (2016)",
+          "152 A.D.3d 595 (2017)",
+          "150 A.D.3d 1231 (2017)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-023",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "118 A.D.3d 1180 (2014)",
+          "22 NYCRR § 205.7",
+          "N.Y. Dom. Rel. Law § 110",
+          "22 NYCRR § 205.83",
+          "N.Y. Dom. Rel. Law § 75-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-024",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "124 A.D.3d 973 (2015)",
+          "148 A.D.3d 1159 (2017)",
+          "95 A.D.3d 885 (2012)",
+          "126 A.D.3d 965 (2015)",
+          "127 A.D.3d 1094 (2015)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-025",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "123 A.D.3d 1399 (2014)",
+          "22 NYCRR § 202.16-b",
+          "N.Y. Fam. Ct. Act § 1024",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 651"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-026",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "152 A.D.3d 706 (2017)",
+          "N.Y. Fam. Ct. Act § 1024",
+          "N.Y. Fam. Ct. Act § 1024",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Dom. Rel. Law § 115-b"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-027",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "98 A.D.3d 1198 (2012)",
+          "N.Y. Fam. Ct. Act § 1022",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Fam. Ct. Act § 1022",
+          "N.Y. Fam. Ct. Act § 1094"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-028",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "118 A.D.3d 1077 (2014)",
+          "154 A.D.3d 849 (2017)",
+          "130 A.D.3d 707 (2015)",
+          "91 A.D.3d 1042 (2012)",
+          "133 A.D.3d 1131 (2015)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-029",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "135 A.D.3d 660 (2016)",
+          "N.Y. Fam. Ct. Act § 1046",
+          "N.Y. Fam. Ct. Act § 1046",
+          "N.Y. Fam. Ct. Act § 1051",
+          "N.Y. Fam. Ct. Act § 1038"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-030",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "121 A.D.3d 686 (2014)",
+          "N.Y. Fam. Ct. Act § 1095",
+          "N.Y. Fam. Ct. Act § 331.4",
+          "N.Y. Fam. Ct. Act § 330.1",
+          "22 NYCRR § 205.83"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-031",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "150 A.D.3d 1060 (2017)",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Dom. Rel. Law § 170",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-032",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "98 A.D.3d 647 (2012)",
+          "N.Y. Dom. Rel. Law § 14",
+          "22 NYCRR § 205.22",
+          "42 U.S.C. § 652",
+          "Fed. R. Civ. P. 23"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-033",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "132 A.D.3d 1098 (2015)",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 237",
+          "N.Y. Dom. Rel. Law § 11",
+          "N.Y. Fam. Ct. Act § 581-202"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-034",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "146 A.D.3d 750 (2017)",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Dom. Rel. Law § 110"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-035",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "142 A.D.3d 546 (2016)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 170",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-036",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "87 A.D.3d 1393 (2011)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-037",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "124 A.D.3d 666 (2015)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 170",
+          "N.Y. Dom. Rel. Law § 236",
+          "42 U.S.C. § 654"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-038",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "108 A.D.3d 715 (2013)",
+          "N.Y. Dom. Rel. Law § 240",
+          "22 NYCRR § 202.16",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. C.P.L.R. § 4510"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-039",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "136 A.D.3d 1235 (2016)",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 651",
+          "N.Y. Fam. Ct. Act § 413-b"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-040",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "143 A.D.3d 901 (2016)",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Dom. Rel. Law § 117",
+          "N.Y. Fam. Ct. Act § 651"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-041",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "118 A.D.3d 809 (2014)",
+          "N.Y. Dom. Rel. Law § 14",
+          "22 NYCRR § 205.20",
+          "N.Y. Fam. Ct. Act § 1012",
+          "N.Y. Fam. Ct. Act § 251"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-042",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "93 A.D.3d 1100 (2012)",
+          "22 NYCRR § 205.43",
+          "N.Y. Dom. Rel. Law § 113",
+          "22 NYCRR § 205.17",
+          "22 NYCRR § 205.43"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-043",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "127 A.D.3d 1069 (2015)",
+          "139 A.D.3d 90 (2016)",
+          "87 A.D.3d 1008 (2011)",
+          "99 A.D.3d 1049 (2012)",
+          "84 A.D.3d 854 (2011)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-044",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "100 A.D.3d 1292 (2012)",
+          "22 NYCRR § 205.5",
+          "N.Y. Dom. Rel. Law § 19",
+          "Fed. R. Civ. P. 79",
+          "N.Y. Dom. Rel. Law § 19"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-045",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "137 A.D.3d 1275 (2016)",
+          "123 A.D.3d 1399 (2014)",
+          "80 A.D.3d 1102 (2011)",
+          "121 A.D.3d 209 (2014)",
+          "122 A.D.3d 1094 (2014)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-046",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "154 A.D.3d 1113 (2017)",
+          "N.Y. Fam. Ct. Act § 1121",
+          "22 NYCRR § 205.17",
+          "Fed. R. Civ. P. 16",
+          "Fed. R. Civ. P. 26"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-047",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "140 A.D.3d 1235 (2016)",
+          "22 NYCRR § 205.62",
+          "22 NYCRR § 205.22",
+          "22 NYCRR § 205.71",
+          "22 NYCRR § 205.72"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-048",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "94 A.D.3d 761 (2012)",
+          "22 NYCRR § 205.3",
+          "22 NYCRR § 202.16",
+          "N.Y. Fam. Ct. Act § 812",
+          "22 NYCRR § 202.16-c"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-049",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "78 A.D.3d 1536 (2010)",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.32",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.43"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-050",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "143 A.D.3d 984 (2016)",
+          "N.Y. Fam. Ct. Act § 1055-b",
+          "N.Y. Fam. Ct. Act § 1089-a",
+          "42 U.S.C. § 659a",
+          "N.Y. Fam. Ct. Act § 439"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-051",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "81 A.D.3d 642 (2011)",
+          "N.Y. Fam. Ct. Act § 454",
+          "42 U.S.C. § 665",
+          "22 NYCRR § 205.43",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-052",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "78 A.D.3d 1182 (2010)",
+          "22 NYCRR § 205.43",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.32",
+          "N.Y. Fam. Ct. Act § 439"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-053",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "106 A.D.3d 738 (2013)",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "N.Y. Fam. Ct. Act § 581-203",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Fam. Ct. Act § 1012"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-054",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "132 A.D.3d 1375 (2015)",
+          "N.Y. Fam. Ct. Act § 343.3",
+          "42 U.S.C. § 666",
+          "N.Y. Fam. Ct. Act § 343.3",
+          "Fed. R. Civ. P. 27"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-055",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "155 A.D.3d 725 (2017)",
+          "N.Y. Dom. Rel. Law § 75-a",
+          "N.Y. Fam. Ct. Act § 115",
+          "22 NYCRR § 205.3",
+          "N.Y. Dom. Rel. Law § 240"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-056",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "22 NYCRR § 205.7",
+          "22 NYCRR § 205.20",
+          "N.Y. Fam. Ct. Act § 115",
+          "N.Y. Fam. Ct. Act § 581-202"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-057",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "140 A.D.3d 969 (2016)",
+          "N.Y. Dom. Rel. Law § 115-a",
+          "22 NYCRR § 205.53",
+          "N.Y. Dom. Rel. Law § 113",
+          "N.Y. Dom. Rel. Law § 14"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-058",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "130 A.D.3d 1266 (2015)",
+          "N.Y. Dom. Rel. Law § 113",
+          "22 NYCRR § 205.7",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 113"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-059",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "145 A.D.3d 874 (2016)",
+          "N.Y. Dom. Rel. Law § 113",
+          "Fed. R. Evid. 803",
+          "N.Y. Dom. Rel. Law § 112",
+          "N.Y. Fam. Ct. Act § 1089"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-060",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "145 A.D.3d 874 (2016)",
+          "N.Y. Dom. Rel. Law § 115",
+          "N.Y. Dom. Rel. Law § 115-a",
+          "N.Y. Dom. Rel. Law § 114",
+          "N.Y. Dom. Rel. Law § 115-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-061",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "83 A.D.3d 165 (2011)",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Fam. Ct. Act § 425",
+          "N.Y. Dom. Rel. Law § 237",
+          "22 NYCRR § 202.16"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-062",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "148 A.D.3d 90 (2017)",
+          "78 A.D.3d 9 (2010)",
+          "106 A.D.3d 1249 (2013)",
+          "88 A.D.3d 1216 (2011)",
+          "121 A.D.3d 1090 (2014)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-063",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "130 A.D.3d 1266 (2015)",
+          "22 U.S.C. § 9003",
+          "22 U.S.C. § 9002",
+          "N.Y. Fam. Ct. Act § 756-a",
+          "22 U.S.C. § 9003"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-064",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "85 A.D.3d 912 (2011)",
+          "141 A.D.3d 579 (2016)",
+          "145 A.D.3d 901 (2016)",
+          "145 A.D.3d 1012 (2016)",
+          "98 A.D.3d 1198 (2012)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-065",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "84 A.D.3d 854 (2011)",
+          "22 U.S.C. § 9002",
+          "Fed. R. App. P. 8",
+          "N.Y. Fam. Ct. Act § 1027",
+          "N.Y. Fam. Ct. Act § 1055-b"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-066",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "116 A.D.3d 1046 (2014)",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 76-c",
+          "N.Y. Fam. Ct. Act § 1089",
+          "42 U.S.C. § 664"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-067",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "85 A.D.3d 912 (2011)",
+          "107 A.D.3d 1344 (2013)",
+          "141 A.D.3d 579 (2016)",
+          "103 A.D.3d 721 (2013)",
+          "112 A.D.3d 1250 (2013)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-068",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "84 A.D.3d 972 (2011)",
+          "N.Y. Dom. Rel. Law § 115-d",
+          "N.Y. Dom. Rel. Law § 115-d",
+          "Fed. R. Evid. 803",
+          "N.Y. Dom. Rel. Law § 115-d"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-069",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "156 A.D.3d 1142 (2017)",
+          "22 U.S.C. § 9007",
+          "22 NYCRR § 205.32",
+          "22 U.S.C. § 9002",
+          "N.Y. Fam. Ct. Act § 580-102"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-070",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "155 A.D.3d 122 (2017)",
+          "125 A.D.3d 719 (2015)",
+          "90 A.D.3d 1087 (2011)",
+          "117 A.D.3d 1054 (2014)",
+          "150 A.D.3d 706 (2017)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-071",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "147 A.D.3d 1394 (2017)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "NY Courts: 1: General Rules & Court's Role"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-072",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "105 A.D.3d 1052 (2013)",
+          "N.Y. Dom. Rel. Law § 240",
+          "28 U.S.C. § 1738A",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 249"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-073",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "105 A.D.3d 957 (2013)",
+          "28 U.S.C. § 1738B",
+          "N.Y. Fam. Ct. Act § 580-207",
+          "N.Y. Fam. Ct. Act § 580-102",
+          "N.Y. Fam. Ct. Act § 581-203"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-074",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "82 A.D.3d 144 (2011)",
+          "28 U.S.C. § 1738B",
+          "28 U.S.C. § 1738B",
+          "N.Y. Fam. Ct. Act § 571",
+          "N.Y. Fam. Ct. Act § 580-102"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-075",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "102 A.D.3d 822 (2013)",
+          "42 U.S.C. § 663",
+          "42 U.S.C. § 663",
+          "42 U.S.C. § 652",
+          "42 U.S.C. § 654"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-076",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "102 A.D.3d 822 (2013)",
+          "22 U.S.C. § 9008",
+          "42 U.S.C. § 654a",
+          "42 U.S.C. § 653",
+          "42 U.S.C. § 653"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-077",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "108 A.D.3d 612 (2013)",
+          "42 U.S.C. § 665",
+          "N.Y. Fam. Ct. Act § 424-a",
+          "42 U.S.C. § 659",
+          "Fed. R. App. P. Form 4 (effective 2026-12-01)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-078",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "125 A.D.3d 1187 (2015)",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413-a",
+          "N.Y. Dom. Rel. Law § 240-c",
+          "N.Y. Fam. Ct. Act § 413-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-079",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "129 A.D.3d 724 (2015)",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 659"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-080",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "128 A.D.3d 894 (2015)",
+          "N.Y. Fam. Ct. Act § 424-a",
+          "N.Y. Dom. Rel. Law § 236",
+          "22 NYCRR § 202.16",
+          "42 U.S.C. § 659"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-081",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "140 A.D.3d 1114 (2016)",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-082",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "81 A.D.3d 1142 (2011)",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 664",
+          "N.Y. Fam. Ct. Act § 440"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-083",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "42 U.S.C. § 667",
+          "42 U.S.C. § 666",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-084",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "145 A.D.3d 1215 (2016)",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 412",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-085",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "139 A.D.3d 1027 (2016)",
+          "42 U.S.C. § 669b",
+          "42 U.S.C. § 652",
+          "42 U.S.C. § 653",
+          "42 U.S.C. § 663"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-086",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "119 A.D.3d 1100 (2014)",
+          "42 U.S.C. § 669b",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 1055"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-087",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "109 A.D.3d 1135 (2013)",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-088",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "109 A.D.3d 787 (2013)",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-089",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Fam. Ct. Act § 1052",
+          "N.Y. Fam. Ct. Act § 1039-b",
+          "Fed. R. Civ. P. 62.1"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-090",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "121 A.D.3d 895 (2014)",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Dom. Rel. Law § 117",
+          "N.Y. Dom. Rel. Law § 117"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-091",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "NY Courts: 11: Real & Demonstrative Evidence",
+          "NY Courts: 7: Opinion Evidence",
+          "NY Courts: 5: Privileges",
+          "NY Courts: 10: Best Evidence Rules"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-092",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "148 A.D.3d 1783 (2017)",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413",
+          "22 NYCRR § 205.20"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-093",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "150 A.D.3d 1566 (2017)",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-094",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "125 A.D.3d 1234 (2015)",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-095",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 237",
+          "22 NYCRR § 205.20",
+          "N.Y. Dom. Rel. Law § 14"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-096",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "22 NYCRR § 202.16",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 14-a",
+          "Fed. R. App. P. 30"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-097",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "Fed. R. Evid. 803",
+          "22 NYCRR § 205.71",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Fam. Ct. Act § 355.5"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-098",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 14",
+          "Fed. R. Evid. 804",
+          "N.Y. Dom. Rel. Law § 115-a",
+          "N.Y. Dom. Rel. Law § 19"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-099",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: 5: Privileges",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "NY Courts: 10: Best Evidence Rules",
+          "NY Courts: 7: Opinion Evidence",
+          "NY Courts: 11: Real & Demonstrative Evidence"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-100",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "156 A.D.3d 1218 (2017)",
+          "93 A.D.3d 907 (2012)",
+          "117 A.D.3d 492 (2014)",
+          "103 A.D.3d 972 (2013)",
+          "149 A.D.3d 1068 (2017)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-101",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "97 A.D.3d 704 (2012)",
+          "N.Y. Penal Law § 10.00",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Penal Law § 280.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-102",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "157 A.D.3d 964 (2018)",
+          "Fed. R. App. P. Form 4 (effective 2026-12-01)",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "N.Y. Crim. Proc. Law § 100.25"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-103",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "148 A.D.3d 829 (2017)",
+          "18 U.S.C. § 3600",
+          "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 220.78"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-104",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "78 A.D.3d 1050 (2010)",
+          "N.Y. Crim. Proc. Law § 200.63",
+          "N.Y. Penal Law § 480.10",
+          "N.Y. Crim. Proc. Law § 400.27",
+          "N.Y. Penal Law § 460.30"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-105",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "123 A.D.3d 1047 (2014)",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "N.Y. Penal Law § 400.00",
+          "N.Y. Crim. Proc. Law § 216.00",
+          "NY Courts: 8: Hearsay"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-106",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "139 A.D.3d 1087 (2016)",
+          "18 U.S.C. § 17",
+          "18 U.S.C. § 4241",
+          "18 U.S.C. § 4242",
+          "Fed. R. Crim. P. 12.2"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-107",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "150 A.D.3d 768 (2017)",
+          "N.Y. Penal Law § 35.30",
+          "N.Y. Penal Law § 35.30",
+          "N.Y. Crim. Proc. Law § 690.50",
+          "18 U.S.C. § 1659"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-108",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "98 A.D.3d 691 (2012)",
+          "N.Y. Penal Law § 35.30",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 265.20",
+          "18 U.S.C. § 229C"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-109",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "139 A.D.3d 964 (2016)",
+          "18 U.S.C. § 3502",
+          "18 U.S.C. § 841",
+          "USSG §3D1.1",
+          "N.Y. Crim. Proc. Law § 200.40"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-110",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "149 A.D.3d 1157 (2017)",
+          "Fed. R. Crim. P. 50",
+          "18 U.S.C. § 1583",
+          "18 U.S.C. § 241",
+          "18 U.S.C. § 2194"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-111",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "154 A.D.3d 1279 (2017)",
+          "N.Y. Penal Law § 265.00",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "N.Y. Penal Law § 240.75"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-112",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "77 A.D.3d 133 (2010)",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Crim. Proc. Law § 160.57",
+          "N.Y. Crim. Proc. Law § 1.20"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-113",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "123 A.D.3d 1292 (2014)",
+          "Fed. R. Crim. P. 6",
+          "N.Y. Penal Law § 125.14",
+          "N.Y. Penal Law § 120.04-a",
+          "N.Y. Penal Law § 125.13"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-114",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "93 A.D.3d 1072 (2012)",
+          "USSG §2D2.3",
+          "N.Y. Penal Law § 265.20",
+          "18 U.S.C. § 342",
+          "N.Y. Penal Law § 125.14"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-115",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "98 A.D.3d 682 (2012)",
+          "18 U.S.C. § 1793",
+          "18 U.S.C. § 1863",
+          "N.Y. Penal Law § 265.00",
+          "N.Y. Penal Law § 156.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-116",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "101 A.D.3d 1167 (2012)",
+          "USSG §2K2.1",
+          "USSG §2A3.5",
+          "18 U.S.C. § 2241",
+          "18 U.S.C. § 981"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-117",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "98 A.D.3d 695 (2012)",
+          "USSG §2B2.1",
+          "18 U.S.C. § 3185",
+          "18 U.S.C. § 2113",
+          "USSG §2A2.2"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-118",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "75 A.D.3d 568 (2010)",
+          "N.Y. Penal Law § 485.05",
+          "N.Y. Penal Law § 240.75",
+          "N.Y. Penal Law § 130.91",
+          "N.Y. Crim. Proc. Law § 700.05"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-119",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "75 A.D.3d 568 (2010)",
+          "18 U.S.C. § 1508",
+          "N.Y. Penal Law § 485.05",
+          "18 U.S.C. § 1504",
+          "Fed. R. Civ. P. 50"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-120",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "104 A.D.3d 867 (2013)",
+          "N.Y. Penal Law § 450.10",
+          "N.Y. Crim. Proc. Law § 400.27",
+          "Fed. R. Civ. P. 54",
+          "18 U.S.C. § 1711"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-121",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "103 A.D.3d 923 (2013)",
+          "USSG §1B1.3",
+          "USSG §4A1.2",
+          "N.Y. Crim. Proc. Law § 20.40",
+          "18 U.S.C. § 1956"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-122",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "118 A.D.3d 1126 (2014)",
+          "USSG §2L2",
+          "N.Y. Penal Law § 35.30",
+          "USSG §4B1.2",
+          "18 U.S.C. § 922"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-123",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "152 A.D.3d 860 (2017)",
+          "N.Y. Crim. Proc. Law § 530.20",
+          "N.Y. Penal Law § 240.75",
+          "N.Y. Penal Law § 215.51",
+          "N.Y. Crim. Proc. Law § 510.10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-124",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "84 A.D.3d 1717 (2011)",
+          "N.Y. Penal Law § 450.10",
+          "N.Y. Crim. Proc. Law § 2.10",
+          "N.Y. Crim. Proc. Law § 160.50",
+          "N.Y. Crim. Proc. Law § 2.10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-125",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "145 A.D.3d 1344 (2016)",
+          "N.Y. Crim. Proc. Law § 30.30",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Crim. Proc. Law § 440.10",
+          "N.Y. Penal Law § 120.05"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-126",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "103 A.D.3d 919 (2013)",
+          "N.Y. Crim. Proc. Law § 30.30",
+          "N.Y. Crim. Proc. Law § 30.30",
+          "18 U.S.C. § 5036",
+          "N.Y. Crim. Proc. Law § 245.50"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-127",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "92 A.D.3d 689 (2012)",
+          "USSG §5B1.3",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "USSG §2B3.1",
+          "N.Y. Crim. Proc. Law § 530.11"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-128",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "92 A.D.3d 689 (2012)",
+          "USSG §2B3.1",
+          "N.Y. Penal Law § 400.00",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Penal Law § 400.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-129",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "139 A.D.3d 68 (2016)",
+          "111 A.D.3d 56 (2013)",
+          "87 A.D.3d 772 (2011)",
+          "75 A.D.3d 715 (2010)",
+          "89 A.D.3d 94 (2011)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-130",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "138 A.D.3d 1021 (2016)",
+          "136 A.D.3d 1033 (2016)",
+          "98 A.D.3d 791 (2012)",
+          "144 A.D.3d 1495 (2016)",
+          "119 A.D.3d 1000 (2014)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-131",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "141 A.D.3d 1036 (2016)",
+          "NY Courts: 1: General Rules & Court's Role",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "N.Y. Penal Law § 120.05",
+          "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-132",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "78 A.D.3d 729 (2010)",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "18 U.S.C. app., Pub. L. 96-456, § 8"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-133",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "103 A.D.3d 1143 (2013)",
+          "Fed. R. Crim. P. 58",
+          "Fed. R. Crim. P. 32",
+          "N.Y. Crim. Proc. Law § 460.50",
+          "Fed. R. Crim. P. 29"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-134",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "108 A.D.3d 1075 (2013)",
+          "Fed. R. Crim. P. 33",
+          "N.Y. Crim. Proc. Law § 440.10",
+          "Fed. R. Civ. P. 60",
+          "N.Y. Crim. Proc. Law § 440.10"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-135",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "141 A.D.3d 1138 (2016)",
+          "18 U.S.C. § 521",
+          "18 U.S.C. § 1030",
+          "18 U.S.C. § 982",
+          "18 U.S.C. § 3592"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-136",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "92 A.D.3d 689 (2012)",
+          "USSG §2B3.1",
+          "USSG §2J1.2",
+          "18 U.S.C. § 1531",
+          "USSG §2L1.2"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-137",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "145 A.D.3d 922 (2016)",
+          "142 A.D.3d 1096 (2016)",
+          "82 A.D.3d 1116 (2011)",
+          "107 A.D.3d 746 (2013)",
+          "149 A.D.3d 1113 (2017)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-138",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "142 A.D.3d 1096 (2016)",
+          "18 U.S.C. § 17",
+          "Fed. R. Crim. P. 12.2",
+          "18 U.S.C. § 4242",
+          "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-139",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "154 A.D.3d 1007 (2017)",
+          "18 U.S.C. § 228",
+          "N.Y. Penal Law § 60.35",
+          "18 U.S.C. § 3613",
+          "N.Y. Crim. Proc. Law § 530.20"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-140",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "75 A.D.3d 849 (2010)",
+          "USSG §5D1.3",
+          "USSG §5B1.3",
+          "N.Y. Penal Law § 120.05",
+          "18 U.S.C. § 1073"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-141",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "81 A.D.3d 984 (2011)",
+          "USSG §6B1.2",
+          "USSG §7C1.1",
+          "N.Y. Penal Law § 125.27",
+          "18 U.S.C. § 249"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-142",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "136 A.D.3d 1153 (2016)",
+          "18 U.S.C. § 24",
+          "USSG §1B1.1",
+          "Fed. R. Evid. 801",
+          "N.Y. Penal Law § 225.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-143",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "112 A.D.3d 1066 (2013)",
+          "18 U.S.C. § 921",
+          "18 U.S.C. § 922",
+          "18 U.S.C. § 922",
+          "N.Y. Penal Law § 265.01-e"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-144",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "136 A.D.3d 1115 (2016)",
+          "18 U.S.C. § 921",
+          "USSG §2K2.1",
+          "USSG §2K2.1",
+          "18 U.S.C. § 3563"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-145",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "147 A.D.3d 983 (2017)",
+          "18 U.S.C. § 1518",
+          "18 U.S.C. § 1510",
+          "N.Y. Crim. Proc. Law § 65.30",
+          "18 U.S.C. § 3509"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-146",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "99 A.D.3d 777 (2012)",
+          "18 U.S.C. § 1035",
+          "18 U.S.C. § 1515",
+          "18 U.S.C. § 1040",
+          "18 U.S.C. § 1001"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-147",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "119 A.D.3d 599 (2014)",
+          "18 U.S.C. § 1039",
+          "N.Y. Crim. Proc. Law § 140.20",
+          "18 U.S.C. § 2314",
+          "18 U.S.C. § 1030"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-148",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "119 A.D.3d 599 (2014)",
+          "18 U.S.C. § 2703",
+          "18 U.S.C. § 2510",
+          "18 U.S.C. § 2512",
+          "18 U.S.C. § 2512"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-149",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "141 A.D.3d 156 (2016)",
+          "Fed. R. Crim. P. 38",
+          "18 U.S.C. § 2336",
+          "Fed. R. Civ. P. 62",
+          "USSG §3E1.1"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-150",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "119 A.D.3d 599 (2014)",
+          "Fed. R. Civ. P. 71.1",
+          "18 U.S.C. § 3142",
+          "18 U.S.C. § 1514",
+          "N.Y. Crim. Proc. Law § 530.40"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-151",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "86 A.D.3d 46 (2011)",
+          "18 U.S.C. § 2261",
+          "18 U.S.C. § 113",
+          "21 U.S.C. § 864",
+          "18 U.S.C. § 922"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-152",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "117 A.D.3d 1239 (2014)",
+          "18 U.S.C. § 2261",
+          "18 U.S.C. § 3561",
+          "18 U.S.C. § 2266",
+          "18 U.S.C. § 1992"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-153",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "85 A.D.3d 810 (2011)",
+          "18 U.S.C. § 2262",
+          "N.Y. Crim. Proc. Law § 530.12",
+          "18 U.S.C. app., Pub. L. 96-456, § 9",
+          "18 U.S.C. § 799"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-154",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "142 A.D.3d 1021 (2016)",
+          "USSG §2B3.2",
+          "USSG §2B4.1",
+          "USSG §6B1.4",
+          "18 U.S.C. § 1594"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-155",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "141 A.D.3d 156 (2016)",
+          "18 U.S.C. § 3145",
+          "18 U.S.C. § 3142",
+          "18 U.S.C. § 3626",
+          "18 U.S.C. § 3265"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-156",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "145 A.D.3d 915 (2016)",
+          "18 U.S.C. § 3168",
+          "Fed. R. Crim. P. 12",
+          "Fed. R. Civ. P. 16",
+          "18 U.S.C. § 3154"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-157",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "126 A.D.3d 1139 (2015)",
+          "Fed. R. Crim. P. 26.1",
+          "Fed. R. Crim. P. 4.1",
+          "Fed. R. Crim. P. 12",
+          "Fed. R. Crim. P. 60"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-158",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "114 A.D.3d 807 (2014)",
+          "USSG §2B3.1",
+          "USSG §1B1.4",
+          "USSG §8C2.8",
+          "18 U.S.C. § 3661"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-159",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "141 A.D.3d 156 (2016)",
+          "18 U.S.C. § 3583",
+          "Fed. R. Crim. P. 32.1",
+          "18 U.S.C. § 3626",
+          "Fed. R. Crim. P. 32.1"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-160",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "136 A.D.3d 147 (2016)",
+          "18 U.S.C. § 3583",
+          "18 U.S.C. § 3626",
+          "18 U.S.C. § 3626",
+          "18 U.S.C. § 3626"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-161",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "91 A.D.3d 1121 (2012)",
+          "18 U.S.C. § 3664",
+          "USSG §8B1.1",
+          "N.Y. Penal Law § 60.27",
+          "18 U.S.C. § 3612"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-162",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "144 A.D.3d 1399 (2016)",
+          "18 U.S.C. § 3663",
+          "N.Y. Crim. Proc. Law § 390.30",
+          "USSG §8C2.9",
+          "N.Y. Penal Law § 60.27"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-163",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "93 A.D.3d 995 (2012)",
+          "USSG §4B1.2",
+          "18 U.S.C. § 3632",
+          "USSG §2L1.2",
+          "21 U.S.C. § 843"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-164",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "133 A.D.3d 1258 (2015)",
+          "21 U.S.C. § 861",
+          "21 U.S.C. § 856",
+          "21 U.S.C. § 841",
+          "21 U.S.C. § 852"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-165",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "116 A.D.3d 787 (2014)",
+          "18 U.S.C. § 3048",
+          "18 U.S.C. § 3161",
+          "N.Y. Crim. Proc. Law § 725.05",
+          "NY Courts: 3: Presumptions, Inferences & Prima Facie Evidence"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-166",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "84 A.D.3d 1401 (2011)",
+          "USSG §2L1.2",
+          "USSG §2L1.2",
+          "18 U.S.C. § 3624",
+          "8 U.S.C. § 1326"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-167",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "90 A.D.3d 841 (2011)",
+          "Fed. R. Crim. P. 4",
+          "18 U.S.C. § 3501",
+          "Fed. R. Crim. P. 5",
+          "18 U.S.C. § 1512"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-168",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "90 A.D.3d 841 (2011)",
+          "18 U.S.C. § 3048",
+          "Fed. R. Crim. P. 4",
+          "Fed. R. Crim. P. 5",
+          "18 U.S.C. § 3116"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-169",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "81 A.D.3d 1159 (2011)",
+          "N.Y. Crim. Proc. Law § 190.25",
+          "N.Y. Crim. Proc. Law § 190.25",
+          "N.Y. Crim. Proc. Law § 190.50",
+          "Fed. R. Crim. P. 6"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-170",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "85 A.D.3d 1042 (2011)",
+          "N.Y. Crim. Proc. Law § 190.25",
+          "18 U.S.C. § 3321",
+          "Fed. R. Crim. P. 6",
+          "N.Y. Crim. Proc. Law § 270.15"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-171",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "114 A.D.3d 807 (2014)",
+          "USSG §2B3.1",
+          "N.Y. Crim. Proc. Law § 220.15",
+          "N.Y. Crim. Proc. Law § 220.50",
+          "Fed. R. Crim. P. 32"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-172",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "91 A.D.3d 1124 (2012)",
+          "Fed. R. Crim. P. 11",
+          "USSG §6B1.1",
+          "N.Y. Crim. Proc. Law § 216.05",
+          "Fed. R. Crim. P. 11"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-173",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "140 A.D.3d 1325 (2016)",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "Fed. R. Crim. P. 16",
+          "Fed. R. Crim. P. 16",
+          "18 U.S.C. § 4014"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-174",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "85 A.D.3d 1319 (2011)",
+          "Fed. R. Crim. P. 24",
+          "Fed. R. Civ. P. 26",
+          "Fed. R. Civ. P. 33",
+          "Fed. R. Civ. P. 10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-175",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "138 A.D.3d 882 (2016)",
+          "18 U.S.C. § 1699",
+          "Fed. R. Civ. P. 26",
+          "Fed. R. Crim. P. 17",
+          "Fed. R. Civ. P. 26"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-176",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "139 A.D.3d 881 (2016)",
+          "18 U.S.C. § 3484",
+          "Fed. R. Crim. P. 17",
+          "18 U.S.C. § 986",
+          "Fed. R. Civ. P. 45"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-177",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "126 A.D.3d 1175 (2015)",
+          "USSG §2B3.1",
+          "18 U.S.C. § 2518",
+          "N.Y. Penal Law § 480.10",
+          "Fed. R. Evid. 404"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-178",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "85 A.D.3d 944 (2011)",
+          "Fed. R. Crim. P. 29",
+          "Fed. R. Crim. P. 31",
+          "Fed. R. Civ. P. 48",
+          "N.Y. Crim. Proc. Law § 300.50"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-179",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "127 A.D.3d 1507 (2015)",
+          "76 A.D.2d 891 (2010)",
+          "84 A.D.3d 906 (2011)",
+          "114 A.D.3d 1008 (2014)",
+          "152 A.D.3d 1048 (2017)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-180",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "108 A.D.3d 878 (2013)",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "Fed. R. Crim. P. 32",
+          "Fed. R. Crim. P. 11",
+          "N.Y. Crim. Proc. Law § 530.11"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-181",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "132 A.D.3d 1279 (2015)",
+          "18 U.S.C. § 3102",
+          "Fed. R. Crim. P. 41",
+          "18 U.S.C. § 3512",
+          "Fed. R. Crim. P. 41"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-182",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "150 A.D.3d 1269 (2017)",
+          "N.Y. Crim. Proc. Law § 690.50",
+          "N.Y. Crim. Proc. Law § 690.35",
+          "18 U.S.C. § 2234",
+          "Fed. R. Crim. P. 41"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-183",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "100 A.D.3d 765 (2012)",
+          "Fed. R. Evid. 403",
+          "18 U.S.C. § 3593",
+          "18 U.S.C. § 3501",
+          "N.Y. Penal Law § 460.00"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-184",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "123 A.D.3d 1292 (2014)",
+          "Fed. R. Evid. 403",
+          "18 U.S.C. § 3116",
+          "Fed. R. Civ. P. 15",
+          "18 U.S.C. § 2291"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-185",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "103 A.D.3d 1143 (2013)",
+          "18 U.S.C. § 922",
+          "Fed. R. Evid. 404",
+          "18 U.S.C. § 1699",
+          "18 U.S.C. § 521"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-186",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "156 A.D.3d 820 (2017)",
+          "Fed. R. Civ. P. 43",
+          "Fed. R. Evid. 404",
+          "Fed. R. Evid. 104",
+          "Fed. R. Crim. P. 47"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-187",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "83 A.D.3d 871 (2011)",
+          "Fed. R. Evid. 607",
+          "Fed. R. Evid. 610",
+          "Fed. R. Evid. 608",
+          "Fed. R. Evid. 609"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-188",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "131 A.D.3d 625 (2015)",
+          "Fed. R. Evid. 607",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "Fed. R. Civ. P. 32",
+          "Fed. R. Evid. 609"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-189",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "141 A.D.3d 962 (2016)",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "Fed. R. Evid. 702",
+          "N.Y. Crim. Proc. Law § 65.20",
+          "18 U.S.C. § 3509"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-190",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "86 A.D.3d 59 (2011)",
+          "108 A.D.3d 576 (2013)",
+          "87 A.D.3d 73 (2011)",
+          "77 A.D.3d 1018 (2010)",
+          "121 A.D.3d 923 (2014)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-191",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "127 A.D.3d 1335 (2015)",
+          "NY Courts: 8: Hearsay",
+          "Fed. R. Evid. 807",
+          "Fed. R. Evid. 801",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-192",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "Fed. R. Evid. 805",
+          "Fed. R. Evid. 807",
+          "Fed. R. Evid. 804",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "Fed. R. Evid. 802"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-193",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "142 A.D.3d 559 (2016)",
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "106 A.D.3d 1119 (2013)",
+          "97 A.D.3d 980 (2012)",
+          "76 A.D.2d 891 (2010)"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-194",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3771A",
+          "N.Y. Crim. Proc. Law § 140.27",
+          "N.Y. Crim. Proc. Law § 140.20",
+          "18 U.S.C. § 981"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-195",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "77 A.D.3d 165 (2010)",
+          "N.Y. Crim. Proc. Law § 2.10",
+          "N.Y. Crim. Proc. Law § 1.20",
+          "N.Y. Crim. Proc. Law § 2.10",
+          "N.Y. Penal Law § 400.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-196",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "People v De Bour, 40 NY2d 210, 213 (1976)",
+          "105 A.D.3d 1075 (2013)",
+          "92 A.D.3d 689 (2012)",
+          "96 A.D.3d 34 (2012)",
+          "83 A.D.3d 1214 (2011)"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-197",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "USSG §3E1.1",
+          "USSG §5G1.3",
+          "USSG §3D1.1",
+          "USSG §3E1.1",
+          "USSG §2X3.1"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-198",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "81 A.D.3d 850 (2011)",
+          "USSG §2B3.1",
+          "USSG §1B1.10",
+          "USSG §8C2.5",
+          "USSG §1B1.10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-199",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "Fed. R. Evid. 408",
+          "Fed. R. Evid. 405",
+          "Fed. R. Evid. 411",
+          "NY Courts: 10: Best Evidence Rules",
+          "NY Courts: 7: Opinion Evidence"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-200",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "18 U.S.C. § 1699",
+          "Fed. R. Civ. P. 26",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "USSG §2B1.6",
+          "N.Y. Crim. Proc. Law § 10.40"
+        ],
+        "recall_at_5": 0.0
+      }
+    ]
+  },
+  "baseline": {
+    "corpus_path": "data\\legal_corpus\\expansion-rules\\chunks.jsonl",
+    "corpus_sha256": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+    "corpus_rows": 7497,
+    "case_rows": 10,
+    "authority_rows": 7487,
+    "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+    "gold_rows": 200,
+    "as_of": "2026-12-08",
+    "policy": "Independent FTS5 pools; explicit case/precedent/opinion/holding requests use top 5 cases; explicit statute/rule/code/guidance requests use top 5 non-case authorities; otherwise top 1 case plus top 4 non-case authorities. No tuned threshold or query-specific IDs.",
+    "method": "SQLite FTS5 BM25 weights citation=4, heading=2, body=1; same eligibility and domain filters as baseline scorer.",
+    "scores": {
+      "overall": {
+        "n": 200,
+        "recall_at_5": 0.42
+      },
+      "family": {
+        "n": 100,
+        "recall_at_5": 0.42
+      },
+      "statutes": {
+        "n": 128,
+        "recall_at_5": 0.375
+      },
+      "rules": {
+        "n": 48,
+        "recall_at_5": 0.5
+      },
+      "opinions": {
+        "n": 8,
+        "recall_at_5": 0.75
+      },
+      "figures": {
+        "n": 2,
+        "recall_at_5": 1.0
+      },
+      "guides": {
+        "n": 8,
+        "recall_at_5": 0.375
+      },
+      "criminal": {
+        "n": 100,
+        "recall_at_5": 0.42
+      },
+      "jury_instructions": {
+        "n": 4,
+        "recall_at_5": 0.0
+      },
+      "sentencing_guidelines": {
+        "n": 2,
+        "recall_at_5": 0.5
+      }
+    },
+    "results": [
+      {
+        "id": "ny-exp-001",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-002",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 115-a"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-003",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 416",
+          "N.Y. Fam. Ct. Act § 416",
+          "N.Y. Fam. Ct. Act § 416"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-004",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-005",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 418",
+          "N.Y. Fam. Ct. Act § 439",
+          "N.Y. C.P.L.R. § 4518",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-006",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 666",
+          "N.Y. Fam. Ct. Act § 418",
+          "22 NYCRR § 205.43",
+          "N.Y. C.P.L.R. § 4518"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-007",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-008",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-009",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-010",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.43",
+          "22 NYCRR § 205.32",
+          "N.Y. Fam. Ct. Act § 439"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-011",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 664",
+          "N.Y. Fam. Ct. Act § 580-102",
+          "42 U.S.C. § 665",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-012",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 NYCRR § 205.20",
+          "N.Y. Fam. Ct. Act § 581-203",
+          "22 NYCRR § 205.32",
+          "22 NYCRR § 205.32"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-013",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 153-c",
+          "22 NYCRR § 205.7-b",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 812"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-014",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 654b",
+          "42 U.S.C. § 665",
+          "N.Y. Dom. Rel. Law § 240",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-015",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 666",
+          "N.Y. Fam. Ct. Act § 516-a",
+          "N.Y. Fam. Ct. Act § 581-202"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-016",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-017",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 14",
+          "Fed. R. Evid. 611",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "N.Y. Fam. Ct. Act § 812"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-018",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 821-a",
+          "N.Y. Dom. Rel. Law § 236",
+          "42 U.S.C. § 659"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-019",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 153-c",
+          "N.Y. Fam. Ct. Act § 821-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-020",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "Fed. R. Civ. P. 62",
+          "N.Y. Dom. Rel. Law § 252",
+          "N.Y. Fam. Ct. Act § 812",
+          "Fed. R. App. P. 8"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-021",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "18 U.S.C. § 2266",
+          "N.Y. Fam. Ct. Act § 551",
+          "N.Y. Fam. Ct. Act § 656",
+          "N.Y. Fam. Ct. Act § 1091-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-022",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-023",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 NYCRR § 205.7",
+          "N.Y. Dom. Rel. Law § 110",
+          "22 NYCRR § 205.83",
+          "N.Y. Dom. Rel. Law § 75-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-024",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-025",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 NYCRR § 202.16-b",
+          "N.Y. Fam. Ct. Act § 1024",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 651"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-026",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Fam. Ct. Act § 1024",
+          "N.Y. Fam. Ct. Act § 1024",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Dom. Rel. Law § 115-b"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-027",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 1022",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Fam. Ct. Act § 1022",
+          "N.Y. Fam. Ct. Act § 1094"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-028",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-029",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 1046",
+          "N.Y. Fam. Ct. Act § 1046",
+          "N.Y. Fam. Ct. Act § 1051",
+          "N.Y. Fam. Ct. Act § 1038"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-030",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "N.Y. Fam. Ct. Act § 1095",
+          "N.Y. Fam. Ct. Act § 331.4",
+          "N.Y. Fam. Ct. Act § 330.1",
+          "22 NYCRR § 205.83"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-031",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Dom. Rel. Law § 170",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-032",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 14",
+          "22 NYCRR § 205.22",
+          "42 U.S.C. § 652",
+          "Fed. R. Civ. P. 23"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-033",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 237",
+          "N.Y. Dom. Rel. Law § 11",
+          "N.Y. Fam. Ct. Act § 581-202"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-034",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Fam. Ct. Act § 581-402",
+          "N.Y. Dom. Rel. Law § 110"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-035",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 170",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-036",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-037",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 170",
+          "N.Y. Dom. Rel. Law § 236",
+          "42 U.S.C. § 654"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-038",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 240",
+          "22 NYCRR § 202.16",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. C.P.L.R. § 4510"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-039",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 651",
+          "N.Y. Fam. Ct. Act § 413-b"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-040",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Dom. Rel. Law § 117",
+          "N.Y. Fam. Ct. Act § 651"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-041",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 14",
+          "22 NYCRR § 205.20",
+          "N.Y. Fam. Ct. Act § 1012",
+          "N.Y. Fam. Ct. Act § 251"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-042",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 NYCRR § 205.43",
+          "N.Y. Dom. Rel. Law § 113",
+          "22 NYCRR § 205.17",
+          "22 NYCRR § 205.43"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-043",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-044",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "22 NYCRR § 205.5",
+          "N.Y. Dom. Rel. Law § 19",
+          "Fed. R. Civ. P. 79",
+          "N.Y. Dom. Rel. Law § 19"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-045",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-046",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Fam. Ct. Act § 1121",
+          "22 NYCRR § 205.17",
+          "Fed. R. Civ. P. 16",
+          "Fed. R. Civ. P. 26"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-047",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "22 NYCRR § 205.62",
+          "22 NYCRR § 205.22",
+          "22 NYCRR § 205.71",
+          "22 NYCRR § 205.72"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-048",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "22 NYCRR § 205.3",
+          "22 NYCRR § 202.16",
+          "N.Y. Fam. Ct. Act § 812",
+          "22 NYCRR § 202.16-c"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-049",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.32",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.43"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-050",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 1055-b",
+          "N.Y. Fam. Ct. Act § 1089-a",
+          "42 U.S.C. § 659a",
+          "N.Y. Fam. Ct. Act § 439"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-051",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 454",
+          "42 U.S.C. § 665",
+          "22 NYCRR § 205.43",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-052",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 NYCRR § 205.43",
+          "N.Y. Fam. Ct. Act § 439",
+          "22 NYCRR § 205.32",
+          "N.Y. Fam. Ct. Act § 439"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-053",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "N.Y. Fam. Ct. Act § 581-203",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Fam. Ct. Act § 1012"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-054",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 343.3",
+          "42 U.S.C. § 666",
+          "N.Y. Fam. Ct. Act § 343.3",
+          "Fed. R. Civ. P. 27"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-055",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 75-a",
+          "N.Y. Fam. Ct. Act § 115",
+          "22 NYCRR § 205.3",
+          "N.Y. Dom. Rel. Law § 240"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-056",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "22 NYCRR § 205.7",
+          "22 NYCRR § 205.20",
+          "N.Y. Fam. Ct. Act § 115",
+          "N.Y. Fam. Ct. Act § 581-202"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-057",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 115-a",
+          "22 NYCRR § 205.53",
+          "N.Y. Dom. Rel. Law § 113",
+          "N.Y. Dom. Rel. Law § 14"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-058",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 113",
+          "22 NYCRR § 205.7",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 113"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-059",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 113",
+          "Fed. R. Evid. 803",
+          "N.Y. Dom. Rel. Law § 112",
+          "N.Y. Fam. Ct. Act § 1089"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-060",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 115",
+          "N.Y. Dom. Rel. Law § 115-a",
+          "N.Y. Dom. Rel. Law § 114",
+          "N.Y. Dom. Rel. Law § 115-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-061",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Fam. Ct. Act § 425",
+          "N.Y. Dom. Rel. Law § 237",
+          "22 NYCRR § 202.16"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-062",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-063",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 U.S.C. § 9003",
+          "22 U.S.C. § 9002",
+          "N.Y. Fam. Ct. Act § 756-a",
+          "22 U.S.C. § 9003"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-064",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-065",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 U.S.C. § 9002",
+          "Fed. R. App. P. 8",
+          "N.Y. Fam. Ct. Act § 1027",
+          "N.Y. Fam. Ct. Act § 1055-b"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-066",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Dom. Rel. Law § 76-c",
+          "N.Y. Fam. Ct. Act § 1089",
+          "42 U.S.C. § 664"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-067",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-068",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 115-d",
+          "N.Y. Dom. Rel. Law § 115-d",
+          "Fed. R. Evid. 803",
+          "N.Y. Dom. Rel. Law § 115-d"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-069",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "22 U.S.C. § 9007",
+          "22 NYCRR § 205.32",
+          "22 U.S.C. § 9002",
+          "N.Y. Fam. Ct. Act § 580-102"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-070",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-071",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 14",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "NY Courts: 1: General Rules & Court's Role"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-072",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "N.Y. Dom. Rel. Law § 240",
+          "28 U.S.C. § 1738A",
+          "N.Y. Fam. Ct. Act § 812",
+          "N.Y. Fam. Ct. Act § 249"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-073",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "28 U.S.C. § 1738B",
+          "N.Y. Fam. Ct. Act § 580-207",
+          "N.Y. Fam. Ct. Act § 580-102",
+          "N.Y. Fam. Ct. Act § 581-203"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-074",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "28 U.S.C. § 1738B",
+          "28 U.S.C. § 1738B",
+          "N.Y. Fam. Ct. Act § 571",
+          "N.Y. Fam. Ct. Act § 580-102"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-075",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 663",
+          "42 U.S.C. § 663",
+          "42 U.S.C. § 652",
+          "42 U.S.C. § 654"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-076",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "22 U.S.C. § 9008",
+          "42 U.S.C. § 654a",
+          "42 U.S.C. § 653",
+          "42 U.S.C. § 653"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-077",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 665",
+          "N.Y. Fam. Ct. Act § 424-a",
+          "42 U.S.C. § 659",
+          "Fed. R. App. P. Form 4 (effective 2026-12-01)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-078",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413-a",
+          "N.Y. Dom. Rel. Law § 240-c",
+          "N.Y. Fam. Ct. Act § 413-a"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-079",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 659"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-080",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "N.Y. Fam. Ct. Act § 424-a",
+          "N.Y. Dom. Rel. Law § 236",
+          "22 NYCRR § 202.16",
+          "42 U.S.C. § 659"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-081",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 666",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-082",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 664",
+          "42 U.S.C. § 664",
+          "N.Y. Fam. Ct. Act § 440"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-083",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "42 U.S.C. § 667",
+          "42 U.S.C. § 666",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-084",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 412",
+          "42 U.S.C. § 666"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-085",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "42 U.S.C. § 669b",
+          "42 U.S.C. § 652",
+          "42 U.S.C. § 653",
+          "42 U.S.C. § 663"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-086",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "42 U.S.C. § 669b",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 1055"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-087",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-088",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408",
+          "10 U.S.C. § 1408"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-089",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Fam. Ct. Act § 1052",
+          "N.Y. Fam. Ct. Act § 1039-b",
+          "Fed. R. Civ. P. 62.1"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-090",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "N.Y. Fam. Ct. Act § 1081",
+          "N.Y. Fam. Ct. Act § 1089",
+          "N.Y. Dom. Rel. Law § 117",
+          "N.Y. Dom. Rel. Law § 117"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-091",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "NY Courts: 11: Real & Demonstrative Evidence",
+          "NY Courts: 7: Opinion Evidence",
+          "NY Courts: 5: Privileges",
+          "NY Courts: 10: Best Evidence Rules"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-092",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)",
+          "N.Y. Fam. Ct. Act § 581-202",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413",
+          "22 NYCRR § 205.20"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-093",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Dom. Rel. Law § 240",
+          "N.Y. Fam. Ct. Act § 413",
+          "N.Y. Dom. Rel. Law § 240"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-094",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "NY Courts: March 1, 2026 income caps",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 236"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-095",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 237",
+          "22 NYCRR § 205.20",
+          "N.Y. Dom. Rel. Law § 14"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-096",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "22 NYCRR § 202.16",
+          "N.Y. Dom. Rel. Law § 236",
+          "N.Y. Dom. Rel. Law § 14-a",
+          "Fed. R. App. P. 30"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-097",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "N.Y. Dom. Rel. Law § 14",
+          "Fed. R. Evid. 803",
+          "22 NYCRR § 205.71",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Fam. Ct. Act § 355.5"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-098",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: Filing for an Uncontested Divorce",
+          "N.Y. Dom. Rel. Law § 14",
+          "Fed. R. Evid. 804",
+          "N.Y. Dom. Rel. Law § 115-a",
+          "N.Y. Dom. Rel. Law § 19"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-099",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "NY Courts: 5: Privileges",
+          "NY Courts: Filing for an Uncontested Divorce",
+          "NY Courts: 10: Best Evidence Rules",
+          "NY Courts: 7: Opinion Evidence",
+          "NY Courts: 11: Real & Demonstrative Evidence"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-100",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "Troxel v. Granville, 530 U.S. 57, 65–73 (2000)",
+          "F.L. v J.M., 173 AD3d 428, 429 (2019)",
+          "Matter of L.S. (Diana A.), 195 AD3d 1, 2–3 (2021)",
+          "Matter of Tropea v Tropea, 87 NY2d 727, 738–739 (1996)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-101",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Penal Law § 10.00",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Penal Law § 280.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-102",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Fed. R. App. P. Form 4 (effective 2026-12-01)",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "N.Y. Crim. Proc. Law § 100.25"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-103",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "18 U.S.C. § 3600",
+          "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 220.78"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-104",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "N.Y. Crim. Proc. Law § 200.63",
+          "N.Y. Penal Law § 480.10",
+          "N.Y. Crim. Proc. Law § 400.27",
+          "N.Y. Penal Law § 460.30"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-105",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "N.Y. Penal Law § 400.00",
+          "N.Y. Crim. Proc. Law § 216.00",
+          "NY Courts: 8: Hearsay"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-106",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "18 U.S.C. § 17",
+          "18 U.S.C. § 4241",
+          "18 U.S.C. § 4242",
+          "Fed. R. Crim. P. 12.2"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-107",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "N.Y. Penal Law § 35.30",
+          "N.Y. Penal Law § 35.30",
+          "N.Y. Crim. Proc. Law § 690.50",
+          "18 U.S.C. § 1659"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-108",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Penal Law § 35.30",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 265.20",
+          "18 U.S.C. § 229C"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-109",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "18 U.S.C. § 3502",
+          "18 U.S.C. § 841",
+          "USSG §3D1.1",
+          "N.Y. Crim. Proc. Law § 200.40"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-110",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "Fed. R. Crim. P. 50",
+          "18 U.S.C. § 1583",
+          "18 U.S.C. § 241",
+          "18 U.S.C. § 2194"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-111",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "N.Y. Penal Law § 265.00",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "N.Y. Penal Law § 240.75"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-112",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Penal Law § 265.20",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Crim. Proc. Law § 160.57",
+          "N.Y. Crim. Proc. Law § 1.20"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-113",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "Fed. R. Crim. P. 6",
+          "N.Y. Penal Law § 125.14",
+          "N.Y. Penal Law § 120.04-a",
+          "N.Y. Penal Law § 125.13"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-114",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "USSG §2D2.3",
+          "N.Y. Penal Law § 265.20",
+          "18 U.S.C. § 342",
+          "N.Y. Penal Law § 125.14"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-115",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "18 U.S.C. § 1793",
+          "18 U.S.C. § 1863",
+          "N.Y. Penal Law § 265.00",
+          "N.Y. Penal Law § 156.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-116",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "USSG §2K2.1",
+          "USSG §2A3.5",
+          "18 U.S.C. § 2241",
+          "18 U.S.C. § 981"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-117",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §2B2.1",
+          "18 U.S.C. § 3185",
+          "18 U.S.C. § 2113",
+          "USSG §2A2.2"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-118",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Penal Law § 485.05",
+          "N.Y. Penal Law § 240.75",
+          "N.Y. Penal Law § 130.91",
+          "N.Y. Crim. Proc. Law § 700.05"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-119",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "18 U.S.C. § 1508",
+          "N.Y. Penal Law § 485.05",
+          "18 U.S.C. § 1504",
+          "Fed. R. Civ. P. 50"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-120",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "N.Y. Penal Law § 450.10",
+          "N.Y. Crim. Proc. Law § 400.27",
+          "Fed. R. Civ. P. 54",
+          "18 U.S.C. § 1711"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-121",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "USSG §1B1.3",
+          "USSG §4A1.2",
+          "N.Y. Crim. Proc. Law § 20.40",
+          "18 U.S.C. § 1956"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-122",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §2L2",
+          "N.Y. Penal Law § 35.30",
+          "USSG §4B1.2",
+          "18 U.S.C. § 922"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-123",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Crim. Proc. Law § 530.20",
+          "N.Y. Penal Law § 240.75",
+          "N.Y. Penal Law § 215.51",
+          "N.Y. Crim. Proc. Law § 510.10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-124",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Penal Law § 450.10",
+          "N.Y. Crim. Proc. Law § 2.10",
+          "N.Y. Crim. Proc. Law § 160.50",
+          "N.Y. Crim. Proc. Law § 2.10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-125",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Crim. Proc. Law § 30.30",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Crim. Proc. Law § 440.10",
+          "N.Y. Penal Law § 120.05"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-126",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "N.Y. Crim. Proc. Law § 30.30",
+          "N.Y. Crim. Proc. Law § 30.30",
+          "18 U.S.C. § 5036",
+          "N.Y. Crim. Proc. Law § 245.50"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-127",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §5B1.3",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "USSG §2B3.1",
+          "N.Y. Crim. Proc. Law § 530.11"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-128",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §2B3.1",
+          "N.Y. Penal Law § 400.00",
+          "N.Y. Penal Law § 120.05",
+          "N.Y. Penal Law § 400.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-129",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "People v Anonymous, 158 AD3d 577, 578 (2018)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-130",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "People v De Bour, 40 NY2d 210, 213 (1976)",
+          "People v Anonymous, 158 AD3d 577, 578 (2018)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-131",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "NY Courts: 1: General Rules & Court's Role",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "N.Y. Penal Law § 120.05",
+          "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-132",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "N.Y. Crim. Proc. Law § 245.20",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "18 U.S.C. app., Pub. L. 96-456, § 8"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-133",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "Fed. R. Crim. P. 58",
+          "Fed. R. Crim. P. 32",
+          "N.Y. Crim. Proc. Law § 460.50",
+          "Fed. R. Crim. P. 29"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-134",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "Fed. R. Crim. P. 33",
+          "N.Y. Crim. Proc. Law § 440.10",
+          "Fed. R. Civ. P. 60",
+          "N.Y. Crim. Proc. Law § 440.10"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-135",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 521",
+          "18 U.S.C. § 1030",
+          "18 U.S.C. § 982",
+          "18 U.S.C. § 3592"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-136",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §2B3.1",
+          "USSG §2J1.2",
+          "18 U.S.C. § 1531",
+          "USSG §2L1.2"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-137",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-138",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "18 U.S.C. § 17",
+          "Fed. R. Crim. P. 12.2",
+          "18 U.S.C. § 4242",
+          "NY Courts: 4: Relevant Evidence: Defined, Limits, & Types"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-139",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "18 U.S.C. § 228",
+          "N.Y. Penal Law § 60.35",
+          "18 U.S.C. § 3613",
+          "N.Y. Crim. Proc. Law § 530.20"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-140",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §5D1.3",
+          "USSG §5B1.3",
+          "N.Y. Penal Law § 120.05",
+          "18 U.S.C. § 1073"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-141",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "USSG §6B1.2",
+          "USSG §7C1.1",
+          "N.Y. Penal Law § 125.27",
+          "18 U.S.C. § 249"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-142",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "18 U.S.C. § 24",
+          "USSG §1B1.1",
+          "Fed. R. Evid. 801",
+          "N.Y. Penal Law § 225.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-143",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "18 U.S.C. § 921",
+          "18 U.S.C. § 922",
+          "18 U.S.C. § 922",
+          "N.Y. Penal Law § 265.01-e"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-144",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "18 U.S.C. § 921",
+          "USSG §2K2.1",
+          "USSG §2K2.1",
+          "18 U.S.C. § 3563"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-145",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "18 U.S.C. § 1518",
+          "18 U.S.C. § 1510",
+          "N.Y. Crim. Proc. Law § 65.30",
+          "18 U.S.C. § 3509"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-146",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 1035",
+          "18 U.S.C. § 1515",
+          "18 U.S.C. § 1040",
+          "18 U.S.C. § 1001"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-147",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v De Bour, 40 NY2d 210, 213 (1976)",
+          "18 U.S.C. § 1039",
+          "N.Y. Crim. Proc. Law § 140.20",
+          "18 U.S.C. § 2314",
+          "18 U.S.C. § 1030"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-148",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 2703",
+          "18 U.S.C. § 2510",
+          "18 U.S.C. § 2512",
+          "18 U.S.C. § 2512"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-149",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "Fed. R. Crim. P. 38",
+          "18 U.S.C. § 2336",
+          "Fed. R. Civ. P. 62",
+          "USSG §3E1.1"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-150",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "Fed. R. Civ. P. 71.1",
+          "18 U.S.C. § 3142",
+          "18 U.S.C. § 1514",
+          "N.Y. Crim. Proc. Law § 530.40"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-151",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 2261",
+          "18 U.S.C. § 113",
+          "21 U.S.C. § 864",
+          "18 U.S.C. § 922"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-152",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "18 U.S.C. § 2261",
+          "18 U.S.C. § 3561",
+          "18 U.S.C. § 2266",
+          "18 U.S.C. § 1992"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-153",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 2262",
+          "N.Y. Crim. Proc. Law § 530.12",
+          "18 U.S.C. app., Pub. L. 96-456, § 9",
+          "18 U.S.C. § 799"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-154",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §2B3.2",
+          "USSG §2B4.1",
+          "USSG §6B1.4",
+          "18 U.S.C. § 1594"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-155",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3145",
+          "18 U.S.C. § 3142",
+          "18 U.S.C. § 3626",
+          "18 U.S.C. § 3265"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-156",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "18 U.S.C. § 3168",
+          "Fed. R. Crim. P. 12",
+          "Fed. R. Civ. P. 16",
+          "18 U.S.C. § 3154"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-157",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "Fed. R. Crim. P. 26.1",
+          "Fed. R. Crim. P. 4.1",
+          "Fed. R. Crim. P. 12",
+          "Fed. R. Crim. P. 60"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-158",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "USSG §2B3.1",
+          "USSG §1B1.4",
+          "USSG §8C2.8",
+          "18 U.S.C. § 3661"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-159",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3583",
+          "Fed. R. Crim. P. 32.1",
+          "18 U.S.C. § 3626",
+          "Fed. R. Crim. P. 32.1"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-160",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3583",
+          "18 U.S.C. § 3626",
+          "18 U.S.C. § 3626",
+          "18 U.S.C. § 3626"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-161",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "18 U.S.C. § 3664",
+          "USSG §8B1.1",
+          "N.Y. Penal Law § 60.27",
+          "18 U.S.C. § 3612"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-162",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "18 U.S.C. § 3663",
+          "N.Y. Crim. Proc. Law § 390.30",
+          "USSG §8C2.9",
+          "N.Y. Penal Law § 60.27"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-163",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "USSG §4B1.2",
+          "18 U.S.C. § 3632",
+          "USSG §2L1.2",
+          "21 U.S.C. § 843"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-164",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "21 U.S.C. § 861",
+          "21 U.S.C. § 856",
+          "21 U.S.C. § 841",
+          "21 U.S.C. § 852"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-165",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "18 U.S.C. § 3048",
+          "18 U.S.C. § 3161",
+          "N.Y. Crim. Proc. Law § 725.05",
+          "NY Courts: 3: Presumptions, Inferences & Prima Facie Evidence"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-166",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "USSG §2L1.2",
+          "USSG §2L1.2",
+          "18 U.S.C. § 3624",
+          "8 U.S.C. § 1326"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-167",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "Fed. R. Crim. P. 4",
+          "18 U.S.C. § 3501",
+          "Fed. R. Crim. P. 5",
+          "18 U.S.C. § 1512"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-168",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3048",
+          "Fed. R. Crim. P. 4",
+          "Fed. R. Crim. P. 5",
+          "18 U.S.C. § 3116"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-169",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "N.Y. Crim. Proc. Law § 190.25",
+          "N.Y. Crim. Proc. Law § 190.25",
+          "N.Y. Crim. Proc. Law § 190.50",
+          "Fed. R. Crim. P. 6"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-170",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "N.Y. Crim. Proc. Law § 190.25",
+          "18 U.S.C. § 3321",
+          "Fed. R. Crim. P. 6",
+          "N.Y. Crim. Proc. Law § 270.15"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-171",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "USSG §2B3.1",
+          "N.Y. Crim. Proc. Law § 220.15",
+          "N.Y. Crim. Proc. Law § 220.50",
+          "Fed. R. Crim. P. 32"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-172",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Fed. R. Crim. P. 11",
+          "USSG §6B1.1",
+          "N.Y. Crim. Proc. Law § 216.05",
+          "Fed. R. Crim. P. 11"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-173",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "Fed. R. Crim. P. 16",
+          "Fed. R. Crim. P. 16",
+          "18 U.S.C. § 4014"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-174",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "Fed. R. Crim. P. 24",
+          "Fed. R. Civ. P. 26",
+          "Fed. R. Civ. P. 33",
+          "Fed. R. Civ. P. 10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-175",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 1699",
+          "Fed. R. Civ. P. 26",
+          "Fed. R. Crim. P. 17",
+          "Fed. R. Civ. P. 26"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-176",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3484",
+          "Fed. R. Crim. P. 17",
+          "18 U.S.C. § 986",
+          "Fed. R. Civ. P. 45"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-177",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "USSG §2B3.1",
+          "18 U.S.C. § 2518",
+          "N.Y. Penal Law § 480.10",
+          "Fed. R. Evid. 404"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-178",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "Fed. R. Crim. P. 29",
+          "Fed. R. Crim. P. 31",
+          "Fed. R. Civ. P. 48",
+          "N.Y. Crim. Proc. Law § 300.50"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-179",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-180",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "N.Y. Crim. Proc. Law § 530.11",
+          "Fed. R. Crim. P. 32",
+          "Fed. R. Crim. P. 11",
+          "N.Y. Crim. Proc. Law § 530.11"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-181",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3102",
+          "Fed. R. Crim. P. 41",
+          "18 U.S.C. § 3512",
+          "Fed. R. Crim. P. 41"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-182",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "N.Y. Crim. Proc. Law § 690.50",
+          "N.Y. Crim. Proc. Law § 690.35",
+          "18 U.S.C. § 2234",
+          "Fed. R. Crim. P. 41"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-183",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "Fed. R. Evid. 403",
+          "18 U.S.C. § 3593",
+          "18 U.S.C. § 3501",
+          "N.Y. Penal Law § 460.00"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-184",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "Fed. R. Evid. 403",
+          "18 U.S.C. § 3116",
+          "Fed. R. Civ. P. 15",
+          "18 U.S.C. § 2291"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-185",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "18 U.S.C. § 922",
+          "Fed. R. Evid. 404",
+          "18 U.S.C. § 1699",
+          "18 U.S.C. § 521"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-186",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "Fed. R. Civ. P. 43",
+          "Fed. R. Evid. 404",
+          "Fed. R. Evid. 104",
+          "Fed. R. Crim. P. 47"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-187",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "Fed. R. Evid. 607",
+          "Fed. R. Evid. 610",
+          "Fed. R. Evid. 608",
+          "Fed. R. Evid. 609"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-188",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "Fed. R. Evid. 607",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "Fed. R. Civ. P. 32",
+          "Fed. R. Evid. 609"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-189",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "NY Courts: 6: Witnesses & Impeachment",
+          "Fed. R. Evid. 702",
+          "N.Y. Crim. Proc. Law § 65.20",
+          "18 U.S.C. § 3509"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-190",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "People v Worley, 40 NY3d 129, 131–132 (2023)",
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "People v Anonymous, 158 AD3d 577, 578 (2018)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-191",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "NY Courts: 8: Hearsay",
+          "Fed. R. Evid. 807",
+          "Fed. R. Evid. 801",
+          "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-192",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "Fed. R. Evid. 805",
+          "Fed. R. Evid. 807",
+          "Fed. R. Evid. 804",
+          "NY Courts: 6: Witnesses & Impeachment",
+          "Fed. R. Evid. 802"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-193",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "People v Romualdo, 37 NY3d 1092, 1093–1094 (2021)",
+          "People v De Bour, 40 NY2d 210, 213 (1976)",
+          "People v Anonymous, 158 AD3d 577, 578 (2018)",
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-194",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "18 U.S.C. § 3771A",
+          "N.Y. Crim. Proc. Law § 140.27",
+          "N.Y. Crim. Proc. Law § 140.20",
+          "18 U.S.C. § 981"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-195",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "N.Y. Crim. Proc. Law § 2.10",
+          "N.Y. Crim. Proc. Law § 1.20",
+          "N.Y. Crim. Proc. Law § 2.10",
+          "N.Y. Penal Law § 400.00"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-196",
+        "route": "cases",
+        "case_quota": 5,
+        "authority_quota": 0,
+        "returned": [
+          "People v De Bour, 40 NY2d 210, 213 (1976)",
+          "People v Simmons, 196 AD3d 154, 157–159 (2021)",
+          "Terry v. Ohio, 392 U.S. 1, 21–27, 30–31 (1968)",
+          "People v Anonymous, 158 AD3d 577, 578 (2018)"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-197",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "USSG §3E1.1",
+          "USSG §5G1.3",
+          "USSG §3D1.1",
+          "USSG §3E1.1",
+          "USSG §2X3.1"
+        ],
+        "recall_at_5": 1.0
+      },
+      {
+        "id": "ny-exp-198",
+        "route": "mixed",
+        "case_quota": 1,
+        "authority_quota": 4,
+        "returned": [
+          "USSG §2B3.1",
+          "USSG §1B1.10",
+          "USSG §8C2.5",
+          "USSG §1B1.10"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-199",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "Fed. R. Evid. 408",
+          "Fed. R. Evid. 405",
+          "Fed. R. Evid. 411",
+          "NY Courts: 10: Best Evidence Rules",
+          "NY Courts: 7: Opinion Evidence"
+        ],
+        "recall_at_5": 0.0
+      },
+      {
+        "id": "ny-exp-200",
+        "route": "authorities",
+        "case_quota": 0,
+        "authority_quota": 5,
+        "returned": [
+          "18 U.S.C. § 1699",
+          "Fed. R. Civ. P. 26",
+          "N.Y. Crim. Proc. Law § 245.20",
+          "USSG §2B1.6",
+          "N.Y. Crim. Proc. Law § 10.40"
+        ],
+        "recall_at_5": 0.0
+      }
+    ]
+  }
+}

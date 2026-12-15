@@ -1,0 +1,80 @@
+{
+  "mode": "deterministic FTS5 smoke; no generation",
+  "passed": true,
+  "checks": [
+    {
+      "query": "157 A.D.3d 79",
+      "court": "nyappdiv",
+      "domain_filter": "criminal",
+      "expected_citation": "157 A.D.3d 79 (2017)",
+      "pass": true,
+      "top_citations": [
+        "157 A.D.3d 792 (2018)",
+        "157 A.D.3d 830 (2018)",
+        "120 A.D.3d 1358 (2014)"
+      ]
+    },
+    {
+      "query": "13 N.Y.3d 914",
+      "court": "nycoa",
+      "domain_filter": "criminal",
+      "expected_citation": "13 N.Y.3d 914",
+      "pass": true,
+      "top_citations": [
+        "13 N.Y.3d 914"
+      ]
+    },
+    {
+      "query": "752 F.3d 206",
+      "court": "ca2",
+      "domain_filter": "criminal",
+      "expected_citation": "752 F.3d 206",
+      "pass": true,
+      "top_citations": [
+        "752 F.3d 206",
+        "752 F.3d 206",
+        "752 F.3d 206"
+      ]
+    },
+    {
+      "query": "586 U.S. 392",
+      "court": "scotus",
+      "domain_filter": "criminal",
+      "expected_citation": "586 U.S. 392",
+      "pass": true,
+      "top_citations": [
+        "586 U.S. 392",
+        "586 U.S. 392",
+        "586 U.S. 392"
+      ]
+    },
+    {
+      "query": "101 A.D.3d 1117",
+      "court": "nyappdiv",
+      "domain_filter": "criminal",
+      "expected_citation": "101 A.D.3d 1117 (2012)",
+      "pass": true,
+      "top_citations": [
+        "101 A.D.3d 1117 (2012)",
+        "147 A.D.3d 1208 (2017)",
+        "114 A.D.3d 995 (2014)"
+      ]
+    },
+    {
+      "query": "101 A.D.3d 1117",
+      "court": "nyappdiv",
+      "domain_filter": "family",
+      "expected_citation": "101 A.D.3d 1117 (2012)",
+      "pass": true,
+      "top_citations": [
+        "101 A.D.3d 1117 (2012)",
+        "106 A.D.3d 830 (2013)",
+        "101 A.D.3d 1193 (2012)"
+      ]
+    }
+  ],
+  "atomic_rebuild_regression": {
+    "passed": true,
+    "check": "malformed rebuild leaves existing index byte-identical and usable"
+  }
+}

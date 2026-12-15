@@ -455,3 +455,199 @@ What the code does:
 - `scripts/chat.py` encodes the first line with the same tokenizer call the data pipeline uses. Later lines are appended without a second beginning-of-text token. EOS is not kept in the running document, so the next line stays in the same text. On CUDA the forward pass uses BF16 autocast, matching training.
 
 The reading order is the section "Read the repository in this order" above.
+
+## Laya legal-routing experiment
+
+The legal router uses the English `convaiinnovations/laya` checkpoint at revision
+`85cc74ddae6109077ebe2853a9b3077fb6606a78`. The stock checkpoint uses a 512-token
+input limit and a 192-token question budget. Its shipped four-option choice
+temperature is 1.7601518630981445.
+
+All 42 CSV shards under `dataset/laya_routing/splits/` matched the split
+manifest's SHA-256 checksums. Training has 3,226,905 rows, validation has
+691,498, and testing has 691,466. The evaluator reads the selected split
+listed in the manifest and feeds each prompt to Laya as the state for a
+single choice question with the four dataset labels.
+
+`scripts/evaluate_laya.py` measures mean cross-entropy from Laya's unrounded
+choice logits with the checkpoint's temperature. It also reports accuracy,
+the confusion matrix, and truncation counts. A local check used the real
+tokenizer and 32 test rows with synthetic uniform logits and reproduced the
+expected loss of ln(4). `scripts/modal_laya.py` provides the GPU baseline
+entry point with explicit GPU, batch size, and execution timeout settings.
+
+The local stock-weight download timed out. The full baseline will run
+on a Modal A100 80 GB after approval of the estimate from the pilot.
+The pilot uses the `mibrahimsh2006` profile and a 600-second GPU function
+timeout. It measures stock inference and head-only training separately.
+The initial micro-batch is 64 with four accumulation steps, using BF16
+for frozen Laya inference and FP32 for the head, loss, and AdamW state.
+The pilot uses a linear warmup to a peak learning rate of 1e-4. The stock
+weights are frozen. The new linear head reads the four option-marker
+representations immediately before Laya's native scorer. General tasks
+keep using the stock scorer and its original calibration.
+
+The approved per-profile cap is the lesser of $29 and remaining credits.
+The user will activate `muslimonly234-glitch` if a switch is needed. The
+approved full-run checkpoint mirror is
+`results/laya_routing/checkpoints/latest.pt`, with a checkpoint every
+250 optimizer steps and at each clean stop. MLflow will use a separate
+run on each profile, persisted to the `law-slm-training` volume and
+downloaded locally. The full-run checkpoint and resume path remains
+pending approval of the measured cost estimate.
+
+### A100 pilot, November 12, 2026
+
+Modal confirmed `mibrahimsh2006` immediately before launch and assigned one
+NVIDIA A100-SXM4-80GB. The GPU function recorded 551.44 seconds. It used
+4 CPUs and 8 GiB of host memory. Micro-batch 64 fit for both paths and
+training used four accumulation steps for an effective batch of 256.
+
+- Stock inference processed 45,568 sample presentations in 186.69 s,
+  or 244.09 prompts/s, with 4.24 GiB of peak reserved GPU memory.
+- Frozen-feature head training processed 83,456 sample presentations
+  in 344.43 s, or 242.30 prompts/s, with 4.24 GiB peak reserved and
+  326 optimizer steps. The pilot warmed up over 254 steps. Its temporary
+  head was used only for benchmarking.
+- The pilot repeated length-sorted batches from checksummed samples of
+  3,885 training rows and 3,952 test rows. It did not measure full-test
+  loss or count as production training. No full-run checkpoint exists.
+
+The local full-shard and compressed upload attempts stalled or encountered
+TLS disconnects. Uploading the smaller CSV sample directory succeeded.
+The stock checkpoint loaded successfully on Modal. Laya clamped the
+shipped temperature for the 11-or-more-option bucket. The legal task
+uses the separate four-option bucket. MLflow could not infer the Git
+revision because Git was absent from the image. It recorded the Laya
+checkpoint revision, parameters, throughput, and pilot loss curve.
+
+MLflow run `42c9b7fd2eea478fbb0494e18337d0d6` was downloaded to
+`results/laya_routing/pilot-a100-mibrahimsh2006-20261112/pilot-a100-mibrahimsh2006-20261112/mlflow`.
+The adjacent `pilot.json` contains the measured timings.
+
+The Modal billing summary rose from $0.92706381 to $1.50738489 metered
+during the pilot phase. That is about $0.58 incremental usage, covered
+by credits and the egress allowance. The summary reported $0 billed
+and no remaining-credit balance. The second profile was unused.
+
+At Modal's published compute rates, one complete training pass and all
+three evaluation passes project to 6.07 hours and $16.72 before overhead.
+The estimates by phase are $2.17 for the stock baseline, $10.18 for
+training, $2.18 for validation, and $2.18 for the final test. The
+validation and final-test estimates use the training-path rate as a
+proxy for legal-head inference. A 20% planning allowance brings the
+estimate to approximately $20.10. Full-data throughput and transfer
+time remain unmeasured. The full run is awaiting approval.
+
+### Full baseline restart, November 13, 2026
+
+The user approved the full run and confirmed $29 of remaining credits
+before the baseline phase. All six test shards were staged in compressed
+form. The first baseline processed 290,304 of 691,466 rows before the
+local client disconnected and Modal cancelled the input. That attempt
+recorded no loss or recoverable progress. The Modal summary showed
+$1.37244 in cumulative app usage, up $0.78916 since the pilot summary,
+and $0 billed. The second profile was unused.
+
+The restarted baseline was spawned with `modal run --detach` on
+`mibrahimsh2006`. The evaluator logs running cross-entropy and prompt
+count every approximately 10,000 rows. It commits the row offset, loss
+sum, confusion matrix, and truncation counters to the training volume.
+The final baseline loss is pending. Training also now logs optimizer
+step, batch and running loss, and learning rate every 10 updates.
+
+[Restarted baseline](https://modal.com/apps/mibrahimsh2006/main/ap-hDbVpA7Akykjk3pwaGvDX2)
+
+### Completed stock baseline and fine-tuning launch
+
+Stock English Laya scored all 691,466 test prompts with a mean four-class
+cross-entropy of **1.0554873283** and accuracy of **52.6549%**. The
+temperature was 1.7601518630981445. No rows were truncated. The scoring
+pass took 2,489.23 seconds on the A100 80 GB.
+
+After the baseline, Modal reported $3.32568 in cumulative app usage
+on `mibrahimsh2006`, including the pilot and the interrupted attempt.
+The increase since the interrupted attempt's billing snapshot was
+about $1.95. The workspace reported $0 billed and
+`muslimonly234-glitch` was unused.
+
+The detached fine-tune was submitted on `mibrahimsh2006` after confirming
+all 29 training shard receipts. It reuses the saved baseline and uses
+one A100 80 GB with the approved BF16/FP32 settings, a 64-row
+micro-batch, and effective batch 256. The GPU workload has a 21,000-second
+execution budget. The MLflow run ID is `aeedf5b291944bd39003f817d4b28959`.
+All seven validation shards were staged during training and will be
+loaded after the training pass. The initial batch loss was 219.001953
+at step 10 and fell to 1.918358 at step 270 during and after warmup.
+The step-250 head and optimizer checkpoint was committed and mirrored
+to `results/laya_routing/checkpoints/latest.pt`.
+Training finished after 12,606 optimizer steps and 3,226,905 rows.
+Mean training cross-entropy was 5.1111074982 over the pass. Training
+took 11,500.72 seconds. The local checkpoint was loaded to confirm it
+contains the final step and row count. The stock path returned identical
+answers on all three fixed general fixtures (choice, score, and noul).
+At the training-to-validation transition, cumulative app usage on
+`mibrahimsh2006` was $12.37, about $9.04 above the post-baseline snapshot.
+Modal reported $0 billed. This snapshot includes early validation usage.
+### Final Laya results
+
+- Stock test, 691,466 rows. Cross-entropy 1.0554873283 and accuracy 52.6549%.
+- Legal-head validation, 691,498 rows. Cross-entropy 8.4965836676 and accuracy 80.9058%.
+- Legal-head test, 691,466 rows. Cross-entropy 8.5123819304 and accuracy 80.9607%.
+
+On the same test split, top-1 accuracy rose by 28.31 percentage points
+and cross-entropy rose by 7.456895. Stock inference used its shipped
+temperature of 1.7601518631. The legal head used temperature 1.0.
+The higher loss indicates that the new head assigned lower probability
+to the correct class on average in log space. The probability quality
+criterion regressed even though more top-1 routes were correct.
+
+Test recall changed from 83.56% to 73.10% for Criminal Law, from 50.98%
+to 93.01% for Family Law, from 28.70% to 66.87% for Both, and from
+49.46% to 91.66% for None. The largest remaining error was Both
+predicted as Family Law (57,578 rows). No validation or test prompts
+were truncated. All three fixed stock-path regression fixtures returned
+identical outputs before and after training.
+
+Validation took 2,357.58 seconds and final testing took 2,356.32 seconds.
+The detached fine-tune and evaluations recorded 16,318.11 seconds in
+total. Final cumulative app usage was $16.14 on `mibrahimsh2006`, up
+$12.81 from the post-baseline snapshot and $3.77 from the transition
+snapshot. Modal reported $0 billed. The second profile was unused.
+
+The final JSON results and MLflow run were downloaded to
+`results/laya_routing/finetune-a100-mibrahimsh2006-20261113/`, with
+MLflow under `mlflow/`. The downloaded checkpoint and the local mirror
+have the same SHA-256 digest.
+
+### Hyperparameter sweep inspection
+
+The previous legal-routing run used supervised cross-entropy to train a
+separate linear head over frozen Laya features. The repository trainer
+calls PyTorch cross-entropy directly on the four logits. The official
+Laya notebook trains with RLCD, which combines a policy-gradient term
+over noisy logits with soft cross-entropy. These are distinct training
+procedures. No sweep or objective change was launched.
+
+The existing evaluator shares the training encoder and the class order
+Criminal Law, Family Law, Both, None. It computes cross-entropy on logits
+divided by the applicable temperature. The previous run retained
+aggregate results and did not save per-row logits or confidence bins.
+The training and validation CSV audit matched all manifest label counts
+and found no empty prompts. The test set was left out of the audit pass.
+The separate `experiments/baseline_finetuned_preserved/` backup includes
+the verified stock weights, previous head and optimizer, tokenizer,
+configs, code snapshots, evaluation results, and MLflow files. Offline
+CPU inference passed on four illustrative inputs. The preserved head's
+winning probabilities rounded to 1.0 on all four.
+
+[Upstream RLCD source](https://github.com/NandhaKishorM/laya/blob/3a38cbe83f6ef556f3125fb0065fdc5a55d05792/laya/train.py)
+
+The separate RLCD smoke passed deterministic resume parity. Its results,
+measured throughput, and proposed screening costs are recorded in
+[the RLCD sweep report](laya_rlcd_sweep.md).
+
+[Fine-tuning run](https://modal.com/apps/mibrahimsh2006/main/ap-L3rYdXnjdL1TKPTIsjPzov)
+
+[Modal pilot](https://modal.com/apps/mibrahimsh2006/main/ap-LnTnKYiUOuti7XXJa9GZvr)
+[Modal pricing](https://modal.com/pricing)

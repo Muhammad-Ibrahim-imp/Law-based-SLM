@@ -1,0 +1,286 @@
+Justice Sotomayor delivered the opinion of the Court.* 
+The Patient Protection and Affordable Care Act expanded 
+healthcare coverage to many who did not have or could not 
+afford it. The Affordable Care Act did this by, among other 
+things, providing tax credits to help people buy insurance 
+and establishing online marketplaces where insurers could 
+sell plans. To encourage insurers to enter those market-
+places, the Act created several programs to defray the carri-
+ers' costs and cabin their risks. 
+Among these initiatives was the “Risk Corridors” pro-
+gram, a temporary framework meant to compensate insurers 
+for unexpectedly unproftable plans during the marketplaces' 
+frst three years. The since-expired Risk Corridors statute, 
+§ 1342, set a formula for calculating payments under the pro-
+gram: If an insurance plan loses a certain amount of money, 
+the Federal Government “shall pay” the plan; if the plan 
+makes a certain amount of money, the plan “shall pay” the 
+Government. See § 1342, 124 Stat. 211–212 (codifed at 42 
+U. S. C. § 18062). Some plans made money and paid the Gov-
+ernment. Many suffered losses and sought reimbursement. 
+The Government, however, did not pay. 
+ton, and Bridget Hill of Wyoming; for America's Health Insurance Plans 
+by Pratik A. Shah, Hyland Hunt, and Ruthanne M. Deutsch; for the 
+Association for Community Affliated Plans by William L. Roberts, Jona-
+than W. Dettmann, and Nicholas J. Nelson; for the Blue Cross Blue Shield 
+Association by K. Lee Blalack II, Jennifer Sokoler, and Shane A. Hunt; 
+for Economists by Stephen A. Swedlow and Andrew H. Schapiro; for High-
+mark Inc. et al. by Colin E. Wrabley and Lawrence S. Sher; for the Na-
+tional Association of Insurance Commissioners by Derek T. Teeter, Doug-
+las J. Schmidt, Michael T. Raupp, and Gail Sciacchetano; for Wisconsin 
+Physicians Service Insurance Corp. et al. by Frank A. Gumina; and in No. 
+18–1028 for the Chamber of Commerce of the United States of America 
+by Paul J. Zidlicky, Jacqueline G. Cooper, and C. Frederick Beckner III. 
+Eric R. Bolinder and R. James Valvo III fled a brief for Americans for 
+Prosperity as amicus curiae urging affrmance in all cases. 
+*Justice Thomas and Justice Gorsuch join all but Part III–C of 
+this opinion. 
+Cite as: 590 U. S. 296 (2020) 301 
+Opinion of the Court 
+These cases are about whether petitioners—insurers who 
+claim losses under the Risk Corridors program—have a right 
+to payment under § 1342 and a damages remedy for the 
+unpaid amounts. We hold that they do. We conclude that 
+§ 1342 of the Affordable Care Act established a money-
+mandating obligation, that Congress did not repeal this obli-
+gation, and that petitioners may sue the Government for 
+damages in the Court of Federal Claims. 
+I 
+A 
+In 2010, Congress passed the Patient Protection and Af-
+fordable Care Act, 124 Stat. 119, seeking to improve national 
+health-insurance markets and extend coverage to millions of 
+people without adequate (or any) health insurance. To that 
+end, the Affordable Care Act called for the creation of virtual 
+health-insurance markets, or “Health Beneft Exchanges,” in 
+each State. 42 U. S. C. § 18031(b)(1). Individuals may buy 
+health-insurance plans directly on an exchange and, depend-
+ing on their household income, receive tax credits for doing 
+so. 26 U. S. C. § 36B; 42 U. S. C. §§ 18081, 18082. Once an 
+insurer puts a plan on an exchange, it must “accept every 
+employer and individual in the State that applies for such 
+coverage,” 42 U. S. C. § 300gg–1(a), and may not tether pre-
+miums to a particular applicant's health, § 300gg(a). In 
+other words, the Act “ensure[s] that anyone can buy insur-
+ance.” King v. Burwell, 576 U. S. 473, 493 (2015). 
+Insurance carriers had many reasons to participate in 
+these new exchanges. Through the Affordable Care Act, 
+they gained access to millions of new customers with tax 
+credits worth “billions of dollars in spending each year.” 
+Id., at 485. But the exchanges posed some business risks, 
+too—including a lack of “reliable data to estimate the cost of 
+providing care for the expanded pool of individuals seeking 
+coverage.” 892 F. 3d 1311, 1314 (CA Fed. 2018) (case below 
+in No. 18–1028). 
+302 MAINE COMMUNITY HEALTH OPTIONS 
+v. UNITED STATES 
+Opinion of the Court 
+This uncertainty could have given carriers pause and af-
+fected the rates they set. So the Affordable Care Act cre-
+ated several risk-mitigation programs. At issue here is the 
+Risk Corridors program.1 
+B 
+The Risk Corridors program aimed to limit participating 
+plans' profts and losses for the exchanges' frst three years 
+(2014, 2015, and 2016). See § 1342, 124 Stat. 211, 42 U. S. C. 
+§ 18062. It did so through a formula that computed a plan's 
+gains or losses at the end of each year. Plans with profts 
+above a certain threshold would pay the Government, while 
+plans with losses below that threshold would receive pay-
+ments from the Government. § 1342(b), 124 Stat. 211–212. 
+Specifcally, § 1342 stated that the eligible proftable plans 
+“shall pay” the Secretary of the Department of Health and 
+Human Services (HHS), while the Secretary “shall pay” the 
+eligible unproftable plans. Ibid.2 
+When it enacted the Affordable Care Act in 2010, Con-
+gress did not simultaneously appropriate funds for the yearly 
+payments the Secretary could potentially owe under the 
+Risk Corridors program. Neither did Congress limit the 
+1 The others were the “Reinsurance” and “Risk Adjustment” programs. 
+The former ran from 2014 to 2016 and required insurers to pay premiums 
+into a pool that compensated carriers covering “high risk individuals.” 
+§ 1341, 124 Stat. 208, 42 U. S. C. § 18061. The latter is still in effect and 
+annually transfers funds from insurance plans with relatively low-risk en-
+rollees to plans with higher risk enrollees. See § 1343, 124 Stat. 212, 42 
+U. S. C. § 18063. 
+2 If a health-insurance plan made (or lost) up to 3 percentage points more 
+than expected in a plan year, the plan would keep the gains (or losses). 
+If the plan made (or lost) between 3 and 8 percentage points more than 
+predicted, it would give up half of the earnings (or would be compensated 
+for half of the shortfalls) exceeding the 3 percentage-point threshold. If 
+the gains (or losses) exceeded predictions by 8 percentage points, the 
+insurers would pay (or receive) 80 percent of the gains (or losses) exceed-
+ing the 8 percentage-point mark. See § 1342(b), 124 Stat. 211–212, 42 
+U. S. C. § 18062(b). 
+Cite as: 590 U. S. 296 (2020) 303 
+Opinion of the Court 
+amounts that the Government might pay under § 1342. Nor 
+did the Congressional Budget Offce (CBO) “score”—that 
+is, calculate the budgetary impact of—the Risk Corridors 
+program. 
+In later years, the CBO noted that the Risk Corridors 
+statute did not require the program to be budget neutral. 
+The CBO reported that, “[i]n contrast” to the Act's other 
+risk-mitigation programs, “risk corridor collections (which 
+will be recorded as revenues) will not necessarily equal risk 
+corridor payments, so that program can have net effects on 
+the budget defcit.” CBO, The Budget and Economic Out-
+look: 2014 to 2024, p. 59 (2014). The CBO thus recognized 
+that “[i]f insurers' costs exceed their expectations, on aver-
+age, the risk corridor program will impose costs on the fed-
+eral budget.” Id., at 110. 
+Like the CBO, the federal agencies charged with imple-
+menting the program agreed that § 1342 did not require 
+budget neutrality. Nine months before the program 
+started, HHS acknowledged that the Risk Corridors pro-
+gram was “not statutorily required to be budget neutral.” 
+78 Fed. Reg. 15473 (2013). HHS assured, however, that 
+“[r]egardless of the balance of payments and receipts, HHS 
+will remit payments as required under section 1342 of the 
+Affordable Care Act.” Ibid. 
+Similar guidance came from the Centers for Medicare and 
+Medicaid Services (CMS), the agency tasked with helping the 
+HHS Secretary collect and remit program payments. CMS 
+confrmed that a lack of payments from proftable plans 
+would not relieve the Government from making its payments 
+to the unproftable ones. See 79 Fed. Reg. 30260 (2014). 
+Citing “concerns that risk corridors collections may not be 
+suffcient to fully fund risk corridors payments” to the 
+unproftable plans, CMS declared that “[i]n the unlikely 
+event of a shortfall . . . HHS recognizes that the Affordable 
+Care Act requires the Secretary to make full payments to 
+issuers.” Ibid. 
+304 MAINE COMMUNITY HEALTH OPTIONS 
+v. UNITED STATES 
+Opinion of the Court 
+C 
+The program's frst year, 2014, tallied a defcit of about $2.5 
+billion. Proftable plans owed the Government $362 million, 
+while the Government owed unproftable plans $2.87 billion. 
+See CMS, Risk Corridors Payment Proration Rate for 2014 
+(2015). 
+At the end of the frst year, Congress enacted a bill appro-
+priating a lump sum for CMS' Program Management. See 
+Pub. L. 113–235, Div. G, Tit. II, 128 Stat. 2130–2131 (provid-
+ing for the fscal year ending September 30, 2015). The bill 
+included a rider restricting the appropriation's effect on Risk 
+Corridors payments out to issuers: 
+“None of the funds made available by this Act . . . or 
+transferred from other accounts funded by this Act to 
+the `Centers for Medicare and Medicaid Services—Pro-
+gram Management' account, may be used for payments 
+under section 1342(b)(1) of Public Law 111–148 (relating 
+to risk corridors).” § 227, id., at 2491. 
+The program's second year resembled its frst. In Febru-
+ary 2015, HHS repeated its belief that “risk corridors collec-
+tions w[ould] be suffcient to pay for all” of the Government's 
+“risk corridors payments.” 80 Fed. Reg. 10779 (2015). The 
+agency again “recognize[d] that the Affordable Care Act re-
+quires the Secretary to make full payments to issuers.” 
+Ibid. “In the unlikely event that risk corridors collections” 
+were “insuffcient to make risk corridors payments,” HHS 
+reassured, the Government would “use other sources of fund-
+ing for the risk corridors payments, subject to the availabil-
+ity of appropriations.” Ibid. 
+The 2015 program year also ran a defcit, this time worth 
+about $5.5 billion. See CMS, Risk Corridors Payment and 
+Charge Amounts for the 2015 Beneft Year (2016). Facing 
+a second shortfall, CMS continued to “recogniz[e] that the 
+Affordable Care Act requires the Secretary to make full pay-
+Cite as: 590 U. S. 296 (2020) 305 
+Opinion of the Court 
+ments to issuers.” CMS, Risk Corridors Payments for 2015, 
+p. 1 (2016). CMS also confrmed that “HHS w[ould] record 
+risk corridors payments due as an obligation of the United 
+States Government for which full payment is required.” 
+Ibid. And at the close of the second year, Congress enacted 
+another appropriations bill with the same rider as before. 
+See Pub. L. 114–113, § 225, 129 Stat. 2624 (providing for the 
+fscal year ending September 30, 2016). 
+The program's fnal year, 2016, was similar. The Govern-
+ment owed unproftable insurers about $3.95 billion more 
+than proftable insurers owed the Government. See CMS, 
+Risk Corridors Payment and Charge Amounts for the 2016 
+Beneft Year (2017). And Congress passed an appropria-
+tions bill with the same rider. See Pub. L. 115–31, § 223, 
+131 Stat. 543 (providing for the fscal year ending Septem-
+ber 30, 2017). 
+All told, the Risk Corridors program's defcit exceeded 
+$12 billion. 
+D 
+The dispute here is whether the Government must pay the 
+remaining defcit. Petitioners in these consolidated cases 
+are four health-insurance companies that participated in the 
+healthcare exchanges: Maine Community Health Options, 
+Blue Cross and Blue Shield of North Carolina, Land of Lin-
+coln Mutual Health Insurance Company, and Moda Health 
+Plan, Inc. They assert that their plans were unproftable 
+during the Risk Corridors program's 3-year term and that, 
+under § 1342, the HHS Secretary still owes them hundreds 
+of millions of dollars. 
+These insurers sued the Federal Government for damages 
+in the United States Court of Federal Claims, invoking the 
+Tucker Act, 28 U. S. C. § 1491. They alleged that § 1342 of 
+the Affordable Care Act obligated the Government to pay 
+the full amount of their losses as calculated by the statutory 
+formula and sought a money judgment for the unpaid sums 
+306 MAINE COMMUNITY HEALTH OPTIONS 
+v. UNITED STATES 
+Opinion of the Court 
+owed—a claim that, if successful, could be satisfed through 
+the Judgment Fund.3 These lawsuits saw mixed results in 
+the trial courts. Petitioner Moda prevailed; the others did 
+not.4 
+A divided panel of the United States Court of Appeals for 
+the Federal Circuit ruled for the Government in each appeal. 
+See 892 F. 3d 1311; 892 F. 3d 1184 (2018); 729 Fed. Appx. 939 
+(2018). As relevant here, the Federal Circuit concluded that 
+§ 1342 had initially created a Government obligation to pay 
+the full amounts that petitioners sought under the statutory 
+formula. See 892 F. 3d, at 1320–1322. The court also rec-
+ognized that “it has long been the law that the government 
+may incur a debt independent of an appropriation to satisfy 
+that debt, at least in certain circumstances.” Id., at 1321. 
+Even so, the court held that Congress' appropriations 
+riders impliedly “repealed or suspended” the Government's 
+obligation. Id., at 1322. Although the panel acknowledged 
+that “[r]epeals by implication are generally disfavored”— 
+especially when the “alleged repeal occurred in an appro-
+priations bill”—it found that the riders here “adequately 
+expressed Congress's intent to suspend” the Government's 
+payments to unproftable plans “beyond the sum of pay-
+3 For a meritorious claim brought within the Tucker Act's 6-year statute 
+of limitations, 28 U. S. C. § 2501, federal law generally requires that the 
+“fnal judgment rendered by the United States Court of Federal Claims 
+against the United States . . . be paid out of any general appropriation 
+therefor.” § 2517(a). The Judgment Fund is a permanent and indefnite 
+appropriation for “[n]ecessary amounts . . . to pay fnal judgments, awards, 
+compromise settlements, and interest and costs specifed in the judgments 
+or otherwise authorized by law when . . . payment is not otherwise pro-
+vided for.” 31 U. S. C. § 1304(a)(1). 
+4 Compare 130 Fed. Cl. 436 (2017) (granting Moda Health Plan partial 
+summary judgment on its statutory and implied-in-fact-contract claims), 
+with 129 Fed. Cl. 81 (2016) (dismissing Land of Lincoln's statutory, con-
+tract, and Takings Clause claims), 131 Fed. Cl. 457 (2017) (dismissing Blue 
+Cross and Blue Shield's statutory and contract claims), and 133 Fed. Cl. 1 
+(2017) (dismissing Maine Community Health's statutory claims). 
+Cite as: 590 U. S. 296 (2020) 307 
+Opinion of the Court 
+ments” it collected from proftable plans. Id., at 1322–1323, 
+1325. 
+Judge Newman dissented, observing that the Government 
+had not identifed any “statement of abrogation or amend-
+ment of the statute,” nor any “disclaimer” of the Govern-
+ment's “statutory and contractual commitments.” Id., at 
+1335. The dissent also reasoned that precedent undermined 
+the court's conclusion and that the appropriations riders 
+could not apply retroactively because the Government had 
+used the Risk Corridors program to induce insurers to enter 
+the exchanges. Id., at 1336–1339. Emphasizing the impor-
+tance of Government credibility in public-private enterprise, 
+the dissent warned that the majority's decision would “un-
+dermin[e] the reliability of dealings with the government.” 
+Id., at 1340. 
+A majority of the Federal Circuit declined to revisit the 
+court's decision en banc, 908 F. 3d 738 (2018) (per curiam); 
+see also id., at 740 (Newman, J., dissenting); id., at 741 (Wal-

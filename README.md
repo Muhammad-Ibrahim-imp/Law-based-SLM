@@ -1,6 +1,6 @@
 # Law-based-SLM
 
-A from-scratch legal AI system built around **two specialized Small Language Models (SLMs)** and a **JEV orchestration layer**.
+A from-scratch legal AI system built around **two specialized Small Language Models (SLMs)** and **Laya as the routing orchestrator**.
 
 The system will train and evaluate multiple Transformer architecture variants before selecting the architecture for the final SLMs.
 
@@ -16,7 +16,7 @@ The project consists of two specialized legal SLMs:
 - **SLM 2 — Criminal Law**
   - Specialized in criminal-law knowledge, legal provisions, terminology, documents, and reasoning related to criminal law.
 
-- **JEV — Routing & Orchestration**
+- **Laya — Routing & Orchestration**
   - Receives the user's legal query.
   - Determines whether the query should be handled by SLM 1, SLM 2, or both.
   - Coordinates the outputs of the selected SLM(s).
@@ -29,7 +29,7 @@ The project consists of two specialized legal SLMs:
                            │
                            ▼
                      ┌───────────┐
-                     │    JEV    │
+                     │   Laya   │
                      │Orchestrator│
                      └─────┬─────┘
                            │
@@ -41,7 +41,7 @@ The project consists of two specialized legal SLMs:
                 │          │          │
                 └──────────┼──────────┘
                            ▼
-                     JEV Coordination
+                    Laya Coordination
                            │
                            ▼
                      Final Response
@@ -63,7 +63,7 @@ The project consists of two specialized legal SLMs:
 | Architecture | Decoder-only Transformer |
 | Training | From scratch |
 | Objective | Next-token prediction |
-| Orchestration | JEV |
+| Orchestration | Laya |
 | GPU provider | Modal Labs |
 | Final GPU | NVIDIA H200 SXM |
 
@@ -154,7 +154,7 @@ General Data               Legal Data
         Post-training / Evaluation
                  │
                  ▼
-          Final SLMs + JEV
+         Final SLMs + Laya
 ```
 
 ---
@@ -812,7 +812,7 @@ tokenizer/
 
 ---
 
-## Member B — Model, Pre-training & JEV
+## Member B — Model, Pre-training & Laya
 
 Responsible for:
 
@@ -837,7 +837,7 @@ Responsible for:
 - Generation
 - KV cache
 - Pre-training
-- JEV orchestration layer
+- Laya routing orchestration layer
 - Integration of the two SLMs
 
 Main folders:
@@ -906,7 +906,7 @@ The project will proceed approximately as follows:
 19. Train the criminal-law SLM.
 20. Apply SFT using the allocated conversational data.
 21. Evaluate both SLMs independently.
-22. Implement and integrate JEV.
+22. Implement and integrate Laya.
 23. Evaluate the complete multi-SLM system.
 24. Perform final benchmarking and analysis.
 
@@ -935,7 +935,7 @@ Next major stages:
       ↓
 SFT
       ↓
-JEV Integration
+Laya Integration
       ↓
 Final Evaluation
 ```
@@ -1003,7 +1003,7 @@ The final system aims to demonstrate a modular legal AI architecture consisting 
                                │
                                ▼
                     ┌─────────────────────┐
-                    │        JEV          │
+                    │        Laya         │
                     │ Routing &           │
                     │ Orchestration       │
                     └──────────┬──────────┘
@@ -1025,3 +1025,45 @@ The final system aims to demonstrate a modular legal AI architecture consisting 
 ```
 
 The project combines **from-scratch Transformer development, large-scale pre-training, legal-domain specialization, supervised fine-tuning, architecture experimentation, GPU benchmarking, and multi-model orchestration** into a single legal AI system.
+
+## Laya legal router
+
+The Laya router assigns each request to `Criminal Law`, `Family Law`,
+`Both`, or `None`. Stage C uses the winning Stage B configuration and
+initializes a fresh copy of the pinned English stock checkpoint. The
+encoder stays frozen while native RLCD updates Laya's decision head.
+
+- AdamW head learning rate `5e-4`, weight decay `0.05`, cosine decay to
+  `1e-6`, and gradient norm clipping at `1.0`.
+- Single A100 80 GB, CUDA FP16 AMP with gradient scaling, micro-batch 64,
+  one accumulation step, four epochs, and seed 42.
+- Four RLCD samples with noise sigma decreasing from `0.20` to `0.05`.
+  Spherical reward weight `0.75` and ranked probability score weight `1.0`.
+- Input/head budgets of 512/192 tokens, canonical option order, and no label smoothing.
+
+Stage C trains on 3,226,905 prompts. It selects among epoch checkpoints
+using 641,498 validation prompts. The lowest macro-averaged cross-entropy
+wins, with macro F1 as the tie-breaker. Each routing class contributes
+equally to the selection metric. A separate set of 50,000 validation
+prompts is reserved for temperature fitting. The 691,466 test prompts
+are evaluated after checkpoint selection and calibration.
+
+Stage C selected epoch 3 and fitted a temperature of `4.35423`. Calibrated validation cross-entropy was 0.009499. Calibrated test cross-entropy was 0.009237 and test accuracy was 99.79%. The verified model is saved locally under `results/laya_routing/c-20261115-finalist-02/final/final-inference`. See the
+[Laya RLCD sweep report](reports/laya_rlcd_sweep.md) for run status,
+screening results, and the evaluation protocol.
+
+The independent 100-prompt audit scored 70% overall and missed all 25
+`Both` prompts. See the [Laya evaluation report](reports/laya_evaluation.md)
+for the error breakdown and the Windows CMD launcher.
+
+## Grounded legal RAG service
+
+The production chat API combines the Laya domain router, state-filtered hybrid retrieval from Qdrant, and Qwen3.5 2B generation. The state selector is persisted per saved chat; federal law is retrieved alongside the selected state, with an optional secondary state for cross-state family cases. Replies cite retrieved sources and refuse when coverage is weak. Qdrant, Docker, CI, and the state onboarding/refresh runbook are described in [production architecture](production/ARCHITECTURE.md) and [deployment instructions](production/DEPLOYMENT.md).
+
+Build conservative answer-format fine-tuning examples only from audited retrieval exports with:
+
+```powershell
+python scripts/build_legal_sft.py retrieval-export.jsonl legal-sft.jsonl
+```
+
+See [the dataset specification](training/LEGAL_SFT_DATASET.md) for the input contract and source review requirements.

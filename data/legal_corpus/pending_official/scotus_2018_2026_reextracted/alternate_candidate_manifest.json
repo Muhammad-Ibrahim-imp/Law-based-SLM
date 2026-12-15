@@ -1,0 +1,21 @@
+{
+  "purpose": "Diagnostic candidate only: unchanged 7,497-row rules parent, existing 76-case SCOTUS layer, plus recovered official alternate cases.",
+  "activated": false,
+  "parent_path": "data/legal_corpus/expansion-rules/chunks.jsonl",
+  "parent_rows": 7497,
+  "parent_sha256": "ba7e462189e1332f5cbac833a5167948958f30beb1630765a892f6ccdafa4f25",
+  "primary_scotus_candidate_path": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/parent_rules_plus_scotus_candidate.jsonl",
+  "primary_scotus_candidate_rows": 8740,
+  "primary_scotus_candidate_sha256": "d17e4846fd435d2122240677c1e85635a0a70df6c93b87a93dbe8d39ab41442b",
+  "alternate_layer_path": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/scotus-2018-2026-alternate-majority-reader-chunks.jsonl",
+  "alternate_layer_rows": 193,
+  "alternate_layer_sha256": "bee3339b3dee8b90dd399db9d96b76d84d6677f095d9c46840fe9cfd9a0f3ddf",
+  "combined_candidate_path": "data/legal_corpus/pending_official/scotus_2018_2026_reextracted/parent_rules_plus_scotus_alternate_candidate.jsonl",
+  "combined_candidate_rows": 8933,
+  "combined_candidate_sha256": "e3919194ce36e269b233715caa3d62a1201ed88f92a71c9adea346add3972c8b",
+  "parent_prefix_byte_identical": true,
+  "source_case_layer_counts": {
+    "existing_cases": 76,
+    "recovered_cases": 12
+  }
+}

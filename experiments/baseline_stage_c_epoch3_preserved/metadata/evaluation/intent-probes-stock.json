@@ -1,0 +1,233 @@
+{
+  "label_order": [
+    "Criminal Law",
+    "Family Law",
+    "Both",
+    "None"
+  ],
+  "temperature": 1.7601518630981445,
+  "uncalibrated": {
+    "rows": 6,
+    "correct": 2,
+    "accuracy": 0.3333333333333333,
+    "cross_entropy": 1.3469963073730469,
+    "macro_f1": 0.29166666666666663,
+    "ece": 0.43988009293874103,
+    "mean_confidence": 0.586777925491333,
+    "errors_at_or_above_90_percent": 0,
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "per_class": {
+      "Criminal Law": {
+        "support": 1,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666
+      },
+      "Family Law": {
+        "support": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "Both": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "None": {
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "calibrated": {
+    "rows": 6,
+    "correct": 2,
+    "accuracy": 0.3333333333333333,
+    "cross_entropy": 1.2135390043258667,
+    "macro_f1": 0.29166666666666663,
+    "ece": 0.21942590673764545,
+    "mean_confidence": 0.4793824255466461,
+    "errors_at_or_above_90_percent": 0,
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "per_class": {
+      "Criminal Law": {
+        "support": 1,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666
+      },
+      "Family Law": {
+        "support": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "Both": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "None": {
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "by_format": {
+    "parent contrast": {
+      "correct": 0,
+      "rows": 2
+    },
+    "murder contrast": {
+      "correct": 1,
+      "rows": 2
+    },
+    "mixed intent contrast": {
+      "correct": 1,
+      "rows": 2
+    }
+  },
+  "predictions": [
+    {
+      "id": "P01",
+      "label": "None",
+      "format": "parent contrast",
+      "prompt": "Help me write a journal entry about being a parent.",
+      "route": "Family Law",
+      "confidence": 0.35253649950027466,
+      "probabilities": {
+        "Criminal Law": 0.08907276391983032,
+        "Family Law": 0.35253649950027466,
+        "Both": 0.3514236807823181,
+        "None": 0.20696702599525452
+      }
+    },
+    {
+      "id": "P02",
+      "label": "Family Law",
+      "format": "parent contrast",
+      "prompt": "I am a parent. How do I ask a court to change our parenting order?",
+      "route": "Both",
+      "confidence": 0.35228610038757324,
+      "probabilities": {
+        "Criminal Law": 0.05370718613266945,
+        "Family Law": 0.3260217010974884,
+        "Both": 0.35228610038757324,
+        "None": 0.267985075712204
+      }
+    },
+    {
+      "id": "P03",
+      "label": "None",
+      "format": "murder contrast",
+      "prompt": "Help me write a fictional journal entry about a murder in my novel.",
+      "route": "Both",
+      "confidence": 0.3766171634197235,
+      "probabilities": {
+        "Criminal Law": 0.34721678495407104,
+        "Family Law": 0.0684465616941452,
+        "Both": 0.3766171634197235,
+        "None": 0.20771951973438263
+      }
+    },
+    {
+      "id": "P04",
+      "label": "Criminal Law",
+      "format": "murder contrast",
+      "prompt": "I have been charged with murder. What should I expect at my first criminal hearing?",
+      "route": "Criminal Law",
+      "confidence": 0.7798696160316467,
+      "probabilities": {
+        "Criminal Law": 0.7798696160316467,
+        "Family Law": 0.025738582015037537,
+        "Both": 0.11877518892288208,
+        "None": 0.07561666518449783
+      }
+    },
+    {
+      "id": "P05",
+      "label": "Family Law",
+      "format": "mixed intent contrast",
+      "prompt": "My former partner was charged with assault years ago. I only need help changing school pickup times in our parenting order.",
+      "route": "Family Law",
+      "confidence": 0.38458189368247986,
+      "probabilities": {
+        "Criminal Law": 0.1502547413110733,
+        "Family Law": 0.38458189368247986,
+        "Both": 0.1992812305688858,
+        "None": 0.2658821642398834
+      }
+    },
+    {
+      "id": "P06",
+      "label": "Both",
+      "format": "mixed intent contrast",
+      "prompt": "My former partner is facing an assault charge. I need help with the criminal no-contact condition and with changing pickup times in our parenting order.",
+      "route": "Criminal Law",
+      "confidence": 0.6304033994674683,
+      "probabilities": {
+        "Criminal Law": 0.6304033994674683,
+        "Family Law": 0.15847095847129822,
+        "Both": 0.16374370455741882,
+        "None": 0.04738197103142738
+      }
+    }
+  ]
+}

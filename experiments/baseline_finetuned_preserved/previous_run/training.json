@@ -1,0 +1,11 @@
+{
+  "step": 12606,
+  "rows": 3226905,
+  "new_rows": 3226905,
+  "complete": true,
+  "new_rows_mean_loss": 5.111107498206278,
+  "train_mean_loss": 5.111107498206278,
+  "micro_batch": 64,
+  "seconds": 11500.717740568,
+  "execution_seconds": 11576.82600033
+}

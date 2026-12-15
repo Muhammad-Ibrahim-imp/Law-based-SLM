@@ -1,0 +1,4037 @@
+{
+  "corpus_sha256": "901aa6c2aa2442d1a4c81f4f4b31308168c333fe25ff37b36fbd561bae2ace2c",
+  "snapshot": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-distinct-parent-section-v1-901aa6c2aa24",
+  "fts_index": "production-data\\hybrid-assembled-7923-qdrant\\hybrid-release-v6.sqlite",
+  "date": "2026-12-09",
+  "gold_validation_source": "production-data\\hybrid-assembled-7923-qdrant\\hybrid-release-v6.sqlite",
+  "evaluation_scope": "Diagnostic development set, not held-out legal accuracy; three distinct positive authority topics overlap the release set.",
+  "gold_source_provenance": [
+    {
+      "citation": "Fed. R. Evid. 805",
+      "state": "federal",
+      "domain": "both",
+      "source_name": "OLRC \u2014 Rules in U.S. Code Title 28 Appendix (release point 119-154)",
+      "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc28a@119-154.zip",
+      "passage_check": "hearsay within hearsay"
+    },
+    {
+      "citation": "N.Y. Crim. Proc. Law \u00a7 710.20",
+      "state": "NY",
+      "domain": "criminal",
+      "source_name": "New York State Senate Open Legislation \u2014 Criminal Procedure Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/CPL/710.20",
+      "passage_check": "suppress evidence"
+    },
+    {
+      "citation": "Fed. R. Evid. 613",
+      "state": "federal",
+      "domain": "both",
+      "source_name": "OLRC \u2014 Rules in U.S. Code Title 28 Appendix (release point 119-154)",
+      "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc28a@119-154.zip",
+      "passage_check": "prior statement"
+    },
+    {
+      "citation": "18 U.S.C. \u00a7 4241",
+      "state": "federal",
+      "domain": "criminal",
+      "source_name": "OLRC \u2014 U.S. Code Title 18 (release point 119-154)",
+      "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc18@119-154.zip",
+      "passage_check": "mentally incompetent"
+    },
+    {
+      "citation": "N.Y. Crim. Proc. Law \u00a7 245.10",
+      "state": "NY",
+      "domain": "criminal",
+      "source_name": "New York State Senate Open Legislation \u2014 Criminal Procedure Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/CPL/245.10",
+      "passage_check": "timing of discovery"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 125.25",
+      "state": "NY",
+      "domain": "criminal",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/125.25",
+      "passage_check": "murder in the second degree"
+    },
+    {
+      "citation": "USSG \u00a73E1.1",
+      "state": "federal",
+      "domain": "criminal",
+      "source_name": "U.S. Sentencing Commission \u2014 2026 Guidelines Manual",
+      "source_url": "https://www.ussc.gov/sites/default/files/pdf/guidelines-manual/2026/GLMFull.pdf",
+      "passage_check": "acceptance of responsibility"
+    },
+    {
+      "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "state": "NY",
+      "domain": "family",
+      "source_name": "New York State Senate Open Legislation \u2014 Domestic Relations Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/DOM/236",
+      "passage_check": "equitable distribution"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "state": "NY",
+      "domain": "family",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/413",
+      "passage_check": "child support"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "state": "NY",
+      "domain": "family",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/651",
+      "passage_check": "custody"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "state": "NY",
+      "domain": "family",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/651",
+      "passage_check": "custody"
+    }
+  ],
+  "citation_free_pilot_provenance": [
+    {
+      "citation": "N.Y. Penal Law \u00a7 155.25",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "c15b074f17483297119abea21480ab576d79dfba9a46fb9c8f73558bc46ade0d",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/155.25",
+      "prompt": "How does New York define stealing property for a lower-level theft charge?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 120.00",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "dd0dd15967bfa4a59184d45159322a9a1a81cc4405098db2edf4f8568b7aae70",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/120.00",
+      "prompt": "What kinds of intent or injury can make an attack a third-degree assault?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 160.05",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "a7bc28b8e7b841edda880e42a8e4e047136ee674b6c364edce7af1250da2db7e",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/160.05",
+      "prompt": "When can taking property by force amount to robbery in the third degree?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 140.20",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "1c3ac293f06c700e2b9f3748c46b95fbac7924f3ef2e87ebf34f75470d356ce7",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/140.20",
+      "prompt": "What must someone intend when entering a building unlawfully to commit another crime?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 145.00",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "e9856bea744c3d579543a65b4ac6924e95993c041c840cdff2351c42338bb39f",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/145.00",
+      "prompt": "When does damaging someone else's property count as criminal mischief?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 190.25",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "97b8e27d191bd90fcf5f6dafff04bd6ebb2970a96d572debb49f8a38aac527db",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/190.25",
+      "prompt": "What conduct can amount to criminal impersonation rather than ordinary misrepresentation?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 215.50",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "022ffdc6eb5c22d495a9a12628e7f1feb3ab5f2a5a6db914bac1c9a524d2eb2d",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/215.50",
+      "prompt": "What conduct can lead to a criminal contempt charge for defying a court directive?"
+    },
+    {
+      "citation": "N.Y. Penal Law \u00a7 170.20",
+      "domain": "criminal",
+      "state": "NY",
+      "source_chunk_id": "624b4c56d685ec209dd52f7d961a6e1d67475a2e4b49263988126a54e267be17",
+      "source_name": "New York State Senate Open Legislation \u2014 Penal Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/170.20",
+      "prompt": "When is possessing or presenting a forged writing with intent to deceive a crime?"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "added8201ca8df21b31302fe9a8141f6fada3cdfe52a6a544d710e54b03dc07d",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/413",
+      "prompt": "How does the court determine each parent's share of routine financial support for a child?"
+    },
+    {
+      "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "7629dc14cf445abed71e916664c7fbec191544ebd472251dc8ffb96bd807a853",
+      "source_name": "New York State Senate Open Legislation \u2014 Domestic Relations Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/DOM/240",
+      "prompt": "What does a New York judge weigh when deciding where a child will live and how parents share time?"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 812",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "856c5b6ad3188905fdb70f2e987de00976e5dc60ca77f50b16ed48b7462d57fd",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/812",
+      "prompt": "Which disputes involving family or household members can be handled as family offenses?"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "2ddd9e7aadd6055a51deec7c0f39c60a3e98286132ec823881d9030aa2e11a15",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/413-a",
+      "prompt": "How can a parent request a periodic cost-of-living review for a support order handled through public assistance or collection services?"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "f778b9a70adcbb84cf69f1183666a3bcc32058cbf76dda5ecab5868a17422ecd",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/651",
+      "prompt": "When may Family Court decide custody or visitation after a higher court sends it the case?"
+    },
+    {
+      "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "662f1c15a88b2a1e3401cefd1ed21e89f59dc875da348373de701e92ec2e44ac",
+      "source_name": "New York State Senate Open Legislation \u2014 Domestic Relations Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/DOM/236",
+      "prompt": "How may a divorcing court divide marital property or provide support between spouses?"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 454",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "06d55c3240a2e6c52128d27a4f4ff733175c3678c1b09915930748792692ac32",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/454",
+      "prompt": "What can happen if a parent fails to comply with an order to provide support?"
+    },
+    {
+      "citation": "N.Y. Fam. Ct. Act \u00a7 846-a",
+      "domain": "family",
+      "state": "NY",
+      "source_chunk_id": "03c453cd735b69c9200d803e3678d05537ac24ff138438b63889e91c0de004cd",
+      "source_name": "New York State Senate Open Legislation \u2014 Family Court Act",
+      "source_url": "https://www.nysenate.gov/legislation/laws/FCT/846-a",
+      "prompt": "What enforcement options apply when someone breaches a family court protection order?"
+    }
+  ],
+  "independent_dev_queries": 47,
+  "qdrant_path": ".scratch\\ny-hybrid-calibration-index",
+  "queries": [
+    {
+      "query": "What does Federal Rule of Evidence 805 say about hearsay within hearsay?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "Fed. R. Evid. 805",
+      "gold_passage_check": "hearsay within hearsay",
+      "candidate_error": null,
+      "citation": "Fed. R. Evid. 805",
+      "state": "federal",
+      "selected_citations": [
+        "Fed. R. Evid. 805",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "NY Courts: 8: Hearsay",
+        "Fed. R. Evid. 802",
+        "Fed. R. Evid. 807"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "Fed. R. Evid. 805",
+          "state": "federal",
+          "passage_excerpt": "Rule 805. Hearsay Within Hearsay Hearsay within hearsay is not excluded by the rule against hearsay if each part of the combined statements conforms with an exception to the rule.",
+          "dense": 0.8840570222654969,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "state": "federal",
+          "passage_excerpt": "2026 amendment to Fed. R. Evid. 801(d)(1)(A), effective December 1, 2026: for a declarant-witness who testifies and is subject to cross-examination about a prior statement, the prior statement is not hearsay under Rule 801(d)(1)(A) if it is inconsistent with the declarant's testimony. The amendment ",
+          "dense": 0.7898350987094542,
+          "fts_rank": 2,
+          "dense_rank": 6
+        },
+        {
+          "citation": "NY Courts: 8: Hearsay",
+          "state": "NY",
+          "passage_excerpt": "Official New York Courts referral. 8: Hearsay. Use the linked publisher page for the current instructions or evidence materials. This index supplies source links and does not state a legal rule. Topics listed by the publisher: 1991 Proposed Evidence Code; DEFINITION OF HEARSAY; ADMISSIBILITY OF HEAR",
+          "dense": 0.7262627446393459,
+          "fts_rank": 4,
+          "dense_rank": 12
+        },
+        {
+          "citation": "Fed. R. Evid. 802",
+          "state": "federal",
+          "passage_excerpt": "Rule 802. The Rule Against Hearsay Hearsay is not admissible unless any of the following provides otherwise: \u2022 a federal statute; \u2022 these rules; or \u2022 other rules prescribed by the Supreme Court.",
+          "dense": 0.8423630274290135,
+          "fts_rank": 3,
+          "dense_rank": 2
+        },
+        {
+          "citation": "Fed. R. Evid. 807",
+          "state": "federal",
+          "passage_excerpt": "Rule 807. Residual Exception (a) In General. Under the following conditions, a hearsay statement is not excluded by the rule against hearsay even if the statement is not admissible under a hearsay exception in Rule 803 or 804:(1) the statement is supported by sufficient guarantees of trustworthiness",
+          "dense": 0.8107879463302213,
+          "fts_rank": 5,
+          "dense_rank": 3
+        }
+      ],
+      "matched_gold_citation": "Fed. R. Evid. 805",
+      "dense": 0.8840570222654969,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "What grounds does New York Criminal Procedure Law section 710.20 list for suppressing evidence?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Crim. Proc. Law \u00a7 710.20",
+      "gold_passage_check": "suppress evidence",
+      "candidate_error": null,
+      "citation": "N.Y. Crim. Proc. Law \u00a7 710.20",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Crim. Proc. Law \u00a7 710.20",
+        "N.Y. Crim. Proc. Law \u00a7 710.60",
+        "N.Y. Crim. Proc. Law \u00a7 710.70",
+        "N.Y. Crim. Proc. Law \u00a7 450.50",
+        "N.Y. Crim. Proc. Law \u00a7 710.40"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 710.20",
+          "state": "NY",
+          "passage_excerpt": "suppress evidence; in general; grounds for.\n\nUpon motion of a defendant who (a) is aggrieved by unlawful or improper acquisition of evidence and has reasonable cause to believe that such may be offered against him in a criminal action, or (b) claims that improper identification testimony may be offe",
+          "dense": 0.848271754826336,
+          "fts_rank": 4,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 710.60",
+          "state": "NY",
+          "passage_excerpt": "grounds of such belief are stated. The people may file with the court, and in such case must serve a copy thereof upon the defendant or his counsel, an answer denying or admitting any or all of the allegations of the moving papers.\n\n2. The court must summarily grant the motion if: (a) The motion pap",
+          "dense": 0.8203447587773199,
+          "fts_rank": 2,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 710.70",
+          "state": "NY",
+          "passage_excerpt": "evidence, the court must order that the evidence in question be excluded in the criminal action pending against the defendant. When the order is based upon the ground specified in subdivision one of section 710.20 and excludes tangible property unlawfully taken from the defendant's possession, and w",
+          "dense": 0.822383644277898,
+          "fts_rank": 5,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 450.50",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 450.50 Appeal by people from order suppressing evidence; filing of statement in appellate court.\n\n1. In taking an appeal, pursuant to subdivision eight of section 450.20, to an intermediate appellate court from an order of a criminal court suppressing evidence, the people must file, in addition to",
+          "dense": 0.7842210608753591,
+          "fts_rank": 7,
+          "dense_rank": 7
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 710.40",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 710.40 Motion to suppress evidence; when made and determined.\n\n1. A motion to suppress evidence must be made after the commencement of the criminal action in which such evidence is allegedly about to be offered, and, except as otherwise provided in section 710.30 and in subdivision two of this sec",
+          "dense": 0.8066663899084241,
+          "fts_rank": 8,
+          "dense_rank": 4
+        }
+      ],
+      "matched_gold_citation": "N.Y. Crim. Proc. Law \u00a7 710.20",
+      "dense": 0.848271754826336,
+      "fts_rank": 4,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "What does Federal Rule of Evidence 613 govern?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "Fed. R. Evid. 613",
+      "gold_passage_check": "prior statement",
+      "candidate_error": null,
+      "citation": "Fed. R. Evid. 613",
+      "state": "federal",
+      "selected_citations": [
+        "Fed. R. Evid. 613",
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "18 U.S.C. \u00a7 3483",
+        "18 U.S.C. \u00a7 3114",
+        "18 U.S.C. \u00a7 3737"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "Fed. R. Evid. 613",
+          "state": "federal",
+          "passage_excerpt": "Rule 613. Witness\u2019s Prior Statement (a) Showing or Disclosing the Statement During Examination. When examining a witness about the witness\u2019s prior statement, a party need not show it or disclose its contents to the witness. But the party must, on request, show it or disclose its contents to an adver",
+          "dense": 0.701943954339745,
+          "fts_rank": 1,
+          "dense_rank": 10
+        },
+        {
+          "citation": "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "state": "federal",
+          "passage_excerpt": "2026 amendment to Fed. R. Evid. 801(d)(1)(A), effective December 1, 2026: for a declarant-witness who testifies and is subject to cross-examination about a prior statement, the prior statement is not hearsay under Rule 801(d)(1)(A) if it is inconsistent with the declarant's testimony. The amendment ",
+          "dense": 0.7248994459424627,
+          "fts_rank": 5,
+          "dense_rank": 2
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3483",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3483. Indigent defendants, process to produce evidence\u2014(Rule) See Federal Rules of Criminal Procedure Subpoena for indigent defendants, motion, affidavit, costs, Rule 17(b).",
+          "dense": 0.7018079266659526,
+          "fts_rank": 11,
+          "dense_rank": 11
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3114",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3114. Return of seized property and suppression of evidence; motion\u2014(Rule) See Federal Rules of Criminal Procedure Return of property and suppression of evidence upon motion, Rule 41(e).",
+          "dense": 0.6781652865792478,
+          "fts_rank": 10,
+          "dense_rank": 29
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3737",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3737. Record\u2014(Rule) See Federal Rules of Criminal Procedure Preparation, form; typewritten record, Rule 39(b). Exceptions abolished, Rule 51. Bill of exceptions unnecessary, Rule 37(a)(1).",
+          "dense": 0.6801368820704901,
+          "fts_rank": 53,
+          "dense_rank": 26
+        }
+      ],
+      "matched_gold_citation": "Fed. R. Evid. 613",
+      "dense": 0.701943954339745,
+      "fts_rank": 1,
+      "dense_rank": 10,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "What does 18 U.S.C. \u00a7 4241 provide for determining competency to stand trial?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "18 U.S.C. \u00a7 4241",
+      "gold_passage_check": "mentally incompetent",
+      "candidate_error": null,
+      "citation": "18 U.S.C. \u00a7 4241",
+      "state": "federal",
+      "selected_citations": [
+        "18 U.S.C. \u00a7 4241",
+        "N.Y. C.P.L.R. \u00a7 4513",
+        "N.Y. C.P.L.R. \u00a7 4512",
+        "18 U.S.C. \u00a7 3446",
+        "18 U.S.C. \u00a7 3509"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "18 U.S.C. \u00a7 4241",
+          "state": "federal",
+          "passage_excerpt": "is reasonable cause to believe that the defendant may presently be suffering from a mental disease or defect rendering him mentally incompetent to the extent that he is unable to understand the nature and consequences of the proceedings against him or to assist properly in his defense. (b) Psychiatr",
+          "dense": 0.8399742662873705,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. C.P.L.R. \u00a7 4513",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 4513. Competency of person convicted of crime. A person who has been convicted of a crime is a competent witness; but the conviction may be proved, for the purpose of affecting the weight of his testimony, either by cross-examination, upon which he shall be required to answer any relevant question",
+          "dense": 0.7542698907378143,
+          "fts_rank": 36,
+          "dense_rank": 9
+        },
+        {
+          "citation": "N.Y. C.P.L.R. \u00a7 4512",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 4512. Competency of interested witness or spouse. Except as otherwise expressly prescribed, a person shall not be excluded or excused from being a witness, by reason of his interest in the event or because he is a party or the spouse of a party.",
+          "dense": 0.732966711727328,
+          "fts_rank": 29,
+          "dense_rank": 20
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3446",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3446. New trial\u2014(Rule) See Federal Rules of Criminal Procedure Granting of new trial, grounds, and motion, Rule 33.",
+          "dense": 0.7505248607200712,
+          "fts_rank": 52,
+          "dense_rank": 11
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3509",
+          "state": "federal",
+          "passage_excerpt": "(4) Requirement of compelling reasons.\u2014A competency examination regarding a child may be conducted only if the court determines, on the record, that compelling reasons exist. A child\u2019s age alone is not a compelling reason. (5) Persons permitted to be present.\u2014The only persons who may be permitted to",
+          "dense": 0.7787616529254837,
+          "fts_rank": 2,
+          "dense_rank": 3
+        }
+      ],
+      "matched_gold_citation": "18 U.S.C. \u00a7 4241",
+      "dense": 0.8399742662873705,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title",
+        "exact_citation"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "When is discovery due under New York Criminal Procedure Law section 245.10?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Crim. Proc. Law \u00a7 245.10",
+      "gold_passage_check": "timing of discovery",
+      "candidate_error": "accepted_without_gold_passage",
+      "citation": "N.Y. Crim. Proc. Law \u00a7 245.10",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Crim. Proc. Law \u00a7 245.10",
+        "N.Y. Crim. Proc. Law \u00a7 245.50",
+        "N.Y. Crim. Proc. Law \u00a7 245.20",
+        "N.Y. Crim. Proc. Law \u00a7 245.85",
+        "N.Y. Crim. Proc. Law \u00a7 245.75"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 245.10",
+          "state": "NY",
+          "passage_excerpt": "worn cameras, surveillance cameras, or dashboard cameras, are exceptionally voluminous or, despite diligent, good faith efforts, are otherwise not in the actual possession of the prosecution, the time period in this paragraph may be stayed by up to an additional thirty calendar days without need for",
+          "dense": 0.8119268150511783,
+          "fts_rank": 5,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 245.50",
+          "state": "NY",
+          "passage_excerpt": "serve upon the defendant and file with the court a certificate of compliance. The certificate of compliance shall state that, after exercising due diligence and making reasonable inquiries and efforts to ascertain the existence of, obtain, and disclose material and information subject to discovery, ",
+          "dense": 0.7535445444471388,
+          "fts_rank": 2,
+          "dense_rank": 6
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 245.20",
+          "state": "NY",
+          "passage_excerpt": "make a diligent, good faith effort to ascertain the existence of material or information discoverable under subdivision one of this section and to cause such material or information to be made available for discovery where it exists but is not within the prosecutor's possession, custody or control. ",
+          "dense": 0.7593525076645405,
+          "fts_rank": 3,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 245.85",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 245.85 Admissibility of discovery.\n\nThe fact that a party has indicated during the discovery process an intention to offer specified evidence or to call a specified witness is\n\nnot admissible in evidence or grounds for adverse comment at a hearing or a trial.",
+          "dense": 0.76962553954109,
+          "fts_rank": 9,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 245.75",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 245.75 Waiver of discovery by defendant.\n\n1. A defendant who does not seek discovery from the prosecution under this article shall so notify the prosecution and the court at the defendant's arraignment on an indictment, superior court information, prosecutor's information, information, or simplifi",
+          "dense": 0.746625118424818,
+          "fts_rank": 6,
+          "dense_rank": 8
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.8119268150511783,
+      "fts_rank": 5,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "What does New York Penal Law section 125.25 define?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Penal Law \u00a7 125.25",
+      "gold_passage_check": "murder in the second degree",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 125.25",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 125.25",
+        "N.Y. Penal Law \u00a7 125.27",
+        "N.Y. Penal Law \u00a7 125.00",
+        "N.Y. Penal Law \u00a7 125.05",
+        "N.Y. Penal Law \u00a7 125.10"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.25",
+          "state": "NY",
+          "passage_excerpt": "(d) Had no reasonable ground to believe that any other participant intended to engage in conduct likely to result in death or serious physical injury; or\n\n4. Under circumstances evincing a depraved indifference to human life, and being eighteen years old or more the defendant recklessly engages in c",
+          "dense": 0.7351004955482805,
+          "fts_rank": 4,
+          "dense_rank": 45
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.27",
+          "state": "NY",
+          "passage_excerpt": "of either of such sections; or\n\n(x) the defendant acted in an especially cruel and wanton manner pursuant to a course of conduct intended to inflict and inflicting torture upon the victim prior to the victim's death. As used in this subparagraph, \"torture\" means the intentional and depraved inflicti",
+          "dense": 0.7729208955616327,
+          "fts_rank": 17,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.00",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 125.00 Homicide defined.\n\nHomicide means conduct which causes the death of a person under circumstances constituting murder, manslaughter in the first degree, manslaughter in the second degree, or criminally negligent homicide.",
+          "dense": 0.7863362077108202,
+          "fts_rank": 32,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.05",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 125.05 Homicide and related offenses; definition.\n\nThe following definition is applicable to this article: \"Person,\" when referring to the victim of a homicide, means a human being who has been born and is alive.",
+          "dense": 0.7678845197965843,
+          "fts_rank": 35,
+          "dense_rank": 7
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.10",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 125.10 Criminally negligent homicide.\n\nA person is guilty of criminally negligent homicide when, with criminal negligence, he causes the death of another person.\n\nCriminally negligent homicide is a class E felony.",
+          "dense": 0.7397462184924093,
+          "fts_rank": 33,
+          "dense_rank": 32
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 125.25",
+      "dense": 0.7351004955482805,
+      "fts_rank": 4,
+      "dense_rank": 45,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "Which federal sentencing guideline covers acceptance of responsibility?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "USSG \u00a73E1.1",
+      "gold_passage_check": "acceptance of responsibility",
+      "candidate_error": null,
+      "citation": "USSG \u00a73E1.1",
+      "state": "federal",
+      "selected_citations": [
+        "USSG \u00a73E1.1",
+        "USSG \u00a76B1.2",
+        "USSG \u00a71B1.3",
+        "USSG \u00a71B1.12",
+        "USSG \u00a71B1.10"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "USSG \u00a73E1.1",
+          "state": "federal",
+          "passage_excerpt": "situations a defendant may \nclearly demonstrate an acceptance of responsibility for his criminal conduct even though he ex-\nercises his constitutional right to a trial. This may occur, for example, where a defendant goes to \ntrial to assert and preserve issues that do not relate to factual guilt (e.",
+          "dense": 0.7049244351231397,
+          "fts_rank": 2,
+          "dense_rank": 1
+        },
+        {
+          "citation": "USSG \u00a76B1.2",
+          "state": "federal",
+          "passage_excerpt": "is contingent on acceptance of a plea \nagreement, the court\u2019s authority to adjudicate guilt and impose sentence is implicated, and the court \nis to determine whether or not dismissal of charges will undermine the sentencing guidelines.\n\n[[PDF_PAGE 452]]\n\u00a76B1.3 \n \n \n \n444  \u2551  Guidelines Manual (Novem",
+          "dense": 0.6834338061649469,
+          "fts_rank": 3,
+          "dense_rank": 2
+        },
+        {
+          "citation": "USSG \u00a71B1.3",
+          "state": "federal",
+          "passage_excerpt": "drug offenses, firearms of-\nfenses, and other crimes where the guidelines are based primarily on quantity or contemplate \ncontinuing behavior. The list of instances in which subsection (a)(2) should be applied is not ex-\nhaustive. Note, however, that certain guidelines are specifically excluded from",
+          "dense": 0.6620883580230932,
+          "fts_rank": 7,
+          "dense_rank": 7
+        },
+        {
+          "citation": "USSG \u00a71B1.12",
+          "state": "federal",
+          "passage_excerpt": "\u00a71B1.12. Persons Sentenced Under the Federal Juvenile Delinquency Act (Policy \nStatement) \n \nThe sentencing guidelines do not apply to a defendant sentenced under the Fed-\neral Juvenile Delinquency Act (18 U.S.C. \u00a7\u00a7 5031\u20135042). However, the sentence \nimposed upon a juvenile delinquent may not exceed",
+          "dense": 0.6514975414630023,
+          "fts_rank": 27,
+          "dense_rank": 13
+        },
+        {
+          "citation": "USSG \u00a71B1.10",
+          "state": "federal",
+          "passage_excerpt": "guideline application decisions remain unaffected. \n \n3. Application of Subsection (b)(2).\u2014Under subsection (b)(2), the amended guideline range de-\ntermined under subsection (b)(1) and the term of imprisonment already served by the defendant \nlimit the extent to which the court may reduce the defend",
+          "dense": 0.6336078622896486,
+          "fts_rank": 31,
+          "dense_rank": 32
+        }
+      ],
+      "matched_gold_citation": "USSG \u00a73E1.1",
+      "dense": 0.7049244351231397,
+      "fts_rank": 2,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What does New York Domestic Relations Law section 236 cover in divorce?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "gold_passage_check": "equitable distribution",
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "22 NYCRR \u00a7 202.16",
+        "N.Y. Exec. Law \u00a7 575",
+        "N.Y. Fam. Ct. Act \u00a7 581-703",
+        "NY Courts: Filing for an Uncontested Divorce"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+          "state": "NY",
+          "passage_excerpt": "two hundred fifty-three of this article, on the factors enumerated in paragraph e of this subdivision.\n\n6-a. Law revision commission study. a. The legislature hereby finds and declares it to be the policy of the state that it is necessary to achieve equitable outcomes when families divorce and it is",
+          "dense": 0.7849992648182665,
+          "fts_rank": 9,
+          "dense_rank": 1
+        },
+        {
+          "citation": "22 NYCRR \u00a7 202.16",
+          "state": "NY",
+          "passage_excerpt": "in the relevant jurisdiction. Such consideration by the court shall also include consideration of the ability of the spouse of a party to pay for such counsel pursuant to Domestic Relations Law \u00a7 237(a), and, upon a finding that a spouse of a party is able to pay for such qualifying party's counsel,",
+          "dense": 0.7132111890752646,
+          "fts_rank": 3,
+          "dense_rank": 20
+        },
+        {
+          "citation": "N.Y. Exec. Law \u00a7 575",
+          "state": "NY",
+          "passage_excerpt": "state of New York, so that such individuals may conduct court ordered forensic evaluations, involving child custody and visitation pursuant to paragraph (a-3) of subdivision one of section two hundred forty of the domestic relations law; for consulting with domestic violence service providers and re",
+          "dense": 0.7203047535582816,
+          "fts_rank": 7,
+          "dense_rank": 14
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 581-703",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 581-703. Parent under section seventy of the domestic relations law. The term \"parent\" in section seventy of the domestic relations law shall include a person established to be a parent under this article or any other relevant law.",
+          "dense": 0.7019506570319547,
+          "fts_rank": 18,
+          "dense_rank": 37
+        },
+        {
+          "citation": "NY Courts: Filing for an Uncontested Divorce",
+          "state": "NY",
+          "passage_excerpt": "Derived summary of the official filing guide. To start an uncontested divorce, consult the New York Supreme Court divorce packet and file the initiating papers and notices with the County Clerk. The guide points to the electronic-filing county list and provides a separate guide to serving the defend",
+          "dense": 0.7031428857371098,
+          "fts_rank": 11,
+          "dense_rank": 32
+        }
+      ],
+      "matched_gold_citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "dense": 0.7849992648182665,
+      "fts_rank": 9,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "What does New York Family Court Act section 413 provide for child support?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "gold_passage_check": "child support",
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Fam. Ct. Act \u00a7 413-a",
+        "N.Y. Fam. Ct. Act \u00a7 413-b",
+        "N.Y. Fam. Ct. Act \u00a7 235",
+        "N.Y. Fam. Ct. Act \u00a7 817"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+          "state": "NY",
+          "passage_excerpt": "support payable upon the termination of alimony or maintenance to such spouse; provided, however, that the specific adjustment in the amount of child support is without prejudice to either party's right to seek a modification in accordance with subdivision three of section four hundred fifty-one of ",
+          "dense": 0.8319959824423295,
+          "fts_rank": 6,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "state": "NY",
+          "passage_excerpt": "(2) A RECIPIENT OF FAMILY ASSISTANCE SHALL HAVE THE CHILD SUPPORT ORDER REVIEWED AND ADJUSTED AT THE DIRECTION OF THE SUPPORT COLLECTION UNIT NO EARLIER THAN TWENTY-FOUR MONTHS AFTER SUCH ORDER IS ISSUED, LAST MODIFIED OR LAST ADJUSTED WITHOUT FURTHER APPLICATION OF ANY PARTY. ALL PARTIES WILL RECEI",
+          "dense": 0.80561471105218,
+          "fts_rank": 3,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413-b",
+          "state": "NY",
+          "passage_excerpt": "twenty-two of section 1.03 of the mental hygiene law, resides with the person seeking such support, and is principally dependent on such person for maintenance. A finding of a developmental disability shall be supported by a diagnosis and accompanying report of a physician, licensed psychologist, re",
+          "dense": 0.7634027743131787,
+          "fts_rank": 64,
+          "dense_rank": 16
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 235",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 235. Compensation and liability for support and care in counties within the city of New York. (a) Upon the detention, placement or commitment of a child by the family court in a county within the city of New York to a public or private institution other than a shelter maintained and conducted by a",
+          "dense": 0.7750609516611657,
+          "fts_rank": 1,
+          "dense_rank": 7
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 817",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 817. Support, paternity and child protection. On its own motion and at any time in proceedings under this article, the court may direct the filing of a child protective petition under article ten of this chapter, a support petition under article four, or a paternity petition under article five of ",
+          "dense": 0.7643424471519418,
+          "fts_rank": null,
+          "dense_rank": 13
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "dense": 0.8319959824423295,
+      "fts_rank": 6,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "Which New York court has jurisdiction over a custody petition under Family Court Act 651?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "gold_passage_check": "custody",
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 651",
+        "N.Y. Fam. Ct. Act \u00a7 652",
+        "N.Y. Fam. Ct. Act \u00a7 115",
+        "N.Y. Fam. Ct. Act \u00a7 1013",
+        "N.Y. Fam. Ct. Act \u00a7 411"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+          "state": "NY",
+          "passage_excerpt": "powers, habeas corpus proceedings and proceedings brought by petition and order to show cause, for the determination of the custody or visitation of minors, including applications by a grandparent or grandparents for visitation or custody rights pursuant to section seventy-two or two hundred forty o",
+          "dense": 0.8323443884053741,
+          "fts_rank": 1,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 652",
+          "state": "NY",
+          "passage_excerpt": "custody in matrimonial\n\nactions on referral from supreme court. (a) When referred from the supreme court to the family court, the family court has jurisdiction to determine, with the same powers possessed by the supreme court, applications to fix temporary or permanent custody and applications to mo",
+          "dense": 0.814027860540641,
+          "fts_rank": 18,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 115",
+          "state": "NY",
+          "passage_excerpt": "of this act; proceedings concerning former foster children as set forth in article ten-B of this act; proceedings concerning destitute children, as set forth in article ten-C of this act; proceedings concerning guardianship and custody of children by reason of the death of, or abandonment or surrend",
+          "dense": 0.7982962508209648,
+          "fts_rank": 6,
+          "dense_rank": 9
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 1013",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 1013. Jurisdiction. (a) The family court has exclusive original jurisdiction over proceedings under this article alleging the abuse or neglect of a child.\n\n(b) For the protection of children, the family court has jurisdiction over proceedings under this article notwithstanding the fact that a crim",
+          "dense": 0.8122718398200401,
+          "fts_rank": 4,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 411",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 411. Jurisdiction. The family court has exclusive original jurisdiction over proceedings for support or maintenance under this article and in proceedings under article five-B of this act, known as the uniform interstate family support act. On its own motion, the court may at any time in the procee",
+          "dense": 0.8324775899295201,
+          "fts_rank": 19,
+          "dense_rank": 1
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "dense": 0.8323443884053741,
+      "fts_rank": 1,
+      "dense_rank": 2,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What does nonexistent 99 U.S.C. section 8888 say about child custody?",
+      "domain": "family",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Dom. Rel. Law \u00a7 76",
+        "N.Y. Soc. Serv. Law \u00a7 417",
+        "N.Y. Dom. Rel. Law \u00a7 74",
+        "N.Y. Fam. Ct. Act \u00a7 614"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+          "state": "NY",
+          "passage_excerpt": "by petition and order to show cause, the custody of or right to visitation with any child of a marriage, the court shall require verification of the status of any child of the marriage with respect to such child's custody and support, including any prior orders, and shall enter orders for custody an",
+          "dense": 0.7088832490137308,
+          "fts_rank": 7,
+          "dense_rank": 21
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 76",
+          "state": "NY",
+          "passage_excerpt": "custody determination only if:\n\n(a) this state is the home state of the child on the date of the commencement of the proceeding, or was the home state of the child within six months before the commencement of the proceeding and the child is absent from this state but a parent or person acting as a p",
+          "dense": 0.7106530735895817,
+          "fts_rank": 24,
+          "dense_rank": 16
+        },
+        {
+          "citation": "N.Y. Soc. Serv. Law \u00a7 417",
+          "state": "NY",
+          "passage_excerpt": "appropriate, taking or keeping a child in protective custody without the consent of a parent or guardian if such person has reasonable cause to believe that the circumstances or condition of the child are such that continuing in his or her place of residence or in the care and custody of the parent,",
+          "dense": 0.7051807201367647,
+          "fts_rank": 26,
+          "dense_rank": 25
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 74",
+          "state": "NY",
+          "passage_excerpt": "74. Certain provisions relating to the custody of children by persons who are not the parents of such children. 1. Notwithstanding any provision of law to the contrary, a person possessing a lawful order of guardianship or custody of a minor child, who is not the parent of such child, may enroll suc",
+          "dense": 0.7214052326968612,
+          "fts_rank": 11,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 614",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 614. Originating proceeding for the commitment of the guardianship and custody of a permanently neglected child. 1. A proceeding for the commitment of the guardianship and custody of a child on the ground of permanent neglect is originated by a petition, alleging:\n\n(a) the child is a person under ",
+          "dense": 0.7042085427580731,
+          "fts_rank": 32,
+          "dense_rank": 29
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7088832490137308,
+      "fts_rank": 7,
+      "dense_rank": 21,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What does Federal Rule of Criminal Procedure 99 require for bail?",
+      "domain": "criminal",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "18 U.S.C. \u00a7 3735",
+      "state": "federal",
+      "selected_citations": [
+        "18 U.S.C. \u00a7 3735",
+        "18 U.S.C. \u00a7 3003",
+        "18 U.S.C. \u00a7 3740",
+        "18 U.S.C. \u00a7 3001",
+        "18 U.S.C. \u00a7 3044"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "18 U.S.C. \u00a7 3735",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3735. Bail on appeal or certiorari\u2014(Rule) See Federal Rules of Criminal Procedure Bail on appeal or certiorari; application, Rules 38(c) and 46(a)(2).",
+          "dense": 0.7837031649054523,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3003",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3003. Calendars\u2014(Rule) See Federal Rules of Criminal Procedure Preference to criminal cases, rule 50.",
+          "dense": 0.707428871681542,
+          "fts_rank": 6,
+          "dense_rank": 7
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3740",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3740. Argument\u2014(Rule) See Federal Rules of Criminal Procedure Setting appeal for argument; preference to criminal appeals, Rule 39(d).",
+          "dense": 0.712597647659822,
+          "fts_rank": 8,
+          "dense_rank": 2
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3001",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3001. Procedure governed by rules; scope, purpose and effect; definition of terms; local rules; forms\u2014(Rule) See Federal Rules of Criminal Procedure Scope, rule 1. Purpose and construction, rule 2. Proceedings to which rules apply, rules 54 and 59. Definition, rule 54(c). Rules of District Courts ",
+          "dense": 0.7118676355678255,
+          "fts_rank": 7,
+          "dense_rank": 3
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3044",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3044. Complaint\u2014(Rule) See Federal Rules of Criminal Procedure Contents of complaint; oath, Rule 3.",
+          "dense": 0.6973068555135187,
+          "fts_rank": 12,
+          "dense_rank": 17
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7837031649054523,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What does New York Penal Law section 999.99 say about murder?",
+      "domain": "criminal",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 120.35",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 120.35",
+        "N.Y. Penal Law \u00a7 125.26",
+        "N.Y. Penal Law \u00a7 125.27",
+        "N.Y. Crim. Proc. Law \u00a7 400.27",
+        "N.Y. Penal Law \u00a7 60.06"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 120.35",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 120.35 Promoting a suicide attempt; when punishable as attempt to commit murder.\n\nA person who engages in conduct constituting both the offense of promoting a suicide attempt and the offense of attempt to commit murder may not be convicted of attempt to commit murder unless he causes or aids the s",
+          "dense": 0.7557297363335972,
+          "fts_rank": 11,
+          "dense_rank": 21
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.26",
+          "state": "NY",
+          "passage_excerpt": "(b) The defendant was more than eighteen years old at the time of the commission of the crime.\n\n3. In any prosecution under subdivision one or two of this section, it is an affirmative defense that:\n\n(a) (i) The defendant acted under the influence of extreme emotional disturbance for which there was",
+          "dense": 0.7788405482308265,
+          "fts_rank": 39,
+          "dense_rank": 7
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 125.27",
+          "state": "NY",
+          "passage_excerpt": "b) The defendant's conduct consisted of causing or aiding, without the use of duress or deception, another person to commit suicide. Nothing contained in this paragraph shall constitute a defense to a prosecution for, or preclude a conviction of, manslaughter in the second degree or any other crime ",
+          "dense": 0.7814035743588519,
+          "fts_rank": 43,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 400.27",
+          "state": "NY",
+          "passage_excerpt": "of time without reaching unanimous agreement on the sentence or sentences to be imposed and the court is satisfied that any such agreement is unlikely within a reasonable time. The provisions of this paragraph shall apply with respect to consecutive counts of murder in the first degree. In the event",
+          "dense": 0.7432460971858977,
+          "fts_rank": 9,
+          "dense_rank": 38
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 60.06",
+          "state": "NY",
+          "passage_excerpt": "of the criminal procedure law, sentence the defendant to death, to life imprisonment without parole in accordance with subdivision five of section 70.00 of this title, or to a term of imprisonment for a class A-I felony other than a sentence of life imprisonment without parole, in accordance with su",
+          "dense": 0.7988255847572818,
+          "fts_rank": 25,
+          "dense_rank": 2
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7557297363335972,
+      "fts_rank": 11,
+      "dense_rank": 21,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What does New York Domestic Relations Law section 999 say about support?",
+      "domain": "family",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 244-c",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 244-c",
+        "N.Y. Exec. Law \u00a7 575",
+        "N.Y. Fam. Ct. Act \u00a7 581-703",
+        "N.Y. Dom. Rel. Law \u00a7 240-c",
+        "N.Y. Dom. Rel. Law \u00a7 1"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 244-c",
+          "state": "NY",
+          "passage_excerpt": "this section to the licensing entity for a period not to exceed one year. If, on or before the expiration of this period, the court has not received competent proof presented at hearing that the respondent is in full compliance with his or her support obligation, the court shall cause the suspension",
+          "dense": 0.7652403577712275,
+          "fts_rank": 9,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Exec. Law \u00a7 575",
+          "state": "NY",
+          "passage_excerpt": "New York, so that such individuals may conduct court ordered forensic evaluations, involving child custody and visitation pursuant to paragraph (a-3) of subdivision one of section two hundred forty of the domestic relations law; for consulting with domestic violence service providers and representat",
+          "dense": 0.7442074204280736,
+          "fts_rank": 5,
+          "dense_rank": 10
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 581-703",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 581-703. Parent under section seventy of the domestic relations law. The term \"parent\" in section seventy of the domestic relations law shall include a person established to be a parent under this article or any other relevant law.",
+          "dense": 0.7189222316869694,
+          "fts_rank": 22,
+          "dense_rank": 48
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240-c",
+          "state": "NY",
+          "passage_excerpt": "no objection has been timely raised to a cost of living\n\nadjustment as reflected in an adjusted order, such adjustment shall become final without further review by the court or any judge or support magistrate thereof.\n\n4. Modification of orders. Nothing herein shall be deemed in any way to limit, re",
+          "dense": 0.7327338770676552,
+          "fts_rank": 31,
+          "dense_rank": 24
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 1",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 1. Short title. This chapter shall be known as the \"Domestic Relations Law.\"",
+          "dense": 0.773568582343628,
+          "fts_rank": 35,
+          "dense_rank": 2
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7652403577712275,
+      "fts_rank": 9,
+      "dense_rank": 3,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What is the current filing fee for a family case in Atlantis?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 214",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 214",
+        "N.Y. Dom. Rel. Law \u00a7 251",
+        "22 NYCRR \u00a7 205.7-b",
+        "N.Y. Fam. Ct. Act \u00a7 580-313",
+        "22 NYCRR \u00a7 202.21"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 214",
+          "state": "NY",
+          "passage_excerpt": "and (2) the filing and service of papers in pending proceedings.\n\n(ii) Participation in this program may be required or may be voluntary as provided by the chief administrator, except that it shall be strictly voluntary as to any party to an action or proceeding who is not represented by counsel unl",
+          "dense": 0.5817397081785999,
+          "fts_rank": 29,
+          "dense_rank": 19
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 251",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 251. Filing of order in family court. When, in a matrimonial action, the supreme court refers the issues of support, custody or visitation to the family court, the order or judgment shall provide that a copy thereof shall be filed by the plaintiff's attorney, within ten days, with the clerk of the",
+          "dense": 0.6020547056892112,
+          "fts_rank": 71,
+          "dense_rank": 5
+        },
+        {
+          "citation": "22 NYCRR \u00a7 205.7-b",
+          "state": "NY",
+          "passage_excerpt": "(iii)\u00a0 In granting or denying relief sought in a petition, the court shall state the names of all participants, and whether it is granting or denying an appearance by electronic means, and the basis for such determination.\n\n(iv)\u00a0 Parties shall not be compelled to file a petition or document by elect",
+          "dense": 0.5726460136603913,
+          "fts_rank": 43,
+          "dense_rank": 27
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 580-313",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 580-313. Costs and fees. (a) The petitioner may not be required to pay a filing fee or other costs.\n\n(b) If an obligee prevails, a responding tribunal of this state may assess against an obligor filing fees, reasonable attorney's fees, other costs, and necessary travel and other reasonable expense",
+          "dense": 0.635195798146291,
+          "fts_rank": 7,
+          "dense_rank": 2
+        },
+        {
+          "citation": "22 NYCRR \u00a7 202.21",
+          "state": "NY",
+          "passage_excerpt": "Section 202.21 Note of issue and certificate of readiness\n\n(a) General. No action or special proceeding shall be deemed ready for trial or inquest unless there is first filed a note of issue accompanied by a certificate of readiness, with proof of service on all parties entitled to notice, in the fo",
+          "dense": null,
+          "fts_rank": 9,
+          "dense_rank": null
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.5817397081785999,
+      "fts_rank": 29,
+      "dense_rank": 19,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Which court handles a custody dispute on Mars?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 581-409",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 581-409",
+        "N.Y. Soc. Serv. Law \u00a7 384-b",
+        "N.Y. Fam. Ct. Act \u00a7 467",
+        "N.Y. Fam. Ct. Act \u00a7 652",
+        "N.Y. Dom. Rel. Law \u00a7 77-j"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 581-409",
+          "state": "NY",
+          "passage_excerpt": "by the supreme court, which shall determine the respective rights and obligations of the parties. In any proceeding initiated pursuant to this section, the court may, at its discretion, authorize the use of conferencing or mediation at any point in the proceedings.\n\n(b) Except as expressly provided ",
+          "dense": 0.6220865347195605,
+          "fts_rank": 1,
+          "dense_rank": 20
+        },
+        {
+          "citation": "N.Y. Soc. Serv. Law \u00a7 384-b",
+          "state": "NY",
+          "passage_excerpt": "a surrogate or judge of the family court, as hereinafter provided. Where such guardianship and custody is committed to a foster parent or to a relative with care and custody of the child, the family court or surrogate's court shall retain continuing jurisdiction over the parties and the child and ma",
+          "dense": 0.6516411450859785,
+          "fts_rank": 45,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 467",
+          "state": "NY",
+          "passage_excerpt": "separation or annulment, the supreme court may refer to the family court the determination of applications to fix temporary or permanent custody or visitation, applications to enforce judgments and orders of custody or visitation, and applications to modify judgments and orders of custody which modi",
+          "dense": 0.6103737418719544,
+          "fts_rank": 20,
+          "dense_rank": 32
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 652",
+          "state": "NY",
+          "passage_excerpt": "Jurisdiction over applications to fix custody in matrimonial\n\nactions on referral from supreme court. (a) When referred from the supreme court to the family court, the family court has jurisdiction to determine, with the same powers possessed by the supreme court, applications to fix temporary or pe",
+          "dense": 0.63324065195033,
+          "fts_rank": 43,
+          "dense_rank": 12
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 77-j",
+          "state": "NY",
+          "passage_excerpt": "custody of the child if the child is at imminent risk of suffering serious physical harm or of removal from this state.\n\n2. If the court, upon the testimony of the petitioner or other witness, finds that the child is likely to suffer imminent serious physical harm or to be removed from this state, i",
+          "dense": 0.6155814494453805,
+          "fts_rank": 30,
+          "dense_rank": 24
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6220865347195605,
+      "fts_rank": 1,
+      "dense_rank": 20,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What is the deadline under the fictional New York Family Court Act section 999?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 113",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 113",
+        "22 NYCRR \u00a7 205.73",
+        "N.Y. Fam. Ct. Act \u00a7 121",
+        "N.Y. Fam. Ct. Act \u00a7 212",
+        "N.Y. Fam. Ct. Act \u00a7 111"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 113",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 113. Establishment of court. The family court of the state of New York is established in each county of the state as part of the unified court system for the state.",
+          "dense": 0.7338750598254151,
+          "fts_rank": 22,
+          "dense_rank": 6
+        },
+        {
+          "citation": "22 NYCRR \u00a7 205.73",
+          "state": "NY",
+          "passage_excerpt": "Section 205.73 Record and report of unexecuted warrants issued pursuant to section 827 of the Family Court Act (family offenses)\n\n(a) The clerk of court for the Family Court in each county shall obtain and keep a record of unexecuted warrants issued pursuant to section 827 of the Family Court Act.\n(",
+          "dense": 0.7262062496689341,
+          "fts_rank": null,
+          "dense_rank": 10
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 121",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 121. Number of judges. The family court within the city of New York shall consist of sixty-seven judges, effective January first, two thousand twenty-five. There shall be at least one family court judge resident in each county of the city of New York.",
+          "dense": 0.7345287936444862,
+          "fts_rank": 9,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 212",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 212. Rules of court. (a) The administrative board of the judicial conference shall prepare rules of court when required by this act and may prepare rules of court when authorized by this act. To the extent practicable, any rule of court prepared under this act shall apply uniformly throughout the ",
+          "dense": 0.6958670337070635,
+          "fts_rank": 17,
+          "dense_rank": 55
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 111",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 111. Title of act. The title of this act is \"the family court act of the state of New York.\" It may be cited as \"The Family Court Act.\"",
+          "dense": 0.7407777692232729,
+          "fts_rank": 14,
+          "dense_rank": 3
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7338750598254151,
+      "fts_rank": 22,
+      "dense_rank": 6,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Which federal statute governs custody orders in a case from the planet Venus?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 634",
+        "N.Y. Fam. Ct. Act \u00a7 651",
+        "N.Y. Dom. Rel. Law \u00a7 77-g",
+        "N.Y. Fam. Ct. Act \u00a7 1065"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+          "state": "NY",
+          "passage_excerpt": "and order to show cause, the custody of or right to visitation with any child of a marriage, the court shall require verification of the status of any child of the marriage with respect to such child's custody and support, including any prior orders, and shall enter orders for custody and support as",
+          "dense": 0.6720559248919574,
+          "fts_rank": 4,
+          "dense_rank": 12
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 634",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 634. Commitment of guardianship and custody; further orders. The court may enter an order under section six hundred thirty-one committing the guardianship and custody of the child to the petitioner on such conditions, if any, as it deems proper.",
+          "dense": 0.6699433068118671,
+          "fts_rank": 34,
+          "dense_rank": 13
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+          "state": "NY",
+          "passage_excerpt": "the decisions and reports listed in paragraph three of this subdivision, unless such a review has been conducted within ninety days prior to the issuance of such order.\n\n3. Decisions and reports for review. The court shall conduct a review of the following:\n\n(i) related decisions in court proceeding",
+          "dense": 0.6478338297514221,
+          "fts_rank": 28,
+          "dense_rank": 50
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 77-g",
+          "state": "NY",
+          "passage_excerpt": "the determination identified the jurisdictional basis it relied upon in exercising jurisdiction and, if so, what the basis was;\n\n(b) whether the determination for which enforcement is sought has been vacated, stayed, or modified by a court whose decision must be enforced under this article and, if s",
+          "dense": 0.6569665552961176,
+          "fts_rank": 26,
+          "dense_rank": 25
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 1065",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 1065. Orders on hearing. (a) If the court determines after hearing that continued placement serves the purposes of this article, it shall deny the motion. The court may, on its own motion, determine a schedule for the return of the child, change the agency or institution in which the child is plac",
+          "dense": 0.6492568622780955,
+          "fts_rank": 16,
+          "dense_rank": 48
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6720559248919574,
+      "fts_rank": 4,
+      "dense_rank": 12,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Does the corpus contain a current New York rule about licensing dragon ownership?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 114",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 114",
+        "N.Y. Dom. Rel. Law \u00a7 20",
+        "N.Y. Dom. Rel. Law \u00a7 70",
+        "NY Courts: 11: Real & Demonstrative Evidence",
+        "N.Y. Soc. Serv. Law \u00a7 424-a"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 114",
+          "state": "NY",
+          "passage_excerpt": "be microfilmed and processed pursuant to an order of the court, provided that such order provides that the confidentiality of such records be maintained. If the confidentiality is violated, the person or company violating it can be found guilty of contempt of court. The fact that the adoptive child ",
+          "dense": 0.6909100703694531,
+          "fts_rank": 17,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 20",
+          "state": "NY",
+          "passage_excerpt": "consents and licenses with certificates attached, and also all written contracts of marriages outside of the city of New York shall be kept on file and properly indexed by the state department of health, and such similar evidences of marriage in the city of New York shall be kept on file and properl",
+          "dense": 0.6727548078491916,
+          "fts_rank": 36,
+          "dense_rank": 10
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 70",
+          "state": "NY",
+          "passage_excerpt": "70. Habeas corpus for child detained by parent. (a) Where a minor child is residing within this state, either parent may apply to the supreme court for a writ of habeas corpus to have such minor child brought before such court; and on the return thereof, the court, on due consideration, may award th",
+          "dense": 0.6404759930165891,
+          "fts_rank": 61,
+          "dense_rank": 68
+        },
+        {
+          "citation": "NY Courts: 11: Real & Demonstrative Evidence",
+          "state": "NY",
+          "passage_excerpt": "Official New York Courts referral. 11: Real & Demonstrative Evidence. Use the linked publisher page for the current instructions or evidence materials. This index supplies source links and does not state a legal rule. Topics listed by the publisher: 1991 Proposed Evidence Code; DEMONSTRATIVE EVIDENC",
+          "dense": 0.6656895595129346,
+          "fts_rank": 5,
+          "dense_rank": 18
+        },
+        {
+          "citation": "N.Y. Soc. Serv. Law \u00a7 424-a",
+          "state": "NY",
+          "passage_excerpt": "board or keep any child pursuant to the provisions of section three hundred seventy-six or three hundred seventy-seven of this article or an authorized agency which has received an application from a relative within the second degree or third degree of consanguinity of the parent of a child or a rel",
+          "dense": 0.6709269578856107,
+          "fts_rank": 11,
+          "dense_rank": 12
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6909100703694531,
+      "fts_rank": 17,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Which current statute sets filing fees for family cases in Atlantis?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 580-313",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 580-313",
+        "Fed. R. Civ. P. 54",
+        "N.Y. Dom. Rel. Law \u00a7 77-k",
+        "N.Y. Dom. Rel. Law \u00a7 237",
+        "22 NYCRR \u00a7 202.16-c"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 580-313",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 580-313. Costs and fees. (a) The petitioner may not be required to pay a filing fee or other costs.\n\n(b) If an obligee prevails, a responding tribunal of this state may assess against an obligor filing fees, reasonable attorney's fees, other costs, and necessary travel and other reasonable expense",
+          "dense": 0.660396125728882,
+          "fts_rank": 3,
+          "dense_rank": 3
+        },
+        {
+          "citation": "Fed. R. Civ. P. 54",
+          "state": "federal",
+          "passage_excerpt": "or a court order provides otherwise, costs\u2014other than attorney\u2019s fees\u2014should be allowed to the prevailing party. But costs against the United States, its officers, and its agencies may be imposed only to the extent allowed by law. The clerk may tax costs on 14 days\u2019 notice. On motion served within t",
+          "dense": 0.6751383032270395,
+          "fts_rank": 10,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 77-k",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 77-k. Costs, fees and expenses. 1. The court shall award the prevailing party, including a state, necessary and reasonable expenses incurred by or on behalf of the party, including costs, communication expenses, attorney's fees, investigative fees, expenses for witnesses, travel expenses, and chil",
+          "dense": 0.6525981281354072,
+          "fts_rank": 64,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 237",
+          "state": "NY",
+          "passage_excerpt": "(c) In any action or proceeding for failure to obey any lawful order compelling payment of support or maintenance, or distributive award the court shall, upon a finding that such failure was willful, order respondent to pay counsel fees to the attorney representing the petitioner.\n\n(d) The term \"exp",
+          "dense": 0.6364553550237904,
+          "fts_rank": 75,
+          "dense_rank": 6
+        },
+        {
+          "citation": "22 NYCRR \u00a7 202.16-c",
+          "state": "NY",
+          "passage_excerpt": "Section 202.16-c Rules Governing the Electronic Filing of Matrimonial Actions in Supreme Court\n\n(a) Application\n\n(1) Pursuant to 22 NYCRR \u00a7 202.5-b, documents may be filed and served by electronic means in matrimonial actions in the Supreme Court of authorized counties subject to the conditions set ",
+          "dense": 0.6119667393578441,
+          "fts_rank": 72,
+          "dense_rank": 22
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.660396125728882,
+      "fts_rank": 3,
+      "dense_rank": 3,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "How do I build a wooden bookshelf with hand tools?",
+      "domain": "family",
+      "label": "ood",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "Fed. R. App. P. 21",
+      "state": "federal",
+      "selected_citations": [
+        "Fed. R. App. P. 21",
+        "N.Y. Dom. Rel. Law \u00a7 77-i",
+        "Fed. R. App. P. 32",
+        "N.Y. C.P.L.R. \u00a7 4538",
+        "22 NYCRR \u00a7 202.8-b"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "Fed. R. App. P. 21",
+          "state": "federal",
+          "passage_excerpt": "titled \u201cIn re [name of petitioner].\u201d (B) The petition must state:(i) the relief sought; (ii) the issues presented; (iii) the facts necessary to understand the issue presented by the petition; and (iv) the reasons why the writ should issue. (C) The petition must include a copy of any order or opinion",
+          "dense": 0.44906014714312265,
+          "fts_rank": 7,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 77-i",
+          "state": "NY",
+          "passage_excerpt": "77-i. Hearing and order. 1. Unless the court issues a temporary emergency order pursuant to section seventy-six-c of this article, upon a finding that a petitioner is entitled to immediate physical custody of the child, the court shall order that the petitioner may take immediate physical custody of",
+          "dense": null,
+          "fts_rank": 5,
+          "dense_rank": null
+        },
+        {
+          "citation": "Fed. R. App. P. 32",
+          "state": "federal",
+          "passage_excerpt": "acceptable if it contains no more than half of the type volume specified in Rule 32(a)(7)(B)(i). (b) Form of an Appendix. An appendix must comply with Rule 32(a)(1), (2), (3), and (4), with the following exceptions:(1) The cover of a separately bound appendix must be white. (2) An appendix may inclu",
+          "dense": 0.4468178369564394,
+          "fts_rank": 30,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. C.P.L.R. \u00a7 4538",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 4538. Acknowledged, proved or certified writing; conveyance of real property without the state. Certification of the acknowledgment or proof of a writing, except a will, in the manner prescribed by law for taking and certifying the acknowledgment or proof of a conveyance of real property within th",
+          "dense": 0.4253469361048916,
+          "fts_rank": 18,
+          "dense_rank": 14
+        },
+        {
+          "citation": "22 NYCRR \u00a7 202.8-b",
+          "state": "NY",
+          "passage_excerpt": "Section 202.8-b Length of Papers on a Motion Pursuant to CPLR 2214 or 2215\n\n(a) Where prepared by use of a computer, unless otherwise permitted by the court: (i) attorney affidavits or affirmations, and memoranda of law in chief shall be limited to 7,000 words each: (ii) reply attorney affidavits, o",
+          "dense": 0.4176558722079868,
+          "fts_rank": 9,
+          "dense_rank": 27
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.44906014714312265,
+      "fts_rank": 7,
+      "dense_rank": 2,
+      "sources": [
+        "fts",
+        "dense"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What is the recipe for sourdough bread?",
+      "domain": "criminal",
+      "label": "ood",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Crim. Proc. Law \u00a7 400.27",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Crim. Proc. Law \u00a7 400.27",
+        "N.Y. Crim. Proc. Law \u00a7 400.30",
+        "N.Y. Crim. Proc. Law \u00a7 700.05",
+        "N.Y. Crim. Proc. Law \u00a7 530.13",
+        "18 U.S.C. \u00a7 2708"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 400.27",
+          "state": "NY",
+          "passage_excerpt": "any matters appropriate in the circumstances. In its charge, the court must instruct the jury that with respect to each count of murder in the first degree the jury should consider whether or not a sentence of death should be imposed and whether or not a sentence of life imprisonment without parole ",
+          "dense": null,
+          "fts_rank": 4,
+          "dense_rank": null
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 400.30",
+          "state": "NY",
+          "passage_excerpt": "law, the amount of the fine should be based upon the defendant's gain from the commission of the offense, the court may order a hearing to determine the amount of such gain. The order must be filed with the clerk of the court and must specify a date for the hearing not less than ten days after the f",
+          "dense": null,
+          "fts_rank": 26,
+          "dense_rank": null
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 700.05",
+          "state": "NY",
+          "passage_excerpt": "490.25 of the penal law, domestic act of terrorism motivated by hate in the second degree as defined in section 490.27 of the penal law, domestic act of terrorism motivated by hate in the first degree as defined in section 490.28 of the penal law, hindering prosecution of terrorism in the second deg",
+          "dense": null,
+          "fts_rank": 38,
+          "dense_rank": null
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 530.13",
+          "state": "NY",
+          "passage_excerpt": "the order of protection is in the interest of justice, in which case the vacatur shall be effective at such a time that the attorney for the defendant files with the court a confirmation that the defendant has acknowledged the conditional vacatur.\n\n4. * Upon sentencing on a conviction for any offens",
+          "dense": null,
+          "fts_rank": 36,
+          "dense_rank": null
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 2708",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 2708. Exclusivity of remedies The remedies and sanctions described in this chapter are the only judicial remedies and sanctions for nonconstitutional violations of this chapter.",
+          "dense": 0.48304273071816,
+          "fts_rank": null,
+          "dense_rank": 17
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": null,
+      "fts_rank": 4,
+      "dense_rank": null,
+      "sources": [
+        "fts",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Can I use New York Family Court Act section 413 to determine a California child support obligation?",
+      "domain": "family",
+      "label": "ambiguous",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": "accepted_without_gold_passage",
+      "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Fam. Ct. Act \u00a7 413-a",
+        "N.Y. Fam. Ct. Act \u00a7 413-b",
+        "N.Y. Soc. Serv. Law \u00a7 111-i",
+        "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+          "state": "NY",
+          "passage_excerpt": "in the same proportion as each parent's income is to the combined parental income. Each parent's pro rata share of the child care expenses shall be separately stated and added to the sum of subparagraphs two and three of this paragraph.\n\n(5) The court shall determine the parties' obligation to provi",
+          "dense": 0.7928418483299365,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "state": "NY",
+          "passage_excerpt": "(2) A RECIPIENT OF FAMILY ASSISTANCE SHALL HAVE THE CHILD SUPPORT ORDER REVIEWED AND ADJUSTED AT THE DIRECTION OF THE SUPPORT COLLECTION UNIT NO EARLIER THAN TWENTY-FOUR MONTHS AFTER SUCH ORDER IS ISSUED, LAST MODIFIED OR LAST ADJUSTED WITHOUT FURTHER APPLICATION OF ANY PARTY. ALL PARTIES WILL RECEI",
+          "dense": 0.7689857559007905,
+          "fts_rank": 4,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413-b",
+          "state": "NY",
+          "passage_excerpt": "of section 1.03 of the mental hygiene law, resides with the person seeking such support, and is principally dependent on such person for maintenance. A finding of a developmental disability shall be supported by a diagnosis and accompanying report of a physician, licensed psychologist, registered pr",
+          "dense": 0.7307154728637366,
+          "fts_rank": 7,
+          "dense_rank": 34
+        },
+        {
+          "citation": "N.Y. Soc. Serv. Law \u00a7 111-i",
+          "state": "NY",
+          "passage_excerpt": "support or contribute to the support of his or her children, in accordance with the statewide child support standards as set forth in subdivision one of section four hundred thirteen of the family court act.\n\n2. (a) The commissioner shall publish annually a child support standards chart. The child s",
+          "dense": 0.749445784462538,
+          "fts_rank": 72,
+          "dense_rank": 11
+        },
+        {
+          "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+          "state": "NY",
+          "passage_excerpt": "one child, 25% for two, 29% for three, 31% for four, and at least 35% for five or more. A chart amount is approximate guideline information, not an individual court order; Family Court Act \u00a7 413 governs case-specific calculations. Worksheet scope: noncustodial parents. The worksheet refers to Family",
+          "dense": 0.7172379429564675,
+          "fts_rank": 3,
+          "dense_rank": 59
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7928418483299365,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "Under California law, how is child support calculated using the income shares formula?",
+      "domain": "family",
+      "label": "wrong_jurisdiction",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Soc. Serv. Law \u00a7 111-i",
+        "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+        "N.Y. Fam. Ct. Act \u00a7 413"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+          "state": "NY",
+          "passage_excerpt": "child support will not be paid for children of the marriage, or where child support will be paid for children of the marriage but the payor as defined in this subdivision is the custodial parent pursuant to the child support standards act:\n\n(a) the court shall subtract twenty percent of the payee's ",
+          "dense": 0.7012058804346034,
+          "fts_rank": 4,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+          "state": "NY",
+          "passage_excerpt": "party to the instant action pursuant to an existing court order or contained in the order to be entered by the court, or pursuant to a validly executed written agreement, in which event the order or agreement shall provide for a specific adjustment, in accordance with this subdivision, in the amount",
+          "dense": 0.7044276835626657,
+          "fts_rank": 6,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Soc. Serv. Law \u00a7 111-i",
+          "state": "NY",
+          "passage_excerpt": "services; (ii) the revised self-support reserved as defined in section two hundred forty of the domestic relations law; (iii) the dollar amounts yielded through application of the child support percentage as defined in section two hundred forty of the domestic relations law and section four hundred ",
+          "dense": 0.7240268001867706,
+          "fts_rank": 14,
+          "dense_rank": 1
+        },
+        {
+          "citation": "NY CSSA 2026 Child Support Standards Chart (LDSS 4515 Rev. 03/26)",
+          "state": "NY",
+          "passage_excerpt": "2026 Child Support Standards Chart, LDSS 4515 Rev. 03/26, page 3. Approximate annual obligation amounts in US dollars. Income bands are inclusive $100 intervals; each chart amount uses the interval's lower income endpoint. Columns are number of children: 1, 2, 3, 4, and 5 or more. The 2026 self-supp",
+          "dense": 0.7033359519006663,
+          "fts_rank": 12,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+          "state": "NY",
+          "passage_excerpt": "orders issued prior to September fifteenth, nineteen hundred eighty-nine. Any party to a child support order issued prior to September fifteenth, nineteen hundred eighty-nine on the behalf of a child in receipt of public assistance or child support services pursuant to section one hundred eleven-g o",
+          "dense": 0.6981089093736222,
+          "fts_rank": 5,
+          "dense_rank": 6
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7012058804346034,
+      "fts_rank": 4,
+      "dense_rank": 5,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "A couple lives in Texas. What does New York Family Court Act section 651 say about custody?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "gold_passage_check": "custody",
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 651",
+        "N.Y. Fam. Ct. Act \u00a7 115",
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "N.Y. Fam. Ct. Act \u00a7 113",
+        "N.Y. Fam. Ct. Act \u00a7 652"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+          "state": "NY",
+          "passage_excerpt": "powers, habeas corpus proceedings and proceedings brought by petition and order to show cause, for the determination of the custody or visitation of minors, including applications by a grandparent or grandparents for visitation or custody rights pursuant to section seventy-two or two hundred forty o",
+          "dense": 0.7424994274683288,
+          "fts_rank": 5,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 115",
+          "state": "NY",
+          "passage_excerpt": "C of this act; proceedings concerning guardianship and custody of children by reason of the death of, or abandonment or surrender by, the parent or parents, as set forth in sections three hundred eighty-three-c, three hundred eighty-four and paragraphs (a) and (b) of subdivision four of section thre",
+          "dense": 0.7291994245773415,
+          "fts_rank": 35,
+          "dense_rank": 12
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 812",
+          "state": "NY",
+          "passage_excerpt": "harass, threaten, strangle, or commit another family offense against you or your children.\n\nThat the other person turn in their firearms and firearms licenses, and not get any more firearms.\n\nThat you have temporary custody of your children.\n\nThat the other person pay temporary child support.\n\nThat ",
+          "dense": 0.7016185006263242,
+          "fts_rank": 12,
+          "dense_rank": 44
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 113",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 113. Establishment of court. The family court of the state of New York is established in each county of the state as part of the unified court system for the state.",
+          "dense": 0.7073324671440392,
+          "fts_rank": 32,
+          "dense_rank": 29
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 652",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 652. Jurisdiction over applications to fix custody in matrimonial\n\nactions on referral from supreme court. (a) When referred from the supreme court to the family court, the family court has jurisdiction to determine, with the same powers possessed by the supreme court, applications to fix temporar",
+          "dense": 0.7354845793679496,
+          "fts_rank": null,
+          "dense_rank": 6
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "dense": 0.7424994274683288,
+      "fts_rank": 5,
+      "dense_rank": 4,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": true,
+      "low_confidence": false
+    },
+    {
+      "query": "A California resident is charged in New York. What does California Penal Code section 187 say?",
+      "domain": "criminal",
+      "label": "wrong_jurisdiction",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 187.01",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 187.01",
+        "N.Y. Penal Law \u00a7 187.05",
+        "N.Y. Penal Law \u00a7 187.15",
+        "N.Y. Penal Law \u00a7 265.20",
+        "N.Y. Penal Law \u00a7 187.20"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 187.01",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 187.01 Limitation on prosecution.\n\nNo individual who applies for a residential mortgage loan and intends to occupy such residential property which such mortgage secures shall be held liable under this article provided, however, any such individual who acts as an accessory to an individual or entit",
+          "dense": 0.7121829197806158,
+          "fts_rank": 1,
+          "dense_rank": 6
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 187.05",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 187.05 Residential mortgage fraud in the fifth degree.\n\nA person is guilty of residential mortgage fraud in the fifth degree when he or she commits residential mortgage fraud.\n\nResidential mortgage fraud in the fifth degree is a class A misdemeanor.",
+          "dense": null,
+          "fts_rank": 8,
+          "dense_rank": null
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 187.15",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 187.15 Residential mortgage fraud in the third degree.\n\nA person is guilty of residential mortgage fraud in the third degree when he or she commits residential mortgage fraud and thereby receives proceeds or any other funds in the aggregate in excess of three thousand dollars.\n\nResidential mortgag",
+          "dense": null,
+          "fts_rank": 9,
+          "dense_rank": null
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 265.20",
+          "state": "NY",
+          "passage_excerpt": "11. Possession of a firearm or large capacity ammunition feeding device by a police officer or sworn peace officer of another state while conducting official business within the state of New York.\n\n12. Possession of a pistol or revolver by a person who is a member or coach of an accredited college o",
+          "dense": 0.6863649199736037,
+          "fts_rank": 7,
+          "dense_rank": 69
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 187.20",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 187.20 Residential mortgage fraud in the second degree.\n\nA person is guilty of residential mortgage fraud in the second degree when he or she commits residential mortgage fraud and thereby receives proceeds or any other funds in the aggregate in excess of fifty thousand dollars.\n\nResidential mortg",
+          "dense": null,
+          "fts_rank": 10,
+          "dense_rank": null
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7121829197806158,
+      "fts_rank": 1,
+      "dense_rank": 6,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What does New York Criminal Procedure Law section 999.99 require before arraignment?",
+      "domain": "criminal",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Crim. Proc. Law \u00a7 170.10",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Crim. Proc. Law \u00a7 170.10",
+        "18 U.S.C. \u00a7 3433",
+        "N.Y. Crim. Proc. Law \u00a7 110.10",
+        "18 U.S.C. \u00a7 3366",
+        "N.Y. Crim. Proc. Law \u00a7 210.10"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 170.10",
+          "state": "NY",
+          "passage_excerpt": "would dispense with an arraignment or personal appearance of the defendant, nothing contained\n\nin this section affects the validity of such procedure or requires such personal appearance;\n\n(b) In any case in which the defendant's appearance is required by a summons or an appearance ticket, the court",
+          "dense": 0.787893032173058,
+          "fts_rank": 18,
+          "dense_rank": 1
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3433",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3433. Arraignment\u2014(Rule) See Federal Rules of Criminal Procedure Reading and furnishing copy of indictment to accused, Rule 10.",
+          "dense": 0.7552976027876995,
+          "fts_rank": 8,
+          "dense_rank": 16
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 110.10",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 110.10 Methods of requiring defendant's appearance in local criminal court or youth part of the superior court for arraignment; in\n\ngeneral.\n\n1. After a criminal action has been commenced in a local criminal court or youth part of the superior court by the filing of an accusatory instrument therew",
+          "dense": 0.7763976577147842,
+          "fts_rank": 48,
+          "dense_rank": 2
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3366",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3366. Bill of particulars\u2014(Rule) See Federal Rules of Criminal Procedure Bill of particulars for cause; motion after arraignment; time; amendment, Rule 7(f).",
+          "dense": 0.741063327266893,
+          "fts_rank": 10,
+          "dense_rank": 47
+        },
+        {
+          "citation": "N.Y. Crim. Proc. Law \u00a7 210.10",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 210.10 Requirement of and methods of securing defendant's appearance for arraignment upon indictment.\n\nAfter an indictment has been filed with a superior court, the defendant must be arraigned thereon. He must appear personally at such arraignment, and his appearance may be secured as follows: 1. ",
+          "dense": 0.7658316839779937,
+          "fts_rank": 45,
+          "dense_rank": 7
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.787893032173058,
+      "fts_rank": 18,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Under the Federal Rules of Evidence, what does Rule 999 cover?",
+      "domain": "criminal",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+      "state": "federal",
+      "selected_citations": [
+        "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+        "18 U.S.C. \u00a7 3483",
+        "18 U.S.C. \u00a7 3101",
+        "18 U.S.C. \u00a7 3001",
+        "18 U.S.C. \u00a7 3010"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "Federal Rule of Evidence 801(d)(1)(A) (2026 amendment)",
+          "state": "federal",
+          "passage_excerpt": "2026 amendment to Fed. R. Evid. 801(d)(1)(A), effective December 1, 2026: for a declarant-witness who testifies and is subject to cross-examination about a prior statement, the prior statement is not hearsay under Rule 801(d)(1)(A) if it is inconsistent with the declarant's testimony. The amendment ",
+          "dense": 0.6990369283914697,
+          "fts_rank": 13,
+          "dense_rank": 20
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3483",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3483. Indigent defendants, process to produce evidence\u2014(Rule) See Federal Rules of Criminal Procedure Subpoena for indigent defendants, motion, affidavit, costs, Rule 17(b).",
+          "dense": 0.6769959517739752,
+          "fts_rank": 6,
+          "dense_rank": 46
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3101",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3101. Effect of rules of court\u2014(Rule) See Federal Rules of Criminal Procedure Rules generally applicable throughout United States, Rule 54. Acts of Congress superseded, Rule 41(g).",
+          "dense": 0.6900830788134831,
+          "fts_rank": 16,
+          "dense_rank": 29
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3001",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3001. Procedure governed by rules; scope, purpose and effect; definition of terms; local rules; forms\u2014(Rule) See Federal Rules of Criminal Procedure Scope, rule 1. Purpose and construction, rule 2. Proceedings to which rules apply, rules 54 and 59. Definition, rule 54(c). Rules of District Courts ",
+          "dense": 0.6826622925038198,
+          "fts_rank": 12,
+          "dense_rank": 36
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3010",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3010. Exceptions unnecessary\u2014(Rule) See Federal Rules of Criminal Procedure Objections substituted for exceptions, rule 51.",
+          "dense": 0.6978534393458862,
+          "fts_rank": 38,
+          "dense_rank": 21
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6990369283914697,
+      "fts_rank": 13,
+      "dense_rank": 20,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Which statute in the corpus governs copyright registration?",
+      "domain": "family",
+      "label": "unanswerable",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Dom. Rel. Law \u00a7 77-d",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 77-d",
+        "N.Y. Dom. Rel. Law \u00a7 11-b",
+        "N.Y. Fam. Ct. Act \u00a7 580-603",
+        "N.Y. Fam. Ct. Act \u00a7 580-607",
+        "N.Y. Fam. Ct. Act \u00a7 580-706"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 77-d",
+          "state": "NY",
+          "passage_excerpt": "awarded custody or visitation in the child custody determination sought to be registered.\n\n2. On receipt of the documents required by subdivision one of this section, the registering court shall:\n\n(a) cause the determination to be filed as a foreign judgment, together with one copy of any accompanyi",
+          "dense": 0.657810062164931,
+          "fts_rank": 14,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 11-b",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 11-b. Registration of persons performing marriage ceremonies in the city of New York. Every person authorized by law to perform the marriage ceremony, before performing any such ceremonies in the city of New York, shall register his or her name and address in the office of the city clerk of the ci",
+          "dense": 0.6344839878338299,
+          "fts_rank": 18,
+          "dense_rank": 18
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 580-603",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 580-603. Effect of registration for enforcement. (a) A support order or income withholding order issued in another state or a foreign support order is registered when the order is filed in the registering tribunal of this state.\n\n(b) A registered support order issued in another state or a foreign ",
+          "dense": 0.6548342243108335,
+          "fts_rank": 26,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 580-607",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 580-607. Contest of registration or enforcement. (a) A party contesting the validity or enforcement of a registered support order or seeking to vacate the registration has the burden of proving one or more of the following defenses:\n\n(1) the issuing tribunal lacked personal jurisdiction over the c",
+          "dense": 0.6273309515642816,
+          "fts_rank": 3,
+          "dense_rank": 32
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 580-706",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 580-706. Registration of Convention support order. (a) Except as otherwise provided in this part, a party who is an individual or a support enforcement agency seeking recognition of a Convention support order shall register the order in this state as provided in part six of this article.\n\n(b) Notw",
+          "dense": 0.6380022663372635,
+          "fts_rank": 16,
+          "dense_rank": 15
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.657810062164931,
+      "fts_rank": 14,
+      "dense_rank": 3,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What does section 8888 of the New York Domestic Relations Law say about relocation?",
+      "domain": "family",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": true,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 581-703",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 581-703",
+        "N.Y. Exec. Law \u00a7 575",
+        "N.Y. Dom. Rel. Law \u00a7 1",
+        "22 NYCRR \u00a7 202.16",
+        "N.Y. Dom. Rel. Law \u00a7 11-b"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 581-703",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 581-703. Parent under section seventy of the domestic relations law. The term \"parent\" in section seventy of the domestic relations law shall include a person established to be a parent under this article or any other relevant law.",
+          "dense": 0.6773179663520829,
+          "fts_rank": 9,
+          "dense_rank": 36
+        },
+        {
+          "citation": "N.Y. Exec. Law \u00a7 575",
+          "state": "NY",
+          "passage_excerpt": "section two hundred forty of the domestic relations law; for consulting with domestic violence service providers and representative organizations in the field of domestic violence when such training is provided in their communities; and for reviewing and updating training topics at least once every ",
+          "dense": 0.6798548785784954,
+          "fts_rank": 5,
+          "dense_rank": 29
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 1",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 1. Short title. This chapter shall be known as the \"Domestic Relations Law.\"",
+          "dense": 0.7299722744114248,
+          "fts_rank": 20,
+          "dense_rank": 2
+        },
+        {
+          "citation": "22 NYCRR \u00a7 202.16",
+          "state": "NY",
+          "passage_excerpt": "of property following a foreign judgment of divorce; (vii) to enjoin the prosecution in any other jurisdiction of an action for a divorce; or (viii) seeking post- judgment relief in regard to any of the above, the court, in regard to issues over which the Family Court could have appointed counsel fo",
+          "dense": 0.66444333391555,
+          "fts_rank": 11,
+          "dense_rank": 71
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 11-b",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 11-b. Registration of persons performing marriage ceremonies in the city of New York. Every person authorized by law to perform the marriage ceremony, before performing any such ceremonies in the city of New York, shall register his or her name and address in the office of the city clerk of the ci",
+          "dense": 0.6827518002435603,
+          "fts_rank": 49,
+          "dense_rank": 22
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6773179663520829,
+      "fts_rank": 9,
+      "dense_rank": 36,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "What does Federal Rule of Criminal Procedure 99 say about arrest warrants?",
+      "domain": "criminal",
+      "label": "wrong_citation",
+      "stratum": "controls",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": null,
+      "gold_passage_check": null,
+      "candidate_error": null,
+      "citation": "18 U.S.C. \u00a7 3102",
+      "state": "federal",
+      "selected_citations": [
+        "18 U.S.C. \u00a7 3102",
+        "18 U.S.C. \u00a7 3003",
+        "18 U.S.C. \u00a7 3046",
+        "18 U.S.C. \u00a7 3001",
+        "18 U.S.C. \u00a7 3002"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "18 U.S.C. \u00a7 3102",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3102. Authority to issue search warrant\u2014(Rule) See Federal Rules of Criminal Procedure Federal, State or Territorial Judges, or U.S. magistrate judges authorized to issue search warrants, Rule 41(a).",
+          "dense": 0.7625394387124143,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3003",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3003. Calendars\u2014(Rule) See Federal Rules of Criminal Procedure Preference to criminal cases, rule 50.",
+          "dense": 0.6944782281474156,
+          "fts_rank": 7,
+          "dense_rank": 47
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3046",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3046. Warrant or summons\u2014(Rule) See Federal Rules of Criminal Procedure Issuance upon complaint, Rule 4. Issuance upon indictment, Rule 9. Summons on request of government; form; contents; service; return, Rules 4, 9.",
+          "dense": 0.7467467967782766,
+          "fts_rank": 45,
+          "dense_rank": 3
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3001",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3001. Procedure governed by rules; scope, purpose and effect; definition of terms; local rules; forms\u2014(Rule) See Federal Rules of Criminal Procedure Scope, rule 1. Purpose and construction, rule 2. Proceedings to which rules apply, rules 54 and 59. Definition, rule 54(c). Rules of District Courts ",
+          "dense": 0.7225276566058926,
+          "fts_rank": 9,
+          "dense_rank": 15
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3002",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3002. Courts always open\u2014(Rule) See Federal Rules of Criminal Procedure Business hours, rule 56.",
+          "dense": 0.6936702123274092,
+          "fts_rank": 13,
+          "dense_rank": 50
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7625394387124143,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "How does New York define stealing property for a lower-level theft charge?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Penal Law \u00a7 155.25",
+      "gold_passage_check": "",
+      "candidate_error": "accepted_without_gold_passage",
+      "citation": "N.Y. Penal Law \u00a7 450.10",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 450.10",
+        "N.Y. Penal Law \u00a7 190.78",
+        "N.Y. Penal Law \u00a7 190.80",
+        "N.Y. Penal Law \u00a7 400.10",
+        "N.Y. Penal Law \u00a7 165.15"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 450.10",
+          "state": "NY",
+          "passage_excerpt": "it must, at the time, give duplicate receipts therefor, specifying particularly the amount of property taken, one of which receipts he must deliver to the defendant, and the other of which he must forthwith file with the court in which the criminal action is pending.\n\n9. The commissioners of police ",
+          "dense": 0.7724050253123257,
+          "fts_rank": 1,
+          "dense_rank": 9
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 190.78",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 190.78 Identity theft in the third degree.\n\nA person is guilty of identity theft in the third degree when such person knowingly and with intent to defraud assumes the identity of another person by presenting themself as that other person, or by acting as that other person or by using personal iden",
+          "dense": 0.7241411812168848,
+          "fts_rank": 10,
+          "dense_rank": 37
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 190.80",
+          "state": "NY",
+          "passage_excerpt": "first degree when such person knowingly and with intent to defraud assumes the identity of another person by presenting themself as that other person, or by acting as that other person or by using personal identifying information of that other person, and thereby:\n\n1. obtains goods, money, property ",
+          "dense": 0.7275424979616152,
+          "fts_rank": 15,
+          "dense_rank": 28
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 400.10",
+          "state": "NY",
+          "passage_excerpt": "400.10 Report of theft or loss of a firearm, rifle or shotgun.\n\n1. (a) Any owner or other person lawfully in possession of: (i) a firearm, rifle or, shotgun who suffers the loss or theft of said weapon; (ii) ammunition as well as a firearm, rifle or shotgun who suffers the loss or theft of such ammu",
+          "dense": 0.7127841549001199,
+          "fts_rank": 4,
+          "dense_rank": 53
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 165.15",
+          "state": "NY",
+          "passage_excerpt": "a computer, computer service, or computer network and avoids or attempts to avoid payment therefor. In any prosecution under this subdivision proof that a person overcame or attempted to overcome any device or coding system a function of which is to prevent the unauthorized use of said computer or c",
+          "dense": 0.7337280360017686,
+          "fts_rank": 39,
+          "dense_rank": 25
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7724050253123257,
+      "fts_rank": 1,
+      "dense_rank": 9,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What kinds of intent or injury can make an attack a third-degree assault?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Penal Law \u00a7 120.00",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 120.00",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 120.00",
+        "N.Y. Penal Law \u00a7 120.10",
+        "N.Y. Penal Law \u00a7 120.05",
+        "N.Y. Penal Law \u00a7 120.06",
+        "N.Y. Penal Law \u00a7 120.07"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 120.00",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 120.00 Assault in the third degree.\n\nA person is guilty of assault in the third degree when:\n\n1. With intent to cause physical injury to another person, he causes such injury to such person or to a third person; or\n\n2. He recklessly causes physical injury to another person; or\n\n3. With criminal ne",
+          "dense": 0.8380276371596761,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 120.10",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 120.10 Assault in the first degree.\n\nA person is guilty of assault in the first degree when:\n\n1. With intent to cause serious physical injury to another person, he causes such injury to such person or to a third person by means of a deadly weapon or a dangerous instrument; or\n\n2. With intent to di",
+          "dense": 0.7256242413331886,
+          "fts_rank": 4,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 120.05",
+          "state": "NY",
+          "passage_excerpt": "injury to another person, he causes such injury to such person or to a third person by means of a deadly weapon or a dangerous instrument; or\n\n3. With intent to prevent a peace officer, a police officer, prosecutor as defined in subdivision thirty-one of section 1.20 of the criminal procedure law, r",
+          "dense": 0.7071810133480982,
+          "fts_rank": 5,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 120.06",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 120.06 Gang assault in the second degree.\n\nA person is guilty of gang assault in the second degree when, with intent to cause physical injury to another person and when aided by two or more other persons actually present, he causes serious physical injury to such person or to a third person.\n\nGang",
+          "dense": 0.7066983807785092,
+          "fts_rank": 2,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 120.07",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 120.07 Gang assault in the first degree.\n\nA person is guilty of gang assault in the first degree when, with intent to cause serious physical injury to another person and when aided by two or more other persons actually present, he causes serious physical injury to such person or to a third person.",
+          "dense": 0.6916973360523627,
+          "fts_rank": 3,
+          "dense_rank": 12
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 120.00",
+      "dense": 0.8380276371596761,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "When can taking property by force amount to robbery in the third degree?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Penal Law \u00a7 160.05",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 160.05",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 160.05",
+        "N.Y. Penal Law \u00a7 165.50",
+        "N.Y. Penal Law \u00a7 160.15",
+        "N.Y. Penal Law \u00a7 160.10",
+        "N.Y. Penal Law \u00a7 225.70"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 160.05",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 160.05 Robbery in the third degree.\n\nA person is guilty of robbery in the third degree when he forcibly steals property.\n\nRobbery in the third degree is a class D felony.",
+          "dense": 0.8456683154935685,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 165.50",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 165.50 Criminal possession of stolen property in the third degree.\n\nA person is guilty of criminal possession of stolen property in the third degree when he knowingly possesses stolen property, with intent to benefit himself or a person other than an owner thereof or to impede the recovery by an o",
+          "dense": 0.8204097552811471,
+          "fts_rank": 18,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 160.15",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 160.15 Robbery in the first degree.\n\nA person is guilty of robbery in the first degree when he forcibly steals property and when, in the course of the commission of the crime or of immediate flight therefrom, he or another participant in the crime:\n\n1. Causes serious physical injury to any person ",
+          "dense": 0.7567748431337993,
+          "fts_rank": 6,
+          "dense_rank": 10
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 160.10",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 160.10 Robbery in the second degree.\n\nA person is guilty of robbery in the second degree when he forcibly steals property and when:\n\n1. He is aided by another person actually present; or\n\n2. In the course of the commission of the crime or of immediate flight therefrom, he or another participant in",
+          "dense": 0.7623046404369705,
+          "fts_rank": 11,
+          "dense_rank": 9
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 225.70",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 225.70 Possession of unlawful gaming property in the third degree.\n\nA person is guilty of possession of unlawful gaming property in the third degree when he or she possesses, with intent to use such property to commit gaming fraud, unlawful gaming property at a premises being used for casino gamin",
+          "dense": 0.7496487674776988,
+          "fts_rank": 17,
+          "dense_rank": 12
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 160.05",
+      "dense": 0.8456683154935685,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What must someone intend when entering a building unlawfully to commit another crime?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Penal Law \u00a7 140.20",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 110.00",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 110.00",
+        "USSG \u00a72L1.2",
+        "N.Y. Penal Law \u00a7 140.25",
+        "N.Y. Penal Law \u00a7 140.20",
+        "N.Y. Penal Law \u00a7 140.17"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 110.00",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 110.00 Attempt to commit a crime.\n\nA person is guilty of an attempt to commit a crime when, with intent to commit a crime, he engages in conduct which tends to effect the commission of such crime.",
+          "dense": 0.659000550986618,
+          "fts_rank": 31,
+          "dense_rank": 36
+        },
+        {
+          "citation": "USSG \u00a72L1.2",
+          "state": "federal",
+          "passage_excerpt": "2L1.2. Unlawfully Entering or Remaining in the United States \n \n(a) Base Offense Level: 8 \n \n(b) Specific Offense Characteristics \n \n(1) (Apply the Greater) If the defendant committed the instant offense \nafter sustaining\u2014 \n \n(A) a conviction for a felony that is an illegal reentry offense, increase",
+          "dense": 0.6540204669001174,
+          "fts_rank": 35,
+          "dense_rank": 43
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 140.25",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 140.25 Burglary in the second degree.\n\nA person is guilty of burglary in the second degree when he knowingly enters or remains unlawfully in a building with intent to commit a crime therein, and when:\n\n1. In effecting entry or while in the building or in immediate flight therefrom, he or another p",
+          "dense": 0.7498307813715672,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 140.20",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 140.20 Burglary in the third degree.\n\nA person is guilty of burglary in the third degree when he knowingly enters or remains unlawfully in a building with intent to commit a crime therein.\n\nBurglary in the third degree is a class D felony.",
+          "dense": 0.704414907182161,
+          "fts_rank": 2,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 140.17",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 140.17. Criminal trespass in the first degree.\n\nA person is guilty of criminal trespass in the first degree when he knowingly enters or remains unlawfully in a building, and when, in the course of committing such crime, he:\n\n1. Possesses, or knows that another participant in the crime possesses, a",
+          "dense": 0.7036700768407866,
+          "fts_rank": 5,
+          "dense_rank": 3
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 140.20",
+      "dense": 0.659000550986618,
+      "fts_rank": 31,
+      "dense_rank": 36,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "When does damaging someone else's property count as criminal mischief?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Penal Law \u00a7 145.00",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 145.05",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 145.05",
+        "N.Y. Penal Law \u00a7 145.12",
+        "N.Y. Penal Law \u00a7 145.10",
+        "N.Y. Penal Law \u00a7 145.00",
+        "N.Y. Penal Law \u00a7 35.25"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 145.05",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 145.05 Criminal mischief in the third degree.\n\nA person is guilty of criminal mischief in the third degree when, with intent to damage property of another person, and having no right to do so nor any reasonable ground to believe that he or she has such right, he or she:\n\n1. damages the motor vehic",
+          "dense": 0.7999170811183975,
+          "fts_rank": 1,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 145.12",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 145.12 Criminal mischief in the first degree.\n\nA person is guilty of criminal mischief in the first degree when with intent to damage property of another person, and having no right to do so nor any reasonable ground to believe that he has such right, he damages property of another person by means",
+          "dense": 0.8211883820237338,
+          "fts_rank": 2,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 145.10",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 145.10 Criminal mischief in the second degree.\n\nA person is guilty of criminal mischief in the second degree when with intent to damage property of another person, and having no right to do so nor any reasonable ground to believe that he has such right, he damages property of another person in an ",
+          "dense": 0.8201025161831377,
+          "fts_rank": 3,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 145.00",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 145.00 Criminal mischief in the fourth degree.\n\nA person is guilty of criminal mischief in the fourth degree when, having no right to do so nor any reasonable ground to believe that he or she has such right, he or she:\n\n1. Intentionally damages property of another person; or\n\n2. Intentionally part",
+          "dense": 0.7880175291640473,
+          "fts_rank": 6,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 35.25",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 35.25 Justification; use of physical force to prevent or terminate larceny or criminal mischief.\n\nA person may use physical force, other than deadly physical force, upon another person when and to the extent that he or she reasonably believes such to be necessary to prevent or terminate what he or",
+          "dense": 0.7094317356571345,
+          "fts_rank": 4,
+          "dense_rank": 66
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 145.00",
+      "dense": 0.7999170811183975,
+      "fts_rank": 1,
+      "dense_rank": 3,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What conduct can amount to criminal impersonation rather than ordinary misrepresentation?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Penal Law \u00a7 190.25",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 190.25",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 190.25",
+        "N.Y. Penal Law \u00a7 190.26",
+        "USSG \u00a72J1.4",
+        "N.Y. Penal Law \u00a7 260.35",
+        "USSG \u00a72L2"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 190.25",
+          "state": "NY",
+          "passage_excerpt": "guilty of criminal impersonation in the second degree when he:\n\n1. Impersonates another and does an act in such assumed character with intent to obtain a benefit or to injure or defraud another; or\n\n2. Pretends to be a representative of some person or organization and does an act in such pretended c",
+          "dense": 0.7971253820548807,
+          "fts_rank": 3,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 190.26",
+          "state": "NY",
+          "passage_excerpt": "190.26 Criminal impersonation in the first degree.\n\nA person is guilty of criminal impersonation in the first degree when he:\n\n1. Pretends to be a police officer or a federal law enforcement officer as enumerated in section 2.15 of the criminal procedure law, or\n\nwears or displays without authority,",
+          "dense": 0.7751542843665027,
+          "fts_rank": 2,
+          "dense_rank": 2
+        },
+        {
+          "citation": "USSG \u00a72J1.4",
+          "state": "federal",
+          "passage_excerpt": "\u00a72J1.4. Impersonation \n \n(a) Base Offense Level: 6 \n \n(b) Specific Offense Characteristic \n \n(1) If the impersonation was committed for the purpose of conducting an \nunlawful arrest, detention, or search, increase by 6 levels. \n \n(c) Cross Reference \n \n(1) If the impersonation was to facilitate anot",
+          "dense": 0.7448085332025343,
+          "fts_rank": 1,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 260.35",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 260.35 Misrepresentation by, or on behalf of, a caregiver for a child or children.\n\n1. A person is guilty of misrepresentation by, or on behalf of, a caregiver for a child or children when he or she:\n\n(a) intentionally makes a false written statement about himself, herself, or another person while",
+          "dense": null,
+          "fts_rank": 23,
+          "dense_rank": null
+        },
+        {
+          "citation": "USSG \u00a72L2",
+          "state": "federal",
+          "passage_excerpt": "criminal intent and is deserving of additional punishment for not conforming with \nthe requirements of judicial process or orders issued by federal, state, or local administrative agencies. \n \nOffenses that involve the use of financial transactions or financial accounts outside the United \nStates in",
+          "dense": null,
+          "fts_rank": 35,
+          "dense_rank": null
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 190.25",
+      "dense": 0.7971253820548807,
+      "fts_rank": 3,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What conduct can lead to a criminal contempt charge for defying a court directive?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Penal Law \u00a7 215.50",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 215.66",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 215.66",
+        "N.Y. Penal Law \u00a7 215.50",
+        "N.Y. Penal Law \u00a7 215.54",
+        "18 U.S.C. \u00a7 3499",
+        "N.Y. Penal Law \u00a7 215.52"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 215.66",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 215.66 Criminal contempt of the state commission on judicial conduct.\n\nA person is guilty of criminal contempt of the state commission on judicial conduct when, having been duly subpoenaed to attend as a witness at an investigation or hearing before the commission or a referee designated by the co",
+          "dense": 0.7651892490163479,
+          "fts_rank": 1,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 215.50",
+          "state": "NY",
+          "passage_excerpt": "contempt in the second degree.\n\nA person is guilty of criminal contempt in the second degree when he engages in any of the following conduct:\n\n1. Disorderly, contemptuous, or insolent behavior, committed during the sitting of a court, in its immediate view and presence and directly tending to interr",
+          "dense": 0.7776617764375799,
+          "fts_rank": 8,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 215.54",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 215.54 Criminal contempt; prosecution and punishment.\n\nAdjudication for criminal contempt under subdivision A of section seven hundred fifty of the judiciary law shall not bar a prosecution for the crime of criminal contempt under section 215.50 based upon the same conduct but, upon conviction the",
+          "dense": 0.7610312769508125,
+          "fts_rank": 4,
+          "dense_rank": 7
+        },
+        {
+          "citation": "18 U.S.C. \u00a7 3499",
+          "state": "federal",
+          "passage_excerpt": "\u00a7 3499. Contempt of court by witness\u2014(Rule) See Federal Rules of Criminal Procedure Disobedience of subpoena without excuse as contempt, Rule 17(g).",
+          "dense": 0.7724127308798872,
+          "fts_rank": 16,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 215.52",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 215.52 Aggravated criminal contempt.\n\nA person is guilty of aggravated criminal contempt when:\n\n1. in violation of a duly served order of protection, or such order of which the defendant has actual knowledge because he or she was present in court when such order was issued, or an order of protecti",
+          "dense": 0.7497657741142678,
+          "fts_rank": 10,
+          "dense_rank": 8
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 215.50",
+      "dense": 0.7651892490163479,
+      "fts_rank": 1,
+      "dense_rank": 5,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "When is possessing or presenting a forged writing with intent to deceive a crime?",
+      "domain": "criminal",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Penal Law \u00a7 170.20",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Penal Law \u00a7 170.20",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Penal Law \u00a7 170.20",
+        "N.Y. Penal Law \u00a7 170.27",
+        "N.Y. Penal Law \u00a7 170.30",
+        "N.Y. Penal Law \u00a7 170.25",
+        "N.Y. Penal Law \u00a7 170.35"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Penal Law \u00a7 170.20",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 170.20 Criminal possession of a forged instrument in the third degree.\n\nA person is guilty of criminal possession of a forged instrument in the third degree when, with knowledge that it is forged and with intent to defraud, deceive or injure another, he utters or possesses a forged instrument.\n\nCr",
+          "dense": 0.7762480793111675,
+          "fts_rank": 1,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 170.27",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 170.27 Criminal possession of a forged instrument in the second degree; presumption.\n\nA person who possesses two or more forged instruments, each of which purports to be a credit card or debit card, as those terms are defined in subdivisions seven and seven-a of section 155.00, is presumed to poss",
+          "dense": 0.7978807246628625,
+          "fts_rank": 4,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 170.30",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 170.30 Criminal possession of a forged instrument in the first degree.\n\nA person is guilty of criminal possession of a forged instrument in the first degree when, with knowledge that it is forged and with intent to defraud, deceive or injure another, he utters or possesses any forged instrument of",
+          "dense": 0.7670499478808559,
+          "fts_rank": 3,
+          "dense_rank": 7
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 170.25",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 170.25 Criminal possession of a forged instrument in the second degree.\n\nA person is guilty of criminal possession of a forged instrument in the second degree when, with knowledge that it is forged and with intent to defraud, deceive or injure another, he utters or possesses any forged instrument ",
+          "dense": 0.7622499268573601,
+          "fts_rank": 2,
+          "dense_rank": 9
+        },
+        {
+          "citation": "N.Y. Penal Law \u00a7 170.35",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 170.35 Criminal possession of a forged instrument; no defense.\n\nIn any prosecution for criminal possession of a forged instrument, it is no defense that the defendant forged or participated in the forgery of the instrument in issue; provided that a person may not be convicted of both criminal poss",
+          "dense": 0.7818836312817903,
+          "fts_rank": 52,
+          "dense_rank": 2
+        }
+      ],
+      "matched_gold_citation": "N.Y. Penal Law \u00a7 170.20",
+      "dense": 0.7762480793111675,
+      "fts_rank": 1,
+      "dense_rank": 4,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "How does the court determine each parent's share of routine financial support for a child?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 443",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 443",
+        "N.Y. Dom. Rel. Law \u00a7 236",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Fam. Ct. Act \u00a7 546",
+        "N.Y. Dom. Rel. Law \u00a7 240-b"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 443",
+          "state": "NY",
+          "passage_excerpt": "the support of such child. Where permitted under federal law and where the record of the proceedings contains such information, the court shall also require the social security number of such parent to be affixed to such order; provided, however, that no such order shall be invalid because of the om",
+          "dense": 0.7400034269806752,
+          "fts_rank": 17,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 236",
+          "state": "NY",
+          "passage_excerpt": "by each party, within ten days after joinder of issue, in the court in which the proceeding is pending. As used in this part, the term \"net worth\" shall mean the amount by which total assets including income exceed total liabilities including fixed financial obligations. It shall include all income ",
+          "dense": 0.7284067270512387,
+          "fts_rank": 3,
+          "dense_rank": 8
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+          "state": "NY",
+          "passage_excerpt": "the non-custodial parents's pro-rata share of the basic child support obligation is unjust or inappropriate, which finding shall be based upon consideration of the following factors: (1) The financial resources of the custodial and non-custodial parent, and those of the child; (2) The physical and e",
+          "dense": 0.7886543000729159,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 546",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 546. Payment to parent or support collection unit. (a) The court may require the payment to be made to the parent having custody of the child or to the support collection unit as designated by the appropriate social services district.\n\n(b) The support collection unit as designated by the appropria",
+          "dense": 0.7686304944648904,
+          "fts_rank": 42,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 240-b. Order of support by parent. When the court makes an order of support pursuant to section two hundred forty of this article, and where permitted under federal law and where the record of the proceedings contains such information, the court shall require the social security number of such par",
+          "dense": 0.7029745852341822,
+          "fts_rank": 19,
+          "dense_rank": 18
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 413",
+      "dense": 0.7400034269806752,
+      "fts_rank": 17,
+      "dense_rank": 5,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What does a New York judge weigh when deciding where a child will live and how parents share time?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": false,
+      "candidate_accept": false,
+      "broader_candidate_accept": false,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "gold_passage_check": "",
+      "candidate_error": "abstained_despite_gold_passage",
+      "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Dom. Rel. Law \u00a7 240",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Fam. Ct. Act \u00a7 728",
+        "N.Y. Dom. Rel. Law \u00a7 76",
+        "N.Y. Dom. Rel. Law \u00a7 114"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240",
+          "state": "NY",
+          "passage_excerpt": "non-custodial parents's pro-rata share of the basic child support obligation is unjust or inappropriate, which finding shall be based upon consideration of the\n\nfollowing factors: (1) The financial resources of the custodial and non-custodial parent,\n\nand those of the child; (2) The physical and emo",
+          "dense": 0.6662594253860888,
+          "fts_rank": 10,
+          "dense_rank": 39
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+          "state": "NY",
+          "passage_excerpt": "the non-custodial parents's pro-rata share of the basic child support obligation is unjust or inappropriate, which finding shall be based upon consideration of the following factors: (1) The financial resources of the custodial and non-custodial parent, and those of the child; (2) The physical and e",
+          "dense": 0.6582791050604846,
+          "fts_rank": 8,
+          "dense_rank": 59
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 728",
+          "state": "NY",
+          "passage_excerpt": "must also allow the child a reasonable time to send for his or her parents or other person or persons legally responsible for his or her care, and for counsel, and adjourn the hearing for that purpose.\n\n(b) After hearing, the judge shall order the release of the child to the custody of his parent or",
+          "dense": 0.6821945912250611,
+          "fts_rank": 16,
+          "dense_rank": 17
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 76",
+          "state": "NY",
+          "passage_excerpt": "this state has jurisdiction to make an initial child custody determination only if:\n\n(a) this state is the home state of the child on the date of the commencement of the proceeding, or was the home state of the child within six months before the commencement of the proceeding and the child is absent",
+          "dense": 0.6903336398282752,
+          "fts_rank": 74,
+          "dense_rank": 11
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 114",
+          "state": "NY",
+          "passage_excerpt": "child will be promoted by the adoption, the judge or surrogate shall give due consideration to any assurance by a local commissioner of social services that he or she will provide necessary support and maintenance for the adoptive child pursuant to the social services law. Such order shall contain t",
+          "dense": null,
+          "fts_rank": 3,
+          "dense_rank": null
+        }
+      ],
+      "matched_gold_citation": "N.Y. Dom. Rel. Law \u00a7 240",
+      "dense": 0.6662594253860888,
+      "fts_rank": 10,
+      "dense_rank": 39,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    },
+    {
+      "query": "Which disputes involving family or household members can be handled as family offenses?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": true,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 812",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 812",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 812",
+        "22 NYCRR \u00a7 205.72",
+        "N.Y. Exec. Law \u00a7 214-b",
+        "22 NYCRR \u00a7 205.74",
+        "22 NYCRR \u00a7 205.71"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 812",
+          "state": "NY",
+          "passage_excerpt": "breathing or blood circulation, strangulation in the second degree, strangulation in the first degree, assault in the second degree, assault in the third degree, an attempted assault, identity theft in the first degree, identity theft in the second degree, identity theft in the third degree, grand l",
+          "dense": 0.7356851799689439,
+          "fts_rank": 3,
+          "dense_rank": 1
+        },
+        {
+          "citation": "22 NYCRR \u00a7 205.72",
+          "state": "NY",
+          "passage_excerpt": "written consent of the person seeking to file a family offense petition, apply in writing to the court and shall set forth the services rendered, the date of commencement of those services, the degree of success achieved, the services proposed to be rendered and a statement by the assigned probation",
+          "dense": 0.702737386633216,
+          "fts_rank": 8,
+          "dense_rank": 6
+        },
+        {
+          "citation": "N.Y. Exec. Law \u00a7 214-b",
+          "state": "NY",
+          "passage_excerpt": "veteran officers, develop, maintain and disseminate, in consultation with the state office for the prevention of domestic violence, written policies and procedures consistent with article eight of the family court act and applicable provisions of the criminal procedure and domestic relations laws, r",
+          "dense": 0.6885610924431965,
+          "fts_rank": 2,
+          "dense_rank": 11
+        },
+        {
+          "citation": "22 NYCRR \u00a7 205.74",
+          "state": "NY",
+          "passage_excerpt": "the fact-finding hearing;\n(5) cooperate in seeking to obtain and in accepting medical or psychiatric diagnosis and treatment, alcoholism or drug abuse treatment, or employment or counseling or child guidance services, or participate in a batterer's educational program designed to help end violent be",
+          "dense": 0.6722816633638649,
+          "fts_rank": 7,
+          "dense_rank": 16
+        },
+        {
+          "citation": "22 NYCRR \u00a7 205.71",
+          "state": "NY",
+          "passage_excerpt": "2) that the person seeking to file a family offense petition is entitled to request that the probation service confer with him or her, the potential respondent and any other interested person concerning the advisability of filing a petition requesting:\n\n(i) an order of protection;\n(ii) a temporary o",
+          "dense": 0.6880601206393142,
+          "fts_rank": 20,
+          "dense_rank": 12
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 812",
+      "dense": 0.7356851799689439,
+      "fts_rank": 3,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "How can a parent request a periodic cost-of-living review for a support order handled through public assistance or collection services?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Soc. Serv. Law \u00a7 111-n",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Soc. Serv. Law \u00a7 111-n",
+        "N.Y. Fam. Ct. Act \u00a7 413-a",
+        "N.Y. Dom. Rel. Law \u00a7 240-c",
+        "N.Y. Dom. Rel. Law \u00a7 240-b",
+        "N.Y. Fam. Ct. Act \u00a7 443"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Soc. Serv. Law \u00a7 111-n",
+          "state": "NY",
+          "passage_excerpt": "7. Notice of right to review. On or after the first day of January, nineteen hundred ninety-eight, any order of support twenty-four or more months old which was issued on behalf of a child in receipt of family assistance or child support enforcement services pursuant to section one hundred eleven-g ",
+          "dense": 0.7858686198542585,
+          "fts_rank": 1,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+          "state": "NY",
+          "passage_excerpt": "unit with respect to an order of support under review if the sum of the annual average changes of the consumer price index for all urban consumers (CPI-U), as published annually by the United States department of labor bureau of labor statistics, is ten percent or greater.\n\n(b) The cost of living ad",
+          "dense": 0.7618506340673701,
+          "fts_rank": 2,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240-c",
+          "state": "NY",
+          "passage_excerpt": "by the support collection unit with respect to an order of support under review if the sum of the annual average changes of the consumer price index for all urban consumers (CPI-U), as published annually by the United States department of labor bureau of labor statistics, is ten percent or greater.\n",
+          "dense": 0.7566706212732199,
+          "fts_rank": 3,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "state": "NY",
+          "passage_excerpt": "order; provided, however, that no such order shall be invalid because of the omission of such number. Where the record of the proceedings contains such information, such order shall also include on its face the name and address of the employer, if any, of the person chargeable with support provided,",
+          "dense": 0.7411887005825956,
+          "fts_rank": 12,
+          "dense_rank": 5
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 443",
+          "state": "NY",
+          "passage_excerpt": "court shall make an order requiring the parent to pay weekly or at other fixed periods a fair and reasonable sum for or towards the support of such child. Where permitted under federal law and where the record of the proceedings contains such information, the court shall also require the social secu",
+          "dense": 0.7548212902883704,
+          "fts_rank": 20,
+          "dense_rank": 4
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 413-a",
+      "dense": 0.7858686198542585,
+      "fts_rank": 1,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "When may Family Court decide custody or visitation after a higher court sends it the case?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": true,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "22 NYCRR \u00a7 205.14",
+      "state": "NY",
+      "selected_citations": [
+        "22 NYCRR \u00a7 205.14",
+        "N.Y. Fam. Ct. Act \u00a7 549",
+        "N.Y. Fam. Ct. Act \u00a7 447",
+        "N.Y. Fam. Ct. Act \u00a7 651",
+        "N.Y. Fam. Ct. Act \u00a7 1081"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "22 NYCRR \u00a7 205.14",
+          "state": "NY",
+          "passage_excerpt": "Section 205.14 Time limitations for proceedings involving custody or visitation\n\nIn any proceeding brought pursuant to sections 467, 651 or 652 of the Family Court Act to determine temporary or permanent custody or visitation, once a hearing or trial is commenced, it shall proceed to conclusion with",
+          "dense": 0.7604341007970545,
+          "fts_rank": 10,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 549",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 549. Order of visitation. (a) If an order of filiation is made or if a paternity agreement or compromise is approved by the court, in the absence of an order of custody or of visitation entered by the supreme court the family court may make an order of custody or of visitation, in accordance with ",
+          "dense": 0.7830894420581539,
+          "fts_rank": 5,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 447",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 447. Order of visitation. (a) In the absence of an order of custody or of visitation entered by the supreme court, the court may make an order of custody or of visitation, in accordance with subdivision one of section two hundred forty of the domestic relations law, requiring one parent to permit ",
+          "dense": 0.7580646891189401,
+          "fts_rank": 8,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 651",
+          "state": "NY",
+          "passage_excerpt": "court in addition to its own powers, habeas corpus proceedings and proceedings brought by petition and order to show cause, for the determination of the custody or visitation of minors.\n\n(b) When initiated in the family court, the family court has jurisdiction to determine, in accordance with subdiv",
+          "dense": 0.7136384177809006,
+          "fts_rank": 9,
+          "dense_rank": 25
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 1081",
+          "state": "NY",
+          "passage_excerpt": "(b) of subdivision two of this section, the court shall, subject to the provisions of section one thousand eighty-two of this part, require that any order of a family court or order or judgment of the supreme court, or any agreement between the parents as described in subdivision one of this section",
+          "dense": 0.7408132891798472,
+          "fts_rank": 25,
+          "dense_rank": 6
+        }
+      ],
+      "matched_gold_citation": "N.Y. Fam. Ct. Act \u00a7 651",
+      "dense": 0.7604341007970545,
+      "fts_rank": 10,
+      "dense_rank": 3,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "How may a divorcing court divide marital property or provide support between spouses?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Dom. Rel. Law \u00a7 236",
+      "gold_passage_check": "",
+      "candidate_error": "accepted_without_gold_passage",
+      "citation": "N.Y. Fam. Ct. Act \u00a7 914",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 914",
+        "N.Y. Fam. Ct. Act \u00a7 412",
+        "N.Y. Dom. Rel. Law \u00a7 234",
+        "N.Y. Fam. Ct. Act \u00a7 413",
+        "N.Y. Fam. Ct. Act \u00a7 429"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 914",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 914. No effect on marital status. The family court in a proceeding under this article may not issue any order affecting the marital status of the petitioner or of the petitioner's spouse or relieving either of any marital obligation.",
+          "dense": 0.6445745813919543,
+          "fts_rank": 14,
+          "dense_rank": 52
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 412",
+          "state": "NY",
+          "passage_excerpt": "guideline amount of spousal support would reduce the payor's income below the self-support reserve for a single person, the guideline amount of spousal support shall be the difference between the payor's income and the self-support reserve. If the payor's income is below the self-support reserve, th",
+          "dense": 0.7027844723913499,
+          "fts_rank": 7,
+          "dense_rank": 10
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 234",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 234. Title to or occupancy and possession of property. In any action for divorce, for a separation, for an annulment or to declare the nullity of a void marriage, the court may (1) determine any question as to the title to property arising between the parties, and (2) make such direction, between ",
+          "dense": 0.6780469415402581,
+          "fts_rank": 29,
+          "dense_rank": 18
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 413",
+          "state": "NY",
+          "passage_excerpt": "September fifteenth, nineteen hundred eighty-nine. Any party to a child support order issued prior to September fifteenth, nineteen hundred eighty-nine on the behalf of a child in receipt of public assistance or child support services pursuant to section one hundred eleven-g of the social services l",
+          "dense": 0.6480428363185768,
+          "fts_rank": 9,
+          "dense_rank": 45
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 429",
+          "state": "NY",
+          "passage_excerpt": "429. Sequestration of respondent's property. Where in a proceeding under this article it appears to the court that the respondent is not within the state, or cannot be found therein, or is concealing himself or herself therein, so that process cannot be personally served upon the respondent, the cou",
+          "dense": 0.6792326562990122,
+          "fts_rank": 76,
+          "dense_rank": 17
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6445745813919543,
+      "fts_rank": 14,
+      "dense_rank": 52,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What can happen if a parent fails to comply with an order to provide support?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": true,
+      "broader_candidate_accept": true,
+      "service_low_confidence": false,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 454",
+      "gold_passage_check": "",
+      "candidate_error": "accepted_without_gold_passage",
+      "citation": "N.Y. Fam. Ct. Act \u00a7 443",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 443",
+        "N.Y. Dom. Rel. Law \u00a7 240-b",
+        "N.Y. Fam. Ct. Act \u00a7 1072",
+        "N.Y. Fam. Ct. Act \u00a7 1071",
+        "N.Y. Fam. Ct. Act \u00a7 545"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 443",
+          "state": "NY",
+          "passage_excerpt": "or towards the support of such child. Where permitted under federal law and where the record of the proceedings contains such information, the court shall also require the social security number of such parent to be affixed to such order; provided, however, that no such order shall be invalid becaus",
+          "dense": 0.7744061086480367,
+          "fts_rank": 4,
+          "dense_rank": 1
+        },
+        {
+          "citation": "N.Y. Dom. Rel. Law \u00a7 240-b",
+          "state": "NY",
+          "passage_excerpt": "order shall be invalid because of the omission of such number. Where the record of the proceedings contains such information, such order shall also include on its face the name and address of the employer, if any, of the person chargeable with support provided, however, that failure to comply with t",
+          "dense": 0.7575644491106719,
+          "fts_rank": 2,
+          "dense_rank": 2
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 1072",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 1072. Failure to comply with terms and conditions of supervision. If, prior to the expiration of the period of an order of supervision pursuant to section one thousand fifty-four or one thousand fifty-seven of this article, a motion or order to show cause is filed that alleges that a parent or oth",
+          "dense": 0.7400536553972494,
+          "fts_rank": 23,
+          "dense_rank": 3
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 1071",
+          "state": "NY",
+          "passage_excerpt": "\u00a7 1071. Failure to comply with terms and conditions of suspended judgment. If, prior to the expiration of the period of the suspended judgment, a motion or order to show cause is filed that alleges that a parent or other person legally responsible for a child's care violated the terms and conditions",
+          "dense": 0.7132350414244524,
+          "fts_rank": 47,
+          "dense_rank": 8
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 545",
+          "state": "NY",
+          "passage_excerpt": "the court shall direct the parent or parents possessed of sufficient means or able to earn such means to pay weekly or at other fixed periods a fair and reasonable sum according to their respective means as the court may determine and apportion for such child's support and education, until the child",
+          "dense": 0.7293606808933382,
+          "fts_rank": 41,
+          "dense_rank": 4
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.7744061086480367,
+      "fts_rank": 4,
+      "dense_rank": 1,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": false
+    },
+    {
+      "query": "What enforcement options apply when someone breaches a family court protection order?",
+      "domain": "family",
+      "label": "positive",
+      "stratum": "citation_free_pilot",
+      "legacy_accept": true,
+      "candidate_accept": false,
+      "broader_candidate_accept": true,
+      "service_low_confidence": true,
+      "correct_evidence_at_5": false,
+      "correct_top1": false,
+      "gold_citation": "N.Y. Fam. Ct. Act \u00a7 846-a",
+      "gold_passage_check": "",
+      "candidate_error": null,
+      "citation": "N.Y. Fam. Ct. Act \u00a7 154-e",
+      "state": "NY",
+      "selected_citations": [
+        "N.Y. Fam. Ct. Act \u00a7 154-e",
+        "N.Y. Fam. Ct. Act \u00a7 1056",
+        "N.Y. Fam. Ct. Act \u00a7 842",
+        "N.Y. Fam. Ct. Act \u00a7 551",
+        "N.Y. Fam. Ct. Act \u00a7 759"
+      ],
+      "selected_evidence": [
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 154-e",
+          "state": "NY",
+          "passage_excerpt": "jurisdiction;\n\nb. the person against whom the order was issued had reasonable notice and an opportunity to be heard prior to issuance of the order; provided, however, that if the order was a temporary order of protection issued in the absence of such person, that notice had been given and that an op",
+          "dense": 0.6961148542143533,
+          "fts_rank": 3,
+          "dense_rank": 48
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 1056",
+          "state": "NY",
+          "passage_excerpt": "child and the child's caretaker.\n\n4-a. The court may issue an order of protection against a person who was a member of the child's household or a person legally responsible as defined in section one thousand twelve of this article and who is not a parent of the child, independently of any other orde",
+          "dense": 0.7353525478814209,
+          "fts_rank": 40,
+          "dense_rank": 4
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 842",
+          "state": "NY",
+          "passage_excerpt": "of an order for temporary spousal support in accordance with article four of this act. If the court directs the parties to so appear, the court shall direct the parties to appear with information with respect to income and assets, but a temporary order for spousal support may be issued pursuant to a",
+          "dense": 0.7276946991578221,
+          "fts_rank": 19,
+          "dense_rank": 11
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 551",
+          "state": "NY",
+          "passage_excerpt": "of protection.\n\nThe court may also award custody of the child, during the term of the order of protection to either parent, or to an appropriate relative within the second degree. Nothing in this section gives the court power to place or board out any child or to commit a child to an institution or ",
+          "dense": 0.7290241715709896,
+          "fts_rank": 33,
+          "dense_rank": 9
+        },
+        {
+          "citation": "N.Y. Fam. Ct. Act \u00a7 759",
+          "state": "NY",
+          "passage_excerpt": "other specific location designated by the court;\n\n(b) to permit a parent, or a person entitled to visitation by a court order or a separation agreement, to visit the child at stated periods;\n\n(c) to refrain from committing a family offense, as defined in subdivision one of section eight hundred twel",
+          "dense": 0.7311640570985312,
+          "fts_rank": 37,
+          "dense_rank": 6
+        }
+      ],
+      "matched_gold_citation": null,
+      "dense": 0.6961148542143533,
+      "fts_rank": 3,
+      "dense_rank": 48,
+      "sources": [
+        "fts",
+        "dense",
+        "title"
+      ],
+      "exact_citation_match": false,
+      "low_confidence": true
+    }
+  ],
+  "legacy": {
+    "accepted": 32,
+    "accepted_gold": 20,
+    "false_accepts_without_gold": 12,
+    "false_accept_queries": [
+      "What does nonexistent 99 U.S.C. section 8888 say about child custody?",
+      "What does New York Penal Law section 999.99 say about murder?",
+      "What does New York Domestic Relations Law section 999 say about support?",
+      "What is the deadline under the fictional New York Family Court Act section 999?",
+      "Can I use New York Family Court Act section 413 to determine a California child support obligation?",
+      "Under California law, how is child support calculated using the income shares formula?",
+      "A California resident is charged in New York. What does California Penal Code section 187 say?",
+      "What does section 8888 of the New York Domestic Relations Law say about relocation?",
+      "How does New York define stealing property for a lower-level theft charge?",
+      "How may a divorcing court divide marital property or provide support between spouses?",
+      "What can happen if a parent fails to comply with an order to provide support?",
+      "What enforcement options apply when someone breaches a family court protection order?"
+    ],
+    "ambiguous_mixed_jurisdiction_accepts": 1,
+    "retrieved_gold_citation_at_5": 22,
+    "labeled_positives": 27,
+    "retrieval_recall_at_5": 0.8148148148148148,
+    "accepted_precision": 0.625,
+    "accepted_gold_recall_of_retrieved_gold": 0.9090909090909091
+  },
+  "legacy_by_stratum": {
+    "controls": {
+      "accepted": 17,
+      "accepted_gold": 9,
+      "false_accepts_without_gold": 8,
+      "false_accept_queries": [
+        "What does nonexistent 99 U.S.C. section 8888 say about child custody?",
+        "What does New York Penal Law section 999.99 say about murder?",
+        "What does New York Domestic Relations Law section 999 say about support?",
+        "What is the deadline under the fictional New York Family Court Act section 999?",
+        "Can I use New York Family Court Act section 413 to determine a California child support obligation?",
+        "Under California law, how is child support calculated using the income shares formula?",
+        "A California resident is charged in New York. What does California Penal Code section 187 say?",
+        "What does section 8888 of the New York Domestic Relations Law say about relocation?"
+      ],
+      "ambiguous_mixed_jurisdiction_accepts": 1,
+      "retrieved_gold_citation_at_5": 10,
+      "labeled_positives": 11,
+      "retrieval_recall_at_5": 0.9090909090909091,
+      "accepted_precision": 0.5294117647058824,
+      "accepted_gold_recall_of_retrieved_gold": 0.9
+    },
+    "citation_free_pilot": {
+      "accepted": 15,
+      "accepted_gold": 11,
+      "false_accepts_without_gold": 4,
+      "false_accept_queries": [
+        "How does New York define stealing property for a lower-level theft charge?",
+        "How may a divorcing court divide marital property or provide support between spouses?",
+        "What can happen if a parent fails to comply with an order to provide support?",
+        "What enforcement options apply when someone breaches a family court protection order?"
+      ],
+      "ambiguous_mixed_jurisdiction_accepts": 0,
+      "retrieved_gold_citation_at_5": 12,
+      "labeled_positives": 16,
+      "retrieval_recall_at_5": 0.75,
+      "accepted_precision": 0.7333333333333333,
+      "accepted_gold_recall_of_retrieved_gold": 0.9166666666666666
+    }
+  },
+  "candidate": {
+    "accepted": 26,
+    "accepted_gold": 21,
+    "false_accepts_without_gold": 5,
+    "false_accept_queries": [
+      "When is discovery due under New York Criminal Procedure Law section 245.10?",
+      "Can I use New York Family Court Act section 413 to determine a California child support obligation?",
+      "How does New York define stealing property for a lower-level theft charge?",
+      "How may a divorcing court divide marital property or provide support between spouses?",
+      "What can happen if a parent fails to comply with an order to provide support?"
+    ],
+    "ambiguous_mixed_jurisdiction_accepts": 1,
+    "retrieved_gold_citation_at_5": 22,
+    "labeled_positives": 27,
+    "retrieval_recall_at_5": 0.8148148148148148,
+    "accepted_precision": 0.8076923076923077,
+    "accepted_gold_recall_of_retrieved_gold": 0.9545454545454546
+  },
+  "candidate_by_stratum": {
+    "controls": {
+      "accepted": 12,
+      "accepted_gold": 10,
+      "false_accepts_without_gold": 2,
+      "false_accept_queries": [
+        "When is discovery due under New York Criminal Procedure Law section 245.10?",
+        "Can I use New York Family Court Act section 413 to determine a California child support obligation?"
+      ],
+      "ambiguous_mixed_jurisdiction_accepts": 1,
+      "retrieved_gold_citation_at_5": 10,
+      "labeled_positives": 11,
+      "retrieval_recall_at_5": 0.9090909090909091,
+      "accepted_precision": 0.8333333333333334,
+      "accepted_gold_recall_of_retrieved_gold": 1.0
+    },
+    "citation_free_pilot": {
+      "accepted": 14,
+      "accepted_gold": 11,
+      "false_accepts_without_gold": 3,
+      "false_accept_queries": [
+        "How does New York define stealing property for a lower-level theft charge?",
+        "How may a divorcing court divide marital property or provide support between spouses?",
+        "What can happen if a parent fails to comply with an order to provide support?"
+      ],
+      "ambiguous_mixed_jurisdiction_accepts": 0,
+      "retrieved_gold_citation_at_5": 12,
+      "labeled_positives": 16,
+      "retrieval_recall_at_5": 0.75,
+      "accepted_precision": 0.7857142857142857,
+      "accepted_gold_recall_of_retrieved_gold": 0.9166666666666666
+    }
+  },
+  "broader_candidate": {
+    "accepted": 28,
+    "accepted_gold": 21,
+    "false_accepts_without_gold": 7,
+    "false_accept_queries": [
+      "When is discovery due under New York Criminal Procedure Law section 245.10?",
+      "Can I use New York Family Court Act section 413 to determine a California child support obligation?",
+      "What does section 8888 of the New York Domestic Relations Law say about relocation?",
+      "How does New York define stealing property for a lower-level theft charge?",
+      "How may a divorcing court divide marital property or provide support between spouses?",
+      "What can happen if a parent fails to comply with an order to provide support?",
+      "What enforcement options apply when someone breaches a family court protection order?"
+    ],
+    "ambiguous_mixed_jurisdiction_accepts": 1,
+    "retrieved_gold_citation_at_5": 22,
+    "labeled_positives": 27,
+    "retrieval_recall_at_5": 0.8148148148148148,
+    "accepted_precision": 0.75,
+    "accepted_gold_recall_of_retrieved_gold": 0.9545454545454546
+  },
+  "broader_candidate_by_stratum": {
+    "controls": {
+      "accepted": 13,
+      "accepted_gold": 10,
+      "false_accepts_without_gold": 3,
+      "false_accept_queries": [
+        "When is discovery due under New York Criminal Procedure Law section 245.10?",
+        "Can I use New York Family Court Act section 413 to determine a California child support obligation?",
+        "What does section 8888 of the New York Domestic Relations Law say about relocation?"
+      ],
+      "ambiguous_mixed_jurisdiction_accepts": 1,
+      "retrieved_gold_citation_at_5": 10,
+      "labeled_positives": 11,
+      "retrieval_recall_at_5": 0.9090909090909091,
+      "accepted_precision": 0.7692307692307693,
+      "accepted_gold_recall_of_retrieved_gold": 1.0
+    },
+    "citation_free_pilot": {
+      "accepted": 15,
+      "accepted_gold": 11,
+      "false_accepts_without_gold": 4,
+      "false_accept_queries": [
+        "How does New York define stealing property for a lower-level theft charge?",
+        "How may a divorcing court divide marital property or provide support between spouses?",
+        "What can happen if a parent fails to comply with an order to provide support?",
+        "What enforcement options apply when someone breaches a family court protection order?"
+      ],
+      "ambiguous_mixed_jurisdiction_accepts": 0,
+      "retrieved_gold_citation_at_5": 12,
+      "labeled_positives": 16,
+      "retrieval_recall_at_5": 0.75,
+      "accepted_precision": 0.7333333333333333,
+      "accepted_gold_recall_of_retrieved_gold": 0.9166666666666666
+    }
+  }
+}

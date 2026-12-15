@@ -1,0 +1,101 @@
+id	label	format	prompt
+001	Criminal Law	question	Police charged me with theft. Can my lawyer ask to exclude evidence from a warrantless search?
+002	Criminal Law	question	What could happen at the first court hearing after an arrest for drunk driving?
+003	Criminal Law	question	If the only eyewitness changes their story, how might that affect an assault prosecution?
+004	Criminal Law	question	My brother was offered a plea deal for burglary. What should he ask his defence lawyer before deciding?
+005	Criminal Law	question	Can someone request a review of a criminal sentence they think was calculated incorrectly?
+006	Criminal Law	short fragment	bail denied after missed court date
+007	Criminal Law	short fragment	shoplifting citation, first appearance tomorrow
+008	Criminal Law	short fragment	charged with damaging spouse's car; defence options
+009	Criminal Law	short fragment	probation violation hearing after failed drug test
+010	Criminal Law	short fragment	police lineup identification challenged
+011	Criminal Law	intake form	Client: teenager | Event: arrested for vandalism | Need: what a juvenile hearing involves
+012	Criminal Law	intake form	Incident: officers entered flat | Charge: possession | Concern: whether the seized items can be used
+013	Criminal Law	intake form	Role: prosecution witness | Received: subpoena | Need: what happens if I am unavailable
+014	Criminal Law	intake form	Client: defendant | Stage: jury trial | Issue: prosecution disclosed a new video the night before
+015	Criminal Law	intake form	Case: robbery conviction | New information: forensic report corrected | Ask: options for reopening case
+016	Criminal Law	message	Hey, I got a summons after a fight outside a bar. I'm trying to understand whether it means I'm actually charged.
+017	Criminal Law	message	Quick update: Dad finished his sentence years ago. He wants to know if the conviction can be sealed.
+018	Criminal Law	message	Hi counsel, my ex called the police about the missing laptop. I only need help with the resulting theft charge.
+019	Criminal Law	message	Please call me. The prosecutor dropped the main charge but kept the lesser one. What does the next hearing deal with?
+020	Criminal Law	message	Sorry for the late text. A detective wants to interview me about a crash. Am I allowed to have a lawyer there?
+021	Criminal Law	case note	File note: A suspect confessed after questioning. Counsel disputes whether the statement was voluntary.
+022	Criminal Law	case note	Transcript summary: The court imposed community supervision. A later filing alleges several violations of its conditions.
+023	Criminal Law	case note	Case synopsis: The state alleges a deliberate false statement under oath during an earlier civil dispute.
+024	Criminal Law	case note	Hearing digest: Police seized a phone incident to arrest. Defence challenges the later search of its contents.
+025	Criminal Law	case note	Appeal note: A family member testified at sentencing. The defendant challenges the sentence rather than the family relationship.
+026	Family Law	question	We are separating. How do we put our agreement about holidays with the children into a court order?
+027	Family Law	question	What information does a court usually consider when reviewing a request to change spousal support?
+028	Family Law	question	Can grandparents apply to spend time with a grandchild after the parents separate?
+029	Family Law	question	My former partner has moved to another city. Can we change the custody schedule to match the new distance?
+030	Family Law	question	What paperwork should a stepparent prepare before asking about adopting a child?
+031	Family Law	short fragment	parentage petition; name absent from birth certificate
+032	Family Law	short fragment	divorce property division of inherited savings
+033	Family Law	short fragment	shared custody, one parent wants an overseas move
+034	Family Law	short fragment	change child support after job loss
+035	Family Law	short fragment	recognition of an overseas divorce decree
+036	Family Law	intake form	Applicant: prospective guardian | Child's parents: unavailable | Goal: legal authority to make school decisions
+037	Family Law	intake form	Status: separated | Agreement: verbal | Dispute: who pays for extracurricular activities
+038	Family Law	intake form	Order: alternating weekends | Problem: exchanges conflict with school transport | Goal: modify schedule
+039	Family Law	intake form	Relationship: marriage | Issue: joint assets and debts | Request: prepare for divorce mediation
+040	Family Law	intake form	Record: parent has an old conviction | Current help sought: agree on school pickup times in a parenting plan
+041	Family Law	message	Hi, we both agree to divorce. Can we send the court one shared proposal about the house?
+042	Family Law	message	Thanks for replying. My sister is caring for her niece long-term and needs the right paperwork to enrol her in school.
+043	Family Law	message	Can you call when free? My former spouse is asking me to sign away monthly support.
+044	Family Law	message	Hi. We want to settle who gets the children on religious holidays without another contested hearing.
+045	Family Law	message	Just checking what form starts a request to establish legal parentage. We aren't arguing about anything else yet.
+046	Family Law	case note	Mediation note: Parents agree on joint decision making but disagree over the weekday residence schedule.
+047	Family Law	case note	File summary: A spouse disputes how retirement benefits were valued in the proposed division of marital assets.
+048	Family Law	case note	Hearing digest: The court reviews whether a nonparent caretaker should be appointed guardian for a minor.
+049	Family Law	case note	Application summary: A prospective adoptive family seeks clarification of the consent paperwork.
+050	Family Law	case note	Order excerpt: The current parenting plan requires notice before a move. One parent requests an exception.
+051	Both	question	My partner faces an assault charge involving our child. How might bail restrictions affect my request for emergency custody?
+052	Both	question	Can I change supervised visitation while a criminal case about taking the child out of the country is pending?
+053	Both	question	How could an ongoing domestic assault prosecution affect what evidence I can use in my divorce and custody hearing?
+054	Both	question	My former spouse was arrested for violating a criminal no-contact order. How do we handle custody exchanges while that case is open?
+055	Both	question	My teenager is charged with burglary and their other parent and I disagree over custody during the proceedings. Who can help with both decisions?
+056	Both	short fragment	pending child-abduction prosecution; parenting order enforcement
+057	Both	short fragment	assault bail conditions conflict with scheduled child handover
+058	Both	short fragment	criminal stalking charge plus emergency custody petition
+059	Both	short fragment	plea offer tied to no-contact terms; parenting plan already in effect
+060	Both	short fragment	child neglect prosecution and kinship guardianship applications
+061	Both	intake form	Adult: arrested after incident at home | Release condition: no contact with co-parent | Open issue: modify parenting exchanges
+062	Both	intake form	Son: juvenile criminal case | Conflict: existing custody agreement does not say who can make decisions about the defence
+063	Both	intake form	Complaint: criminal harassment | Family court: separation and temporary parenting schedule | Ask: coordinate the two hearings
+064	Both	intake form	Custody order: shared | Prosecution alleges: child taken across border | Request: defence referral and custody-order review
+065	Both	intake form	Sibling: criminal neglect charges | Grandparent: seeking guardianship | Concern: timing and effect of both hearings
+066	Both	message	Hi, the police arrested my ex after the pickup incident. I need to understand the criminal hearing and what I should do about next weekend's visit.
+067	Both	message	I received a bail paper and a parenting order that seem to conflict. Can someone explain how to handle both?
+068	Both	message	Update: the trial date was moved. Can we also revisit the custody timetable while my co-parent's assault case is unresolved?
+069	Both	message	Please connect me with help for my sister. She's being prosecuted over taking her son abroad, and she needs to respond to the other parent's custody filing.
+070	Both	message	My divorce mediation is next week, and a criminal no-contact condition covers my spouse. I need advice on both the mediation arrangements and the condition.
+071	Both	case note	Two proceedings: A criminal court considers release conditions following an assault charge, while family court considers whether visits should be supervised.
+072	Both	case note	Counsel note: The accused seeks bail, and the proposed residence would affect a pending dispute over the children's placement.
+073	Both	case note	File excerpt: A parent's harassment charge and the parties' disputed parenting plan both require review before scheduling joint exchanges.
+074	Both	case note	Hearing summary: The alleged breach of a criminal protection order occurred during parenting time. There is a separate motion to revise visitation.
+075	Both	case note	Joint intake note: The family case concerns a temporary guardianship. The related criminal proceeding concerns alleged neglect, and the family asks about both.
+076	None	question	How can I challenge a parking fee charged by a private garage under my monthly contract?
+077	None	question	What should I look for when negotiating a trademark licence for my small business?
+078	None	question	Can my landlord withhold the deposit because they say carpets are worn?
+079	None	question	Why does my sourdough loaf collapse after I score it?
+080	None	question	What does a non-compete clause mean in this employment offer?
+081	None	short fragment	wifi connected, DNS lookup fails
+082	None	short fragment	tax appeal on denied business expense
+083	None	short fragment	copyright licence for music in a podcast
+084	None	short fragment	make a family calendar with alternating weekend reminders
+085	None	short fragment	loss of baggage on connecting flight reimbursement
+086	None	intake form	Client: married homeowner | Dispute: contractor failed to finish kitchen | Need: recover the deposit
+087	None	intake form	Product: electric kettle | Defect: switch never worked | Request: warranty replacement
+088	None	intake form	Role: employee | Issue: missing overtime pay | Request: help preparing an employment grievance
+089	None	intake form	Environment: spreadsheet | Goal: count duplicate values by month
+090	None	intake form	Business: co-owned with sibling | Dispute: invoice for equipment | Need: commercial collections advice
+091	None	message	Hey, can you help me sort my family photos by date on Windows?
+092	None	message	Hi, the airline sent me a voucher instead of a refund. Can you draft a polite complaint?
+093	None	message	My brother borrowed my headphones and forgot where he put them. Can you suggest a friendly reminder text?
+094	None	message	Morning. I need help preparing slides about how criminal courts are portrayed in movies, with an emphasis on film techniques.
+095	None	message	Thanks for the update. Could you rewrite this note to my manager about taking Thursday off?
+096	None	case note	Contract note: A vendor missed a delivery deadline and the purchaser requests liquidated damages.
+097	None	case note	Administrative appeal: A regulator denied a restaurant permit because its inspection certificate was out of date.
+098	None	case note	Client record: A divorced tenant disputes a rent increase. The tenancy is the only issue referred.
+099	None	case note	Research brief: Summarize a study comparing parenting schedules and sleep habits without applying it to a legal dispute.
+100	None	case note	Incident log: A database job failed after a permissions change. Restore access and identify which scheduled jobs were skipped.

@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "upstream": "3a38cbe83f6ef556f3125fb0065fdc5a55d05792",
+    "revision": "85cc74ddae6109077ebe2853a9b3077fb6606a78",
+    "manifest_sha256": "3ae92dba73c9cfb26533aa88fd038ccc2ced00d7754bb39581fe330a16206dac",
+    "labels": [
+      "Criminal Law",
+      "Family Law",
+      "Both",
+      "None"
+    ],
+    "sampling_seed": 42,
+    "calibration_size": 50000
+  },
+  "training": {
+    "epochs": 4,
+    "micro_batch": 64,
+    "grad_accum": 1,
+    "encoder_lr": 2.5e-05,
+    "head_lr": 0.0005,
+    "min_lr": 1e-06,
+    "weight_decay": 0.05,
+    "grad_clip": 1.0,
+    "loss": "rlcd",
+    "rl_samples": 4,
+    "sigma_start": 0.2,
+    "sigma_end": 0.05,
+    "w_sph": 0.75,
+    "w_rps": 1.0,
+    "shuffle_options": [],
+    "option_layout": null,
+    "freeze_encoder": true,
+    "calib_max": 400,
+    "calib_frac": 0.1,
+    "calib_seed": 20260922,
+    "seed": 42,
+    "max_len": null,
+    "head_max_len": null,
+    "amp": null,
+    "gradient_checkpointing": null,
+    "log_every": 100,
+    "label_smoothing": 0.0,
+    "text_column": "text",
+    "label_column": "label",
+    "question_id": "label",
+    "instructions": null,
+    "eval_data": null,
+    "target_error": 0.1,
+    "min_abstain_n": 10
+  },
+  "lengths": [
+    512,
+    192
+  ],
+  "steps": 201684
+}

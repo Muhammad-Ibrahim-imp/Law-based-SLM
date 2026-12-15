@@ -1,0 +1,420 @@
+{
+  "status": "development_only_pending_review",
+  "as_of": "2026-12-03",
+  "drafts": 100,
+  "states": 50,
+  "domains": {
+    "criminal": 50,
+    "family": 50
+  },
+  "reviewed_states": 0,
+  "required_reviewed_states": 50,
+  "release_eligible": 0,
+  "answer_keys": 0,
+  "portals_opened_in_primary_source_browse": 33,
+  "issue_specific_authorities_verified": 0,
+  "scenario_drafts_sha256": "6feb174250fa8d57241e04ab745d52178089d2c03726cca8e063c80fa2cc6744",
+  "primary_source_scope": "Official code portals are research starting points only; no issue-specific legal rule has been verified or stated as an answer.",
+  "coverage_by_state": [
+    {
+      "state": "Alabama",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Alaska",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Arizona",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Arkansas",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "California",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Colorado",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Connecticut",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Delaware",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Florida",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Georgia",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Hawaii",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Idaho",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Illinois",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Indiana",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Iowa",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Kansas",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Kentucky",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Louisiana",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Maine",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Maryland",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Massachusetts",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Michigan",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Minnesota",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Mississippi",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Missouri",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Montana",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Nebraska",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Nevada",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "New Hampshire",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "New Jersey",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "New Mexico",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "New York",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "North Carolina",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "North Dakota",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Ohio",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Oklahoma",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Oregon",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Pennsylvania",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Rhode Island",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "South Carolina",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "South Dakota",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Tennessee",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Texas",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Utah",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Vermont",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Virginia",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Washington",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "West Virginia",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    },
+    {
+      "state": "Wisconsin",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "portal_not_retrieved"
+    },
+    {
+      "state": "Wyoming",
+      "criminal": "pending",
+      "family": "pending",
+      "missing_jurisdiction_prompts": 2,
+      "clarification_prompts": 2,
+      "portal_status": "official_portal_opened"
+    }
+  ]
+}

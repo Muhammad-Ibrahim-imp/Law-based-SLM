@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:38:48.939181+00:00",
+  "generated_at": "2026-12-07T12:03:59.519286+00:00",
   "states": [
     {
       "state": "AL",
@@ -1379,10 +1379,10 @@
     {
       "state": "NY",
       "layer": "rules",
-      "chunk_count": 105,
+      "chunk_count": 110,
       "complete_percent": 0,
       "completion_basis": "No layer inventory and evaluation/leakage criteria are unmet; data presence alone is not readiness",
-      "last_updated": "2026-12-05T11:22:46Z",
+      "last_updated": "2026-12-06T06:35:02.833232+00:00",
       "known_gaps": [
         "Partial source set only; layer inventory and readiness evaluation are pending",
         "Part 200 has 29 eligible sections in the corpus. Its current official page has no headings for 200.17-200.19; 200.25 is quarantined because the page gives an unresolved `1..20` citation; reserved entries are inventory only. Part 205 has 76 operative section rows from an 88-heading capture; 10 headings are reserved and 2 repealed. Part 202 remains uncollected.",
@@ -1393,23 +1393,23 @@
     {
       "state": "NY",
       "layer": "opinions",
-      "chunk_count": 0,
+      "chunk_count": 8,
       "complete_percent": 0,
       "completion_basis": "No layer inventory and evaluation/leakage criteria are unmet; data presence alone is not readiness",
-      "last_updated": null,
+      "last_updated": "2026-12-07T12:03:58.820335+00:00",
       "known_gaps": [
-        "No collected, validated chunks"
+        "Partial source set only; layer inventory and readiness evaluation are pending"
       ]
     },
     {
       "state": "NY",
       "layer": "guides",
-      "chunk_count": 0,
+      "chunk_count": 13,
       "complete_percent": 0,
       "completion_basis": "No layer inventory and evaluation/leakage criteria are unmet; data presence alone is not readiness",
-      "last_updated": null,
+      "last_updated": "2026-12-06T06:35:02.141826+00:00",
       "known_gaps": [
-        "No collected, validated chunks"
+        "Partial source set only; layer inventory and readiness evaluation are pending"
       ]
     },
     {
@@ -2207,10 +2207,10 @@
     {
       "state": "federal",
       "layer": "statutes",
-      "chunk_count": 1411,
+      "chunk_count": 1436,
       "complete_percent": 0,
       "completion_basis": "No layer inventory and evaluation/leakage criteria are unmet; data presence alone is not readiness",
-      "last_updated": "2026-12-05T04:00:02.923451+00:00",
+      "last_updated": "2026-12-06T06:03:46.083002+00:00",
       "known_gaps": [
         "Partial source set only; layer inventory and readiness evaluation are pending",
         "U.S. Code coverage is selective: Title 18 release point 119-149 plus only 14 targeted family-law sections (28 U.S.C. \u00a7\u00a7 1738A\u20131738B; 42 U.S.C. \u00a7 654; 22 U.S.C. \u00a7\u00a7 9001\u20139011); other Titles and provisions are not represented",
@@ -2232,12 +2232,12 @@
     {
       "state": "federal",
       "layer": "opinions",
-      "chunk_count": 0,
+      "chunk_count": 2,
       "complete_percent": 0,
       "completion_basis": "No layer inventory and evaluation/leakage criteria are unmet; data presence alone is not readiness",
-      "last_updated": null,
+      "last_updated": "2026-12-06T06:05:50.315507+00:00",
       "known_gaps": [
-        "No collected, validated chunks"
+        "Partial source set only; layer inventory and readiness evaluation are pending"
       ]
     },
     {

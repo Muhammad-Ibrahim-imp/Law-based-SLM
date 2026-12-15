@@ -1,0 +1,490 @@
+Justice Kagan delivered the opinion of the Court. 
+Plea agreements between a criminal defendant and the 
+Government often include an appeal waiver—a promise by 
+the defendant not to appeal his conviction or eventual sen-
+tence. In this case, we address a dispute about when such 
+a promise is unenforceable in the sentencing context. We 
+principally hold that an agreement not to appeal a sentence 
+is unenforceable when it would result in a miscarriage of 
+justice—meaning, when it would leave in place the kind of 
+egregious error that would bring the judicial system into 
+disrepute. 
+*Briefs of amici curiae urging reversal were fled for the Cato Institute 
+et al. by Matthew P. Cavedon, Daniel Greenberg, John W. Whitehead, 
+Cecillia D. Wang, Yasmin Cader, Brandon Buskey, and Savannah 
+Kumar; for the National Association of Criminal Defense Lawyers by Jus-
+tin D. Weitz, Stephanie Schuster, Matthew D. O'Keefe, and Barbara E. 
+Bergman; and for the National Association of Federal Defenders by Jo-
+Ann Tamila Sagar. Kyle Therrian and Nicole DeBorde Hochglaube fled 
+a brief for the Texas Criminal Defense Lawyers Association as amicus 
+curiae urging vacatur and remand. Lucian E. Dervan fled a brief for the Plea Bargaining Institute as ami-
+cus curiae. Page Proof Pending Publication
+718 HUNTER v. UNITED STATES 
+Opinion of the Court 
+I 
+Petitioner Munson Hunter III entered into a written plea 
+agreement with the Government after he was charged with 
+ten counts of bank and wire fraud for a years-long scheme 
+costing various fnancial institutions about half a million dol-
+lars. Under the agreement, Hunter pleaded guilty to one 
+count of aiding and abetting wire fraud. In exchange, the 
+Government agreed to dismiss the other nine charges and to 
+refrain from prosecuting Hunter in the future for the conduct 
+they described. 
+The agreement also included an appeal waiver, applying to 
+both Hunter's conviction and his still-to-be-decided sentence. 
+Under that provision, Hunter “knowingly and voluntarily 
+waive[d] the right to appeal” his conviction and sentence, 
+except that he did “not waive the right to raise a claim of 
+ineffective assistance of counsel.” App. to Pet. for Cert. 6a. 
+And with specifc reference to his sentence, Hunter acknowl-
+edged his “aware[ness]” of certain facts: that the sentence 
+had “not yet been determined” by the District Court; that 
+the Government had made no “promise or representation” 
+about that sentence; and that the “sentence to be imposed 
+[was] within the sole discretion of the sentencing judge.” 
+Id., at 7a, 8a, 10a. The plea agreement further specifed 
+what would happen if Hunter nonetheless appealed: The 
+Government would “assert its rights under this agreement 
+and seek specifc performance” of Hunter's appeal waiver. 
+Id., at 7a. Finally, the agreement provided that “[a]ny modi-
+fcation” of its terms—including of the appeal waiver—“must 
+be in writing and signed by all parties.” Id., at 15a. 
+After the agreement was reached, the District Court held 
+a hearing to decide whether to accept Hunter's plea. To en-
+sure that Hunter fully grasped the consequences of the 
+agreement, the court went over each of its terms. Upon 
+reaching the appeal waiver, the court read it aloud, explained 
+what it meant—among other things, that “[b]asically you're 
+agreeing to whatever sentence I impose”—and asked Hunter 
+Page Proof Pending Publication
+Page Proof Pending Publication
+Cite as: 608 U. S. 713 (2026) 719 
+Opinion of the Court 
+whether he understood. App. 11. When Hunter replied 
+“Yes” to that and similar questions, the court deemed the 
+plea “knowing and voluntary,” adjudged Hunter guilty of 
+aiding and abetting wire fraud, and scheduled a sentencing 
+hearing. Id., at 11, 14–15; see id., at 11–15. 
+At that hearing, much of the discussion focused on a condi-
+tion of supervised release that the Probation Offce recom-
+mended go into effect once Hunter completed his prison sen-
+tence. According to the Offce's presentence report, Hunter 
+“suffers from symptoms of anxiety and depression” and “has 
+refused medication to treat his symptoms.” Presentence 
+Report in No. 23–cr–85 (SD Tex.), ECF Doc. 125, p. 19. The 
+report thus proposed that, while on supervised release, 
+Hunter be required to “participate in a mental-health treat-
+ment program” and to “take all mental-health medications 
+that are prescribed by [his] treating physician.” Id., at 24. 
+Hunter objected to the mandatory-medication part of that 
+condition, saying that he should not “be forced to medicate.” 
+App. to Pet. for Cert. 24a. The judge responded that if “the 
+treatment provider prescribes drugs, you should take them,” 
+while also telling Hunter that he could “address” any future 
+dispute about medication “to the probation offcer” or, if 
+needed, “to me.” Ibid. 
+The District Court later imposed its sentence and made 
+closing remarks, including a fairly inexplicable one at issue 
+here. Under the sentence, Hunter would have to serve 51 
+months in prison, followed by three years of supervised re-
+lease. The release conditions would include the medication 
+requirement to which Hunter had objected. After specify-
+ing those terms, the court granted the Government's motion 
+to dismiss the remaining counts in the indictment, confrmed 
+with Hunter's lawyer that the Government had complied 
+with the plea agreement, and fnally addressed Hunter. The 
+court said: “All right. You have a right to appeal. If you 
+wish to appeal, [your trial counsel] will continue to represent 
+you.” Id., at 36a. Then turning back to the lawyers, the 
+720 HUNTER v. UNITED STATES 
+Opinion of the Court 
+court asked whether either “wish[ed] to say anything else.” 
+Ibid. Hunter's lawyer answered: “Nothing from the de-
+fense.” The prosecutor replied: “Your Honor, I believe— 
+well, no. I—no.” Ibid. And the hearing adjourned. 
+Hunter promptly appealed, challenging the mandatory-
+medication condition. That condition, he argued, “in-
+fringe[d] on [his] fundamental due process liberty interest in 
+being free of unwanted mental health medication.” Brief 
+for Appellant in No. 24–20211 (CA5), p. 9. The Government 
+sought dismissal, citing the appeal waiver in Hunter's plea 
+agreement. Hunter acknowledged that he had knowingly 
+and voluntarily signed on to that provision, but urged two 
+reasons for still permitting the appeal to proceed. Most 
+broadly, he contended that an appeal waiver is unenforceable 
+when the disputed aspect of a sentence “violates a fundamen-
+tal constitutional right.” Ibid. In the alternative, he as-
+serted that the District Court's representation at sentencing 
+that he had a right to appeal, along with the prosecutor's 
+failure to object, voided the appeal waiver he had made. 
+See id., at 8–9. 
+The Court of Appeals for the Fifth Circuit dismissed Hunt-
+er's appeal based on the waiver provision. The court frst 
+concluded that the District Court's misstatement at sen-
+tencing “did not impact the validity of the appeal waiver.” 
+2024 WL 5003582, *1 (Dec. 6, 2024) (per curiam). And 
+such a waiver, the court next held, controls even if the 
+District Court imposed an “unconstitutional sentence.” 
+Ibid. (citing United States v. Barnes, 953 F. 3d 383, 389 
+(CA5 2020)). Under Circuit precedent, the “general rule” 
+that appeal waivers are enforceable has “only two excep-
+tions”: when the waiver itself was “tainted by ineffective 
+assistance of counsel” and when the challenged sentence 
+“exceed[ed] the statutory maximum.” Id., at 388–389; 
+United States v. White, 307 F. 3d 336, 339 (CA5 2002). Be-
+cause neither exception applied, Hunter's appeal could not 
+go forward. 
+Page Proof Pending Publication
+Cite as: 608 U. S. 713 (2026) 721 
+Opinion of the Court 
+We granted certiorari, 607 U. S. 961 (2025), because the 
+Courts of Appeals have differed on when appeal waivers are 
+unenforceable in the sentencing context. Most have held 
+that a waiver cannot be enforced if doing so would result in 
+a miscarriage of justice.1 The Fifth Circuit and a few others 
+have declined that route, instead specifying just a few dis-
+crete circumstances in which an appeal can occur despite a 
+waiver.2 Today, we adopt the “miscarriage of justice” ap-
+proach, and accordingly remand this case to the Fifth Circuit 
+to consider whether, under that standard, Hunter's appeal 
+should still be dismissed. 
+II 
+Before getting to that issue, though, we pause to address 
+the more case-specifc argument Hunter makes for allowing 
+him to appeal: that at his sentencing hearing, the District 
+Court said he could, and the Government did not object. If 
+that alone were enough to negate a knowing and voluntary 
+appeal waiver, Hunter could bring his appeal regardless of 
+our resolution of the just-described Circuit split. But it is 
+not enough: Contrary to Hunter's arguments, the court's re-
+mark did not modify the plea agreement, nor did the Govern-
+ment's failure to object give up its ability to later enforce the 
+agreement's terms. 
+First, the court's statement about appeal rights could not 
+have “orally modifed the plea agreement” between Hunter 
+1 See United States v. Boudreau, 58 F. 4th 26, 33 (CA1 2023); United 
+States v. Khattak, 273 F. 3d 557, 562 (CA3 2001); United States v. Smith, 
+134 F. 4th 248, 261 (CA4 2025); United States v. Andis, 333 F. 3d 886, 891– 
+892 (CA8 2003); United States v. Wells, 29 F. 4th 580, 583 (CA9 2022); 
+United States v. Holzer, 32 F. 4th 875, 886 (CA10 2022); United States v. 
+Guillen, 561 F. 3d 527, 531–532 (CADC 2009); see also United States v. 
+Riggi, 649 F. 3d 143, 148 (CA2 2011) (adopting a differently framed but 
+substantively similar exception). 
+2 See United States v. Barnes, 953 F. 3d 383, 388–389 (CA5 2020); Portis 
+v. United States, 33 F. 4th 331, 339 (CA6 2022); United States v. Nulf, 978 
+F. 3d 504, 507 (CA7 2020); King v. United States, 41 F. 4th 1363, 1368, n. 3 
+(CA11 2022). 
+Page Proof Pending Publication
+722 HUNTER v. UNITED STATES 
+Opinion of the Court 
+and the Government. Brief for Hunter 12. That agree-
+ment, as earlier noted, was specifc about how modifcations 
+could occur: only if “in writing and signed by all parties.” 
+App. to Pet. for Cert. 15a; see supra, at 718. And even as-
+suming away that provision, nothing that happened in the 
+sentencing hearing shows the mutual agreement between 
+parties needed to accomplish a modifcation. See Hawkins 
+v. United States, 96 U. S. 689, 696 (1877) (“Mutual consent is 
+required to modify” an agreement). There was neither an 
+offer nor an acceptance by those parties, and so no conceiv-
+able meeting of the minds. It seems unlikely that, as 
+Hunter urges, the court's statement was meant to produce a 
+modifcation, see Brief for Hunter 42; far more likely, given 
+that the court did not refer to the parties' bargain, that its 
+statement was merely a momentary mistake. But whatever 
+the court's intent, its statement about appeal rights could 
+not change Hunter and the Government's agreement. For 
+that purpose, it is the parties' intent that matters, and their 
+non-response response to the judge's representation falls far 
+short of showing that they agreed to alter a conficting term. 
+Second, the Government did not forever “relinquish[ ] its 
+appeal-waiver argument” by failing to correct the court's 
+misstatement. Id., at 12. The prosecutor's swallowed re-
+tort at the hearing (“Your Honor, I believe—well, no. I— 
+no”) neither waived nor forfeited, as Hunter claims, the right 
+to seek future enforcement of Hunter's agreement not to ap-
+peal. See ibid. Under ordinary litigation principles, a 
+waiver of a right requires some affrmative signal of “aban-
+donment.” United States v. Olano, 507 U. S. 725, 733 (1993). 
+Staying silent—as here, not picking a fght—does not qualify. 
+By contrast, forfeiture generally does happen through si-
+lence, because it “is the failure to make the timely assertion 
+of a right.” Ibid. But the proper time for the Government 
+to assert its right to enforce an appeal waiver is not at a 
+sentencing hearing. Rather, it is after a defendant has fled 
+a notice of appeal. It is only then that the Government can 
+Page Proof Pending Publication
+Page Proof Pending Publication
+Cite as: 608 U. S. 713 (2026) 723 
+Opinion of the Court 
+assess whether the appeal violates the agreement's terms 
+and, even if so, whether to turn a blind eye. See Garza v. 
+Idaho, 586 U. S. 232, 238–239 (2019). So here, the Govern-
+ment's nonobjection during the sentencing proceeding was 
+not a “failure to make the timely assertion” of its enforce-
+ment right. Olano, 507 U. S., at 733 (emphasis added). 
+That assertion—or its absence—would happen only later on. 
+Our decision that Hunter's appeal waiver remains valid 
+matches one we reached in a nearly mirror-image case. In 
+Class v. United States, 583 U. S. 174 (2018), the defendant's 
+plea agreement did not include an appeal waiver, but during 
+the plea colloquy the District Court mistakenly stated that 
+the defendant was “giving up [his] right to appeal [his] con-
+viction.” Id., at 185 (alterations in original). The defend-
+ant agreed to the court's representation. When he later 
+fled a notice of appeal, the Government argued that he had 
+relinquished his appeal right in that courtroom exchange. 
+We rejected that view, holding that the defendant's “acquies-
+cence neither expressly nor implicitly waived his right to ap-
+peal.” Ibid. Similarly in this case, any acquiescence that 
+the Government's silence conveyed “neither expressly nor 
+implicitly” gave up its right under the plea agreement. It 
+is just that here the relevant right is not to appeal, but in-
+stead to enforce the appeal waiver. 
+III 
+The question then becomes whether that right to enforce 
+has limits (beyond any stated in the agreement itself) and, 
+if so, what they are. It is common ground that an appeal 
+waiver, like the rest of a plea agreement, must be knowing 
+and voluntary to be valid and thus to be enforceable. See 
+Brady v. United States, 397 U. S. 742, 748 (1970).3 Related 
+3 We do not otherwise address in this opinion the circumstances in which 
+an appeal waiver might be invalidly obtained, as through fraud or coercion. 
+We instead discuss only when a validly obtained waiver may become 
+unenforceable. 
+724 HUNTER v. UNITED STATES 
+Opinion of the Court 
+to that settled rule is another: An appeal waiver, again like 
+the rest of the agreement, is not knowing and voluntary if it 
+was the product of ineffective assistance of counsel. See 
+Hill v. Lockhart, 474 U. S. 52, 56 (1985) (“[T]he voluntariness 
+of [a] plea depends on whether counsel's advice was within 
+the range of competence demanded of attorneys in criminal 
+cases”). So an appeal waiver tainted by ineffective assist-
+ance is not enforceable.4 Putting that to the side, the Fifth 
+Circuit, as noted above, holds appeal waivers unenforceable 
+in only one circumstance: when the sentence sought to be 
+appealed exceeds the statutory maximum. See supra, at 
+720. The Government here espouses yet a stricter view, 
+maintaining that knowing and voluntary appeal waivers are 
+always enforceable. See Brief for United States 10, 12, 30– 
+31; Tr. of Oral Arg. 63–64. But as Hunter notes, most courts 
+of appeals have instead taken a less stringent approach, de-
+clining to enforce appeal waivers when doing so would 
+produce a “miscarriage of justice.” See Brief for Hunter 34– 
+37; supra, at 721, and n. 1. Which position is right? 
+The answer stems from the special, and indeed pivotal, 
+role of the judiciary in approving and implementing appeal 
+waivers. Such a provision, of course, is part of the bargain 
+struck by a defendant and prosecutor, without judicial 
+involvement. See Fed. Rule Crim. Proc. 11(c)(1). But the 
+district court must accept the plea agreement, including any 
+4 Every Circuit, including the Fifth, has recognized as much. See 
+United States v. Ortiz-Vega, 860 F. 3d 20, 28 (CA1 2017); United States v. 
+Lloyd, 901 F. 3d 111, 124 (CA2 2018); United States v. Fazio, 795 F. 3d 
+421, 426 (CA3 2015); Smith, 134 F. 4th, at 261; Barnes, 953 F. 3d, at 388– 
+389; United States v. Toth, 668 F. 3d 374, 377–378 (CA6 2012); Nulf, 978 
+F. 3d, at 506–507; Andis, 333 F. 3d, at 890–891; United States v. Silveira, 
+997 F. 3d 911, 913 (CA9 2021); Holzer, 32 F. 4th, at 886; United States v. 
+Puentes-Hurtado, 794 F. 3d 1278, 1284 (CA11 2015); Guillen, 561 F. 3d, 
+at 530–531. And in any event, the Government appears to include an 
+ineffective-assistance exception in all plea agreements it makes, as it did 
+in Hunter's. See U. S. Dept. of Justice, Manual § 9–16.330 (Jan. 2020); 
+supra, at 718. 
+Page Proof Pending Publication
+Cite as: 608 U. S. 713 (2026) 725 
+Opinion of the Court 
+appeal waiver, before it can go into effect. See Rule 
+11(c)(3)(A) (“[T]he court may accept the agreement, reject it, 
+or defer a decision”). And that decision is one given over to 
+“sound judicial discretion.” Santobello v. New York, 404 
+U. S. 257, 262 (1971); see Advisory Committee's Notes on 
+1974 Amendment to Fed. Rule Crim. Proc. 11, 18 U. S. C. 
+App., p. 53 (“[T]he acceptance or rejection of a plea agree-
+ment” is “left to the discretion of the individual trial judge”). 
+If thus approved, an appeal waiver next falls into the lap of 
+a court of appeals, which has exclusive control over its opera-
+tion. Nothing, after all, literally prevents a defendant who 
+has signed such a waiver from fling an appeal: The court's 
+docket is as open to him as to any other unhappy litigant. 
+So the real-world effect of a waiver provision turns, and 
+turns only, on whether the appeals court decides to enforce 
+it. And the consequence of that decision has everything to 
+do with courts and the judgments they render. If enforced, 
+the appeal waiver will, by eliminating judicial review, cement 
+into place a district court's sentence, whether or not lawful. 
+From start to fnish, then, courts are in the middle of, and 
+partly responsible for, appeal waivers and their results. 
+Because that is so, the standard for enforcing appeal waiv-
+ers implicates the interests not only of the agreement's par-
+ties, but also of the judiciary. If a court always carries out 
+those waivers—no matter the kind or degree of error taint-
+ing a sentence—the judicial system's integrity may come into 
+question. This Court has explained the point when address-
+ing waivers of other rights held by criminal defendants. In 
+Wheat v. United States, 486 U. S. 153 (1988), for example, we 
+held that a defendant's waiver of a lawyer's confict of inter-
+est did not necessarily “cure[ ] [the] problem[ ]” because he 
+was not the only one with a stake: The “[f]ederal courts,” we 
+reasoned, have an “independent” “institutional interest” in 
+ensuring that legal proceedings “appear fair to all who ob-
+serve them.” Id., at 160. So too, in United States v. Mezza-
+natto, 513 U. S. 196 (1995), we recognized that some eviden-
+Page Proof Pending Publication
+726 HUNTER v. UNITED STATES 
+Opinion of the Court 
+tiary rules may be “so fundamental” to a trial's legitimacy 
+that they could not be waived “without irreparably discredit-
+ing the federal courts.” Id., at 204 (alteration omitted). To 
+show the idea's obviousness, we borrowed from a court of 
+appeals' opinion: “[I]f the parties stipulated to trial by 12 
+orangutans[,] the defendant's conviction would be invalid 
+notwithstanding his consent, because some minimum of civi-
+lized procedure is required by community feeling regardless 
+of what the defendant wants.” Ibid. (quoting United States 
+v. Josefk, 753 F. 2d 585, 588 (CA7 1985) (Posner, J.)). But 
+more prosaic examples are not hard to come by: “We have 
+repeatedly stressed the importance” of “the interest of the 
+Judiciary and the public in correcting grossly prejudicial er-
+rors of law that undermine confdence in our legal system.” 
+Greenlaw v. United States, 554 U. S. 237, 262 (2008) (Alito, 
+J., dissenting) (citing cases). And that interest, for the rea-
+sons just given, may be in play when a court is called on 
+to enforce an appeal waiver. Whatever the parties have 
+agreed to, the court's own responsibility is apparent, and 
+so automatic enforcement may “risk[ ] institutional harm.” 
+Mezzanatto, 513 U. S., at 205. 
+For that reason, neither the Government's nor the Fifth 
+Circuit's proposed rule can be the right one. The Govern-
+ment's maximalist position frst runs into the scenario that 
+even the Fifth Circuit will not tolerate: when a judge im-
+poses on a defendant who has signed an appeal waiver a sen-
+tence beyond what the relevant statute allows. See United 
+States v. Kim, 988 F. 3d 803, 810, n. 1 (CA5 2021) (declining 
+to enforce an appeal waiver in such a case because of “the 
+legal truism that a court must not impose a sentence” that is 
+“unauthorized by law”). Suppose, for example, that a judge 
+sentences a misdemeanant to life in prison, when the applica-
+ble law caps a prison term at one year. If an appellate court 
+had to dismiss the resulting appeal, it would call into doubt 
+the judicial system's very attachment to law. But so too 
+would a dismissal in certain other situations, which fall out-
+Page Proof Pending Publication
+Cite as: 608 U. S. 713 (2026) 727 
+Opinion of the Court 
+side both the Government's and the Fifth Circuit's rules. 
+Consider some examples offered at oral argument in this 
+case. If, say, the sentencing judge was biased against indi-
+viduals of one race or religion, and unconstitutionally consid-
+ered that factor in imposing a sentence. See Tr. of Oral Arg. 
+64. Or if the judge (as in an actual case) imposed as a condi-
+tion of supervised release that the defendant not become 
+pregnant. See id., at 77; People v. Zaring, 8 Cal. App. 4th 
+362, 373–375 (1992). Or if the judge, to use a variation on 
+Mezzanatto's absurdity, “let an orangutan pick a sentence 
+out of a hat.” Tr. of Oral Arg. 66; see supra, at 726. Those 
+sentences would likewise impugn the judiciary's integrity if 
+an appeal waiver compelled them to stand. However cer-
+tain the parties' agreement, the courts are too enmeshed in 
+its approval and implementation to escape responsibility for 
+such results. 
+We thus approve the majority view among the courts of 
+appeals that an appeal waiver is unenforceable when it would 
+result in a miscarriage of justice. That rule, properly under-
+stood and applied, sets a high bar: The waiver may be set 
+aside only if the sentence is marred by the kind of egregious 
+error that would bring the judicial system into disrepute. 
+The error must be obvious—not one a judge could reasonably 
+make. And it must be of the type that would undermine 
+public confdence in the judiciary. Sentencing is a complex 
+affair in our criminal justice system, involving for example 
+the detailed calculation of a Sentencing Guidelines range and 
+the mandatory consideration of multiple sentencing factors. 
+In that endeavor, it is unfortunate but inevitable that mis-
+takes will occur. Such standard-fare errors in misapplying 
+sentencing law cannot cancel an appeal waiver. Were they 
+to do so, the utility of waivers in plea negotiations could 
+plummet: such a provision would have less value to the Gov-
+ernment, and so might induce fewer concessions to a defend-
+ant. And still more to our point, that kind of standard error 
+is not likely to discredit the judiciary's commitment to law. 
+Page Proof Pending Publication
+728 HUNTER v. UNITED STATES 
+Opinion of the Court 
+But some faults in sentencing can. So a high bar is not 
+the same as an insurmountable one. The point of the 
+miscarriage-of-justice limit, as many appellate courts have 
+properly applied it, is to offer a safety valve for extreme 
+cases—a way out of a waiver when the justice system's basic 
+integrity is at stake. 
+The nature of the miscarriage-of-justice limit precludes 
+any attempt to list all the situations in which it will over-
+come an appeal waiver. Extreme cases, after all, are hard 
+to anticipate before they happen. But a few examples of 
+the kinds of errors we mean—the kind that would bring the 
+judiciary into disrepute—may provide guidance to lower 
+courts. First, a defendant may appeal a sentence exceeding 
+what the relevant statute allows—most commonly, a term of 
+years above the maximum prescribed. See, e. g., Kim, 988 
+F. 3d, at 810–811, and n. 1; supra, at 726. Second, a defend-
+ant may appeal a sentence that is infected with a blatant 
+constitutional error, such as when a judge takes account of a 
+constitutionally impermissible factor (like race) or imposes a 
+constitutionally infrm condition of supervised release (like 
+barring a defendant from becoming pregnant). See, e. g., 
+United States v. Elliott, 264 F. 3d 1171, 1173 (CA10 2001); 
+supra, at 727. And third, a defendant may appeal if his sen-
+tence was imposed without “some minimum of civilized pro-
+cedure” as in, yes, the “twelve orangutans” case—or less ex-
+travagantly, one in which the judge refused to hold a hearing 
+consonant with basic principles of law. United States v. Ad-
+kins, 743 F. 3d 176, 192–193 (CA7 2014); see United States v. 
+Behrens, 375 U. S. 162, 165–166 (1963). These examples are 
+just examples, not intended to be exclusive, but they serve 
+to illustrate the high bar a defendant must surmount to over-
+come an appeal waiver. 
+Contrary to the Government's assertion, we doubt that 
+such a confned exception to the rule of enforcement will 
+“open the foodgates” to “waived appeals.” Tr. of Oral Arg. 
+60, 87; see id., at 62. As earlier noted, many Circuits al-
+Page Proof Pending Publication
+Cite as: 608 U. S. 713 (2026) 729 
+Opinion of the Court 
+ready place a miscarriage-of-justice limit on appeal waivers. 
+See supra, at 721, n. 1. The Government has offered no evi-
+dence that those courts are awash with appeals, much less 
+ones demanding serious litigation. Nor is that dearth of 
+support surprising. The Circuits using the miscarriage-of-
+justice approach have mainly understood it to erect a sub-
+stantial barrier, just as we require today. See, e. g., United 
+States v. Santiago, 769 F. 3d 1, 8 (CA1 2014) (The “exception 
+is meant only for egregious cases and is to be applied spar-
+ingly”); United States v. Andis, 333 F. 3d 886, 891 (CA8 2003) 
+(The exception is “a narrow one” because appeal waivers 
+“should not be easily voided”). Such a hard-to-meet standard 
+presumably deters many appeals. And those still fled can 
+often be quickly dismissed because the errors asserted are 
+uncertain or ordinary. Thankfully, the kinds of sentences 
+that raise miscarriage-of-justice concerns, as we have de-
+scribed them, are rare in our justice system. The possibility 
+of correction helps keep them so, and thus safeguards that 
+system's integrity, without imposing excessive burdens on 
+either the appeals courts or the Government. 
+Hunter and the Government here dispute whether, under 
+the right legal standard, his appeal can go forward. Recall 
+that Hunter wants to challenge the District Court's require-
+ment that, while on supervised release, he “take all mental-
+health medications” that his physician prescribes. See 
+supra, at 719. In Hunter's view, “[t]he right to be free from 
+coerced medical treatment is fundamental,” and the District 
+Court infringed on it without suffcient basis. Brief for 
+Hunter 28; see Reply Brief 17–18 (citing 18 U. S. C. 
+§ 3583(d)(2)). In the Government's opposing view, a sentenc-
+ing court may demand that a defendant take medication 
+when he has suffered from mental-health problems, as the 
+presentence report found Hunter had done. Brief for 
+United States 37 (citing § 3563(b)(9)). 
+In keeping with our usual practice, we decline to decide in 
+the frst instance how that dispute should come out under 
+Page Proof Pending Publication

@@ -1,0 +1,49 @@
+{
+  "model": "convaiinnovations/laya",
+  "revision": "85cc74ddae6109077ebe2853a9b3077fb6606a78",
+  "split": "validation",
+  "complete_split": true,
+  "rows": 691498,
+  "loss": 8.496583667648258,
+  "loss_name": "mean four-class cross-entropy",
+  "readout": "legal_head",
+  "accuracy": 0.8090580160752453,
+  "labels": [
+    "Criminal Law",
+    "Family Law",
+    "Both",
+    "None"
+  ],
+  "confusion_matrix_true_by_predicted": [
+    [
+      123100,
+      2150,
+      33363,
+      9362
+    ],
+    [
+      90,
+      156152,
+      9785,
+      2273
+    ],
+    [
+      1975,
+      58108,
+      121015,
+      663
+    ],
+    [
+      1634,
+      11128,
+      1505,
+      159195
+    ]
+  ],
+  "temperature": 1.0,
+  "max_len": 512,
+  "truncated_rows": 0,
+  "dropped_state_tokens": 0,
+  "seconds": 2357.575302045001,
+  "execution_seconds": 13959.036100174
+}

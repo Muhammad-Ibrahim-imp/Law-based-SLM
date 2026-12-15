@@ -1,0 +1,2176 @@
+{
+  "method": "RRF over each input's complete returned top five; reciprocal rank 1/(60+rank); citation-key deduplication; final top five",
+  "not_searchservice_score": true,
+  "legacy_snapshot": "legal_semantic-nomic-embed-text-0a109f422b47-longtext-800w-mean-l2-v1-d481288fa578",
+  "fts_method": "standalone SQLite FTS5; OR terms; BM25 weights citation=4, heading=2, body=1",
+  "as_of": "2026-12-08",
+  "gold_sha256": "a10c3ccce18b85c900a6d69388e61adeb8e1763b425dc761f277e2dd2b590b91",
+  "legacy_sha256": "74df72abd861b9edd50f19525f54489c0081c3078789e5c3327f80bda792574c",
+  "fts_report_sha256": "43272af01f7eccc29bf3d4c4277f5c150c5299fe237aa70ddbad209bdc5b837b",
+  "scores": {
+    "overall": {
+      "n": 200,
+      "recall_at_5": 0.585
+    },
+    "family": {
+      "n": 100,
+      "recall_at_5": 0.57
+    },
+    "statutes": {
+      "n": 128,
+      "recall_at_5": 0.5625
+    },
+    "rules": {
+      "n": 48,
+      "recall_at_5": 0.6875
+    },
+    "opinions": {
+      "n": 8,
+      "recall_at_5": 0.75
+    },
+    "figures": {
+      "n": 2,
+      "recall_at_5": 1.0
+    },
+    "guides": {
+      "n": 8,
+      "recall_at_5": 0.375
+    },
+    "criminal": {
+      "n": 100,
+      "recall_at_5": 0.6
+    },
+    "jury_instructions": {
+      "n": 4,
+      "recall_at_5": 0.0
+    },
+    "sentencing_guidelines": {
+      "n": 2,
+      "recall_at_5": 0.5
+    }
+  },
+  "results": [
+    {
+      "id": "ny-exp-001",
+      "returned": [
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7413"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-002",
+      "returned": [
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7413",
+        "n.y. dom. rel. law \u00a714",
+        "n.y. dom. rel. law \u00a7115-a",
+        "n.y. dom. rel. law \u00a7115"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-003",
+      "returned": [
+        "n.y. fam. ct. act \u00a7416",
+        "n.y. dom. rel. law \u00a7240"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-004",
+      "returned": [
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7413"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-005",
+      "returned": [
+        "n.y. fam. ct. act \u00a7418",
+        "n.y. fam. ct. act \u00a7439",
+        "n.y. fam. ct. act \u00a7532",
+        "n.y. c.p.l.r. \u00a74518",
+        "42 u.s.c. \u00a7666"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-006",
+      "returned": [
+        "42 u.s.c. \u00a7666",
+        "n.y. fam. ct. act \u00a7565",
+        "n.y. fam. ct. act \u00a7418",
+        "22 nycrr \u00a7205.43",
+        "n.y. c.p.l.r. \u00a74518"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-007",
+      "returned": [
+        "fed. r. app. p. 48",
+        "42 u.s.c. \u00a7669a",
+        "18 u.s.c. \u00a7922",
+        "n.y. fam. ct. act \u00a7425",
+        "n.y. fam. ct. act \u00a7413-b"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-008",
+      "returned": [
+        "n.y. fam. ct. act \u00a7812",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7443",
+        "n.y. fam. ct. act \u00a7546",
+        "n.y. fam. ct. act \u00a7422"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-009",
+      "returned": [
+        "n.y. fam. ct. act \u00a7439",
+        "22 nycrr \u00a7205.43",
+        "fed. r. civ. p. 72"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-010",
+      "returned": [
+        "n.y. fam. ct. act \u00a7439",
+        "22 nycrr \u00a7205.43",
+        "22 nycrr \u00a7205.32"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-011",
+      "returned": [
+        "42 u.s.c. \u00a7664",
+        "n.y. fam. ct. act \u00a7580-102",
+        "42 u.s.c. \u00a7665",
+        "42 u.s.c. \u00a7666",
+        "42 u.s.c. \u00a7658a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-012",
+      "returned": [
+        "22 nycrr \u00a7205.32",
+        "22 nycrr \u00a7205.20",
+        "n.y. dom. rel. law \u00a7240-c",
+        "n.y. fam. ct. act \u00a7413-a",
+        "n.y. fam. ct. act \u00a7581-203"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-013",
+      "returned": [
+        "n.y. fam. ct. act \u00a7812",
+        "n.y. fam. ct. act \u00a7153-c",
+        "n.y. fam. ct. act \u00a7465",
+        "22 nycrr \u00a7205.7-b",
+        "n.y. dom. rel. law \u00a714"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-014",
+      "returned": [
+        "42 u.s.c. \u00a7654b",
+        "n.y. fam. ct. act \u00a7443",
+        "42 u.s.c. \u00a7665",
+        "n.y. fam. ct. act \u00a71071",
+        "n.y. dom. rel. law \u00a7240"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-015",
+      "returned": [
+        "42 u.s.c. \u00a7666",
+        "n.y. fam. ct. act \u00a7516-a",
+        "n.y. fam. ct. act \u00a7581-202",
+        "n.y. fam. ct. act \u00a7418"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-016",
+      "returned": [
+        "n.y. fam. ct. act \u00a7516-a",
+        "n.y. fam. ct. act \u00a7418",
+        "n.y. fam. ct. act \u00a7581-102",
+        "n.y. c.p.l.r. \u00a74518"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-017",
+      "returned": [
+        "fed. r. civ. p. 4",
+        "fed. r. app. p. 48",
+        "n.y. dom. rel. law \u00a714",
+        "n.y. fam. ct. act \u00a7581-202",
+        "fed. r. evid. 611"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-018",
+      "returned": [
+        "n.y. fam. ct. act \u00a7812",
+        "n.y. fam. ct. act \u00a7821-a",
+        "n.y. dom. rel. law \u00a7236",
+        "42 u.s.c. \u00a7659",
+        "n.y. fam. ct. act \u00a7213"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-019",
+      "returned": [
+        "n.y. fam. ct. act \u00a7812",
+        "n.y. fam. ct. act \u00a7821-a",
+        "n.y. fam. ct. act \u00a7153-c",
+        "n.y. fam. ct. act \u00a7154-d"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-020",
+      "returned": [
+        "fed. r. app. p. 8",
+        "n.y. fam. ct. act \u00a71022",
+        "n.y. dom. rel. law \u00a7252",
+        "n.y. fam. ct. act \u00a71029",
+        "n.y. dom. rel. law \u00a777-c"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-021",
+      "returned": [
+        "18 u.s.c. \u00a72266",
+        "n.y. fam. ct. act \u00a7465",
+        "n.y. fam. ct. act \u00a7551",
+        "n.y. fam. ct. act \u00a7656",
+        "n.y. fam. ct. act \u00a71091-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-022",
+      "returned": [
+        "22 nycrr \u00a7205.28",
+        "n.y. fam. ct. act \u00a7812",
+        "n.y. dom. rel. law \u00a7252",
+        "n.y. fam. ct. act \u00a71058",
+        "n.y. fam. ct. act \u00a7154-d"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-023",
+      "returned": [
+        "22 nycrr \u00a7205.7",
+        "n.y. fam. ct. act \u00a71072",
+        "n.y. dom. rel. law \u00a7110",
+        "n.y. soc. serv. law \u00a7420",
+        "22 nycrr \u00a7205.83"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-024",
+      "returned": [
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a71034",
+        "n.y. fam. ct. act \u00a71046",
+        "n.y. soc. serv. law \u00a7414",
+        "n.y. fam. ct. act \u00a71012"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-025",
+      "returned": [
+        "n.y. fam. ct. act \u00a71024",
+        "22 nycrr \u00a7202.16-b",
+        "n.y. fam. ct. act \u00a71026",
+        "n.y. dom. rel. law \u00a776-c",
+        "n.y. fam. ct. act \u00a7812"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-026",
+      "returned": [
+        "n.y. fam. ct. act \u00a71024",
+        "n.y. fam. ct. act \u00a71089",
+        "n.y. dom. rel. law \u00a7115-b",
+        "n.y. fam. ct. act \u00a7842"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-027",
+      "returned": [
+        "n.y. fam. ct. act \u00a71022",
+        "n.y. fam. ct. act \u00a71028",
+        "22 nycrr \u00a7205.81",
+        "n.y. fam. ct. act \u00a71089",
+        "n.y. fam. ct. act \u00a71026"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-028",
+      "returned": [
+        "n.y. fam. ct. act \u00a7756-a",
+        "n.y. fam. ct. act \u00a71089",
+        "n.y. fam. ct. act \u00a71034",
+        "n.y. fam. ct. act \u00a7355.3",
+        "n.y. fam. ct. act \u00a71022"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-029",
+      "returned": [
+        "n.y. fam. ct. act \u00a71046",
+        "n.y. fam. ct. act \u00a7624",
+        "n.y. fam. ct. act \u00a71051",
+        "n.y. fam. ct. act \u00a7835",
+        "n.y. fam. ct. act \u00a71038"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-030",
+      "returned": [
+        "n.y. fam. ct. act \u00a71095",
+        "n.y. fam. ct. act \u00a7622",
+        "n.y. fam. ct. act \u00a71044",
+        "n.y. fam. ct. act \u00a7331.4",
+        "n.y. fam. ct. act \u00a7330.1"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-031",
+      "returned": [
+        "n.y. fam. ct. act \u00a7581-402",
+        "n.y. dom. rel. law \u00a7170",
+        "n.y. dom. rel. law \u00a78",
+        "n.y. dom. rel. law \u00a76",
+        "n.y. dom. rel. law \u00a7236"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-032",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236",
+        "n.y. dom. rel. law \u00a714",
+        "n.y. dom. rel. law \u00a7146",
+        "fed. r. app. p. 48",
+        "22 nycrr \u00a7205.22"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-033",
+      "returned": [
+        "ny courts: filing for an uncontested divorce",
+        "n.y. dom. rel. law \u00a7230",
+        "fed. r. civ. p. 58",
+        "n.y. dom. rel. law \u00a7210",
+        "n.y. dom. rel. law \u00a7237"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-034",
+      "returned": [
+        "n.y. fam. ct. act \u00a7581-402",
+        "n.y. dom. rel. law \u00a714",
+        "n.y. dom. rel. law \u00a7231",
+        "n.y. dom. rel. law \u00a7110",
+        "n.y. dom. rel. law \u00a7237"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-035",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236",
+        "n.y. dom. rel. law \u00a7170",
+        "n.y. dom. rel. law \u00a7234"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-036",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-037",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236",
+        "n.y. fam. ct. act \u00a7549",
+        "n.y. dom. rel. law \u00a7170",
+        "n.y. fam. ct. act \u00a7447",
+        "n.y. fam. ct. act \u00a7728"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-038",
+      "returned": [
+        "n.y. c.p.l.r. \u00a74510",
+        "n.y. dom. rel. law \u00a7240",
+        "22 nycrr \u00a7202.16",
+        "n.y. dom. rel. law \u00a7236"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-039",
+      "returned": [
+        "n.y. fam. ct. act \u00a71081",
+        "n.y. fam. ct. act \u00a7651",
+        "n.y. fam. ct. act \u00a7413-b",
+        "n.y. dom. rel. law \u00a7240-d"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-040",
+      "returned": [
+        "n.y. fam. ct. act \u00a7651",
+        "n.y. dom. rel. law \u00a772",
+        "ny courts: march 1, 2026 income caps",
+        "n.y. fam. ct. act \u00a7812",
+        "n.y. dom. rel. law \u00a7117"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-041",
+      "returned": [
+        "n.y. dom. rel. law \u00a714",
+        "n.y. fam. ct. act \u00a7141",
+        "22 nycrr \u00a7205.20",
+        "22 nycrr \u00a7205.4",
+        "n.y. fam. ct. act \u00a71012"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-042",
+      "returned": [
+        "22 nycrr \u00a7205.43",
+        "22 nycrr \u00a7205.4",
+        "n.y. dom. rel. law \u00a7113",
+        "22 nycrr \u00a7205.17",
+        "n.y. fam. ct. act \u00a7131"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-043",
+      "returned": [
+        "n.y. dom. rel. law \u00a714",
+        "n.y. fam. ct. act \u00a7166",
+        "n.y. dom. rel. law \u00a7114",
+        "n.y. fam. ct. act \u00a7581-205",
+        "22 nycrr \u00a7205.7"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-044",
+      "returned": [
+        "n.y. dom. rel. law \u00a719",
+        "22 nycrr \u00a7205.5",
+        "n.y. fam. ct. act \u00a7166",
+        "n.y. fam. ct. act \u00a7216-a",
+        "n.y. fam. ct. act \u00a7581-205"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-045",
+      "returned": [
+        "n.y. dom. rel. law \u00a777-c",
+        "n.y. fam. ct. act \u00a7651",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7549",
+        "n.y. fam. ct. act \u00a71083"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-046",
+      "returned": [
+        "n.y. fam. ct. act \u00a71121",
+        "22 nycrr \u00a7205.17",
+        "fed. r. civ. p. 16",
+        "fed. r. civ. p. 40",
+        "fed. r. civ. p. 26"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-047",
+      "returned": [
+        "22 nycrr \u00a7205.62",
+        "n.y. fam. ct. act \u00a7141",
+        "22 nycrr \u00a7205.22",
+        "22 nycrr \u00a7205.71",
+        "22 nycrr \u00a7205.72"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-048",
+      "returned": [
+        "22 nycrr \u00a7205.3",
+        "22 nycrr \u00a7202.16",
+        "n.y. fam. ct. act \u00a7812",
+        "22 nycrr \u00a7202.16-c",
+        "42 u.s.c. \u00a7657"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-049",
+      "returned": [
+        "n.y. fam. ct. act \u00a7439",
+        "22 nycrr \u00a7205.43",
+        "22 nycrr \u00a7205.32"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-050",
+      "returned": [
+        "n.y. fam. ct. act \u00a71055-b",
+        "n.y. fam. ct. act \u00a7433",
+        "22 nycrr \u00a7205.37",
+        "n.y. fam. ct. act \u00a71089-a",
+        "42 u.s.c. \u00a7659a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-051",
+      "returned": [
+        "22 nycrr \u00a7205.43",
+        "n.y. fam. ct. act \u00a7454",
+        "42 u.s.c. \u00a7665",
+        "42 u.s.c. \u00a7666",
+        "18 u.s.c. \u00a7228"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-052",
+      "returned": [
+        "n.y. fam. ct. act \u00a7439",
+        "22 nycrr \u00a7205.43",
+        "22 nycrr \u00a7205.32",
+        "fed. r. civ. p. 72"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-053",
+      "returned": [
+        "n.y. fam. ct. act \u00a7433",
+        "n.y. fam. ct. act \u00a7581-202",
+        "22 nycrr \u00a7205.44",
+        "n.y. fam. ct. act \u00a7581-203",
+        "ny courts: march 1, 2026 income caps"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-054",
+      "returned": [
+        "n.y. fam. ct. act \u00a7343.3",
+        "42 u.s.c. \u00a7666",
+        "fed. r. civ. p. 27",
+        "22 nycrr \u00a7205.86"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-055",
+      "returned": [
+        "n.y. fam. ct. act \u00a7115",
+        "22 nycrr \u00a7205.51",
+        "n.y. dom. rel. law \u00a775-a",
+        "22 nycrr \u00a7205.3",
+        "n.y. dom. rel. law \u00a775-c"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-056",
+      "returned": [
+        "n.y. fam. ct. act \u00a7115",
+        "n.y. dom. rel. law \u00a714",
+        "n.y. dom. rel. law \u00a775-c",
+        "22 nycrr \u00a7205.51",
+        "22 nycrr \u00a7205.7"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-057",
+      "returned": [
+        "n.y. dom. rel. law \u00a7113",
+        "n.y. dom. rel. law \u00a7115-a",
+        "22 nycrr \u00a7205.53",
+        "n.y. dom. rel. law \u00a7115",
+        "n.y. dom. rel. law \u00a714"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-058",
+      "returned": [
+        "n.y. dom. rel. law \u00a7113",
+        "n.y. dom. rel. law \u00a7115-b",
+        "22 nycrr \u00a7205.52",
+        "22 nycrr \u00a7205.7",
+        "n.y. dom. rel. law \u00a7112"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-059",
+      "returned": [
+        "n.y. dom. rel. law \u00a7113",
+        "n.y. dom. rel. law \u00a7115-b",
+        "n.y. dom. rel. law \u00a7112",
+        "n.y. dom. rel. law \u00a7114",
+        "n.y. dom. rel. law \u00a7115-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-060",
+      "returned": [
+        "n.y. dom. rel. law \u00a7115-a",
+        "n.y. dom. rel. law \u00a7113",
+        "n.y. dom. rel. law \u00a7115",
+        "n.y. dom. rel. law \u00a7114"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-061",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236",
+        "ny courts: filing for an uncontested divorce",
+        "n.y. fam. ct. act \u00a7425",
+        "n.y. dom. rel. law \u00a7237",
+        "n.y. fam. ct. act \u00a7424-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-062",
+      "returned": [
+        "22 nycrr \u00a7202.16",
+        "n.y. fam. ct. act \u00a7925",
+        "n.y. fam. ct. act \u00a7924",
+        "22 nycrr \u00a7202.16-b",
+        "22 nycrr \u00a7202.16-c"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-063",
+      "returned": [
+        "22 u.s.c. \u00a79003",
+        "22 u.s.c. \u00a79002",
+        "n.y. fam. ct. act \u00a7756-a",
+        "fed. r. civ. p. 4"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-064",
+      "returned": [
+        "22 nycrr \u00a7205.81",
+        "22 u.s.c. \u00a79001",
+        "n.y. dom. rel. law \u00a777-a",
+        "22 u.s.c. \u00a79003",
+        "n.y. fam. ct. act \u00a71028"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-065",
+      "returned": [
+        "fed. r. app. p. 41",
+        "fed. r. app. p. 8",
+        "22 u.s.c. \u00a79002",
+        "n.y. fam. ct. act \u00a71027",
+        "n.y. fam. ct. act \u00a71055-b"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-066",
+      "returned": [
+        "42 u.s.c. \u00a7664",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. dom. rel. law \u00a777-a",
+        "n.y. dom. rel. law \u00a776-c",
+        "n.y. fam. ct. act \u00a71028"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-067",
+      "returned": [
+        "fed. r. app. p. 48",
+        "22 u.s.c. \u00a79002",
+        "n.y. dom. rel. law \u00a7115-a",
+        "22 u.s.c. \u00a79009",
+        "18 u.s.c. \u00a7922"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-068",
+      "returned": [
+        "n.y. dom. rel. law \u00a7115-d",
+        "n.y. dom. rel. law \u00a7115",
+        "fed. r. evid. 803"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-069",
+      "returned": [
+        "22 u.s.c. \u00a79007",
+        "n.y. dom. rel. law \u00a777-a",
+        "22 nycrr \u00a7205.32",
+        "22 u.s.c. \u00a79002",
+        "n.y. fam. ct. act \u00a7580-102"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-070",
+      "returned": [
+        "18 u.s.c. \u00a7922",
+        "42 u.s.c. \u00a7663",
+        "22 u.s.c. \u00a79007",
+        "fed. r. civ. p. 30",
+        "n.y. dom. rel. law \u00a7237"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-071",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236",
+        "n.y. dom. rel. law \u00a776-b",
+        "n.y. dom. rel. law \u00a714",
+        "n.y. dom. rel. law \u00a777-l",
+        "n.y. dom. rel. law \u00a776-a"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-072",
+      "returned": [
+        "28 u.s.c. \u00a71738a",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. dom. rel. law \u00a776-e",
+        "n.y. dom. rel. law \u00a776-b",
+        "n.y. fam. ct. act \u00a7812"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-073",
+      "returned": [
+        "28 u.s.c. \u00a71738b",
+        "n.y. fam. ct. act \u00a7580-207",
+        "n.y. fam. ct. act \u00a7580-612",
+        "n.y. fam. ct. act \u00a7580-102",
+        "n.y. fam. ct. act \u00a7580-609"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-074",
+      "returned": [
+        "28 u.s.c. \u00a71738b",
+        "n.y. fam. ct. act \u00a7580-205",
+        "n.y. fam. ct. act \u00a7571",
+        "n.y. fam. ct. act \u00a7580-102",
+        "n.y. dom. rel. law \u00a7240"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-075",
+      "returned": [
+        "42 u.s.c. \u00a7663",
+        "42 u.s.c. \u00a7653",
+        "42 u.s.c. \u00a7652",
+        "42 u.s.c. \u00a7654"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-076",
+      "returned": [
+        "42 u.s.c. \u00a7653",
+        "42 u.s.c. \u00a7663",
+        "22 u.s.c. \u00a79008",
+        "42 u.s.c. \u00a7654a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-077",
+      "returned": [
+        "42 u.s.c. \u00a7665",
+        "n.y. fam. ct. act \u00a7424-a",
+        "42 u.s.c. \u00a7659",
+        "fed. r. app. p. form 4 (effective 2026-12-01)",
+        "42 u.s.c. \u00a7664"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-078",
+      "returned": [
+        "n.y. fam. ct. act \u00a7413-a",
+        "n.y. dom. rel. law \u00a7240-c",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7546"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-079",
+      "returned": [
+        "42 u.s.c. \u00a7666",
+        "42 u.s.c. \u00a7664",
+        "42 u.s.c. \u00a7659",
+        "42 u.s.c. \u00a7665"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-080",
+      "returned": [
+        "42 u.s.c. \u00a7659",
+        "n.y. fam. ct. act \u00a7424-a",
+        "n.y. dom. rel. law \u00a7236",
+        "22 nycrr \u00a7202.16"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-081",
+      "returned": [
+        "42 u.s.c. \u00a7666",
+        "42 u.s.c. \u00a7664",
+        "n.y. fam. ct. act \u00a7424-a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-082",
+      "returned": [
+        "42 u.s.c. \u00a7664",
+        "n.y. fam. ct. act \u00a7440",
+        "42 u.s.c. \u00a7658a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-083",
+      "returned": [
+        "42 u.s.c. \u00a7666",
+        "42 u.s.c. \u00a7667",
+        "n.y. soc. serv. law \u00a7111-i",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7413"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-084",
+      "returned": [
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7413",
+        "n.y. fam. ct. act \u00a7412",
+        "42 u.s.c. \u00a7666",
+        "n.y. dom. rel. law \u00a7236"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-085",
+      "returned": [
+        "42 u.s.c. \u00a7669b",
+        "42 u.s.c. \u00a7652",
+        "42 u.s.c. \u00a7653",
+        "42 u.s.c. \u00a7663",
+        "22 u.s.c. \u00a79007"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-086",
+      "returned": [
+        "n.y. fam. ct. act \u00a71081",
+        "42 u.s.c. \u00a7669b",
+        "n.y. fam. ct. act \u00a71018",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a71089"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-087",
+      "returned": [
+        "10 u.s.c. \u00a71408"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-088",
+      "returned": [
+        "10 u.s.c. \u00a71408"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-089",
+      "returned": [
+        "28 u.s.c. \u00a71738a",
+        "troxel v. granville, 530 u.s. 57, 65\u201373 (2000)",
+        "n.y. fam. ct. act \u00a71089",
+        "n.y. fam. ct. act \u00a71052",
+        "n.y. fam. ct. act \u00a71039-b"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-090",
+      "returned": [
+        "n.y. dom. rel. law \u00a7117",
+        "troxel v. granville, 530 u.s. 57, 65\u201373 (2000)",
+        "n.y. fam. ct. act \u00a71081",
+        "n.y. fam. ct. act \u00a71089"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-091",
+      "returned": [
+        "n.y. dom. rel. law \u00a714",
+        "ny courts: 11: real & demonstrative evidence",
+        "ny courts: 7: opinion evidence",
+        "ny courts: 5: privileges",
+        "fed. r. civ. p. 87"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-092",
+      "returned": [
+        "matter of tropea v tropea, 87 ny2d 727, 738\u2013739 (1996)",
+        "n.y. dom. rel. law \u00a776-b",
+        "n.y. fam. ct. act \u00a7581-202",
+        "n.y. dom. rel. law \u00a7240",
+        "n.y. fam. ct. act \u00a7413"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-093",
+      "returned": [
+        "n.y. fam. ct. act \u00a7413",
+        "n.y. dom. rel. law \u00a7240",
+        "ny courts: march 1, 2026 income caps",
+        "n.y. soc. serv. law \u00a7111-i"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-094",
+      "returned": [
+        "n.y. dom. rel. law \u00a7236",
+        "ny courts: march 1, 2026 income caps"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-095",
+      "returned": [
+        "ny courts: filing for an uncontested divorce",
+        "n.y. dom. rel. law \u00a7173",
+        "n.y. dom. rel. law \u00a7236",
+        "n.y. dom. rel. law \u00a7249",
+        "n.y. dom. rel. law \u00a7170"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-096",
+      "returned": [
+        "ny courts: filing for an uncontested divorce",
+        "n.y. dom. rel. law \u00a714-a",
+        "n.y. fam. ct. act \u00a7921",
+        "22 nycrr \u00a7202.16",
+        "n.y. dom. rel. law \u00a7236"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-097",
+      "returned": [
+        "n.y. dom. rel. law \u00a714",
+        "fed. r. evid. 803",
+        "22 nycrr \u00a7205.71",
+        "fed. r. app. p. 48",
+        "ny courts: filing for an uncontested divorce"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-098",
+      "returned": [
+        "n.y. dom. rel. law \u00a719",
+        "n.y. fam. ct. act \u00a7343.5",
+        "ny courts: filing for an uncontested divorce",
+        "n.y. c.p.l.r. \u00a74517",
+        "n.y. dom. rel. law \u00a714"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-099",
+      "returned": [
+        "n.y. dom. rel. law \u00a775-i",
+        "ny courts: 5: privileges",
+        "ny courts: 8: hearsay",
+        "ny courts: filing for an uncontested divorce",
+        "ny courts: 10: best evidence rules"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-100",
+      "returned": [
+        "42 u.s.c. \u00a7654a",
+        "n.y. dom. rel. law \u00a7115-a",
+        "fed. r. evid. 803",
+        "18 u.s.c. \u00a7922",
+        "n.y. fam. ct. act \u00a71089"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-101",
+      "returned": [
+        "n.y. penal law \u00a710.00",
+        "n.y. penal law \u00a7120.25",
+        "n.y. penal law \u00a7145.25",
+        "n.y. penal law \u00a7265.20",
+        "n.y. penal law \u00a7120.05"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-102",
+      "returned": [
+        "n.y. crim. proc. law \u00a7530.11",
+        "fed. r. app. p. form 4 (effective 2026-12-01)",
+        "fed. r. civ. p. 4",
+        "fed. r. civ. p. 8"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-103",
+      "returned": [
+        "18 u.s.c. \u00a73600",
+        "n.y. penal law \u00a725.00",
+        "n.y. penal law \u00a7230.01",
+        "ny courts: 4: relevant evidence: defined, limits, & types",
+        "n.y. penal law \u00a7177.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-104",
+      "returned": [
+        "n.y. crim. proc. law \u00a7400.27",
+        "n.y. crim. proc. law \u00a7200.63",
+        "n.y. penal law \u00a725.00",
+        "n.y. penal law \u00a7480.10",
+        "n.y. penal law \u00a7460.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-105",
+      "returned": [
+        "n.y. penal law \u00a740.15",
+        "ny courts: 6: witnesses & impeachment",
+        "n.y. crim. proc. law \u00a760.55",
+        "n.y. penal law \u00a7400.00",
+        "n.y. crim. proc. law \u00a7216.00"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-106",
+      "returned": [
+        "18 u.s.c. \u00a717",
+        "18 u.s.c. \u00a74242",
+        "18 u.s.c. \u00a74241",
+        "18 u.s.c. \u00a74243",
+        "fed. r. crim. p. 12.2"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-107",
+      "returned": [
+        "n.y. penal law \u00a735.30",
+        "n.y. penal law \u00a735.15",
+        "n.y. penal law \u00a735.10",
+        "n.y. crim. proc. law \u00a7690.50",
+        "n.y. penal law \u00a735.20"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-108",
+      "returned": [
+        "n.y. penal law \u00a735.30",
+        "n.y. penal law \u00a7265.20",
+        "n.y. penal law \u00a735.27",
+        "18 u.s.c. \u00a7229c",
+        "ussg \u00a72b3.1"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-109",
+      "returned": [
+        "18 u.s.c. \u00a73502",
+        "n.y. penal law \u00a7110.10",
+        "18 u.s.c. \u00a7841",
+        "ussg \u00a73d1.1",
+        "n.y. crim. proc. law \u00a7200.40"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-110",
+      "returned": [
+        "18 u.s.c. \u00a71583",
+        "n.y. penal law \u00a7110.00",
+        "18 u.s.c. \u00a7241",
+        "n.y. penal law \u00a7110.10",
+        "18 u.s.c. \u00a71113"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-111",
+      "returned": [
+        "n.y. penal law \u00a7120.00",
+        "n.y. penal law \u00a7265.00",
+        "n.y. penal law \u00a7120.05",
+        "n.y. penal law \u00a7170.20",
+        "n.y. crim. proc. law \u00a7530.11"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-112",
+      "returned": [
+        "n.y. penal law \u00a7265.20",
+        "n.y. penal law \u00a7265.25",
+        "n.y. penal law \u00a7120.05",
+        "n.y. penal law \u00a7120.10",
+        "n.y. crim. proc. law \u00a7160.57"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-113",
+      "returned": [
+        "n.y. penal law \u00a7125.14",
+        "n.y. penal law \u00a715.25",
+        "n.y. penal law \u00a7120.04-a",
+        "n.y. penal law \u00a760.36",
+        "n.y. penal law \u00a7125.13"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-114",
+      "returned": [
+        "fed. r. civ. p. 51",
+        "n.y. crim. proc. law \u00a7350.20",
+        "n.y. crim. proc. law \u00a7216.05",
+        "ussg \u00a72d2.3",
+        "n.y. penal law \u00a7265.20"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-115",
+      "returned": [
+        "18 u.s.c. \u00a71793",
+        "n.y. penal law \u00a7140.00",
+        "18 u.s.c. \u00a71863",
+        "n.y. penal law \u00a7140.05",
+        "n.y. penal law \u00a7140.10"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-116",
+      "returned": [
+        "n.y. penal law \u00a7140.05",
+        "ussg \u00a72k2.1",
+        "18 u.s.c. \u00a71793",
+        "ussg \u00a72a3.5",
+        "18 u.s.c. \u00a72241"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-117",
+      "returned": [
+        "n.y. penal law \u00a7140.25",
+        "ussg \u00a72b2.1",
+        "18 u.s.c. \u00a73185",
+        "18 u.s.c. \u00a72113",
+        "ussg \u00a72a2.2"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-118",
+      "returned": [
+        "n.y. penal law \u00a7140.20",
+        "n.y. penal law \u00a7485.05",
+        "n.y. penal law \u00a7160.05",
+        "n.y. penal law \u00a7240.75",
+        "n.y. penal law \u00a7130.91"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-119",
+      "returned": [
+        "18 u.s.c. \u00a71508",
+        "n.y. penal law \u00a7155.25",
+        "n.y. penal law \u00a7155.45",
+        "n.y. penal law \u00a7485.05",
+        "18 u.s.c. \u00a71504"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-120",
+      "returned": [
+        "n.y. penal law \u00a7155.20",
+        "n.y. penal law \u00a7450.10",
+        "n.y. crim. proc. law \u00a7400.27",
+        "n.y. penal law \u00a7155.30",
+        "18 u.s.c. \u00a71711"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-121",
+      "returned": [
+        "n.y. penal law \u00a7160.00",
+        "ussg \u00a71b1.3",
+        "n.y. penal law \u00a7160.10",
+        "ussg \u00a74a1.2",
+        "n.y. crim. proc. law \u00a720.40"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-122",
+      "returned": [
+        "n.y. penal law \u00a7160.00",
+        "ussg \u00a72l2",
+        "n.y. penal law \u00a735.15",
+        "n.y. penal law \u00a735.30",
+        "n.y. penal law \u00a735.20"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-123",
+      "returned": [
+        "n.y. penal law \u00a7215.51",
+        "n.y. crim. proc. law \u00a7530.20",
+        "n.y. penal law \u00a7215.50",
+        "n.y. penal law \u00a7240.75",
+        "n.y. crim. proc. law \u00a7510.10"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-124",
+      "returned": [
+        "n.y. crim. proc. law \u00a72.10",
+        "n.y. penal law \u00a7120.09-a",
+        "n.y. penal law \u00a7450.10",
+        "n.y. penal law \u00a7120.09",
+        "n.y. crim. proc. law \u00a7160.50"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-125",
+      "returned": [
+        "n.y. crim. proc. law \u00a730.30",
+        "n.y. penal law \u00a7120.05",
+        "n.y. crim. proc. law \u00a7440.10",
+        "n.y. crim. proc. law \u00a7160.50"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-126",
+      "returned": [
+        "n.y. crim. proc. law \u00a730.30",
+        "18 u.s.c. \u00a75036",
+        "18 u.s.c. \u00a73161",
+        "n.y. crim. proc. law \u00a7245.50",
+        "n.y. crim. proc. law \u00a7200.95"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-127",
+      "returned": [
+        "n.y. crim. proc. law \u00a7530.11",
+        "fed. r. app. p. 48",
+        "ussg \u00a75b1.3",
+        "ussg \u00a72b3.1"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-128",
+      "returned": [
+        "n.y. penal law \u00a7400.00",
+        "n.y. crim. proc. law \u00a7140.50",
+        "ussg \u00a72b3.1",
+        "n.y. penal law \u00a7265.01-d",
+        "n.y. penal law \u00a7120.05"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-129",
+      "returned": [
+        "n.y. penal law \u00a7265.10",
+        "n.y. crim. proc. law \u00a7170.70",
+        "n.y. crim. proc. law \u00a7100.55",
+        "n.y. crim. proc. law \u00a7210.47",
+        "n.y. crim. proc. law \u00a7170.30"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-130",
+      "returned": [
+        "n.y. crim. proc. law \u00a7170.55",
+        "n.y. crim. proc. law \u00a7170.56",
+        "n.y. crim. proc. law \u00a7215.30",
+        "n.y. crim. proc. law \u00a7200.95"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-131",
+      "returned": [
+        "ny courts: 4: relevant evidence: defined, limits, & types",
+        "n.y. penal law \u00a7210.25",
+        "ny courts: 1: general rules & court's role",
+        "n.y. penal law \u00a7120.05",
+        "n.y. penal law \u00a725.00"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-132",
+      "returned": [
+        "n.y. crim. proc. law \u00a7245.20",
+        "n.y. crim. proc. law \u00a760.30",
+        "fed. r. crim. p. 16",
+        "18 u.s.c. app., pub. l. 96-456, \u00a78"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-133",
+      "returned": [
+        "fed. r. crim. p. 58",
+        "n.y. crim. proc. law \u00a7460.50",
+        "n.y. crim. proc. law \u00a7330.30",
+        "n.y. crim. proc. law \u00a7470.20",
+        "n.y. crim. proc. law \u00a7440.10"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-134",
+      "returned": [
+        "n.y. crim. proc. law \u00a7440.10",
+        "fed. r. crim. p. 33",
+        "n.y. crim. proc. law \u00a7440.30",
+        "fed. r. civ. p. 60",
+        "n.y. crim. proc. law \u00a7330.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-135",
+      "returned": [
+        "18 u.s.c. \u00a7521",
+        "n.y. penal law \u00a7115.05",
+        "18 u.s.c. \u00a71030",
+        "n.y. penal law \u00a7115.00",
+        "18 u.s.c. \u00a7982"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-136",
+      "returned": [
+        "n.y. penal law \u00a720.00",
+        "ussg \u00a72b3.1",
+        "fed. r. civ. p. 4",
+        "ussg \u00a72j1.2",
+        "18 u.s.c. \u00a71531"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-137",
+      "returned": [
+        "18 u.s.c. \u00a74243",
+        "18 u.s.c. \u00a717",
+        "18 u.s.c. \u00a74242",
+        "fed. r. evid. 301"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-138",
+      "returned": [
+        "18 u.s.c. \u00a717",
+        "18 u.s.c. \u00a74242",
+        "fed. r. crim. p. 12.2",
+        "18 u.s.c. \u00a74243",
+        "ny courts: 4: relevant evidence: defined, limits, & types"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-139",
+      "returned": [
+        "18 u.s.c. \u00a7228",
+        "n.y. penal law \u00a760.35",
+        "n.y. crim. proc. law \u00a7530.20",
+        "18 u.s.c. \u00a73613",
+        "ussg \u00a75b1.3"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-140",
+      "returned": [
+        "n.y. penal law \u00a7120.05",
+        "ussg \u00a75d1.3",
+        "ussg \u00a75b1.3",
+        "18 u.s.c. \u00a71073"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-141",
+      "returned": [
+        "ussg \u00a76b1.2",
+        "ussg \u00a77c1.1",
+        "n.y. penal law \u00a7125.27",
+        "18 u.s.c. \u00a75039"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-142",
+      "returned": [
+        "18 u.s.c. \u00a724",
+        "ussg \u00a71b1.1",
+        "fed. r. evid. 801 (effective 2026-12-01)",
+        "n.y. penal law \u00a7225.00",
+        "fed. r. crim. p. 8"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-143",
+      "returned": [
+        "18 u.s.c. \u00a7922",
+        "18 u.s.c. \u00a7921",
+        "n.y. penal law \u00a7265.01-e",
+        "ussg \u00a72k2.1"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-144",
+      "returned": [
+        "18 u.s.c. \u00a7921",
+        "ussg \u00a72k2.1",
+        "18 u.s.c. \u00a73563"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-145",
+      "returned": [
+        "18 u.s.c. \u00a71518",
+        "18 u.s.c. \u00a71510",
+        "n.y. crim. proc. law \u00a765.30",
+        "18 u.s.c. \u00a73509",
+        "18 u.s.c. \u00a71531"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-146",
+      "returned": [
+        "18 u.s.c. \u00a71002",
+        "18 u.s.c. \u00a71035",
+        "18 u.s.c. \u00a71515",
+        "18 u.s.c. \u00a72073",
+        "18 u.s.c. \u00a71007"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-147",
+      "returned": [
+        "18 u.s.c. \u00a71039",
+        "n.y. crim. proc. law \u00a7140.20",
+        "18 u.s.c. \u00a72314",
+        "18 u.s.c. \u00a72516",
+        "18 u.s.c. \u00a72262"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-148",
+      "returned": [
+        "18 u.s.c. \u00a7875",
+        "18 u.s.c. \u00a72512",
+        "18 u.s.c. \u00a71958",
+        "18 u.s.c. \u00a72703",
+        "18 u.s.c. \u00a72510"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-149",
+      "returned": [
+        "fed. r. crim. p. 38",
+        "18 u.s.c. \u00a72336",
+        "ussg \u00a73e1.1",
+        "18 u.s.c. \u00a71513",
+        "18 u.s.c. \u00a73626"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-150",
+      "returned": [
+        "fed. r. evid. 803",
+        "n.y. penal law \u00a7215.10",
+        "18 u.s.c. \u00a73142",
+        "n.y. penal law \u00a7215.11",
+        "fed. r. civ. p. 30"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-151",
+      "returned": [
+        "18 u.s.c. \u00a72261",
+        "18 u.s.c. \u00a7922",
+        "18 u.s.c. \u00a7113",
+        "18 u.s.c. \u00a72262",
+        "21 u.s.c. \u00a7864"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-152",
+      "returned": [
+        "18 u.s.c. \u00a72261",
+        "18 u.s.c. \u00a73561",
+        "18 u.s.c. \u00a72266",
+        "18 u.s.c. \u00a71992",
+        "18 u.s.c. \u00a7117"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-153",
+      "returned": [
+        "18 u.s.c. \u00a72262",
+        "n.y. crim. proc. law \u00a7530.12",
+        "18 u.s.c. \u00a7799",
+        "18 u.s.c. app., pub. l. 96-456, \u00a79"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-154",
+      "returned": [
+        "18 u.s.c. \u00a72262",
+        "ussg \u00a72b3.2",
+        "18 u.s.c. \u00a72261",
+        "ussg \u00a76b1.4",
+        "18 u.s.c. \u00a7351"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-155",
+      "returned": [
+        "18 u.s.c. \u00a73142",
+        "18 u.s.c. \u00a73626",
+        "18 u.s.c. \u00a73145",
+        "18 u.s.c. \u00a73265",
+        "n.y. crim. proc. law \u00a7530.40"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-156",
+      "returned": [
+        "18 u.s.c. \u00a73168",
+        "fed. r. civ. p. 16",
+        "18 u.s.c. \u00a73154",
+        "fed. r. civ. p. 72",
+        "18 u.s.c. \u00a73145"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-157",
+      "returned": [
+        "fed. r. crim. p. 4.1",
+        "fed. r. crim. p. 26.1",
+        "fed. r. crim. p. 59",
+        "fed. r. crim. p. 60",
+        "fed. r. civ. p. 72"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-158",
+      "returned": [
+        "ussg \u00a71b1.4",
+        "ussg \u00a78c2.8",
+        "ussg \u00a72b3.1",
+        "18 u.s.c. \u00a73661",
+        "fed. r. civ. p. 16"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-159",
+      "returned": [
+        "18 u.s.c. \u00a73583",
+        "18 u.s.c. \u00a73148",
+        "fed. r. crim. p. 32.1",
+        "18 u.s.c. \u00a73624",
+        "18 u.s.c. \u00a73626"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-160",
+      "returned": [
+        "18 u.s.c. \u00a73626",
+        "18 u.s.c. \u00a73583",
+        "18 u.s.c. \u00a73624",
+        "fed. r. app. p. 48"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-161",
+      "returned": [
+        "18 u.s.c. \u00a73664",
+        "18 u.s.c. \u00a73612",
+        "18 u.s.c. \u00a73611",
+        "ussg \u00a78b1.1",
+        "n.y. penal law \u00a760.27"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-162",
+      "returned": [
+        "18 u.s.c. \u00a73664",
+        "n.y. penal law \u00a760.27",
+        "18 u.s.c. \u00a73663",
+        "n.y. crim. proc. law \u00a7390.30",
+        "ussg \u00a78c2.9"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-163",
+      "returned": [
+        "n.y. penal law \u00a7220.21",
+        "ussg \u00a74b1.2",
+        "18 u.s.c. \u00a73632",
+        "n.y. penal law \u00a7220.03",
+        "21 u.s.c. \u00a7843"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-164",
+      "returned": [
+        "21 u.s.c. \u00a7856",
+        "21 u.s.c. \u00a7861",
+        "21 u.s.c. \u00a7841",
+        "21 u.s.c. \u00a7852",
+        "21 u.s.c. \u00a7844a"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-165",
+      "returned": [
+        "18 u.s.c. \u00a73048",
+        "18 u.s.c. \u00a74111",
+        "18 u.s.c. \u00a73161",
+        "n.y. crim. proc. law \u00a7725.05",
+        "ny courts: 3: presumptions, inferences & prima facie evidence"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-166",
+      "returned": [
+        "8 u.s.c. \u00a71326",
+        "ussg \u00a72l1.2",
+        "18 u.s.c. \u00a73624"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-167",
+      "returned": [
+        "18 u.s.c. \u00a73265",
+        "fed. r. app. p. 48",
+        "fed. r. crim. p. 4",
+        "18 u.s.c. \u00a73501",
+        "fed. r. civ. p. 4"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-168",
+      "returned": [
+        "18 u.s.c. \u00a73048",
+        "fed. r. crim. p. 5",
+        "18 u.s.c. \u00a73116",
+        "18 u.s.c. \u00a73102",
+        "18 u.s.c. \u00a73009"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-169",
+      "returned": [
+        "n.y. crim. proc. law \u00a7190.25",
+        "fed. r. crim. p. 6",
+        "n.y. penal law \u00a7215.70",
+        "n.y. crim. proc. law \u00a7190.50"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-170",
+      "returned": [
+        "n.y. crim. proc. law \u00a7190.25",
+        "18 u.s.c. \u00a73321",
+        "n.y. crim. proc. law \u00a7270.15",
+        "fed. r. civ. p. 48",
+        "fed. r. crim. p. 6"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-171",
+      "returned": [
+        "ussg \u00a72b3.1",
+        "fed. r. crim. p. 11",
+        "fed. r. app. p. 48",
+        "n.y. crim. proc. law \u00a7220.15",
+        "n.y. crim. proc. law \u00a7220.50"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-172",
+      "returned": [
+        "fed. r. crim. p. 11",
+        "18 u.s.c. \u00a73438",
+        "ussg \u00a76b1.1",
+        "n.y. crim. proc. law \u00a7216.05",
+        "ussg \u00a76b1.3"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-173",
+      "returned": [
+        "fed. r. crim. p. 16",
+        "n.y. crim. proc. law \u00a7245.20",
+        "18 u.s.c. \u00a74014",
+        "18 u.s.c. \u00a73600"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-174",
+      "returned": [
+        "18 u.s.c. \u00a73009",
+        "fed. r. crim. p. 24",
+        "18 u.s.c. \u00a73436",
+        "fed. r. civ. p. 10",
+        "fed. r. crim. p. 16"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-175",
+      "returned": [
+        "fed. r. crim. p. 17",
+        "n.y. crim. proc. law \u00a7650.30",
+        "18 u.s.c. \u00a71699",
+        "n.y. crim. proc. law \u00a7190.50",
+        "fed. r. crim. p. 15"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-176",
+      "returned": [
+        "18 u.s.c. \u00a73484",
+        "fed. r. civ. p. 45",
+        "fed. r. crim. p. 17",
+        "n.y. crim. proc. law \u00a7610.20",
+        "18 u.s.c. \u00a73498"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-177",
+      "returned": [
+        "ussg \u00a72b3.1",
+        "18 u.s.c. \u00a72518",
+        "fed. r. evid. 404",
+        "n.y. penal law \u00a7480.10",
+        "fed. r. app. p. 48"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-178",
+      "returned": [
+        "fed. r. crim. p. 29",
+        "n.y. crim. proc. law \u00a7330.10",
+        "fed. r. crim. p. 31",
+        "n.y. crim. proc. law \u00a7310.60",
+        "fed. r. civ. p. 48"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-179",
+      "returned": [
+        "fed. r. crim. p. 32",
+        "18 u.s.c. \u00a73552",
+        "ussg \u00a76a1.2"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-180",
+      "returned": [
+        "n.y. crim. proc. law \u00a7530.11",
+        "n.y. crim. proc. law \u00a7380.50",
+        "fed. r. crim. p. 32",
+        "n.y. crim. proc. law \u00a7380.40",
+        "fed. r. crim. p. 11"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-181",
+      "returned": [
+        "18 u.s.c. \u00a73102",
+        "18 u.s.c. \u00a73512",
+        "fed. r. crim. p. 41",
+        "18 u.s.c. \u00a73103",
+        "18 u.s.c. \u00a73106"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-182",
+      "returned": [
+        "fed. r. crim. p. 41",
+        "18 u.s.c. \u00a73106",
+        "n.y. crim. proc. law \u00a7690.50",
+        "18 u.s.c. \u00a73104",
+        "n.y. crim. proc. law \u00a7690.35"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-183",
+      "returned": [
+        "fed. r. evid. 403",
+        "18 u.s.c. \u00a73593",
+        "18 u.s.c. \u00a73501",
+        "n.y. penal law \u00a7460.00",
+        "18 u.s.c. \u00a73504"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-184",
+      "returned": [
+        "fed. r. evid. 403",
+        "fed. r. civ. p. 54",
+        "18 u.s.c. \u00a73116",
+        "fed. r. civ. p. 16",
+        "18 u.s.c. \u00a72291"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-185",
+      "returned": [
+        "fed. r. app. p. 48",
+        "18 u.s.c. \u00a7922",
+        "18 u.s.c. \u00a71699",
+        "fed. r. evid. 404",
+        "18 u.s.c. \u00a7521"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-186",
+      "returned": [
+        "fed. r. evid. 404",
+        "fed. r. civ. p. 43",
+        "fed. r. crim. p. 47",
+        "fed. r. evid. 104",
+        "fed. r. evid. 804"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-187",
+      "returned": [
+        "fed. r. evid. 609",
+        "n.y. crim. proc. law \u00a760.40",
+        "fed. r. evid. 610",
+        "fed. r. evid. 608",
+        "fed. r. evid. 611"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-188",
+      "returned": [
+        "fed. r. evid. 607",
+        "n.y. c.p.l.r. \u00a74517",
+        "fed. r. civ. p. 32",
+        "n.y. crim. proc. law \u00a760.40",
+        "n.y. c.p.l.r. \u00a74514"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-189",
+      "returned": [
+        "18 u.s.c. \u00a73485",
+        "ny courts: 6: witnesses & impeachment",
+        "fed. r. evid. 702",
+        "n.y. c.p.l.r. \u00a74515",
+        "n.y. crim. proc. law \u00a765.20"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-190",
+      "returned": [
+        "fed. r. evid. 702",
+        "n.y. c.p.l.r. \u00a74515",
+        "fed. r. evid. 703",
+        "fed. r. evid. 706",
+        "n.y. crim. proc. law \u00a7190.30"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-191",
+      "returned": [
+        "ny courts: 8: hearsay",
+        "n.y. c.p.l.r. \u00a74549",
+        "18 u.s.c. \u00a73500",
+        "fed. r. evid. 807",
+        "fed. r. evid. 804"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-192",
+      "returned": [
+        "fed. r. evid. 807",
+        "fed. r. evid. 804",
+        "fed. r. evid. 802",
+        "fed. r. evid. 805",
+        "ny courts: 6: witnesses & impeachment"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-193",
+      "returned": [
+        "terry v. ohio, 392 u.s. 1, 21\u201327, 30\u201331 (1968)",
+        "ussg \u00a76a1.1",
+        "18 u.s.c. \u00a72237",
+        "ussg \u00a72s1.3",
+        "fed. r. app. p. form 4 (effective 2026-12-01)"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-194",
+      "returned": [
+        "terry v. ohio, 392 u.s. 1, 21\u201327, 30\u201331 (1968)",
+        "18 u.s.c. \u00a73771a",
+        "n.y. crim. proc. law \u00a7140.27",
+        "n.y. crim. proc. law \u00a7140.20",
+        "18 u.s.c. \u00a7981"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-195",
+      "returned": [
+        "n.y. crim. proc. law \u00a72.10",
+        "n.y. crim. proc. law \u00a71.20",
+        "n.y. penal law \u00a7400.00"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-196",
+      "returned": [
+        "n.y. penal law \u00a7400.00",
+        "n.y. crim. proc. law \u00a7140.50",
+        "people v de bour, 40 ny2d 210, 213 (1976)",
+        "n.y. crim. proc. law \u00a7120.50",
+        "n.y. crim. proc. law \u00a72.10"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-197",
+      "returned": [
+        "ussg \u00a73e1.1",
+        "ussg \u00a75g1.3",
+        "ussg \u00a73d1.1",
+        "ussg \u00a71b1.1"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "ny-exp-198",
+      "returned": [
+        "ussg \u00a71b1.10",
+        "n.y. crim. proc. law \u00a7220.50",
+        "ussg \u00a72b3.1",
+        "ussg \u00a78c2.5"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-199",
+      "returned": [
+        "fed. r. evid. 408",
+        "ny courts: 11: real & demonstrative evidence",
+        "fed. r. evid. 405",
+        "fed. r. evid. 411",
+        "ny courts: 10: best evidence rules"
+      ],
+      "recall_at_5": 0.0
+    },
+    {
+      "id": "ny-exp-200",
+      "returned": [
+        "18 u.s.c. \u00a71699",
+        "22 nycrr \u00a7202.34",
+        "fed. r. app. p. 48",
+        "fed. r. crim. p. 62",
+        "n.y. crim. proc. law \u00a7245.20"
+      ],
+      "recall_at_5": 0.0
+    }
+  ]
+}
