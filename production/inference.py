@@ -3,6 +3,7 @@
 import json
 import re
 import sys
+from datetime import date
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 
@@ -115,6 +116,16 @@ class LocalModels:
     def answer_legal(self, history, question, state, secondary_state, emit):
         try:
             route = self.route((("user", question),))
+            references = re.findall(
+                r"\bFamily Court Act\s*(?:§\s*|section\s+)(\d+(?:\.\d+)*(?:-[a-z]+)?)(?![\w-]|\.\d|\s*\()",
+                question, re.I,
+            )
+            exact_family = (
+                len(references) == 1 and (state or "NY") == "NY" and not secondary_state
+                and not re.search(r"\b(?:Penal Law|Criminal Procedure Law|U\.S\.C|CPL)\b", question, re.I)
+            )
+            if exact_family:
+                route = "Family Law"
             domains = {"Family Law": ("family",), "Criminal Law": ("criminal",),
                        "Both": ("family", "criminal")}.get(route)
             if domains is None:
@@ -125,6 +136,20 @@ class LocalModels:
                     return route, [{"profile": domains[0], "text": self.refusal()}]
                 return route, [{"profile": "criminal", "text": ny_cji_fallback(question, state or "NY", "criminal")}]
             service = self.search_index()
+            if exact_family:
+                section_id = "FCT/" + references[0].lower()
+                matches = [row for row in service.eligible_ny_sections(section_id, date.today())
+                           if row.get("domain") in {"family", "both"} and row.get("layer") == "statutes"]
+                if len(matches) != 1:
+                    return route, [{"profile": "family", "text": self.refusal()}]
+                source = matches[0]
+                if (not source.get("text") or not source.get("source_url") or not source.get("citation")
+                        or source.get("text_is_excerpt") or source.get("parent_chunk_id")):
+                    return route, [{"profile": "family", "text": self.refusal()}]
+                if len(self.tokenizer.encode(source["text"], add_special_tokens=False)) <= 1500:
+                    text = self.section_quote(question, source)
+                    emit("chunk", {"profile": "family", "text": text})
+                    return route, [{"profile": "family", "text": text}]
             chunks = []
             for domain in domains:
                 result = service.search(
@@ -195,6 +220,21 @@ class LocalModels:
             raise InferenceError("Legal retrieval is temporarily unavailable.") from error
 
     @staticmethod
+    def section_quote(question, source):
+        """Keep complete statutory conditions together unless a single sentence was requested."""
+        passage = source["text"].strip()
+        if re.search(r"\bquote only\b.*\bsentence\b", question, re.I):
+            sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", passage)
+            terms = set(re.findall(r"[a-z]{4,}", question.lower()))
+            def relevance(line):
+                return len(terms.intersection(re.findall(r"[a-z]{4,}", line.lower())))
+
+            passage = max(sentences, key=relevance)
+        return (f"{passage} [Source 1]\n\n[Source 1] {source['citation']} | {source['source_url']}\n"
+                f"Source snapshot: {(source.get('snapshot_retrieved_at') or 'unknown')[:10]}. "
+                "Current legal status has not been independently verified.")
+
+    @staticmethod
     def refusal():
         return "Limited material available for this state. This is legal information, not legal advice."
 
@@ -207,17 +247,21 @@ class LocalModels:
                for source in sources):
             if re.search(r"\b(?:current(?:ly)?|today|now|effective(?:ly)?|in force|in effect)\b", text, re.I):
                 return False
-        sections = [match.group(1).casefold() for match in re.finditer(
+        headings = list(re.finditer(
             r"(?im)(?:^|(?<=;))\s*(Rule|How it applies|Next steps|Citations)\s*(?=[:;\r\n])", text,
-        )]
+        ))
+        sections = [match.group(1).casefold() for match in headings]
         if sections != ["rule", "how it applies", "next steps", "citations"]:
             return False
         marker_ids = [int(value) for value in re.findall(r"\[Source\s+(\d+)\]", text, re.I)]
         if not marker_ids or any(value < 1 or value > len(sources) for value in marker_ids):
             return False
-        citations = re.search(r"(?im)(?:^|(?<=;))\s*Citations\s*[:;\r\n]", text)
-        if not citations or not re.search(r"\[Source\s+\d+\]", text[citations.end():], re.I):
-            return False
+        listed = set(re.findall(r"\[Source\s+(\d+)\]", text[headings[-1].end():], re.I))
+        for heading, following in zip(headings, headings[1:]):
+            section = text[heading.end():following.start()]
+            cited = set(re.findall(r"\[Source\s+(\d+)\]", section, re.I))
+            if not cited or not cited <= listed:
+                return False
         source_text = " ".join(f"{source.get('citation', '')} {source.get('text', '')}" for source in sources)
         normalize = lambda value: re.sub(r"[^a-z0-9()\-]", "", value.casefold())
         normalized_sources = normalize(source_text)

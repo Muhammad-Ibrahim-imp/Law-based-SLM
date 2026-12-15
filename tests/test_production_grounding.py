@@ -112,6 +112,8 @@ def test_grounded_response_gate_rejects_unverified_subsection_and_truncation():
     valid = "Rule\nRule 801 defines hearsay. [Source 1]\nHow it applies\nIt applies here. [Source 1]\nNext steps\nReview the statement. [Source 1]\nCitations\n[Source 1]"
     invalid = valid.replace("Rule 801 defines", "Rule 801(h)(2) defines")
     assert LocalModels.grounded_answer_is_complete(valid, source, "stop")
+    assert not LocalModels.grounded_answer_is_complete(valid.replace("here. [Source 1]", "here."), source)
+    assert not LocalModels.grounded_answer_is_complete(valid.replace("here. [Source 1]", "here. [Source 2]"), source * 2)
     assert not LocalModels.grounded_answer_is_complete(invalid, source, "stop")
     assert not LocalModels.grounded_answer_is_complete(valid, source, "length")
     current_claim = valid.replace("Rule 801 defines hearsay.", "Current law Rule 801 defines hearsay.")
@@ -190,3 +192,25 @@ def test_both_route_searches_each_domain_in_new_york():
     instance.generate_prompt = lambda *args, **kwargs: "answer"
     instance.answer_legal([], "Question", None, None, lambda *_: None)
     assert search.calls == [("Question", "NY", "family", None), ("Question", "NY", "criminal", None)]
+
+
+@pytest.mark.parametrize("reference", ["section 249-a", "§ 249-A"])
+def test_explicit_family_act_citation_overrides_criminal_prediction(reference):
+    source = {"domain": "family", "layer": "statutes", "citation": "N.Y. Fam. Ct. Act § 249-a",
+              "source_url": "https://www.nysenate.gov/legislation/laws/FCT/249-a",
+              "text": "Waiver of counsel. A minor shall be presumed to lack the requisite knowledge."}
+
+    def lookup(section_id, as_of):
+        assert section_id == "FCT/249-a"
+        return [source]
+
+    search = SimpleNamespace(eligible_ny_sections=lookup)
+    instance = model(search, "Criminal Law")
+    question = f"What does Family Court Act {reference} presume about a minor? Quote only the relevant sentence."
+    route, sections = instance.answer_legal([], question, "NY", None, lambda *_: None)
+    assert route == "Family Law"
+    reply = sections[0]["text"]
+    assert reply.startswith("A minor shall be presumed to lack the requisite knowledge. [Source 1]")
+    assert source["citation"] in reply and source["source_url"] in reply
+    search.eligible_ny_sections = lambda *_: []
+    assert instance.answer_legal([], question, "NY", None, lambda *_: None)[1][0]["text"] == instance.refusal()

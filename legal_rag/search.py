@@ -778,6 +778,10 @@ class SearchService:
                      if section_id.split("/", 1)[1].casefold() == number), None)
 
     def _has_eligible_ny_version(self, section_id: str, as_of: date) -> bool:
+        return next(self.eligible_ny_sections(section_id, as_of), None) is not None
+
+    def eligible_ny_sections(self, section_id: str, as_of: date):
+        """Resolve an explicit section against the same snapshot and version gates as search."""
         from qdrant_client import models
         filt = models.Filter(must=[
             models.FieldCondition(key="state", match=models.MatchValue(value="NY")),
@@ -789,11 +793,12 @@ class SearchService:
                                                 offset=offset, with_payload=True)
             for point in points:
                 payload = point.payload or {}
-                if (self._current_version(payload, as_of)
+                if (payload.get("status") not in _BAD_STATUS
+                        and self._current_version(payload, as_of)
                         and not self._legacy_ambiguous(payload, {})):
-                    return True
+                    yield payload
             if offset is None:
-                return False
+                return
 
     def _relevant_excerpt(self, text: str, query: str, token_budget: int, *,
                           citation: str = "", passage_aware: bool = False) -> tuple[str, int, int]:
