@@ -5,7 +5,7 @@ A legal question-answering system for **US family law** and **US criminal law**.
 The project has two model tracks:
 
 1. **From-scratch track.** We implemented four decoder-only Transformer architectures, compared them at 25M–100M parameters, pre-trained the winner (Gemma 3-style, 200M parameters) on 5B general tokens, then continued pre-training on 4.7B family-law and 4.7B criminal-law tokens each and fine-tuned on 0.38B SFT tokens.
-2. **Deployed track.** The specialist serving design uses **Qwen3.5-2B** models adapted with LoRA: supervised fine-tuning on reasoning distilled from a stronger teacher model, followed by **direct preference optimization (DPO)** on verified preference pairs. Section 11 describes the checked-in serving configuration.
+2. **Deployed track.** The specialist serving design uses **Qwen3.5-2B** models adapted with LoRA: supervised fine-tuning on reasoning distilled from a stronger teacher model, followed by **direct preference optimization (DPO)** on verified preference pairs and rejection fine-tuning on screened completions. Section 11 describes the checked-in serving configuration.
 
 **Course:** AI Semester Project, instructor Dr. Sohail Iqbal.
 
@@ -97,7 +97,7 @@ Qwen3.5-2B + LoRA SFT, per domain
 Preference data: 1,000 verified (chosen, rejected) pairs per domain
         │
         ▼
-DPO (LoRA on the merged SFT model)  →  held-out evaluation vs base and SFT
+DPO (LoRA on the merged SFT model)  →  rejection fine-tuning  →  held-out evaluation
 ```
 
 ---
@@ -251,6 +251,12 @@ Training scripts and checkpoint manifests (with adapter SHA-256 hashes): `result
 
 ---
 
+### 6.4 Rejection fine-tuning (RFT)
+
+RFT starts from the DPO round 2 specialists. The workflow generates candidate answers and keeps completions that pass screening, then trains on the accepted completions with LoRA. The source-grounded protocol requires a substantive answer for answerable questions and a targeted clarification when a material fact is missing. The sweep uses one epoch, ranks 4 and 8 with matching alpha, learning rates of 2e-6 and 5e-6, and saves at 100, 250 and 500 samples. [Training configuration](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/blob/rft/experiments/rft/sweep.json) · [Acceptance criteria](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/blob/rft/experiments/rft/SOURCE_GROUNDED_CRITERIA.md)
+
+---
+
 ## 7. Evaluation and results
 
 ### 7.1 Architecture sweep (held-out loss, 100M parameters, 1.0B tokens)
@@ -330,7 +336,20 @@ Each domain: a 30-prompt screen of all 16 DPO checkpoints plus both baselines, t
 | Criminal | 5/50 (10%) | 5.5/50 (11%) | A-250 16/50, B-750 15.5/50, B-1000 15/50 |
 | Family | 4.5/50 (9%) | 7/50 (14%) | A-1000, C-750, A-500: 16/50 each |
 
-Under both reviews, every DPO finalist scores well above both baselines in both domains. The two reviews rank the leading checkpoints differently.
+Under both round 2 reviews, every DPO finalist scores well above both baselines in both domains. The two reviews rank the leading checkpoints differently.
+
+---
+
+### 7.6 RFT confirmation results
+
+The frozen PELR benchmark used 30 screening cases and 50 confirmation cases per domain. Confirmation means are on a 0–100 scale.
+
+| Domain | Base | SFT | DPO | RFT |
+|---|---:|---:|---:|---:|
+| Family | 22.68 | 32.85 | 38.55 | 43.25 |
+| Criminal | 22.80 | 35.83 | 39.17 | 43.58 |
+
+RFT reached a 10% pass rate in each domain. DPO used Sol throughout, while Base, SFT and RFT used Astra and Sol. Treat cross-run differences as descriptive because judge assignments differed. [Committed comparison](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/blob/rft/experiments/rft/benchmark_results/COMPARISON.md)
 
 ---
 
@@ -398,7 +417,7 @@ The Flutter UI uses a controller for chat actions and a `ChatBackend` interface 
 
 [Desktop light preview](frontend/docs/previews/desktop-light.png)
 
-Caddy terminates HTTPS for the FastAPI browser service. Account chats are stored in SQLite, and Google sign-in uses an OAuth callback. The hosted service batches routing requests and returns replies over server-sent events. The grounded path checks legal answers against the retrieved sources before emitting them. The checked-in Ollama configuration uses one model ID across legal profiles. Separate specialist serving requires dedicated model configuration. [Deployment runbook](production/DEPLOYMENT.md)
+Caddy terminates HTTPS for the FastAPI browser service. Account chats are stored in SQLite, and Google sign-in uses an OAuth callback. The hosted service batches routing requests and returns replies over server-sent events. The grounded path checks legal answers against the retrieved sources before emitting them. The specialist-serving branch configures separate Ollama models for Family and Criminal, with the general model on None. Both calls the two specialists in order and returns labeled answers. The RAG pilot has a separate serving configuration. [System design](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/blob/codex/system-design/laya-server-architecture.html) · [Specialist deployment runbook](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/blob/codex/rtx-5060-capacity/production/DEPLOYMENT.md)
 
 ---
 
@@ -467,7 +486,7 @@ flutter run -d windows
 
 Use `-d linux` or `-d macos` on those hosts. For a phone, run `flutter devices` and pass its ID to `flutter run -d`. To build a debug Android APK, run `flutter build apk --debug`. [Platform setup](frontend/docs/SETUP.md)
 
-**Start the hosted preview.** Provision the Laya runtime and router export and start Ollama as described in the [deployment runbook](production/DEPLOYMENT.md).
+**Start the specialist service.** In a checkout of `codex/rtx-5060-capacity`, provision the Laya runtime and router export. Import the two specialist exports into Ollama before launching. Set `SD1_FAMILY_MODEL_ID` and `SD1_CRIMINAL_MODEL_ID` if your local tags differ from the service defaults. [Deployment runbook](https://github.com/Muhammad-Ibrahim-imp/Law-based-SLM/blob/codex/rtx-5060-capacity/production/DEPLOYMENT.md)
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File production\start_local.ps1 -Prepare
@@ -529,7 +548,7 @@ All three members took part in teacher distillation, running cases through GPT-6
 - Teacher-model selection report; Astra distillation queues, collection helper and merge tools.
 - DPO rounds 1 and 2: prompts, answer keys, blind judging, preference datasets, DPO training runs and held-out evaluation; Qwen SFT evaluation.
 
-**Muhammad Ibrahim (B)** — four Transformer architectures, training loop, Modal launchers, architecture sweep and 200M pre-training, generation and KV cache, GPT-6.2 Sol distillation, Qwen3.5-2B SFT, Laya router training and evaluation, legal retrieval, and hosted service integration.
+**Muhammad Ibrahim (B)** — four Transformer architectures, training loop, Modal launchers, architecture sweep and 200M pre-training, generation and KV cache, GPT-6.2 Sol distillation, Qwen3.5-2B SFT, Laya router training and evaluation, RFT and its legal benchmark, legal retrieval, and hosted service integration.
 
 **Abdul Rehman Riaz (C)** — evaluation, 200M legal training and SFT, Flutter frontend
 
