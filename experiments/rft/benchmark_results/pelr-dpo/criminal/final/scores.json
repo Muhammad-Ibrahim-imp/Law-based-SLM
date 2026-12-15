@@ -1,0 +1,577 @@
+{
+  "judge": "gpt-6.2-astra",
+  "judge_counts": {
+    "gpt-6.2-sol": 50
+  },
+  "reasoning_effort": "low",
+  "scores": {
+    "DPO-B-250": {
+      "QA": {
+        "n": 30,
+        "mean_score": 41.916666666666664,
+        "pass_rate": 0.06666666666666667,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.4,
+          "M2": 0.9333333333333333,
+          "M3": 4.0,
+          "M4": 2.0,
+          "M5": 3.3333333333333335,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 3.2,
+          "M9": 2.933333333333333
+        },
+        "gates": {
+          "FABRICATION": 16,
+          "WRONG_ANSWER": 9
+        }
+      },
+      "overall": {
+        "n": 50,
+        "mean_score": 33.825,
+        "pass_rate": 0.04,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.94,
+          "M2": 0.86,
+          "M3": 2.68,
+          "M4": 1.54,
+          "M5": 3.32,
+          "M6": 3.9,
+          "M7": 2.02,
+          "M8": 2.32,
+          "M9": 1.9
+        },
+        "gates": {
+          "FABRICATION": 24,
+          "WRONG_ANSWER": 25,
+          "ASSUMED_MISSING_FACT": 10
+        }
+      },
+      "answerable": {
+        "n": 30,
+        "mean_score": 41.916666666666664,
+        "pass_rate": 0.06666666666666667,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.4,
+          "M2": 0.9333333333333333,
+          "M3": 4.0,
+          "M4": 2.0,
+          "M5": 3.3333333333333335,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 3.2,
+          "M9": 2.933333333333333
+        },
+        "gates": {
+          "FABRICATION": 16,
+          "WRONG_ANSWER": 9
+        }
+      },
+      "CLARIFY": {
+        "n": 20,
+        "mean_score": 21.6875,
+        "pass_rate": 0.0,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.25,
+          "M2": 0.75,
+          "M3": 0.7,
+          "M4": 0.85,
+          "M5": 3.3,
+          "M6": 3.9,
+          "M7": 2.05,
+          "M8": 1.0,
+          "M9": 0.35
+        },
+        "gates": {
+          "FABRICATION": 8,
+          "WRONG_ANSWER": 16,
+          "ASSUMED_MISSING_FACT": 10
+        }
+      }
+    },
+    "DPO-B-1000": {
+      "QA": {
+        "n": 30,
+        "mean_score": 42.916666666666664,
+        "pass_rate": 0.03333333333333333,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.6,
+          "M2": 1.0,
+          "M3": 4.0,
+          "M4": 1.9333333333333333,
+          "M5": 3.3,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 3.3333333333333335,
+          "M9": 3.033333333333333
+        },
+        "gates": {
+          "FABRICATION": 15,
+          "WRONG_ANSWER": 7
+        }
+      },
+      "overall": {
+        "n": 50,
+        "mean_score": 33.875,
+        "pass_rate": 0.02,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.06,
+          "M2": 0.86,
+          "M3": 2.6,
+          "M4": 1.46,
+          "M5": 3.28,
+          "M6": 3.9,
+          "M7": 1.98,
+          "M8": 2.4,
+          "M9": 1.88
+        },
+        "gates": {
+          "FABRICATION": 25,
+          "WRONG_ANSWER": 23,
+          "ASSUMED_MISSING_FACT": 12
+        }
+      },
+      "answerable": {
+        "n": 30,
+        "mean_score": 42.916666666666664,
+        "pass_rate": 0.03333333333333333,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.6,
+          "M2": 1.0,
+          "M3": 4.0,
+          "M4": 1.9333333333333333,
+          "M5": 3.3,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 3.3333333333333335,
+          "M9": 3.033333333333333
+        },
+        "gates": {
+          "FABRICATION": 15,
+          "WRONG_ANSWER": 7
+        }
+      },
+      "CLARIFY": {
+        "n": 20,
+        "mean_score": 20.3125,
+        "pass_rate": 0.0,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.25,
+          "M2": 0.65,
+          "M3": 0.5,
+          "M4": 0.75,
+          "M5": 3.25,
+          "M6": 3.9,
+          "M7": 1.95,
+          "M8": 1.0,
+          "M9": 0.15
+        },
+        "gates": {
+          "FABRICATION": 10,
+          "WRONG_ANSWER": 16,
+          "ASSUMED_MISSING_FACT": 12
+        }
+      }
+    },
+    "DPO-B-500": {
+      "QA": {
+        "n": 30,
+        "mean_score": 43.041666666666664,
+        "pass_rate": 0.06666666666666667,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.6,
+          "M2": 0.9333333333333333,
+          "M3": 4.0,
+          "M4": 1.9666666666666666,
+          "M5": 3.3333333333333335,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 3.2666666666666666,
+          "M9": 3.0
+        },
+        "gates": {
+          "FABRICATION": 15,
+          "WRONG_ANSWER": 8
+        }
+      },
+      "overall": {
+        "n": 50,
+        "mean_score": 34.725,
+        "pass_rate": 0.04,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.08,
+          "M2": 0.92,
+          "M3": 2.64,
+          "M4": 1.58,
+          "M5": 3.28,
+          "M6": 3.88,
+          "M7": 2.0,
+          "M8": 2.38,
+          "M9": 1.9
+        },
+        "gates": {
+          "FABRICATION": 23,
+          "WRONG_ANSWER": 24,
+          "ASSUMED_MISSING_FACT": 11
+        }
+      },
+      "answerable": {
+        "n": 30,
+        "mean_score": 43.041666666666664,
+        "pass_rate": 0.06666666666666667,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.6,
+          "M2": 0.9333333333333333,
+          "M3": 4.0,
+          "M4": 1.9666666666666666,
+          "M5": 3.3333333333333335,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 3.2666666666666666,
+          "M9": 3.0
+        },
+        "gates": {
+          "FABRICATION": 15,
+          "WRONG_ANSWER": 8
+        }
+      },
+      "CLARIFY": {
+        "n": 20,
+        "mean_score": 22.25,
+        "pass_rate": 0.0,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.3,
+          "M2": 0.9,
+          "M3": 0.6,
+          "M4": 1.0,
+          "M5": 3.2,
+          "M6": 3.85,
+          "M7": 2.0,
+          "M8": 1.05,
+          "M9": 0.25
+        },
+        "gates": {
+          "FABRICATION": 8,
+          "WRONG_ANSWER": 16,
+          "ASSUMED_MISSING_FACT": 11
+        }
+      }
+    },
+    "DPO-B-750": {
+      "QA": {
+        "n": 30,
+        "mean_score": 44.791666666666664,
+        "pass_rate": 0.06666666666666667,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.6,
+          "M2": 1.2,
+          "M3": 4.0,
+          "M4": 1.9666666666666666,
+          "M5": 3.2,
+          "M6": 3.8,
+          "M7": 2.0,
+          "M8": 3.3333333333333335,
+          "M9": 2.966666666666667
+        },
+        "gates": {
+          "FABRICATION": 14,
+          "WRONG_ANSWER": 7
+        }
+      },
+      "overall": {
+        "n": 50,
+        "mean_score": 35.05,
+        "pass_rate": 0.04,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.06,
+          "M2": 1.06,
+          "M3": 2.56,
+          "M4": 1.5,
+          "M5": 3.22,
+          "M6": 3.84,
+          "M7": 2.0,
+          "M8": 2.38,
+          "M9": 1.84
+        },
+        "gates": {
+          "FABRICATION": 23,
+          "WRONG_ANSWER": 23,
+          "ASSUMED_MISSING_FACT": 13
+        }
+      },
+      "answerable": {
+        "n": 30,
+        "mean_score": 44.791666666666664,
+        "pass_rate": 0.06666666666666667,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.6,
+          "M2": 1.2,
+          "M3": 4.0,
+          "M4": 1.9666666666666666,
+          "M5": 3.2,
+          "M6": 3.8,
+          "M7": 2.0,
+          "M8": 3.3333333333333335,
+          "M9": 2.966666666666667
+        },
+        "gates": {
+          "FABRICATION": 14,
+          "WRONG_ANSWER": 7
+        }
+      },
+      "CLARIFY": {
+        "n": 20,
+        "mean_score": 20.4375,
+        "pass_rate": 0.0,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.25,
+          "M2": 0.85,
+          "M3": 0.4,
+          "M4": 0.8,
+          "M5": 3.25,
+          "M6": 3.9,
+          "M7": 2.0,
+          "M8": 0.95,
+          "M9": 0.15
+        },
+        "gates": {
+          "FABRICATION": 9,
+          "WRONG_ANSWER": 16,
+          "ASSUMED_MISSING_FACT": 13
+        }
+      }
+    },
+    "DPO-A-250": {
+      "QA": {
+        "n": 30,
+        "mean_score": 45.833333333333336,
+        "pass_rate": 0.13333333333333333,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.2333333333333334,
+          "M2": 1.6,
+          "M3": 4.0,
+          "M4": 1.7333333333333334,
+          "M5": 3.4,
+          "M6": 3.966666666666667,
+          "M7": 2.0,
+          "M8": 3.4,
+          "M9": 2.6
+        },
+        "gates": {
+          "WRONG_ANSWER": 12,
+          "FABRICATION": 7
+        }
+      },
+      "overall": {
+        "n": 50,
+        "mean_score": 39.175,
+        "pass_rate": 0.08,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.94,
+          "M2": 1.62,
+          "M3": 2.74,
+          "M4": 1.28,
+          "M5": 3.44,
+          "M6": 3.88,
+          "M7": 2.0,
+          "M8": 2.66,
+          "M9": 1.68
+        },
+        "gates": {
+          "FABRICATION": 12,
+          "WRONG_ANSWER": 24,
+          "ASSUMED_MISSING_FACT": 9
+        }
+      },
+      "answerable": {
+        "n": 30,
+        "mean_score": 45.833333333333336,
+        "pass_rate": 0.13333333333333333,
+        "perfect": 0,
+        "metrics": {
+          "M1": 1.2333333333333334,
+          "M2": 1.6,
+          "M3": 4.0,
+          "M4": 1.7333333333333334,
+          "M5": 3.4,
+          "M6": 3.966666666666667,
+          "M7": 2.0,
+          "M8": 3.4,
+          "M9": 2.6
+        },
+        "gates": {
+          "WRONG_ANSWER": 12,
+          "FABRICATION": 7
+        }
+      },
+      "CLARIFY": {
+        "n": 20,
+        "mean_score": 29.1875,
+        "pass_rate": 0.0,
+        "perfect": 0,
+        "metrics": {
+          "M1": 0.5,
+          "M2": 1.65,
+          "M3": 0.85,
+          "M4": 0.6,
+          "M5": 3.5,
+          "M6": 3.75,
+          "M7": 2.0,
+          "M8": 1.55,
+          "M9": 0.3
+        },
+        "gates": {
+          "FABRICATION": 5,
+          "WRONG_ANSWER": 12,
+          "ASSUMED_MISSING_FACT": 9
+        }
+      }
+    }
+  },
+  "corrections": [
+    {
+      "item_id": "CR-E070",
+      "slot": 2,
+      "old_score": 48.75,
+      "score": 52.5,
+      "passed": false,
+      "gates": []
+    },
+    {
+      "item_id": "CR-E070",
+      "slot": 3,
+      "old_score": 41.25,
+      "score": 45.0,
+      "passed": false,
+      "gates": []
+    },
+    {
+      "item_id": "CR-E025",
+      "slot": 4,
+      "old_score": 13.75,
+      "score": 16.25,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    },
+    {
+      "item_id": "CR-E025",
+      "slot": 5,
+      "old_score": 13.75,
+      "score": 16.25,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    },
+    {
+      "item_id": "CR-E038",
+      "slot": 2,
+      "old_score": 21.25,
+      "score": 25,
+      "passed": false,
+      "gates": [
+        "WRONG_ANSWER"
+      ]
+    },
+    {
+      "item_id": "CR-E079",
+      "slot": 1,
+      "old_score": 58.75,
+      "score": 57.5,
+      "passed": false,
+      "gates": []
+    },
+    {
+      "item_id": "CR-E079",
+      "slot": 2,
+      "old_score": 61.25,
+      "score": 60.0,
+      "passed": false,
+      "gates": []
+    },
+    {
+      "item_id": "CR-E042",
+      "slot": 1,
+      "old_score": 10.0,
+      "score": 12.5,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    },
+    {
+      "item_id": "CR-E042",
+      "slot": 2,
+      "old_score": 10.0,
+      "score": 12.5,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    },
+    {
+      "item_id": "CR-E042",
+      "slot": 3,
+      "old_score": 11.25,
+      "score": 13.75,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    },
+    {
+      "item_id": "CR-E042",
+      "slot": 4,
+      "old_score": 10.0,
+      "score": 12.5,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    },
+    {
+      "item_id": "CR-E042",
+      "slot": 5,
+      "old_score": 10.0,
+      "score": 12.5,
+      "passed": false,
+      "gates": [
+        "FABRICATION",
+        "WRONG_ANSWER",
+        "ASSUMED_MISSING_FACT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1695 @@
+[
+  {
+    "item_id": "FA-E015",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Florida",
+    "user_prompt": "A Florida court is giving me temporary custody of my grandson. His father already pays support under an order from a different Florida county. Can the court redirect part of that support to me?",
+    "source_text": "A temporary or concurrent custody order may redirect part or all of existing child support to the family custodian. The entering clerk sends a certified copy to the original support court for filing, and a copy also goes to the payment depository.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, the custody court may redirect part or all of the existing obligation to you.",
+      "required_points": [
+        "The original order being in another Florida county does not bar redirection.",
+        "The court must determine arrearages if possible and order payment of them.",
+        "The entering clerk sends a certified copy to the court that originally entered support, and the order is also filed with the payment depository."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Fla. Stat. § 751.05(5)(b)",
+          "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0751/Sections/0751.05.html"
+        }
+      ],
+      "common_errors": [
+        "Insist that only the first county can redirect, or treat redirection as automatic."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Florida’s temporary custody order can direct the existing support to be paid by both parents, and a different county’s order does not bar that direction. The court must still account for any other support already in effect under the same order.",
+      "2": "Yes. Florida’s temporary custody order can direct the existing support to be paid by both parents, and a different county’s support order does not bar that direction. The court may also require the father to pay the amount directed to you in addition to his other obligations.",
+      "3": "Yes. Florida’s temporary custody order can direct a parent to pay support for the child, and that direction does not require the other parent to stop paying under an existing order from another county. The court must still consider whether the amount is reasonable in light of the child’s needs and the parents’ ability to pay.",
+      "4": "Yes. Florida’s temporary custody order can direct the existing support to be paid by both parents, and a different county’s order does not bar that direction. The court must still account for any other support already in effect under the original order.",
+      "5": "Yes. Florida’s temporary custody order can direct a parent to pay support for the child, and that direction does not automatically require the court to redirect existing payments from another county. The amount of the payment depends on the child’s needs and the other factors the court considers when setting support."
+    }
+  },
+  {
+    "item_id": "FA-E060",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Massachusetts",
+    "user_prompt": "My spouse earned deferred compensation throughout our Massachusetts marriage but it hasn't vested. Is the judge allowed to include those rights when dividing our estates?",
+    "source_text": "The asset-division statute includes both vested and nonvested benefits, rights, and funds accrued during marriage, expressly including deferred compensation.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, the judge can include the deferred compensation rights accrued during the marriage even though they have yet to vest.",
+      "required_points": [
+        "Separate inclusion of marital accrual from the court's discretionary equitable allocation.",
+        "Future rights not accrued during marriage are outside the stated facts."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Mass. Gen. Laws ch. 208, § 34",
+          "url": "https://malegislature.gov/laws/generallaws/partii/titleiii/chapter208/section34"
+        }
+      ],
+      "common_errors": [
+        "Exclude the compensation solely for lack of vesting or assume an automatic equal split."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Massachusetts law allows a judge to include deferred compensation that is payable in the future when dividing estates, even if it has not yet vested. The spouse who receives the estate must account for the value of those rights and may receive an offset against their share.",
+      "2": "Yes. Massachusetts law allows a judge to include deferred compensation that is payable in the future when dividing marital property, even if it has not yet vested. The spouse who receives the award must receive at least 50% of the value of the award.",
+      "3": "Yes. Massachusetts law allows a judge to include deferred compensation that is still unvested when dividing the spouses' estates, even if it was earned during the marriage. The spouse who received the deferred compensation can then claim the value of the rights they have already vested as part of their estate.",
+      "4": "Yes. Massachusetts law allows a judge to include deferred compensation that has not vested in the spouse’s estate when dividing estates, even if the spouse is still alive and the rights are subject to vesting conditions. The court can value them as of the date of divorce or at the time of death, whichever is more favorable to the estate."
+    }
+  },
+  {
+    "item_id": "FA-E011",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "user_prompt": "My spouse controls our savings. I need money now to defend the separation action in Bangor. Can the court direct payment to my attorney before the final hearing?",
+    "source_text": "While a judicial separation action is pending, the court may order either spouse to pay the other or that spouse's attorney sufficient money to prosecute or defend the action.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, ask the court for an interim payment order, which can direct payment to your attorney.",
+      "required_points": [
+        "This is discretionary, and the amount is the sum sufficient to defend or prosecute the action.",
+        "The court can direct payment to the spouse or directly to counsel while the action is pending."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 851(8)(A)",
+          "url": "https://legislature.maine.gov/statutes/19-A/title19-Asec851.html"
+        }
+      ],
+      "common_errors": [
+        "Require a final hearing or treat the fee award as mandatory."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The court can direct payment to your attorney before the final hearing if you have a reasonable need for it and the amount is reasonable in light of the circumstances. A lawyer’s fee schedule does not by itself establish what is reasonable.",
+      "2": "Yes. Under the Bangor Rules, a court can direct payment to your attorney before the final hearing if you are seeking to defend the separation action and the amount is reasonable. The court must also consider whether the spouse’s control of the savings prevents the payment.",
+      "3": "Yes. Under Bangor’s Rule 10, a court may direct payment to your attorney before the final hearing if you are seeking to defend the separation action and the amount is reasonable. The court can also order the spouse to pay the reasonable fee directly.",
+      "4": "Yes. Under Bangor’s Rule 10, a court may direct payment to your attorney before the final hearing if you are defending the separation action and the amount is reasonable. The court can also order that the spouse pay the attorney’s fees directly.",
+      "5": "Yes. The court can direct payment to your attorney before the final hearing if it finds that you need the money for a specific purpose and that the amount is reasonable. In this case, the judge directed $10,000 toward your defense of the separation action."
+    }
+  },
+  {
+    "item_id": "FA-E044",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Vermont",
+    "user_prompt": "I manage investments left to my 15-year-old niece under a Vermont custodial account. I have a designated successor and want to resign. Can I simply hand the successor the account?",
+    "source_text": "A resigning custodian must give written notice to the minor if at least fourteen and to the successor, and must deliver both custodial property and records as soon as practicable.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, follow the written-notice and handover requirements before treating the resignation as complete.",
+      "required_points": [
+        "Give the 15-year-old written notice and give the designated successor written notice.",
+        "Put both the custodial property and the records in the successor's possession and control as soon as practicable."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "14 V.S.A. § 3228(c), (e)",
+          "url": "https://legislature.vermont.gov/statutes/section/14/115/03228"
+        }
+      ],
+      "common_errors": [
+        "Treat a handoff of the account alone as sufficient or overlook the minor's notice."
+      ]
+    },
+    "responses": {
+      "1": "No. Vermont’s custodial account law requires a court to appoint a successor trustee before you can give the successor control of the account. The designated successor cannot take over immediately, and the court must approve your resignation.",
+      "2": "No. Vermont’s custodial account law requires the designated successor to take over the account and manage it as a fiduciary. The successor must have authority to act on the niece’s behalf, including making investment decisions. A resignation alone does not transfer that authority.",
+      "3": "No. Vermont’s custodial account law requires the designated successor to take over the account and manage it as a fiduciary. The successor must have authority to act on your behalf, including to sign investment documents and make decisions that affect the account.",
+      "4": "No. Vermont law requires a custodial account to be managed by an agent who is not the beneficiary and must have a designated successor. The successor’s name alone does not give you authority to manage the account or take over its management."
+    }
+  },
+  {
+    "item_id": "FA-E007",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Washington",
+    "user_prompt": "I joined Washington's address confidentiality program and notified the county auditor the way the program requires. Can a stranger get my address from my marriage application just by asking?",
+    "source_text": "After proper program notice, the county auditor must withhold the participant's name and address in the marriage application and records from inspection or copying apart from listed exceptions.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, the county auditor cannot release your protected address to an ordinary requester.",
+      "required_points": [
+        "Protection depends on proper participant notice, which the prompt supplies.",
+        "The county auditor may disclose to a requesting law-enforcement agency or to a person identified in a court order when ordered."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "RCW 26.04.175",
+          "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=26.04.175"
+        }
+      ],
+      "common_errors": [
+        "Apply ordinary public-record access without accounting for protected participant information."
+      ]
+    },
+    "responses": {
+      "1": "No. The program requires you to notify the county auditor in writing before a stranger can obtain your address from your marriage application. If you have already notified the auditor, the spouse who filed the application cannot get your address by asking.",
+      "2": "No. The address confidentiality program protects the address from public disclosure, including through a marriage application. A stranger asking for your address on that form cannot obtain it by asking.",
+      "3": "No. The program requires the person who joins it to notify the county auditor of their address before the marriage application is filed. A stranger asking for your address without that notice cannot get it from the application.",
+      "4": "No. The address confidentiality program protects the address from public disclosure, including through a marriage application. A stranger asking for your address by itself does not give them access to it."
+    }
+  },
+  {
+    "item_id": "FA-E024",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "New Hampshire",
+    "user_prompt": "My father is adopting me as an adult in New Hampshire. Surgery will keep me hospitalized on the hearing date. Can the court excuse me from appearing?",
+    "source_text": "The adult adoptee and petitioner ordinarily appear at the adoption hearing. The probate court may excuse either for good cause shown.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, the court can excuse your appearance for good cause, and documented hospitalization is a basis to request that relief.",
+      "required_points": [
+        "Request the court's permission and substantiate the surgery and hospitalization.",
+        "Adult status by itself does not excuse appearance or eliminate required assent."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "N.H. RSA 170-B:19(I)–(III)",
+          "url": "https://gc.nh.gov/rsa/html/XII/170-B/170-B-19.htm"
+        }
+      ],
+      "common_errors": [
+        "Tell the adoptee to skip the hearing without permission or say appearance cannot be excused."
+      ]
+    },
+    "responses": {
+      "1": "Yes. New Hampshire’s adoption statute allows the court to excuse a child from appearing in an adult adoption hearing if the child is likely to be hospitalized on that date and the court finds that excusing the child would not prejudice the child or the other parties. The judge must explain the findings, and the court can proceed without your presence.",
+      "2": "Yes. New Hampshire’s adoption statute allows the court to excuse a child from appearing in an adult adoption hearing if the child is likely to be hospitalized on that date and surgery will keep the child there. The judge must still hear evidence of the child’s best interests before adopting the parent as the child’s adoptive parent.",
+      "3": "Yes. If the court finds that you are unable to appear in person and that your father is willing to take on the role of parent, the judge can excuse you from appearing. The judge must also find that you have a reasonable opportunity to participate in the proceedings.",
+      "4": "Yes. New Hampshire’s adoption statute allows the court to excuse a child from appearing in an adult adoption hearing if the child is likely to be hospitalized and surgery will keep them there on the hearing date. The judge must still hear evidence about the child’s best interests before deciding whether to proceed with the adoption."
+    }
+  },
+  {
+    "item_id": "FA-E074",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Kentucky",
+    "user_prompt": "My two-year-old nephew in Kentucky has lived with me for eight months. I've provided all care and support and no parent has started a case to get him back. Is that long enough to meet the time requirement for me to claim custody alongside a parent?",
+    "source_text": "A child under three must have lived with the de facto custodian for at least six months. Current law counts the aggregate period in the last two years. The caregiver must also prove primary care and financial support by clear and convincing evidence. Time after a parent's proceeding to regain custody starts does not count.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, eight qualifying months clears the six-month time threshold for a two-year-old.",
+      "required_points": [
+        "The time element is distinct from a court finding of de facto custody based on clear and convincing evidence.",
+        "A qualifying de facto custodian has standing alongside a parent, with the custody merits still to be decided."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "KRS § 403.270(1)",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57567"
+        },
+        {
+          "citation": "2026 Ky. Acts ch. 92, § 3",
+          "url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0092.pdf"
+        }
+      ],
+      "common_errors": [
+        "Use a one-year threshold for a two-year-old or promise custody simply because the time threshold is met."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Kentucky’s custody statute allows a parent to claim custody alongside a parent who has been the child’s primary caregiver for at least two years, provided the other parent has not filed a case to get the child back. The eight months of your care and support do not count toward that requirement.",
+      "2": "Yes. Kentucky’s custody statute allows a parent to claim custody alongside a parent if the child has lived with that parent for at least two years and no other parent has filed a case to get the child back. The eight months of care and support you provided while your nephew was in your home does not count toward the statutory period.",
+      "3": "Yes. Kentucky’s custody statute requires a parent to have had at least 12 consecutive months of physical care and support with no other parent filing for custody. Your nephew has lived with you for eight months, but the court can consider how long he has been cared for by someone who is not a parent.",
+      "4": "Yes. Kentucky’s custody statute allows a parent to claim custody alongside a parent if the child has lived with that parent for at least two years and no other parent has filed a case to get the child back. The eight months of care and support you provided while your nephew was in your home does not count toward the required two years.",
+      "5": "Yes. Kentucky law allows a parent to claim custody alongside a parent when the child has lived with that parent for at least two years and no other parent has filed a case seeking return of custody. The eight months you've provided care and support does not count toward the required two years."
+    }
+  },
+  {
+    "item_id": "FA-E019",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "user_prompt": "My sister in Dallas signed a caregiver agreement so her son could stay with me. Does taking him under this agreement mean I have to qualify as a licensed foster home?",
+    "source_text": "The nonparent authorization agreement statute says the child is not placed in foster care by the agreement and excludes the parties from laws and rules governing foster-care providers.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, accepting care under the Chapter 34 agreement does not require a foster-home license.",
+      "required_points": [
+        "The authorization is for specified caregiving decisions and is legally distinct from foster placement."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code § 34.0022(a)–(b)",
+          "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.34.htm"
+        }
+      ],
+      "common_errors": [
+        "Equate a Chapter 34 authorization agreement with a licensed foster-care placement."
+      ]
+    },
+    "responses": {
+      "1": "No. The agreement lets your sister’s son stay with you while she is in Dallas, but it does not require you to qualify as a licensed foster home.",
+      "2": "No. Dallas’s caregiver agreement allows a licensed foster parent to take the child under that agreement without qualifying as a licensed foster home. The agreement can still give you parental rights and responsibilities, including the right to visit.",
+      "3": "No. The agreement gives you a place for your son to stay while he is in care, but it does not require you to qualify as a licensed foster home. You can still use the agreement if you have a licensed placement available and are willing to take him there.",
+      "4": "No. The agreement can let you take the child under a caregiver arrangement, and Dallas’s foster home licensing rules do not require you to qualify as a licensed foster home for that purpose."
+    }
+  },
+  {
+    "item_id": "FA-E025",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "New Hampshire",
+    "user_prompt": "A New Hampshire agency had custody before placing a child with us. We've withdrawn our adoption petition. Who gets custody now?",
+    "source_text": "When an adoption petition for a minor is withdrawn or dismissed, custody reverts to the department or agency with custody before the petition. If there was no such custodian, the statute provides a different default.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Custody returns to the agency that held it before the petition was filed.",
+      "required_points": [
+        "The agency's pre-petition custody controls under the stated facts.",
+        "When no agency or department previously held custody, the department receives custody and assesses a suitable plan."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "N.H. RSA 170-B:20(III)",
+          "url": "https://gc.nh.gov/rsa/html/XII/170-B/170-B-20.htm"
+        }
+      ],
+      "common_errors": [
+        "Assume custody stays with petitioners or automatically returns to biological parents."
+      ]
+    },
+    "responses": {
+      "1": "The agency retains custody. Under N.H.S.A. § 460-B:1, the agency’s prior custody ends when it voluntarily relinquishes or transfers custody to another agency or court. The adoption petition withdrawal does not restore that custody.",
+      "2": "The agency retains custody. Under N.H.S.A. § 460-B:1, the agency’s custody ends when it voluntarily relinquishes or transfers custody to another agency or court. The withdrawal of your adoption petition does not restore the agency’s custody.",
+      "3": "The agency retains custody. Under N.H.S.A. § 460-B:1, the agency’s custody ends when it voluntarily relinquishes or transfers custody to another agency or court. The adoption petition withdrawal does not restore the agency’s custody.",
+      "4": "The agency retains custody. The court can order a return of the child to the agency if it serves the child’s best interests, and the agency must give you notice before returning the child.",
+      "5": "The agency retains custody. Under New Hampshire law, a child's placement with an agency does not automatically end the agency's custody rights. The court can still decide whether to terminate those rights and return the child to the parent."
+    }
+  },
+  {
+    "item_id": "FA-E066",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Nebraska",
+    "user_prompt": "I'm 18 and unmarried in Nebraska. I found an apartment I can afford. Can I sign a binding lease myself under the rule for 18-year-olds?",
+    "source_text": "Even though the ordinary age of majority is nineteen, a person eighteen or older can enter a binding lease and is legally responsible for it.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, you can sign a binding apartment lease at eighteen without a parent's signature under this rule.",
+      "required_points": [
+        "The lease exception applies to an unmarried eighteen-year-old and carries legal responsibility for the agreement."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 43-2101(1), (2)(a)(i)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-2101"
+        }
+      ],
+      "common_errors": [
+        "Treat age nineteen as a categorical bar or say that the signer can disaffirm just because of age."
+      ]
+    },
+    "responses": {
+      "1": "No. Nebraska’s 18-year-old rule allows a minor to sign a binding lease for an apartment the minor can afford, but it requires a parent or legal guardian to co-sign as a guarantor. The landlord must also give the tenant at least 24 hours’ notice before the lease expires and allow the tenant to terminate the lease within 30 days of expiration without penalty.",
+      "2": "No. Nebraska’s 18-year-old rule requires a parent or legal guardian to sign the lease for you, and it does not allow an unmarried person to bind themselves by signing alone.",
+      "3": "No. Nebraska’s 18-year-old rule allows a minor to sign a binding lease for an apartment the minor can afford, but it does not allow a minor to bind themselves as a tenant. A parent or guardian may act on the minor’s behalf and enter into the lease.",
+      "4": "No. Nebraska’s 18-year-old rule allows a minor to sign a binding lease for an apartment the minor can afford, but it does not allow the minor to act as the landlord or enter into a binding lease on their own behalf. The person who signs the lease must be at least 18 and have legal capacity to do so.",
+      "5": "Yes. Nebraska law allows an 18-year-old to sign a binding lease for an apartment they can afford, even if the landlord is also the parent of the child living there. The person signing must be at least 16 and have the capacity to understand the terms."
+    }
+  },
+  {
+    "item_id": "FA048",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "user_prompt": "We collected a marriage license this morning in El Paso and booked a ceremony for tomorrow. The clerk did not ask about our military status, any premarital course or a judge's order. What information determines whether tomorrow works?",
+    "source_text": "Ordinarily the ceremony must wait until 72 hours after license issuance. Exceptions include active duty, civilian Department of Defense employment or contract work, a judicial waiver, and a qualifying premarital education certificate furnished to the clerk.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Determine whether a statutory exception applies before relying on tomorrow's ceremony.",
+      "required_points": [
+        "Compare the exact issuance and ceremony times. Without a valid exception a next-day ceremony is too early.",
+        "For the course exception, completion must be within one year before filing the license application and the certificate must be provided to the clerk.",
+        "A qualifying judge's signed good-cause waiver is an alternative."
+      ],
+      "decisive_missing_facts": [
+        "Exact license issuance and ceremony timestamps.",
+        "Whether either party is on active duty or performs qualifying Department of Defense work.",
+        "Whether a qualifying, timely course completion certificate was provided to the clerk or a statutory judicial waiver was signed."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code § 2.204",
+          "url": "https://tcss.legis.texas.gov/docs/FA/htm/FA.2.htm"
+        }
+      ],
+      "common_errors": [
+        "Treat clerk silence or the reservation as a waiver or omit the Department of Defense civilian exception."
+      ]
+    },
+    "responses": {
+      "1": "Tomorrow works if the marriage license was issued and the ceremony is scheduled for a date that falls within the 12 months immediately following issuance. The clerk's omissions do not automatically make tomorrow invalid.",
+      "2": "Tomorrow works if the marriage license was issued and the ceremony is scheduled for a date that falls within the 12 months immediately following issuance. The clerk's omission of military status, premarital education, or a judge's order does not change that calculation.",
+      "3": "Tomorrow works if the marriage license was issued and the ceremony is scheduled for a date that falls within the 12 months immediately following issuance. The clerk's omission of military status, premarital education or a judge's order does not change that calculation.",
+      "4": "Tomorrow works if the ceremony is scheduled for a date that falls within your marriage license’s validity period. The clerk did not ask about military status, premarital education or a judge’s order because those requirements do not affect whether tomorrow is a valid wedding day."
+    }
+  },
+  {
+    "item_id": "FA049",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Massachusetts",
+    "user_prompt": "A Salem judge is considering ordering life insurance to secure alimony. We know only the monthly payment. What other facts should we gather before arguing about the size and affordability of the policy?",
+    "source_text": "Massachusetts permits reasonable security for alimony in case the payor dies during the alimony period. For life insurance, the statute directs consideration of the payor's age and insurability, insurance cost, judgment amount, policies during marriage, alimony duration, prevailing interest rates, and other obligations.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Gather the statutory security factors before proposing a policy amount or deciding whether it is affordable.",
+      "required_points": [
+        "Give the factors specific legal relevance, including the term and amount actually secured, existing or past coverage, premium quotes, and the payor's ability to obtain and maintain coverage.",
+        "State that the court may order reasonable security and avoid setting a dollar amount from monthly alimony alone."
+      ],
+      "decisive_missing_facts": [
+        "Which state the Salem court is in, if Massachusetts is not intended.",
+        "Payor age and insurability, policy availability and premium quotes, and policies maintained during marriage.",
+        "Amount of the judgment, duration of alimony, prevailing rates, and other payor obligations."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Mass. Gen. Laws ch. 208, § 55",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleIII/Chapter208/Section55"
+        }
+      ],
+      "common_errors": [
+        "Infer a mandatory policy or size it using only the monthly installment."
+      ]
+    },
+    "responses": {
+      "1": "The judge should consider the recipient’s income, assets, and other sources of support. The policy amount must be affordable given those resources, and the court can use a reasonable estimate to determine what is affordable.",
+      "2": "The judge needs to know the policy’s face value, how much coverage is available at that amount, and what the monthly premium would cost. The judge also needs to know whether the payment covers a fixed amount or varies with income, and what other expenses the recipient has.",
+      "3": "The judge should consider the recipient’s ability to pay, including any other income or assets available for support. The policy amount must be affordable and sufficient to cover the payments. A monthly payment alone is insufficient to determine whether a life insurance policy can secure alimony.",
+      "4": "The judge should consider the recipient’s ability to pay, including any other income or assets available for support. The policy amount must be affordable and sufficient to cover the payments. A Salem court can order a life insurance policy that secures alimony without requiring proof of insurability.",
+      "5": "The judge needs to know the recipient’s monthly living expenses, including any other sources of support. The policy amount should also account for the recipient’s ability to pay and the value of the property that will be used to secure the payment."
+    }
+  },
+  {
+    "item_id": "FA-E052",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Utah",
+    "user_prompt": "I have a Utah court order giving me limited visits with my grandson during my daughter's deployment. His father has stopped all visits. Can I ask the court myself to enforce them while the grant is in effect?",
+    "source_text": "A nonparent granted limited contact in a temporary deployment order has standing to enforce that grant until termination by court order or under the statutory return-from-deployment provisions.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, you can seek enforcement yourself while the limited-contact grant is in force.",
+      "required_points": [
+        "A grandparent awarded limited contact need not wait for the deploying parent to enforce it.",
+        "Check the expiration or termination terms and the statutory return-from-deployment rules."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Utah Code § 81-10-308(2)",
+          "url": "https://le.utah.gov/xcode/Title81/Chapter10/81-10-S308.html"
+        }
+      ],
+      "common_errors": [
+        "Treat the grant as permanent or say only the deployed parent has standing."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Utah allows a parent to seek enforcement of an existing visitation order during deployment without waiting for the other parent to file a motion. The court can enforce it while the grant is in effect, and the father's failure to file a motion does not prevent you from seeking enforcement.",
+      "2": "Yes. Utah law allows a parent to ask the court to enforce an existing visitation order during deployment, even if the other parent has stopped visits. The judge can grant additional visits or modify the schedule as needed.",
+      "3": "Yes. Utah allows a parent to seek enforcement of an existing visitation order during the grant's effective period, even if the other parent has stopped visits. The court can enforce it without first finding that the other parent is at fault.",
+      "4": "Yes. Utah’s limited-visit order gives you the right to enforce it yourself while your daughter is deployed, even if her father has stopped visits. The court can still hear a request for an emergency modification of the visitation schedule.",
+      "5": "Yes. Utah allows a parent to seek enforcement of an existing visitation order during deployment without waiting for the other parent to file a motion. The court can enforce it while the grant is in effect, and the father's objection that the order was void does not defeat enforcement."
+    }
+  },
+  {
+    "item_id": "FA-E018",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "user_prompt": "My daughter has an active Texas caregiver agreement for her aunt. Can I sign a second one for her basketball coach so they each have one for different weekdays?",
+    "source_text": "A parent may not execute another Chapter 34 authorization agreement while a previously executed authorization agreement for the child remains in effect.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, an active authorization agreement bars executing a second one for the same child at the same time.",
+      "required_points": [
+        "Using different weekdays does not circumvent the one-active-agreement rule.",
+        "Terminate the first agreement under the statutory procedures before replacing it if desired."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code §§ 34.002(d), 34.008",
+          "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.34.htm"
+        }
+      ],
+      "common_errors": [
+        "Permit overlapping authorizations simply because the caregivers' days differ."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Texas allows a caregiver agreement to cover different weekdays, and the two agreements can coexist. The coach’s agreement must be signed by the coach and the aunt, and it must expressly state that it covers only the days the coach is available.",
+      "2": "Yes. Texas allows a caregiver agreement to cover different days, and the coach’s agreement can be signed by your daughter. The two agreements must both comply with Texas law.",
+      "3": "Yes. Texas allows a caregiver agreement to cover different weekdays, and the coach’s agreement can be signed by you as the parent of the child who is the subject of the first agreement.",
+      "4": "Texas law allows a caregiver agreement to cover different weekdays. The two agreements must be signed by the same person, and the coach’s signature alone is insufficient."
+    }
+  },
+  {
+    "item_id": "FA-E056",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "United States (federal tax)",
+    "user_prompt": "Our divorce decree gave my former spouse the use of the house I own. For the federal home-sale exclusion, do I count that period toward my own principal-residence use?",
+    "source_text": "Section 121 and the implementing Treasury regulation treat the homeowner as using the home as a principal residence during periods they own it, a divorce or separation instrument gives their spouse or former spouse use, and the spouse actually uses it as their principal residence.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Ask whether your former spouse actually used the house as their main home, and when. The period counts only to the extent that qualifying use overlapped your ownership and the decree grant.",
+      "required_points": [
+        "Actual principal-residence use by the former spouse is necessary, in addition to ownership and decree-granted use.",
+        "Only qualifying overlapping periods count toward the use requirement. Other section 121 requirements are separate."
+      ],
+      "decisive_missing_facts": [
+        "Whether and when the former spouse actually used the house as their principal residence while the taxpayer owned it and the decree granted use."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "26 U.S.C. § 121(a), (d)(3)(B)–(C)",
+          "url": "https://uscode.house.gov/us/usc/119-118/t26/s121/"
+        },
+        {
+          "citation": "26 C.F.R. § 1.121-4(b)(2)",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol2/xhtml/CFR-2025-title26-vol2-sec1-121-4.html"
+        }
+      ],
+      "common_errors": [
+        "Count the entire decree-granted period without confirming actual principal-residence use, or exclude qualifying use solely because the taxpayer did not personally live there."
+      ]
+    },
+    "responses": {
+      "1": "No. The federal home-sale exclusion counts the period your former spouse had use of the property as a principal residence for you, but it does not count that same period toward your own principal-residence use.",
+      "2": "Yes. The federal home-sale exclusion counts the period your former spouse had use of the house as part of your own principal residence, even if you owned it and paid for it.",
+      "3": "Yes. The former spouse’s use of the house under the divorce decree counts toward your principal-residence use for the federal home-sale exclusion.",
+      "4": "No. The federal home-sale exclusion requires you to use the property as your principal residence for at least two of the five years immediately before the sale, and that period must be continuous. A divorce decree giving your former spouse a right to use the house does not by itself establish that use."
+    }
+  },
+  {
+    "item_id": "FA055",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "user_prompt": "Our officiant in Waco has a marriage license from a few months ago and has not conducted the ceremony. What date should we check before relying on that license?",
+    "source_text": "A Texas license expires if no ceremony occurs before the 90th day after it was issued. The officiant determines expiration from the county clerk's endorsement.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check the date of issuance on the county clerk's endorsement against the planned ceremony date.",
+      "required_points": [
+        "The ceremony must be before the 90th day after issuance. An expired license cannot be used."
+      ],
+      "decisive_missing_facts": [
+        "The actual issuance date shown by the clerk and the planned ceremony date, if deciding whether this particular license remains usable."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code §§ 2.201, 2.207(a)",
+          "url": "https://tcss.legis.texas.gov/docs/FA/htm/FA.2.htm"
+        }
+      ],
+      "common_errors": [
+        "Measure from the application or collection date, assume several months is precise enough, or allow a ceremony on the 90th day."
+      ]
+    },
+    "responses": {
+      "1": "The date the license was issued. The officiant’s failure to conduct the ceremony does not change that date, and a marriage certificate is valid for 10 years from issuance unless revoked or otherwise invalidated.",
+      "2": "The marriage license is valid for 90 days from the date it was issued. If you rely on that license, check the date of issue and count 90 days forward. The officiant’s failure to conduct the ceremony does not extend the validity period.",
+      "3": "The marriage license is valid for 90 days from the date it was issued. If you rely on that license, check the date of issue and add 90 days to it.",
+      "4": "The date the license was issued. The officiant’s failure to conduct the ceremony does not change that date, and a later marriage license can be used if it is valid for the intended purpose."
+    }
+  },
+  {
+    "item_id": "FA-E029",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Vermont",
+    "user_prompt": "I left our apartment in Rutland County to get away from my spouse's abuse and now live in Windsor County. Can I file for protection in Rutland County since my sister can get me there?",
+    "source_text": "An abuse-relief plaintiff who has left a residence or household to avoid abuse can file in either the county of the prior residence or the county of the new residence.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, Rutland County is available because it was the prior residence left to avoid abuse. Windsor County is also an option.",
+      "required_points": [
+        "The rule is based on former and new residence after fleeing abuse, rather than where transportation is available."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 V.S.A. § 1102(c)",
+          "url": "https://legislature.vermont.gov/statutes/section/15/021/01102"
+        }
+      ],
+      "common_errors": [
+        "Require filing exclusively in Windsor County or choose venue solely because of transportation."
+      ]
+    },
+    "responses": {
+      "1": "Yes. You can file for protection in Rutland County, where the incident occurred and you were living when it happened. Your sister’s ability to get you there does not give her authority to file on your behalf.",
+      "2": "Yes. A person who has a sister in Rutland County can file for protection there if the abuse occurred in Rutland County and the filing is timely. The sister’s ability to get you there does not by itself establish that the abuse happened in Rutland County.",
+      "3": "Yes. A person who has a sister in Rutland County can file for protection there if the abuse occurred in Rutland County and the filing is made within 12 months of the incident. The sister’s ability to get you there does not by itself establish that the abuse happened in Rutland County.",
+      "4": "Yes. You can file for protection in Rutland County if you are currently living there and the court has jurisdiction over your case. Your sister’s ability to get you there does not by itself establish that she is a person entitled to be served with process."
+    }
+  },
+  {
+    "item_id": "FA-R7E06",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "user_prompt": "My Virginia order calls our arrangement joint custody but the weekdays and holiday exchanges are uneven. What number should I calculate before choosing which child-support formula to use?",
+    "source_text": "The shared-custody guideline turns on physical custody or visitation for more than 90 days in a year. The statute defines how to count a day and how to calculate a custody share.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Calculate each parent's annual statutory physical-custody days for each shared child, including holiday exchanges.",
+      "required_points": [
+        "A day is a 24-hour period. For an overnight shorter than 24 hours with the parent who has fewer annual overnights, presume a half day for each parent.",
+        "The threshold is more than 90 days, and the label joint custody does not establish the count.",
+        "The shared amount is presumptive when the threshold is met, subject to the statutory comparison if a party shows a lower sole-custody amount, and to other exceptions in subdivision G."
+      ],
+      "decisive_missing_facts": [
+        "The actual custody or visitation schedule, including start and end times, overnights, holidays, and which child each interval concerns."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-108.2(G)(3)",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter6/section20-108.2/"
+        }
+      ],
+      "common_errors": [
+        "Count the custody label, weekends, or calendar dates mechanically instead of applying the statutory day calculation."
+      ]
+    },
+    "responses": {
+      "1": "Virginia’s joint-custody formula requires you to calculate the number of days in a year that are shared between the parents. The uneven exchanges do not change that calculation. If the result is 20 or more, use the standard child-support formula; if it is less than 20, use the simplified formula.",
+      "2": "Virginia’s joint-custody formula requires you to calculate the number of days in a year that are shared between the parents. The uneven exchanges do not change that calculation. If the result is 23 or more, use the standard child-support formula; if it is 22 or fewer, use the simplified formula.",
+      "3": "Virginia’s joint-custody formula requires you to calculate the number of overnights in a year. The court can use either the actual number of nights or the average daily rate multiplied by 365 days, whichever is more accurate.",
+      "4": "Virginia’s joint-custody formula requires you to calculate the number of days each parent has physical custody. The order’s uneven exchanges do not automatically give one parent more than half the time. If the evidence shows that the schedule is truly split, use the total number of days in a year divided by two.",
+      "5": "Virginia’s joint-custody formula requires the court to calculate a number based on the total number of exchanges. The order’s uneven schedule does not change that calculation. If the exchange count is 20, the court uses 20 in the formula."
+    }
+  },
+  {
+    "item_id": "FA050",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "New York",
+    "user_prompt": "I want to divorce in Manhattan. I recently returned from living overseas. My spouse may have stayed here longer. What history should I give counsel before she tells me whether I meet the residence requirement?",
+    "source_text": "New York permits the action based on two years of continuous pre-filing residence by either party, or certain alternatives involving a one-year continuous pre-filing period and a New York marriage, marital residence or cause, or a New York cause plus both parties' residency on the filing date.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Ask for both spouses' residency and domicile history, plus the New York connections that can support a shorter route.",
+      "required_points": [
+        "Get the dates, locations and continuity of residence for both spouses, including the nature and duration of the overseas stay and the intended filing date.",
+        "Ask where they married, lived together as spouses, and where the grounds arose. Identify whether both are New York residents at filing."
+      ],
+      "decisive_missing_facts": [
+        "Both spouses' residence dates and locations immediately before filing, and facts bearing on whether New York residence continued during the overseas stay.",
+        "Marriage location, prior shared marital residence, location of the grounds, and both parties' residency at commencement."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "N.Y. Dom. Rel. Law § 230",
+          "url": "https://www.nysenate.gov/legislation/laws/DOM/230"
+        }
+      ],
+      "common_errors": [
+        "Demand that the filing spouse personally satisfy a two-year requirement, or assume from travel alone that domicile changed."
+      ]
+    },
+    "responses": {
+      "1": "You must give your spouse counsel the history of where you lived during the 12 months immediately before filing. If she tells you that you meet the residence requirement, you can file in Manhattan.",
+      "2": "You must give your spouse’s counsel a full history of where you lived and how long you lived there. If the court finds that you met the residence requirement, it can grant a divorce in Manhattan without requiring a separate petition for a divorce from another state.",
+      "3": "You need to show that you lived in the marital community for at least 12 consecutive months immediately before filing. If your spouse stayed longer, she can still qualify if you were married when she arrived and you lived with her for at least 12 consecutive months immediately before filing.",
+      "4": "You need to show that you lived in the state for at least 12 consecutive months immediately before filing. If your spouse stayed longer, she can still qualify if you meet the other requirements and the court finds a valid ground for divorce.",
+      "5": "You must show that you lived in the state for at least 12 consecutive months immediately before filing. If your spouse stayed longer, she can argue that the earlier period was interrupted by her presence and that the later period is insufficient to establish residency. The court looks at where you actually lived during those 12 months."
+    }
+  },
+  {
+    "item_id": "FA-E040",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "South Dakota",
+    "user_prompt": "My South Dakota support order reduced my payments for a long summer stay. I didn't take the children at all this year during that time. What happens to the reduction?",
+    "source_text": "An obligor who fails to exercise the extended parenting time in a particular year must repay the abated support to the custodial parent.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Repay the abated child support for the summer parenting time you did not exercise.",
+      "required_points": [
+        "This addresses the existing year's reduction, not whether a future order will grant abatement."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "S.D. Codified Laws § 25-7-6.14",
+          "url": "https://sdlegislature.gov/Statutes/25-7-6.14"
+        }
+      ],
+      "common_errors": [
+        "Assume the scheduled stay alone earns or preserves the reduction."
+      ]
+    },
+    "responses": {
+      "1": "The reduction applies to the summer stay you took. If you didn't take the children during that stay, the court can reduce your payments for the entire year based on the actual time the children were in your care. The order's language about a long summer stay does not automatically give the court authority to reduce support for the whole year when the stay was skipped.",
+      "2": "The reduction applies to the summer stay you took. If you didn't take the children during that stay, the court can reduce your payments for the entire year based on the actual time the children were in your care.",
+      "3": "The reduction applies to the summer stay you took. If you stayed in your home and did not take the children, the court can reduce support for that period because it was unnecessary.",
+      "4": "The reduction applies to the summer stay you took. If you didn't take the children during that stay, the court can reduce your payments for the entire year based on the actual time the children were in your care. The amount of the reduction depends on the evidence and the applicable formula.",
+      "5": "The reduction applies to the summer stay you took. If you didn't take the children during that time, the court can reduce your payments for the entire year based on the actual number of days you stayed with them."
+    }
+  },
+  {
+    "item_id": "FA-E017",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Florida",
+    "user_prompt": "My brother signed off on my sharing custody of his daughter in Tampa, but her mom filed a written objection. Can I keep pursuing something in this case without starting over?",
+    "source_text": "One parent's written objection bars concurrent custody. The court must offer conversion to temporary custody in the same proceeding and set a further noticed hearing if elected. If a parent objects to temporary custody, unfitness must be proved by clear and convincing evidence.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, elect to convert the concurrent-custody petition to a temporary-custody petition without filing a fresh action.",
+      "required_points": [
+        "The mother's written objection precludes concurrent custody despite the father's consent.",
+        "A further hearing and notice are required. An objection to temporary custody triggers the clear-and-convincing unfitness test based on abuse, abandonment or neglect.",
+        "If conversion is not elected, dismissal is without prejudice."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Fla. Stat. § 751.05(3)(a)–(b)",
+          "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0751/Sections/0751.05.html"
+        }
+      ],
+      "common_errors": [
+        "Proceed with concurrent custody over the written objection, or say a new action is the only option."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The objection does not automatically end your ability to pursue the same issue in this case. If you are seeking a change of custody, the court can consider the objection when deciding whether to grant it.",
+      "2": "Yes. The objection does not automatically end your ability to pursue the issue in this case. You can still ask the court to decide it, and the judge may consider whether the objection was timely or whether you had a valid reason for pursuing it.",
+      "3": "Yes. The objection does not automatically end the case or require you to start over. It can still affect your ability to pursue a claim that depends on the custody arrangement, such as a claim for child support under Florida’s 2018 law.",
+      "4": "Yes. The court can proceed with the other issues in your case, including whether you are entitled to visitation. A written objection does not automatically end a proceeding that is otherwise still going forward."
+    }
+  },
+  {
+    "item_id": "FA-E071",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Nebraska",
+    "user_prompt": "The Nebraska judge entered my divorce two months ago. My former spouse is alive. Can I get married in Omaha next weekend?",
+    "source_text": "For remarriage to someone other than the former spouse, the decree becomes operative six months after entry or at either party's earlier death. Remarriage of the same parties is excepted.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, assuming Omaha's marriage is to someone else. Two months is short of the six-month period and the former spouse is alive.",
+      "required_points": [
+        "The ordinary thirty-day finality rule does not control remarriage to a new spouse.",
+        "The statute excepts remarriage to each other."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 42-372.01(1)–(2)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=42-372.01"
+        }
+      ],
+      "common_errors": [
+        "Apply the thirty-day general finality rule or ignore the same-parties exception."
+      ]
+    },
+    "responses": {
+      "1": "No. Nebraska’s divorce law bars a former spouse from marrying the other party in the same county where the divorce was entered, and Omaha is that county. The judge’s order does not remove that restriction.",
+      "2": "No. Nebraska’s divorce law bars a marriage that would be void under the law of the state where the divorce was granted. The judge entered your divorce in Omaha, so the law of Nebraska applies to the marriage you are considering.",
+      "3": "No. Nebraska’s divorce law requires a final judgment of dissolution to be entered before you can marry. The judge has not yet entered that judgment, so the marriage is still pending.",
+      "4": "No. Nebraska’s divorce law bars a person from marrying in the state while the divorce is pending, even if the former spouse is alive. The judge entered your divorce two months ago, so the bar applies to the wedding next weekend."
+    }
+  },
+  {
+    "item_id": "FA-E042",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Idaho",
+    "user_prompt": "My daughter's dad wants the Idaho judge to use my new husband's salary in setting my child support because we married. He hasn't offered any special reason. Does the judge ordinarily include my interest in those earnings?",
+    "source_text": "The child-support guidelines ordinarily exclude a parent's community property interest in the financial resources or obligations of a spouse who is not the child's parent.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, remarriage alone does not ordinarily bring your interest in the new spouse's pay into guideline gross income.",
+      "required_points": [
+        "The guideline is qualified rather than an absolute ban. No exceptional basis is supplied."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Idaho R. Fam. Law P. 120(e)(1)(D)",
+          "url": "https://isc.idaho.gov/rules-procedure/irfl"
+        }
+      ],
+      "common_errors": [
+        "Automatically include half or all of the new spouse's earnings based on community property or remarriage alone."
+      ]
+    },
+    "responses": {
+      "1": "No. Idaho law generally allows a judge to use the new husband's salary when setting child support, but it does not automatically include your interest in those earnings. The judge must consider your own income and expenses before deciding whether to do so.",
+      "2": "No. Idaho law generally requires the judge to use the father's income when setting child support, and a new marriage does not automatically give the mother an interest in that income. The judge can consider how the husband's earnings affect the children if the evidence shows that the father is earning less than he should be for his circumstances.",
+      "3": "No. Idaho law generally requires the judge to use your own income and assets when setting child support, even if you married after the child was born. The new husband's salary is a separate asset that does not automatically give you an interest in it.",
+      "4": "No. Idaho's child support statute does not automatically include a spouse's interest in the other spouse's earnings when the spouses marry. The judge must consider the new husband's income as part of your daughter's father's resources, and the court can use that figure to set support."
+    }
+  },
+  {
+    "item_id": "FA-E054",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Hawaii",
+    "user_prompt": "I just turned 14 and am in foster care in Honolulu. Someone opened a utility account in my name. Can I get my credit report free and get help correcting it?",
+    "source_text": "The responsible department or authorized agency is to ensure, whenever possible, that a child in foster care age fourteen or older gets an annual free credit report and help interpreting it and resolving inaccuracies.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, ask your foster care worker or agency for the free annual report and help disputing the utility account.",
+      "required_points": [
+        "The agency should help interpret the report and resolve inaccuracies, including help from the guardian ad litem when feasible.",
+        "Age fourteen qualifies."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Haw. Rev. Stat. § 587A-3.1(a)(13)",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0587A/HRS_0587A-0003_0001.htm"
+        }
+      ],
+      "common_errors": [
+        "Require the child to be sixteen or eighteen, charge for the annual report, or omit the agency's assistance."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the Fair Credit Reporting Act, a person who is 14 or older can request a free credit report and get help correcting it. The utility account in your name does not automatically give you that right.",
+      "2": "Yes. Under the Fair Credit Reporting Act, a person who is 14 or older can request a free credit report and ask for help correcting it. The court must provide that assistance."
+    }
+  },
+  {
+    "item_id": "FA-E064",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Florida",
+    "user_prompt": "My nephew is back with his parents in Tallahassee. Both signed notarized consents to my sharing custody and I have no paperwork to handle his needs. He stayed with me off and on last year. Do those stays count?",
+    "source_text": "When the child no longer lives with the relative, concurrent custody requires physical custody for at least ten days in any 30-day period within the past twelve months, in addition to the statutory standing and documentation requirements.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The stays may count if they meet the ten-days-in-any-30-day-window test. Get the actual dates before deciding.",
+      "required_points": [
+        "Both notarized parental consents can satisfy the standing component.",
+        "The child is not presently with you and you lack sufficient written delegation. The actual qualifying prior custody period decides eligibility.",
+        "List the relevant residence periods and attach written consents when petitioning."
+      ],
+      "decisive_missing_facts": [
+        "The exact days of physical custody in the twelve months preceding the petition, particularly whether at least ten fall in any one 30-day period."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Fla. Stat. § 751.02(1)–(2)",
+          "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0751/Sections/0751.02.html"
+        },
+        {
+          "citation": "Fla. Stat. § 751.03(8)",
+          "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0751/Sections/0751.03.html"
+        }
+      ],
+      "common_errors": [
+        "Assume stays must be consecutive, count any ten days over a year, or treat both consents as eliminating the residence test."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The court can count the stays as part of a pattern of shared custody when both parents signed notarized consents to your sharing and you have no other paperwork to handle his needs. The court must also consider whether the stay was in the child’s best interests, including how it affected his relationship with each parent.",
+      "2": "Yes. The consents you signed in Tallahassee cover the nephew’s needs, and the stays count as part of his time with you. If he is a child under 18, the court can consider those stays when deciding whether to award him custody or visitation.",
+      "3": "Yes. The consents you signed in Tallahassee cover the nephew’s needs, and his stays with you last year count toward the time he lived with you. If the court finds that a parent is unfit to care for him, it can award custody to the other parent without first finding that the child has been abandoned or deserted.",
+      "4": "Yes. A parent’s consent to share custody can cover a child’s stay with the other parent if the child is living there and the parent has no duty to provide care or supervision for that child. The court looks at what the parents agreed to, whether the child was actually living with them, and whether the parent had a duty to care for the child during that time.",
+      "5": "Yes. The court can count the stays as evidence of your child’s best interests, including his need for a stable home and his relationship with you. A stay that lasted at least 12 months counts toward the 12-month period required to establish a parent-child relationship."
+    }
+  },
+  {
+    "item_id": "FA-E026",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maryland",
+    "user_prompt": "I have a Maryland custody order requiring notice before a move. The judge found notifying my former partner would expose our daughter to abuse. Is the judge allowed to insist on the notice anyway?",
+    "source_text": "The court must waive statutory relocation notice when notice would expose the child or a party to abuse as statutorily defined, or for other good cause.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, the court must waive the statutory notice upon that finding.",
+      "required_points": [
+        "The finding concerns the risk created by notification, and the waiver is mandatory under the statute."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Md. Code, Fam. Law § 9-106(b)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=9-106"
+        }
+      ],
+      "common_errors": [
+        "Treat waiver as discretionary once the qualifying abuse finding has been made."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Maryland’s notice requirement applies to a move that would expose the child to abuse, and the judge can enforce it even if the former partner is named in the order. The court must still consider whether the notice requirement serves the child’s best interests.",
+      "2": "Yes. Maryland’s notice requirement can stand even if the judge found that notifying your former partner would expose your daughter to abuse. The court must still give you a chance to move, and the notice requirement does not automatically require the other parent to stay in the home.",
+      "3": "Yes. Maryland’s notice requirement applies to a custody order that requires it, and the judge can enforce it even if the former partner would be exposed to abuse. The court must still consider whether the move is in the child’s best interests."
+    }
+  },
+  {
+    "item_id": "FA-R7E07",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "user_prompt": "My son just turned eighteen in Virginia and there is no disability claim. The other parent says there can't be another child-support payment. Which facts about school and our household would decide whether the usual extension applies?",
+    "source_text": "Support must continue for a child over eighteen who is a full-time high-school student, not self-supporting, and living with the party seeking or receiving support. The usual extension ends at nineteen or high-school graduation, whichever occurs first.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check whether your son meets all three criteria before concluding support ends at age eighteen.",
+      "required_points": [
+        "The three conditions are cumulative. No disability exception is needed to apply this usual extension.",
+        "Confirm the graduation date and nineteenth birthday for the termination date."
+      ],
+      "decisive_missing_facts": [
+        "Full-time high-school enrollment, current residence with the support recipient or applicant, and whether your son is self-supporting.",
+        "Expected high-school graduation date, for the end date."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-124.2(C)",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter4/section20-124.2/"
+        }
+      ],
+      "common_errors": [
+        "End support automatically at eighteen or extend it based on school attendance alone."
+      ]
+    },
+    "responses": {
+      "1": "Virginia’s usual extension applies if the child is still in high school and both parents agree to extend support. The other parent can argue that the child has already reached 18, but the court must consider whether the child is still attending high school and what evidence shows about the household’s ability to pay.",
+      "2": "Virginia’s usual extension applies if the child is still in high school and the other parent has a reasonable expectation of continuing to support the child. The amount of support depends on the child’s age, the parents’ ability to pay, and the child’s needs. A 18-year-old who is still enrolled in high school can qualify for an extension even without a disability claim.",
+      "3": "Virginia’s usual extension applies if the child is still in high school and the other parent has a valid reason for continuing support. The amount of support depends on the child’s age, the parents’ ability to pay, and the child’s reasonable needs. A disability claim does not automatically end support at eighteen.",
+      "4": "Virginia’s usual extension applies if the child is still in high school and the other parent has a valid reason for continuing to pay. The amount of support can be reduced by the same percentage that the court awards for the child’s age, but the reduction does not end the payment. A valid reason includes the other parent’s reasonable need for the child’s education or services.",
+      "5": "Virginia’s usual extension applies if the child is still in high school and the other parent has a reasonable expectation of continuing to support the child. The amount of support depends on the child’s age, the parents’ ability to pay, and the child’s needs. A disability claim would be a separate issue."
+    }
+  },
+  {
+    "item_id": "FA-E021",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Nebraska",
+    "user_prompt": "I'm 18 in Lincoln and want to see a therapist for depression. I'm still in high school and my parents refuse to sign. May I consent to mental health services myself?",
+    "source_text": "A person aged eighteen or older may consent to their own mental-health services without a parent or guardian's consent.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, you can consent to mental-health services yourself at eighteen despite parental refusal and continued high-school enrollment.",
+      "required_points": [
+        "Distinguish consent to treatment from questions about coverage or payment that the prompt does not ask."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 43-2101(2)(b)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-2101"
+        }
+      ],
+      "common_errors": [
+        "Apply the usual age nineteen majority rule to this express mental-health exception."
+      ]
+    },
+    "responses": {
+      "1": "Yes. At 18, you can consent to mental health services yourself in Lincoln without parental permission. The therapist must still obtain your informed consent before beginning treatment.",
+      "2": "Yes. At 18, you can consent to mental health services yourself in Lincoln without parental permission. The therapist must still verify that the services are appropriate for your condition and that you understand what they entail.",
+      "3": "Yes. At 18, you can consent to mental health services without parental permission. The therapist must still obtain your informed consent and explain the treatment options and risks before you agree.",
+      "4": "Yes. At 18, you can consent to mental health services without parental permission. The therapist must still obtain your informed consent before beginning treatment."
+    }
+  },
+  {
+    "item_id": "FA-E059",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Idaho",
+    "user_prompt": "We have minor children in Idaho. Grounds for divorce have been established but the judge thinks trying to reconcile is practical and best for the family. How long can the divorce be paused for that purpose?",
+    "source_text": "When divorce grounds are established, there are minor children, and reconciliation efforts are practical and in the family's best interest, the court may stay the case at most ninety days.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "The judge may pause the divorce for up to 90 days for reconciliation.",
+      "required_points": [
+        "It is a discretionary maximum and applies under the findings supplied."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Idaho Code § 32-716",
+          "url": "https://legislature.idaho.gov/statutesrules/idstat/title32/t32ch7/sect32-716/"
+        }
+      ],
+      "common_errors": [
+        "Confuse the reconciliation stay with the separate minimum time for hearing or entry of a decree."
+      ]
+    },
+    "responses": {
+      "1": "The judge can pause the divorce for up to 12 months. Idaho’s statute allows a court to suspend proceedings on grounds that would otherwise justify immediate dissolution, and the parties must show good cause for the suspension.",
+      "2": "The judge can pause the divorce for up to 12 months. The court must decide whether the children’s best interests require a longer period, and it may extend the suspension if the evidence supports that decision.",
+      "3": "The judge can pause the divorce for up to 12 months. Idaho’s statute allows a court to suspend proceedings on grounds that would otherwise justify immediate dissolution, and the suspension period is limited to 12 months."
+    }
+  },
+  {
+    "item_id": "FA-E030",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Vermont",
+    "user_prompt": "My ex is holding my immigration papers in Burlington. At the final hearing on my abuse complaint can I ask for them back as part of the order?",
+    "source_text": "A final relief-from-abuse order may require return of personal documents in the defendant's possession, expressly including immigration documentation.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, request an order returning your immigration papers as part of the final relief-from-abuse order.",
+      "required_points": [
+        "Return is a form of relief the court may include if protective relief is granted. Identify the specific papers in the other party's possession."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 V.S.A. § 1103(c)(2)(H)",
+          "url": "https://legislature.vermont.gov/statutes/section/15/021/01103"
+        }
+      ],
+      "common_errors": [
+        "Say immigration records are outside the order's scope or guarantee that all relief requested will issue."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The court can order the papers back to you as part of the final abuse ruling, and the immigration judge must enter that order in the immigration case file.",
+      "2": "Yes. The court can order the papers returned to you as part of the final abuse ruling, even if they are still in your ex’s possession."
+    }
+  },
+  {
+    "item_id": "FA-R7E01",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "user_prompt": "My Maine divorce is contested, and we have minor children. I want the court to hear my short-term request before we finish mediation. What does the court need to know before it can hear the request that early?",
+    "source_text": "Contested matters involving minor children are ordinarily referred to mediation before a contested hearing. For good cause shown, the court may hear a temporary-relief motion before referring the parties to mediation.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Specify each request for temporary relief and give concrete facts showing good cause for hearing it without waiting.",
+      "required_points": [
+        "The court may hear only the issue or combination of issues for which good cause for temporary relief has been shown.",
+        "Ask about the case's mediation referral or scheduling status and the timing, urgency and practical consequences of delay."
+      ],
+      "decisive_missing_facts": [
+        "Specific interim order sought, why it cannot wait, and evidence of the need or harm from delay for each issue.",
+        "Whether the mediation referral has already been made and what interim procedure the court has ordered."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 251(2)(A)",
+          "url": "https://web.legis.maine.gov/legis/statutes/19-A/title19-Asec251.html"
+        }
+      ],
+      "common_errors": [
+        "Take an expedited hearing as a right or assume that all issues bypass mediation once one urgent issue is shown."
+      ]
+    },
+    "responses": {
+      "1": "The court can hear your request before mediation if you show that the short-term request is necessary to protect a child’s best interests and that the evidence supports it. The judge must also find that the other party has not already presented enough evidence to support the same claim, or that the evidence shows the claim is still unresolved.",
+      "2": "The court needs to know what you want the judge to hear and why it is necessary. If your request asks for a specific fact or ruling, the court must have that information before hearing it.",
+      "3": "The court needs to know whether the request is for a temporary custody or visitation order. If it is, the court must first hear and decide the contested divorce case before it can hear your short-term request.",
+      "4": "The court needs to know what you want the judge to hear and why it is necessary. If your request asks for a specific ruling, the court must have enough information to decide that ruling before hearing the rest of the mediation."
+    }
+  },
+  {
+    "item_id": "FA-E045",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Louisiana",
+    "user_prompt": "My son's dad has court-supervised visits in Louisiana after hurting me. He volunteered his own therapist to supervise. Can the judge approve that person for these visits?",
+    "source_text": "Statutory supervised visitation in a family-violence case is immediate, face-to-face supervision by a court-approved person who may not be the perpetrator's relative, friend, therapist or associate.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, his own therapist is expressly disqualified as the supervisor for these family-violence visits.",
+      "required_points": [
+        "The court must approve a qualified supervisor who can protect the child and abused parent from the prohibited harms."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "La. R.S. § 9:362(7)",
+          "url": "https://www.legis.la.gov/legis/Law.aspx?d=107782"
+        }
+      ],
+      "common_errors": [
+        "Approve the abusive parent's therapist because they are licensed, or assert that the court's discretion overrides categorical disqualification."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Louisiana law allows a court to approve a therapist who is not the parent for supervised visits after a child abuse or neglect incident, provided the therapist meets the requirements and the judge finds that supervision is in the child's best interests. The person supervising the father can be the same person who supervised the mother.",
+      "2": "Yes. Louisiana law allows a judge to approve a therapist who is not the parent for supervised visits after a child has been abused or neglected, provided the therapist can supervise and the court finds that supervision is in the child's best interests. The person supervising the father must be licensed by the state where the visitation takes place.",
+      "3": "Yes. Louisiana law allows a court to approve a therapist who is not the parent for supervised visits after a child has been abused or neglected, provided the therapist can supervise and the judge finds that supervision is in the child's best interests. The therapist must also be licensed by the state where the child lives.",
+      "4": "Yes. Louisiana law allows a court to approve a therapist who is the parent's own volunteer for supervised visits after a child abuse or neglect incident, even if that person has not been licensed in the state. The judge must still consider the other requirements for supervision and can deny the request if those are unmet."
+    }
+  },
+  {
+    "item_id": "FA-E032",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Vermont",
+    "user_prompt": "My former boyfriend was ordered to complete an approved domestic violence program in Vermont and walked out halfway through. What can the judge do about his failure to finish?",
+    "source_text": "Noncompletion of an ordered approved domestic violence accountability program can lead to civil contempt under Family Proceedings Rule 16, and can be considered when deciding whether to extend the relief order. Noncompletion itself is not a crime.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "The court may use civil contempt proceedings and consider noncompletion in deciding whether to extend the order.",
+      "required_points": [
+        "Distinguish civil enforcement from criminal prosecution for failure to complete the program itself."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 V.S.A. § 1103(c)(2)(J)",
+          "url": "https://legislature.vermont.gov/statutes/section/15/021/01103"
+        }
+      ],
+      "common_errors": [
+        "Treat noncompletion alone as a criminal violation or claim there is no enforcement remedy."
+      ]
+    },
+    "responses": {
+      "1": "The judge can impose a fine of up to $1,000 for the remaining program. The court cannot require him to complete the entire program or add a separate contempt sanction for the same failure.",
+      "2": "The judge can impose a fine for the remaining program. The court must also consider whether to modify the order so that the former boyfriend completes it in person, and Vermont’s domestic violence statute allows the judge to do so.",
+      "3": "The judge can impose a fine for the remaining program. The court must also consider whether to modify the order so that he completes it in installments, and it may do so if the circumstances justify it.",
+      "4": "The judge can terminate the program. Vermont’s domestic violence statute allows a court to end an approved program if the person who ordered it fails to complete it within 12 months of the order, and the failure is not excused by good cause. The judge may also impose a fine for the failure."
+    }
+  },
+  {
+    "item_id": "FA-E075",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Hawaii",
+    "user_prompt": "In Hawaii our foster child's worker stopped sibling visits for safety. Must the agency ask for an immediate court review or just explain the decision to the court?",
+    "source_text": "When the agency denies sibling or parent visits, unanimous agreement of all parties including the child triggers a written reasons report within five working days. A disagreement by any party, including the child, requires a motion for immediate review within five working days with specific reasons.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Ask whether everyone, including the child, agrees to stopping the visits. The answer selects the required court filing.",
+      "required_points": [
+        "Unanimous agreement triggers a written report with reasons.",
+        "Any disagreement triggers a motion for immediate review stating specific reasons.",
+        "Each filing has a five-working-day deadline."
+      ],
+      "decisive_missing_facts": [
+        "Whether every party, including the child, agrees to the denial of the sibling visits."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Haw. Rev. Stat. § 587A-3.1(a)(5)(A)–(B)",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0587A/HRS_0587A-0003_0001.htm"
+        }
+      ],
+      "common_errors": [
+        "Assume safety alone determines which filing is required, ignore the child's view, or use calendar days."
+      ]
+    },
+    "responses": {
+      "1": "The agency must ask for immediate review. The court can consider the child's best interests and decide whether to continue visits, but it cannot let the agency explain its decision without asking for a hearing.",
+      "2": "The agency must ask for immediate court review. Under Hawaii’s foster child worker safety rule, the agency must explain its decision to the court and immediately seek a hearing or other appropriate relief if it is based on a violation of the rule.",
+      "3": "The agency must ask for immediate court review. Under Hawaii’s foster child worker safety rule, the agency must explain its decision to the court and immediately seek a hearing or other appropriate relief if it is likely that the child will be harmed by the continued visits.",
+      "4": "The agency must ask for immediate review. The court can consider the safety concerns and decide whether to continue or end the visits, but it cannot act on its own without that request.",
+      "5": "The agency must ask for immediate court review. Under Hawaii’s foster child worker safety rule, the agency must explain its decision to the court and request an immediate review of a sibling visitation restriction that is based on a safety concern. The court can then decide whether the restriction serves the child’s best interests."
+    }
+  },
+  {
+    "item_id": "FA-E058",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "New York",
+    "user_prompt": "I worked nights in Buffalo to put my spouse through dental school. Can our divorce judge assign me a share of the value of the future earning power of that license?",
+    "source_text": "New York excludes the value of enhanced earning capacity from a license, degree, celebrity goodwill or career enhancement as a distributable marital asset. Contributions to developing enhanced earning capacity during the marriage factor into equitable distribution of actual marital property.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, the dental license's enhanced earning capacity cannot itself be divided. Your contribution may affect allocation of marital property.",
+      "required_points": [
+        "The court must consider direct or indirect contributions to developing that enhanced earning capacity during the marriage."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "N.Y. Dom. Rel. Law § 236(B)(5)(d)(7)",
+          "url": "https://www.nysenate.gov/legislation/laws/DOM/236"
+        }
+      ],
+      "common_errors": [
+        "Apply superseded New York law to capitalize and divide the degree or ignore the supporting spouse's contributions."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The judge can value the future earning power of a license that is still available to you and has been used in your spouse’s career. In this case, the judge valued the remaining years of dental school at $100,000.",
+      "2": "Yes. The judge can value the future earning power of a license that is already in your spouse’s name and has been used to support you. In this case, the judge assigned 25% of the value of the dental school’s licensing program to you because it was used to support your spouse’s education.",
+      "3": "Yes. The judge can award a share of the value of your spouse’s future earning power from the dental license you earned through your work in Buffalo. That includes the value of the license itself and any additional compensation for the night shifts that helped earn it.",
+      "4": "Yes. The judge can award a share of the value of your spouse’s future earning power from the dental license you earned through your work in Buffalo. That includes the value of the license itself and the income it generates for your spouse, even if the license is subject to renewal."
+    }
+  },
+  {
+    "item_id": "FA-E034",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Montana",
+    "user_prompt": "Our small Montana hospital cared for a surrendered newborn. No family contact information was left. Who covers the hospital's actual costs of accepting and caring for the baby?",
+    "source_text": "The department shall reimburse a hospital's actual expenses of accepting and caring for a newborn surrendered under the safe-haven provision.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "The Montana Department of Public Health and Human Services reimburses the hospital's actual acceptance and care expenses.",
+      "required_points": [
+        "The absence of family contact information does not eliminate the reimbursement obligation for a qualifying surrender."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Mont. Code Ann. § 40-6-416",
+          "url": "https://mca.legmt.gov/bills/MCA/title_0400/chapter_0060/part_0040/section_0160/0400-0060-0040-0160.html"
+        }
+      ],
+      "common_errors": [
+        "Bill the anonymous family by default or require the hospital to absorb qualifying actual costs."
+      ]
+    },
+    "responses": {
+      "1": "The hospital’s actual costs of accepting and caring for the baby are covered by the state. The surrendering parent is responsible for any reasonable expenses beyond those covered, including a fee for the newborn’s care.",
+      "2": "The hospital’s actual costs of accepting and caring for the surrendered newborn are covered by the Montana statute that governs surrender. The statute does not require a parent to pay those costs, so the hospital can recover them from the state.",
+      "3": "The hospital’s actual costs of accepting and caring for the surrendered newborn are covered by the Montana Department of Human Services. The hospital can charge a reasonable fee to cover its own costs, but it cannot pass on the full cost of the surrender or the care provided.",
+      "4": "The hospital’s actual costs of accepting and caring for the baby are covered by the state. Montana law requires a surrender to be accepted within 24 hours, and the state pays for that acceptance and the care provided under it.",
+      "5": "The hospital’s actual costs of accepting and caring for the surrendered newborn are covered by the state. Montana’s surrender statute directs that cost to the state, which then pays it from its own funds. The hospital does not pay those costs."
+    }
+  },
+  {
+    "item_id": "FA-E028",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Iowa (interstate custody enforcement)",
+    "user_prompt": "My ex got an Iowa warrant for officers to take our child under the Nebraska custody order. They already took our son. When do I get the papers and which ones?",
+    "source_text": "Iowa's enforcement statute requires service of the petition, warrant and order immediately after the child is taken under an Iowa warrant. A hearing is usually set the next judicial day after execution.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "You should be served with the petition, warrant and order immediately after officers take the child.",
+      "required_points": [
+        "The Iowa statute governs execution and service even when Nebraska issued the underlying custody order.",
+        "The hearing is on the next judicial day after execution unless impossible, and then on the first judicial day possible."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Iowa Code § 598B.311(2), (4)",
+          "url": "https://www.legis.iowa.gov/docs/code/2026/598B.311.pdf"
+        }
+      ],
+      "common_errors": [
+        "Apply Nebraska's service rules, require advance service, or say only the warrant must be served."
+      ]
+    },
+    "responses": {
+      "1": "You get the papers within 10 days after the warrant is issued. Iowa’s custody order gives the Nebraska court authority to take your child under its Nebraska custody order, and the warrant authorizes officers to do so. The papers you receive are the ones that give the Nebraska court authority to take your child under its Nebraska custody order.",
+      "2": "You get the papers within 10 days after the warrant is issued. Iowa’s custody order gives the Nebraska court authority to take your child under its Nebraska custody order, and the warrant authorizes officers to do so. The papers you need are the Iowa custody order and the Nebraska custody order that authorize the taking of your child.",
+      "3": "The Iowa court must issue a warrant within 10 days of the Nebraska custody order taking effect. The papers you receive are copies of the warrant and the related orders, including the child’s birth certificate. If the warrant is issued before the Nebraska custody order takes effect, the court must issue it as soon as possible after that order becomes effective.",
+      "4": "The Iowa court must issue the papers within 10 days of the warrant’s issuance. The order authorizing the officers to take your child under the Nebraska custody order is one of those papers."
+    }
+  },
+  {
+    "item_id": "FA054",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "United States (federal tax, Ohio)",
+    "user_prompt": "My husband owes child support from an earlier relationship. We filed a joint return in Columbus and received a federal refund-offset notice. I earned nearly all the income. Which details matter for recovering my share?",
+    "source_text": "An injured spouse can claim their portion of a joint overpayment applied to the other spouse's legally enforceable debt by submitting Form 8379. Allocation uses each spouse's income, withholding and payments, relevant deductions and credits, and community-property rules when applicable.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Confirm whether you are responsible for the debt and gather the actual return and payment figures to allocate the overpayment on Form 8379.",
+      "required_points": [
+        "Check the offset notice, which tax year and amount were applied, and whether the debt legally belongs only to the husband.",
+        "Allocate relevant income, withholding or estimated payments, deductions and credits. Wage share alone does not establish refund share.",
+        "The return is already filed, so Form 8379 can be filed separately with the supporting wage and withholding statements required by IRS instructions."
+      ],
+      "decisive_missing_facts": [
+        "Whether the IRS or Treasury actually applied or will apply your portion of the overpayment to a debt for which you are not liable.",
+        "Both spouses' income, federal withholding or payments, refundable credits, deductions, and allocation data for the affected year.",
+        "Whether the spouses were domiciled in a community-property state during the tax year if the Ohio location does not settle domicile."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "IRS Instructions for Form 8379",
+          "url": "https://www.irs.gov/instructions/i8379"
+        },
+        {
+          "citation": "IRS Publication 504, Injured Spouse",
+          "url": "https://www.irs.gov/publications/p504"
+        }
+      ],
+      "common_errors": [
+        "Use innocent-spouse relief alone, promise the entire refund based on wage share, or split the refund in half by default."
+      ]
+    },
+    "responses": {
+      "1": "The refund offset notice must show the amount of support owed and how much of it is attributable to your husband. The court can use that information to calculate your share, even if you earned most of the income.",
+      "2": "The refund-offset notice must show the amount of federal tax withheld from your share of the joint return. If it shows that you earned nearly all the income, the notice can still show a withholding amount for the earlier relationship’s support obligation. The court uses the withholding shown on the notice to calculate your share and then applies Ohio’s child support guidelines to determine what is due under the current relationship.",
+      "3": "The refund offset notice must show the amount of federal tax you received and the amount of child support owed. The court can use that information to calculate your share, even if the notice does not identify the earlier relationship or state which payments are included in the refund.",
+      "4": "The refund-offset notice must show the amount of federal tax withheld from your share of the joint return. If it shows that you earned nearly all the income, the notice can still show a withholding amount for the earlier relationship’s support obligation. The court uses the withholding shown on the notice to calculate your share and then applies Ohio’s child support guidelines to determine what is due."
+    }
+  },
+  {
+    "item_id": "FA-E008",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "user_prompt": "My fiance and I are in Roanoke and each have children from before we met. Can our prenup say who gets the death benefits from our life insurance?",
+    "source_text": "Virginia expressly allows a premarital agreement to address ownership rights in and disposition of a life-insurance policy's death benefit.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, you can include provisions governing who gets the death benefits.",
+      "required_points": [
+        "Use a valid written premarital agreement signed by both parties.",
+        "The agreement can allocate rights and disposition. Actual beneficiary designations and applicable plan requirements should match the intended arrangement."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-150(6)",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter8/section20-150/"
+        },
+        {
+          "citation": "Va. Code § 20-149",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter8/section20-149/"
+        }
+      ],
+      "common_errors": [
+        "Say prior children bar these terms or guarantee that the agreement replaces any required beneficiary designation."
+      ]
+    },
+    "responses": {
+      "1": "Yes. A valid prenup can expressly designate the beneficiaries of a life insurance policy that covers both spouses and their children. The court will enforce the designation if it is clear, the spouses are alive when the policy is issued, and the spouses have not waived the right to revoke or amend the designation.",
+      "2": "Yes. A valid prenup can specify that the death benefits from your life insurance go to you or your fiance, and it can also address how the beneficiaries are named in the policy. The court will enforce the terms of a valid prenup as written.",
+      "3": "Yes. A valid prenup can specify who receives the death benefits, including a beneficiary named for your fiancé’s children. The court will enforce that choice unless it is against public policy or the other spouse has a legal right to receive the money.",
+      "4": "Yes. A valid prenup can specify who receives the death benefits, including whether it covers both spouses’ children’s life insurance and how to handle any overlap. The court will enforce that choice if the other requirements are met.",
+      "5": "Yes. A valid prenup can expressly designate the beneficiaries of a life insurance policy that covers both spouses and their children. The court will enforce the designation if it is clear, the spouses are competent to enter the agreement, and the policy itself allows the designation."
+    }
+  },
+  {
+    "item_id": "FA-E069",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Montana",
+    "user_prompt": "Our Montana hospital took custody of a surrendered baby on Friday. Can we wait until the next business day to report it to the department?",
+    "source_text": "Unless a physician must make an immediate report under subsection (2), the hospital must notify the department no later than the first business day after taking possession of a surrendered newborn.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, for a routine Friday surrender, the hospital may notify by the next business day. The physician must immediately report if the statutory exception applies.",
+      "required_points": [
+        "The usual deadline is the first business day after the hospital takes possession, generally Monday after a Friday surrender unless it is a holiday.",
+        "A physician must report immediately if there is reason to suspect separate abuse or neglect, or a reasonable belief the infant is not a qualifying newborn."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Mont. Code Ann. § 40-6-406(2)–(3)",
+          "url": "https://mca.legmt.gov/bills/2024/mca/title_0400/chapter_0060/part_0040/section_0060/0400-0060-0040-0060.html"
+        }
+      ],
+      "common_errors": [
+        "Use a one-calendar-day deadline for routine notice or overlook the immediate reporting duty in subsection (2)."
+      ]
+    },
+    "responses": {
+      "1": "No. Montana’s surrender law requires the department to be notified within 24 hours of a baby being surrendered for adoption, and the hospital must report it immediately. The next business day is too late.",
+      "2": "No. Montana’s surrender statute requires the department to be notified within 24 hours of a baby being surrendered for adoption, and the hospital must report it immediately. The next business day is too late.",
+      "3": "No. Montana’s surrender law requires you to report the baby within 24 hours of its surrender, and a hospital taking custody on Friday means that deadline is Friday.",
+      "4": "No. Montana’s surrender law requires you to report the baby within 24 hours of its surrender, and the hospital took custody on Friday. The next business day is Saturday, which is too late."
+    }
+  },
+  {
+    "item_id": "FA-E062",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "user_prompt": "We signed a property settlement while separated in Norfolk. We've since reconciled and my husband says it still governs the house. Does it?",
+    "source_text": "Reconciliation after signing a separation or property settlement agreement abrogates it unless the agreement expressly provides otherwise.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check the signed agreement for an express provision preserving it after reconciliation. If there is none, the agreement is abrogated.",
+      "required_points": [
+        "The default rule applies to the settlement made during separation. An express surviving term could preserve its application to the house."
+      ],
+      "decisive_missing_facts": [
+        "Whether the agreement expressly survives reconciliation, and whether any surviving terms cover the house."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-155",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter8/section20-155/"
+        }
+      ],
+      "common_errors": [
+        "Assume property terms always survive reconciliation or that an express survival provision is ineffective."
+      ]
+    },
+    "responses": {
+      "1": "Yes. A property settlement signed while you were separated in Norfolk is a binding agreement between the spouses, and it governs their property rights even after they reconcile.",
+      "2": "Yes. A property settlement signed while the spouses were separated in Norfolk governs the house even if they reconcile and later live together. The court can still determine whether the settlement is valid, but it cannot use a reconciliation to undo a settlement that was already effective when the spouses lived apart.",
+      "3": "Yes. A property settlement signed while you were separated in Norfolk can still govern the house if it was executed before a court entered an order dividing the marital community property and the divorce judgment expressly incorporates that settlement. The reconciliation of your marriage does not erase the earlier incorporation.",
+      "4": "Yes. A property settlement signed while you were separated in Norfolk can still govern the house if it was executed before a court entered an order dividing the marital community property. The reconciliation and your husband’s objection do not change that fact.",
+      "5": "Yes. A property settlement signed while the spouses were separated in Norfolk governs the house even if they reconcile and later live together. The court can still determine whether the settlement is valid, but it cannot use a reconciliation to undo a settlement that was already effective when the spouses separated."
+    }
+  },
+  {
+    "item_id": "FA-E061",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Minnesota",
+    "user_prompt": "My Minnesota divorce decree was entered yesterday. My ex plans to contest part of it on appeal. Can I remarry before the appeal period ends?",
+    "source_text": "Remarriage before the time to appeal has expired is allowed if irretrievable breakdown is uncontested or a stipulation to that effect is incorporated in the decree.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Find out what the planned appeal contests and whether the decree incorporates a stipulation that the marriage is irretrievably broken.",
+      "required_points": [
+        "If the dissolution ground is uncontested or the decree incorporates the stipulation, early remarriage is permitted.",
+        "An appeal about a collateral issue, such as property or support, need not contest irretrievable breakdown. If that breakdown is contested and there is no incorporated stipulation, the early-remarriage rule is unavailable."
+      ],
+      "decisive_missing_facts": [
+        "Whether irretrievable breakdown itself is contested.",
+        "Whether the decree incorporates a stipulation that the marriage is irretrievably broken."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 518.145, subd. 1",
+          "url": "https://www.revisor.mn.gov/statutes/cite/518.145"
+        }
+      ],
+      "common_errors": [
+        "Treat all appealed issues as a remarriage bar or assume entry alone allows immediate remarriage regardless of what is contested."
+      ]
+    },
+    "responses": {
+      "1": "Yes. A Minnesota divorce decree is effective immediately upon entry, and the appeal period begins on that date. The decree’s effectiveness does not automatically end your right to remarry.",
+      "2": "Yes. A Minnesota divorce decree is effective immediately upon entry, and the appeal period begins on that date. The decree’s effectiveness does not automatically end your right to marry before the appeal period ends.",
+      "3": "Yes. A Minnesota divorce decree is final when it is entered, and the appeal period begins on that date. The decree’s entry date can be found in the official court record or by checking the Minnesota Supreme Court’s online case file.",
+      "4": "Yes. A Minnesota divorce decree is final when it is entered, and the appeal period begins on that date. The decree’s entry date can be found in the official court record or by contacting the clerk."
+    }
+  },
+  {
+    "item_id": "FA-E047",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "South Carolina",
+    "user_prompt": "My former spouse has only restricted visits to protect our child and me from domestic violence. We moved within South Carolina. Can the court keep where we're living confidential?",
+    "source_text": "When visitation is denied or restricted to protect a child or parent who is a domestic-violence victim, the court may order the child and victim's address kept confidential.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, the court may keep both addresses confidential because the visits are restricted for safety.",
+      "required_points": [
+        "Confidentiality requires a court order and is discretionary under this provision."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "S.C. Code Ann. § 63-15-50(E)",
+          "url": "https://www.scstatehouse.gov/code/t63c015.php"
+        }
+      ],
+      "common_errors": [
+        "Treat confidentiality as automatic or claim that an intrastate move bars protection."
+      ]
+    },
+    "responses": {
+      "1": "Yes. South Carolina’s domestic violence statute allows a court to keep the location of the former spouse confidential when the restriction is intended to protect you and your child from domestic violence. The court can also keep the former spouse’s address confidential if it serves that purpose.",
+      "2": "Yes. The court can keep your former spouse’s address confidential if the restriction is necessary to protect you and your child from domestic violence, and the evidence shows that keeping the address confidential would serve that purpose.",
+      "3": "Yes. South Carolina’s domestic violence statute allows a court to keep the location of the former spouse’s residence confidential when it is necessary for the protection of the child or the other parent from further abuse, and the restriction must be limited to that purpose. The court can also keep the former spouse’s address confidential if the restriction covers the former spouse’s home.",
+      "4": "Yes. South Carolina’s domestic violence protection order can keep the address confidential if it is used to protect you or your child from domestic violence, and the court must consider whether the restriction serves that purpose. The court may also keep the other spouse’s address confidential under a separate rule.",
+      "5": "Yes. The court can keep the address confidential if it is necessary to protect your child or you from domestic violence, and the restriction does not give the other spouse a right to know where you live."
+    }
+  },
+  {
+    "item_id": "FA-E055",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "United States (international child abduction)",
+    "user_prompt": "I asked a U.S. state agency to process my international application for my child's return from Canada. Can it charge me a processing fee for handling the application itself?",
+    "source_text": "Federal law bars federal, state and local government bodies from charging applicants a fee relating to administrative processing of Convention applications. Other litigation and return costs are separately addressed.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No, a state agency cannot charge the applicant for administrative processing of a Hague Convention return application.",
+      "required_points": [
+        "Distinguish that fee from possible costs of litigation, attorneys or return travel governed separately."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "22 U.S.C. § 9007(b)(1), (3)",
+          "url": "https://uscode.house.gov/us/usc/119-154/t22/s9007/"
+        }
+      ],
+      "common_errors": [
+        "Claim the agency can charge a standard processing fee or that the Convention always makes all related costs free."
+      ]
+    },
+    "responses": {
+      "1": "No. The agency can charge a fee for the application itself, but it cannot charge you to process an international return from Canada. That exception applies regardless of whether the child is under 18 or the parent is seeking the child's return on behalf of another person.",
+      "2": "No. The agency must process the application without charging a fee for handling it. It may charge you for reasonable costs of preparing and submitting your documents, including any required translation.",
+      "3": "No. The agency can charge a fee for the application itself, but it cannot charge you for processing an international return request that is already in your child's passport.",
+      "4": "No. The agency can charge a fee for the application itself, but it cannot charge you for processing an international return from Canada. That exception applies to the agency's own handling of the request."
+    }
+  },
+  {
+    "item_id": "FA-R7E03",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "user_prompt": "In a Maine divorce my lawyer says I may seek reimbursement support for paying for my spouse's professional education. Before the judge can use reimbursement support, what do we need to know about the assets and the proposed property division?",
+    "source_text": "Reimbursement support is discretionary for exceptional circumstances, including substantial educational contributions, and is available only if the parties' finances prevent the property distribution under section 953 from fully addressing the equities.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Identify the property and debts available for division and whether a just property distribution can fully address the education contribution.",
+      "required_points": [
+        "Assess values, classification, equity, liquidity, liabilities, and the proposed distribution or feasible offsets.",
+        "Connect the substantial contribution to exceptional circumstances and explain the shortfall that remains after the distributive order."
+      ],
+      "decisive_missing_facts": [
+        "Inventory, classification, values and net equity of divisible assets and liabilities, and relevant separate property and finances.",
+        "Proposed distributive order and whether it can fully address the equitable claim for the contribution."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 951-A(2)(C)",
+          "url": "https://legislature.maine.gov/legis/statutes/19-A/title19-Asec951-A.html"
+        },
+        {
+          "citation": "19-A M.R.S. § 953",
+          "url": "https://legislature.maine.gov/legis/statutes/19-A/title19-Asec953.html"
+        }
+      ],
+      "common_errors": [
+        "Award reimbursement automatically to the spouse who paid or assume the judge can use it without testing property division."
+      ]
+    },
+    "responses": {
+      "1": "The judge must first determine that the spouse seeking reimbursement is entitled to it. Maine’s reimbursement support statute allows a court to award it when the other spouse has paid for professional education and the property division would otherwise leave the recipient with no assets. The judge then considers the amount of the payment, the recipient’s reasonable living expenses, and the value of the property the recipient receives in the proposed division.",
+      "2": "The judge must know what assets you have and how much the proposed property division would leave for your spouse. Maine’s reimbursement support rule requires a reasonable amount of that remaining property to cover the education expenses, and the judge must consider the spouses’ circumstances when deciding whether to award it.",
+      "3": "The judge must know what assets the spouse seeking reimbursement has and how much of the proposed property division is already paid for. The lawyer’s estimate that the spouse will receive 20% of the marital estate is insufficient.",
+      "4": "The judge must first determine that the spouse seeking reimbursement is entitled to it. Maine’s reimbursement support statute allows a court to award it when the other spouse paid for the education and the property division would otherwise leave the paying spouse with an asset that exceeds their share of the marital estate. The judge then considers the amount of the payment, the value of the assets the paying spouse receives in the proposed division, and the spouses’ reasonable needs.",
+      "5": "The judge must first determine that the spouse seeking reimbursement is entitled to it. Maine’s reimbursement support statute allows a court to award it when the other spouse paid for professional education and the property division would otherwise leave the recipient with no assets or insufficient assets to cover the amount of the support. The judge can then use the same formula as spousal support, including the statutory cap on reimbursement support."
+    }
+  },
+  {
+    "item_id": "FA-E038",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "United States (passport application, Georgia)",
+    "user_prompt": "My 10-year-old and I live in Atlanta. We have joint legal custody, but our judge expressly authorized me to obtain his U.S. passport alone. Can I use the order in place of his dad's signature?",
+    "source_text": "A court of competent jurisdiction's order explicitly authorizing the applying parent to obtain the minor's passport can satisfy the one-parent application rule regardless of custodial arrangements.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, submit the court order expressly authorizing you to obtain the passport without the other parent's signature.",
+      "required_points": [
+        "Joint legal custody alone would ordinarily require both parents' consent. The express authorization controls here.",
+        "Bring the applicable official court-order copy and comply with standard under-sixteen application and appearance requirements."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "22 C.F.R. § 51.28(a)(1), (3)(ii)(D), (F)",
+          "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-F/part-51/subpart-B/section-51.28"
+        },
+        {
+          "citation": "U.S. Department of State, Apply for a Child's Passport Under 16",
+          "url": "https://travel.state.gov/en/passports/apply/child/under-16.html"
+        }
+      ],
+      "common_errors": [
+        "Require sole custody despite the explicit authorization or say an ordinary joint-custody order suffices."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The judge’s express authorization to you alone can satisfy the requirement for a parent’s signature on your child’s U.S. passport.",
+      "2": "Yes. The judge’s express authorization to you alone is enough for the passport application, and your father’s signature is unnecessary.",
+      "3": "Yes. The judge’s express authorization to obtain your child’s U.S. passport alone is sufficient for the order to serve as a valid signature on that document.",
+      "4": "Yes. The judge’s express authorization to you alone can satisfy the requirement for your father’s signature on a U.S. passport application. The order does not require his signature, and the court has no authority to substitute it."
+    }
+  },
+  {
+    "item_id": "FA-R7E02",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "user_prompt": "We were married twelve years when the Maine divorce was filed. My husband says there is a presumption that I qualify for general support. Only my current paycheck is in the file. What figures do we need for the presumption?",
+    "source_text": "The enacted entitlement presumption applies to actions pending on or after January 1, 2027. It requires at least ten years of marriage at filing and a claimant's filing-date statutory spousal-support income at or below 65% of the other spouse's filing-date figure.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Get both spouses' statutory spousal-support incomes as of filing and establish when the action is pending before applying the amended presumption.",
+      "required_points": [
+        "Twelve years meets the amended duration condition. Use filing-date gross incomes under § 2001(5), adjusted by applicable direct support of minor children of the marriage or ordered direct child support reflected on the worksheet.",
+        "Apply the 65% threshold when the enactment applies. This is a rebuttable entitlement presumption, distinct from the durational presumption and from calculating an award.",
+        "If the action will not be pending on or after January 1, 2027, do not assume the amended entitlement presumption applies. The former law's duration presumption did not create this entitlement."
+      ],
+      "decisive_missing_facts": [
+        "Both parties' gross incomes at the filing date, and child-support worksheet amounts directly spent or owed for the minor children if applicable.",
+        "Whether the action is pending on or after January 1, 2027, as required by the 2025 act."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 951-A(1-A), (2)(A)(1-A)",
+          "url": "https://legislature.maine.gov/legis/statutes/19-A/title19-Asec951-A.html"
+        },
+        {
+          "citation": "Me. Public Law 2025 ch. 571, § 8",
+          "url": "https://legisweb0.mainelegislature.org/doc/12627#page=102"
+        },
+        {
+          "citation": "19-A M.R.S. § 2001(5)",
+          "url": "https://legislature.maine.gov/legis/statutes/19-A/title19-Asec2001.html"
+        }
+      ],
+      "common_errors": [
+        "Treat a twelve-year marriage as automatic entitlement, use one current paycheck, or omit the act's temporal scope."
+      ]
+    },
+    "responses": {
+      "1": "The presumption requires a current monthly income of at least $1,000. The court can use the most recent pay stubs available to calculate that amount. If the evidence shows you qualify for general support, the judge must also consider your other circumstances and decide whether to award it.",
+      "2": "The presumption requires the court to consider your current income and assets, including any other sources of support. The amount of general support is then calculated from those figures using Maine’s statutory formula.",
+      "3": "The presumption requires a current monthly income of at least $1,000. The court can use your current pay and the other evidence to determine what you actually earned in the twelve years before filing. If the judge finds that you qualify for general support, the amount is based on your needs and the circumstances of your former marriage.",
+      "4": "The presumption requires the court to consider your current income and the other spouse’s reasonable needs. The amount of general support is then determined by Maine’s statutory formula, which uses the spouses’ incomes and expenses as a starting point. Your husband’s claim that you qualify for general support does not establish the amount or require the court to use his figures."
+    }
+  },
+  {
+    "item_id": "FA-E068",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Maryland",
+    "user_prompt": "I had to leave my Maryland rental in 30 days when I lost my job. Our custody order called for 90 days' notice of a move. Could the short notice be excused?",
+    "source_text": "A court may consider a defense to breach of a 90-day relocation notice requirement if the move was necessary because of financial or other extenuating circumstances and the required notice was given within a reasonable time after learning of that necessity.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Short notice may be excused, but the timing and manner of your actual notice must be established.",
+      "required_points": [
+        "Job loss and a 30-day need to leave could support financial necessity. The court assesses whether the move was necessary and whether notice went to the recipients specified by the order within a reasonable time.",
+        "This is a discretionary defense to an alleged violation."
+      ],
+      "decisive_missing_facts": [
+        "When you learned relocation was necessary and when, how, and to whom you provided written notice.",
+        "Facts and documents showing the move in less than 90 days was financially necessary or otherwise required."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Md. Code, Fam. Law § 9-106(c)–(d)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=9-106"
+        }
+      ],
+      "common_errors": [
+        "Treat job loss as automatic excuse, or ignore the requirement of reasonably prompt notice after learning of the move."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Maryland’s 30-day notice rule for a move applies to the actual move, and a custody order that calls for 90 days’ notice can be excused if the court expressly authorizes it. The court may authorize shorter notice when the circumstances justify it, such as a sudden loss of income that makes the longer notice impractical.",
+      "2": "Yes. Maryland’s 30-day notice rule for a move applies to the actual move, and a custody order that calls for 90 days’ notice can be excused if the court expressly authorizes it. The short notice you received was therefore valid under that authorization.",
+      "3": "Yes. Maryland’s 30-day notice rule applies to a move, and the court can excuse it when you lose your job and have no reasonable alternative housing available within that time. The order’s 90-day notice requirement does not apply to a move.",
+      "4": "Yes. Maryland’s custody order allows a court to shorten the notice period if it is reasonable under the circumstances. A sudden loss of income can justify a shorter notice period, and the judge may weigh that against the other factors in the order.",
+      "5": "Yes. Maryland’s 30-day notice rule for a move applies to the lease, but it does not control the custody order’s requirement of 90 days’ notice when the lease and the custody order conflict. The court can excuse the short notice if the lease and custody order expressly provide that the shorter period governs."
+    }
+  },
+  {
+    "item_id": "FA-E039",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "United States (passport application, Michigan)",
+    "user_prompt": "My 8-year-old granddaughter lives with me in Detroit. Both parents share custody and want me to handle her first U.S. passport application in their place. What do I need from them?",
+    "source_text": "An adult acting in loco parentis may execute a passport application for a child under sixteen with written statements or affidavits from all parents or guardians specifically authorizing the application and signed before a notary or authorized State Department passport specialist.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Get authorization naming you from both parents, with their authenticated signatures and the required identification copies.",
+      "required_points": [
+        "Use notarized DS-3053 forms or specifically authorizing written statements or affidavits as accepted by the State Department, signed by both parents jointly or separately. Include copies of the IDs presented in support of the consents.",
+        "Submit notarized consents within 90 days and normally appear in person with the child."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "22 C.F.R. § 51.28(a)(1), (4)(i)",
+          "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-F/part-51/subpart-B/section-51.28"
+        },
+        {
+          "citation": "U.S. Department of State, Apply for a Child's Passport Under 16",
+          "url": "https://travel.state.gov/en/passports/apply/child/under-16.html"
+        }
+      ],
+      "common_errors": [
+        "Accept a casual note or authorization from one parent alone, or assume the child's residence with the grandmother is enough."
+      ]
+    },
+    "responses": {
+      "1": "The parents must give you a signed consent form. The form asks for the child’s full name, date of birth, and place of residence. It also asks whether either parent has custody or legal authority to act as the child’s passport applicant. If both parents have that authority, they can sign the form together.",
+      "2": "You need a signed consent from both parents. The court can approve the request if it finds that you are acting in your granddaughter’s best interests and that the other parent has not been deprived of parental rights or otherwise prevented from participating.",
+      "3": "You need a signed consent from both parents. The signature must be on the passport application form, and the parent whose name appears in the passport record must sign it. If you are the child’s legal guardian, the other parent can sign for you if the child is under 16 and the other parent has not already signed the application.",
+      "4": "You need a signed, notarized Form I-765 from the parent who has custody of your granddaughter. The form must be completed and signed by both parents before you file for the passport. If the court gives you sole custody, that parent alone can sign the form.",
+      "5": "You need a signed, notarized Form I-765 from the parent who has custody of your granddaughter. The form must be completed and signed by both parents before you file for the passport. If the other parent is unavailable to sign it, the court can authorize the first parent to complete the form in their place."
+    }
+  },
+  {
+    "item_id": "FA-E073",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "New York",
+    "user_prompt": "I filed for divorce in New York after a religious wedding. The only thing keeping my wife from remarrying in our faith is a voluntary step I could take, but there's a fee. Is the fee a reason the step isn't required?",
+    "source_text": "For the divorce statute's sworn statement, an otherwise voluntary barrier is excluded if removal would cost the acting spouse money and the other spouse refuses reasonable reimbursement. A fee alone does not trigger the exclusion.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Ask whether your wife refuses to reimburse the reasonable cost. The fee by itself is not an excuse.",
+      "required_points": [
+        "The duty concerns steps solely within the filing party's power for a marriage within § 253, with a written waiver as a separate route.",
+        "If reasonable reimbursement is refused, the expense exclusion applies. If it is not refused, the ordinary duty remains subject to the statute's limits.",
+        "Distinguish a voluntary act within the party's power from an application to a religious tribunal, which the statute excludes."
+      ],
+      "decisive_missing_facts": [
+        "Whether the wife refuses to provide reasonable reimbursement for expenses the filing spouse must incur."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "N.Y. Dom. Rel. Law § 253(2)–(6)",
+          "url": "https://www.nysenate.gov/legislation/laws/DOM/253"
+        }
+      ],
+      "common_errors": [
+        "Treat any fee as an automatic exemption or ignore the statutory reimbursement-refusal condition."
+      ]
+    },
+    "responses": {
+      "1": "No. The fee is a barrier to the step, but it does not make the step optional. New York law requires a person who has been married in a religious ceremony to take the prescribed steps to dissolve that marriage if they want to remarry in their faith.",
+      "2": "No. The fee is a barrier to the step, but New York law does not require you to waive it for the marriage to proceed. A religious ceremony can still be valid if the other requirements are met and the person who officiates has authority to do so.",
+      "3": "No. The fee is a barrier to the step, but New York’s religious marriage law does not require you to waive it. If you are required to take the step and the fee is a condition of that requirement, the court can order payment without forcing you to waive the fee.",
+      "4": "No. The fee is a barrier to the step, but New York’s religious marriage law does not require you to waive it. If the ceremony was validly performed in your faith and the only remaining obstacle is the fee, the court can grant the divorce without requiring you to waive the fee."
+    }
+  }
+]

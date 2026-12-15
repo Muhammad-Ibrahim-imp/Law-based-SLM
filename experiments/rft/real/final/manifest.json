@@ -1,0 +1,36 @@
+{
+  "modal_volume": "law-slm-training",
+  "modal_directory": "rft-batch07/real-cases-v1/reviewed",
+  "domains": {
+    "family": {
+      "rows": 500,
+      "types": {
+        "answerable": 325,
+        "missing_fact": 175
+      },
+      "jurisdictions": {
+        "New York": 498,
+        "United States": 2
+      },
+      "sha256": {
+        "family_prompts.jsonl": "661bafdf80d56d7f3694a39318f46d62bf54ca7483d3da1a9265ad04500af5c5",
+        "family_grading_keys.jsonl": "c807cb6336e17822b67ef451b5213686a6e11750702784bd81d6a3c5b8ebb7f3"
+      }
+    },
+    "criminal": {
+      "rows": 500,
+      "types": {
+        "answerable": 325,
+        "missing_fact": 175
+      },
+      "jurisdictions": {
+        "New York": 458,
+        "United States": 42
+      },
+      "sha256": {
+        "criminal_prompts.jsonl": "a65ba6a078adcd6e3edfded255f080975a8418fe84b152bdc07e403fbd1f38f5",
+        "criminal_grading_keys.jsonl": "9fb630f598cb450dc88e60fd5766325bf58b86db951abd25f8692882d71a7ace"
+      }
+    }
+  }
+}

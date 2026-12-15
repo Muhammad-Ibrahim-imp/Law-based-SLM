@@ -1,0 +1,52 @@
+{
+  "criminal/DPO-A-250": {
+    "direct": 273,
+    "missing_fact": 175,
+    "remaining_direct": 52
+  },
+  "criminal/DPO-B-750": {
+    "direct": 276,
+    "missing_fact": 175,
+    "remaining_direct": 49
+  },
+  "criminal/DPO-B-1000": {
+    "direct": 280,
+    "missing_fact": 175,
+    "remaining_direct": 45
+  },
+  "criminal/DPO-B-250": {
+    "direct": 264,
+    "missing_fact": 175,
+    "remaining_direct": 61
+  },
+  "criminal/DPO-B-500": {
+    "direct": 268,
+    "missing_fact": 175,
+    "remaining_direct": 57
+  },
+  "family/DPO-A-1000": {
+    "direct": 256,
+    "missing_fact": 175,
+    "remaining_direct": 69
+  },
+  "family/DPO-C-750": {
+    "direct": 266,
+    "missing_fact": 175,
+    "remaining_direct": 59
+  },
+  "family/DPO-A-500": {
+    "direct": 257,
+    "missing_fact": 175,
+    "remaining_direct": 68
+  },
+  "family/DPO-A-750": {
+    "direct": 254,
+    "missing_fact": 175,
+    "remaining_direct": 71
+  },
+  "family/DPO-C-250": {
+    "direct": 257,
+    "missing_fact": 175,
+    "remaining_direct": 68
+  }
+}

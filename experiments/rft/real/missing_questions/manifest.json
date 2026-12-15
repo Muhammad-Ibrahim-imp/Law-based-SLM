@@ -1,0 +1,62 @@
+{
+  "criminal/DPO-A-250": {
+    "file": "criminal_DPO-A-250.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "510c1a110a7556ad68d0319d8fdc8ec741713b809db814acd724d79f14f31b27"
+  },
+  "criminal/DPO-B-750": {
+    "file": "criminal_DPO-B-750.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "349932191d07cf42a8a7f8a129f52d032be0a7683a07ba8a8c4b2a7928e047c1"
+  },
+  "criminal/DPO-B-1000": {
+    "file": "criminal_DPO-B-1000.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "e23329397be53b2ccaaf54042363687eb574e4849564e6918ac37142f2b1dac1"
+  },
+  "criminal/DPO-B-250": {
+    "file": "criminal_DPO-B-250.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "aeb0047eac09cfc52a229725b4568e5cf0f79b71b109aff0c9195d585192185b"
+  },
+  "criminal/DPO-B-500": {
+    "file": "criminal_DPO-B-500.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "c8799fc6feb9ef9a0b088baa7941db7dec20ef4d0a98fead79f574c7e3bf21cf"
+  },
+  "family/DPO-A-1000": {
+    "file": "family_DPO-A-1000.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "6013be97d6af8f84c0df03f4a95b27fca76b07c5a96019e8bdb847f1317ef2ad"
+  },
+  "family/DPO-C-750": {
+    "file": "family_DPO-C-750.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "466c1a38e9ce146017a6ed9d09ee2799e6b369d7f597144a58095395a97dc739"
+  },
+  "family/DPO-A-500": {
+    "file": "family_DPO-A-500.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "1e4315ebc0416e734274f8939e6ead96fee52c223e481129e8e25b82202fa4b5"
+  },
+  "family/DPO-A-750": {
+    "file": "family_DPO-A-750.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "b84432554a1365d4cef18e05740d19cad60df4fe99ff356da6b2939d51918a96"
+  },
+  "family/DPO-C-250": {
+    "file": "family_DPO-C-250.jsonl",
+    "screened": 175,
+    "pending": [],
+    "sha256": "86c190d4c5c83b4683f326078479de03501add36c4d33b492e1ad4d5f1d46266"
+  }
+}

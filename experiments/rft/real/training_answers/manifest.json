@@ -1,0 +1,82 @@
+{
+  "criminal/DPO-A-250": {
+    "passed": 500,
+    "by_type": {
+      "answerable": 325,
+      "missing_fact": 175
+    },
+    "pending": []
+  },
+  "criminal/DPO-B-750": {
+    "passed": 500,
+    "by_type": {
+      "answerable": 325,
+      "missing_fact": 175
+    },
+    "pending": []
+  },
+  "criminal/DPO-B-1000": {
+    "passed": 500,
+    "by_type": {
+      "answerable": 325,
+      "missing_fact": 175
+    },
+    "pending": []
+  },
+  "criminal/DPO-B-250": {
+    "passed": 500,
+    "by_type": {
+      "answerable": 325,
+      "missing_fact": 175
+    },
+    "pending": []
+  },
+  "criminal/DPO-B-500": {
+    "passed": 500,
+    "by_type": {
+      "answerable": 325,
+      "missing_fact": 175
+    },
+    "pending": []
+  },
+  "family/DPO-A-1000": {
+    "passed": 500,
+    "by_type": {
+      "missing_fact": 175,
+      "answerable": 325
+    },
+    "pending": []
+  },
+  "family/DPO-C-750": {
+    "passed": 500,
+    "by_type": {
+      "missing_fact": 175,
+      "answerable": 325
+    },
+    "pending": []
+  },
+  "family/DPO-A-500": {
+    "passed": 500,
+    "by_type": {
+      "missing_fact": 175,
+      "answerable": 325
+    },
+    "pending": []
+  },
+  "family/DPO-A-750": {
+    "passed": 500,
+    "by_type": {
+      "missing_fact": 175,
+      "answerable": 325
+    },
+    "pending": []
+  },
+  "family/DPO-C-250": {
+    "passed": 500,
+    "by_type": {
+      "missing_fact": 175,
+      "answerable": 325
+    },
+    "pending": []
+  }
+}

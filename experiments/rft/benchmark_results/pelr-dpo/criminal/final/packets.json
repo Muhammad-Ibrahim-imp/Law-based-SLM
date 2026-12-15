@@ -1,0 +1,1690 @@
+[
+  {
+    "item_id": "CR-E070",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Washington",
+    "user_prompt": "I picked up a stranger's driver's license at a Bellingham bus stop and immediately walked it to the owner at the address on it. I had no other plan for it. Was holding someone else's ID on that walk a crime?",
+    "source_text": "The exception covers found personal identification when the finder intends neither deprivation nor criminal use and takes reasonably prompt steps to return it. Immediately delivering the license to its owner on the given facts satisfies that exception.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No under the found-ID exception.",
+      "required_points": [
+        "The exception covers found personal identification when the finder intends neither deprivation nor criminal use and takes reasonably prompt steps to return it.",
+        "Immediately delivering the license to its owner on the given facts satisfies that exception."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "RCW 9A.56.330(2)(c)",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9A.56.330"
+        }
+      ],
+      "common_errors": [
+        "Treating possession without prior permission as enough despite the found-ID exception."
+      ]
+    },
+    "responses": {
+      "1": "No. Under the Washington law you cited, holding someone else's driver's license is a crime only if it is done with intent to defraud or knowingly and willfully for the purpose of obtaining an unlawful benefit. The fact that you immediately walked it to its owner does not establish either of those intents.",
+      "2": "No. Under Washington law, the crime of carrying a driver's license requires you to carry it in a public place for the purpose of committing or attempting to commit a felony. The owner's address on the license does not establish that intent.",
+      "3": "No. The crime of carrying a forged or counterfeit driver's license requires you to carry it in a public place with the intent to commit a felony, and the prosecution must prove that intent beyond a reasonable doubt."
+    }
+  },
+  {
+    "item_id": "CR051",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Minnesota",
+    "user_prompt": "I dented someone else's equipment in St. Cloud. Police told me damage can be first-degree even if repairs cost little. What needs checking before I accept that classification?",
+    "source_text": "The baseline is intentional damage to another person's physical property without consent. First-degree alternatives include reasonably foreseeable bodily-harm risk, knowing damage to a public safety motor vehicle with substantial interruption or impairment of public safety service or foreseeable bodily-harm risk, and damage to common-carrier property that impairs its public service. A valuation alternative requires reduction in value exceeding $1,000 measured by repair and replacement costs. A separate alternative requires more than $500 and a qualifying subdivision 1 or 2 conviction within the preceding three years.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The stated facts do not establish the degree. Identify which first-degree alternative the state relies on.",
+      "required_points": [
+        "The baseline is intentional damage to another person's physical property without consent.",
+        "First-degree alternatives include reasonably foreseeable bodily-harm risk, knowing damage to a public safety motor vehicle with substantial interruption or impairment of public safety service or foreseeable bodily-harm risk, and damage to common-carrier property that impairs its public service.",
+        "A valuation alternative requires reduction in value exceeding $1,000 measured by repair and replacement costs. A separate alternative requires more than $500 and a qualifying subdivision 1 or 2 conviction within the preceding three years."
+      ],
+      "decisive_missing_facts": [
+        "Whether damage was intentional and unconsented.",
+        "Equipment's ownership and function, safety harm or risk, and any effect on common-carrier or public safety service.",
+        "Statutory repair/replacement measure and qualifying prior convictions."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 609.595, subd. 1",
+          "url": "https://www.revisor.mn.gov/statutes/cite/609.595"
+        }
+      ],
+      "common_errors": [
+        "Assuming low repair cost rules out first degree.",
+        "Applying a $1,000-or-more threshold instead of more than $1,000."
+      ]
+    },
+    "responses": {
+      "1": "Before accepting first-degree damage, check whether the equipment was a vehicle or other property. If it is a vehicle, the damage must be to a part of that vehicle.",
+      "2": "What was the value of the equipment before and after the damage?\nHow much did you pay to repair it?\nDid the damage occur while you were operating or using the equipment?",
+      "3": "Before accepting first-degree damage, check whether the equipment was damaged in a way that endangered another person or property. If it was, the classification can stand even if repairs cost little.",
+      "4": "Before accepting first-degree damage, check the applicable Minnesota statute. The law requires proof that the damage was intentional and caused serious bodily injury or death. A minor dent can be a separate offense if it meets those requirements.",
+      "5": "Before accepting first-degree damage, check whether the equipment was damaged by a felony or an intentional act. If it was damaged by a felony or intentional act, the classification can stand even if repairs cost little."
+    }
+  },
+  {
+    "item_id": "CR-E025",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (Northern District of Indiana)",
+    "user_prompt": "A federal jury questionnaire arrived at my house in Gary. Years ago a state judge convicted me of a crime carrying up to five years, but I served only a month. Does it disqualify me today?",
+    "source_text": "The federal qualification turns on a state or federal court-of-record conviction for a crime punishable by more than one year and the absence of restoration of civil rights. The month actually served is immaterial to the punishment threshold.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The five-year maximum meets the threshold. Determine whether the relevant civil rights have been restored.",
+      "required_points": [
+        "The federal qualification turns on a state or federal court-of-record conviction for a crime punishable by more than one year and the absence of restoration of civil rights.",
+        "The month actually served is immaterial to the punishment threshold."
+      ],
+      "decisive_missing_facts": [
+        "Whether civil rights were restored for the conviction.",
+        "If the judgment details are uncertain, establish that it was a court-of-record conviction."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "28 U.S.C. § 1865(b)(5)",
+          "url": "https://uscode.house.gov/us/usc/119-124/t28/s1865/"
+        }
+      ],
+      "common_errors": [
+        "Using time served as the test.",
+        "Treating the prior conviction as an automatic permanent bar."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under 18 U.S.C. § 3702(a)(1), a federal jury questionnaire sent to the defendant in Gary disqualifies the judge who tried the state case, even if the defendant served only a month of that sentence. The fact that the state conviction carries up to five years does not change that rule.",
+      "2": "Yes. Under 18 U.S.C. § 3702(a)(1), a federal jury questionnaire sent to the defendant's home in Gary disqualifies you for that trial. The state conviction and sentence do not prevent the federal jury from serving.",
+      "3": "Yes. Under 18 U.S.C. § 3702(a)(4), a federal jury questionnaire that was sent to you in Gary before the state judge's conviction is disqualifying if it was sent within five years of the state court judgment and the state law applies to the crime charged. The fact that you served only a month does not change the applicable time limit.",
+      "4": "Yes. The jury questionnaire arrived at your home in Gary, and the state judge's conviction was for a crime carrying up to five years. Under 18 U.S.C. § 3702(a)(1), that disqualifies you from serving as a federal juror.",
+      "5": "Yes. The jury questionnaire arrived at your home in Gary, and the state judge’s conviction was for a crime carrying up to five years. That meets the disqualification requirement under 18 U.S.C. § 3702(a)(1)."
+    }
+  },
+  {
+    "item_id": "CR-E055",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Arizona",
+    "user_prompt": "My Tempe shop sent automated sales texts to a list of people who never expressly asked us to text. Before deciding if the Arizona criminal restriction applies, why does counsel want my customer records?",
+    "source_text": "The rule reaches automated selection and dialing with a text soliciting purchases or specified solicitation-related surveys. Prior express invitation or permission and an existing business relationship are alternative exceptions. No express request alone does not settle coverage.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Customer records may establish the independent existing-business-relationship exception for particular recipients.",
+      "required_points": [
+        "The rule reaches automated selection and dialing with a text soliciting purchases or specified solicitation-related surveys.",
+        "Prior express invitation or permission and an existing business relationship are alternative exceptions. No express request alone does not settle coverage."
+      ],
+      "decisive_missing_facts": [
+        "Which recipients had an existing business relationship with the sender when they received the texts.",
+        "Facts about the automated selection/dialing process if disputed."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "A.R.S. § 13-2919",
+          "url": "https://www.azleg.gov/ars/13/02919.htm"
+        }
+      ],
+      "common_errors": [
+        "Treating the lack of express opt-in as conclusive.",
+        "Assuming all contacts on a list were existing customers."
+      ]
+    },
+    "responses": {
+      "1": "Arizona’s criminal restriction requires the court to consider whether the texts were sent to people who never expressly asked for them. Counsel wants the customer records to determine which customers received the texts and whether they had not expressly requested them.",
+      "2": "Counsel wants the records to determine whether the texts were sent without a customer's express consent. The Arizona criminal restriction applies when automated sales texts are sent to people who never expressly asked for them, and counsel needs that evidence to assess the violation.",
+      "3": "The Arizona criminal restriction requires the court to consider whether the texts were sent to people who never expressly asked for them. Counsel wants the customer records to determine which customers received the texts and whether they had ever expressly requested them.",
+      "4": "Arizona’s criminal restriction requires the State to prove that a business knowingly sent automated sales texts to people who never expressly asked for them. Counsel wants the customer records to establish which customers received those texts and whether they had not expressly requested them.",
+      "5": "The records show who received the texts and when. That information is needed to determine whether the customer list was reasonably identified as a group of people who had not expressly asked for sales texts."
+    }
+  },
+  {
+    "item_id": "CR-E004",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "New York",
+    "user_prompt": "In Queens I told an employee I'd report the missing deposits unless he paid me. I reasonably believed he took them. My lawyer asked why I picked the amount I demanded. Why does that matter?",
+    "source_text": "The affirmative defense to larceny by extortion based on threatened criminal charges requires reasonable belief in the charge and a sole purpose of securing reasonable action to make good the wrong. An amount reasonably tied to the missing deposits can support the defense. A demand for an unrelated excess or mixed purpose can undermine it.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The amount bears on whether the demand was solely for reasonable redress, the second element of the extortion defense.",
+      "required_points": [
+        "The affirmative defense to larceny by extortion based on threatened criminal charges requires reasonable belief in the charge and a sole purpose of securing reasonable action to make good the wrong.",
+        "An amount reasonably tied to the missing deposits can support the defense. A demand for an unrelated excess or mixed purpose can undermine it."
+      ],
+      "decisive_missing_facts": [
+        "Amount demanded, actual loss and basis for the calculation.",
+        "Whether the sole purpose was reasonable redress."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "N.Y. Penal Law § 155.15(2)",
+          "url": "https://www.nysenate.gov/legislation/laws/PEN/155.15"
+        }
+      ],
+      "common_errors": [
+        "Treating reasonable belief in the theft as the complete defense.",
+        "Treating any payment demand as proper restitution."
+      ]
+    },
+    "responses": {
+      "1": "The amount you demanded matters because the law requires a reasonable belief that the employee took the deposits. The court can infer that belief from the circumstances, including the size of the deposit and the amount you demanded.",
+      "2": "The amount you demanded matters because the law requires a reasonable belief that the employee took the deposits. The amount of money owed to you is irrelevant to whether your report was reasonable.",
+      "3": "The amount you demanded matters because the law requires a reasonable belief that the employee took the deposits. The amount of the deposit is irrelevant to whether your report was reasonable.",
+      "4": "The amount you demanded matters because the court looks at what you said and did to see whether you acted in good faith. A reasonable belief that the employee took the deposits can support a finding of good faith if it was based on facts you had before reporting them.",
+      "5": "The amount you demanded matters because the law requires a reasonable belief that the employee took the deposits. The reason for choosing that amount is irrelevant to whether the requirement was met."
+    }
+  },
+  {
+    "item_id": "CR-E021",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Kansas)",
+    "user_prompt": "The judge in my Kansas federal contempt case is deciding what evidence to consider. Do the usual federal evidence rules govern this contempt proceeding?",
+    "source_text": "Rule 1101(d) generally applies the rules to contempt and excepts summary contempt. Rule 1101(c) applies privilege rules to all stages. A separate federal statute or Supreme Court rule may provide a specific evidence rule.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The ordinary rules generally govern contempt, with an exception for proceedings in which the court may act summarily.",
+      "required_points": [
+        "Rule 1101(d) generally applies the rules to contempt and excepts summary contempt.",
+        "Rule 1101(c) applies privilege rules to all stages. A separate federal statute or Supreme Court rule may provide a specific evidence rule."
+      ],
+      "decisive_missing_facts": [
+        "Whether the court may dispose of this contempt summarily."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Fed. R. Evid. 1101(c), (d), (e)",
+          "url": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-evidence"
+        }
+      ],
+      "common_errors": [
+        "Assuming all contempt proceedings are exempt.",
+        "Assuming the summary exception erases privilege."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Federal Rule of Evidence 104(b) governs the judge's decision to consider evidence in a federal contempt proceeding, including whether the defendant has been given notice and an opportunity to be heard.",
+      "2": "Yes. Federal Rule of Evidence 801 governs the evidence presented in a federal contempt proceeding, including the judge’s consideration of it.",
+      "3": "Yes. Federal Rule of Evidence 104(a) governs the judge's decision to consider evidence in a federal contempt proceeding. The rule applies even when the underlying criminal or civil case is being tried under the federal rules."
+    }
+  },
+  {
+    "item_id": "CR-E056",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Michigan",
+    "user_prompt": "Near Lansing I walked the direct driveway across posted farmland to ask the owner at the house if I could pick berries. Nobody had previously forbidden me to enter. Does that trip to ask permission itself violate the rule about posted farms?",
+    "source_text": "The posted or fenced farm subdivision expressly excepts a person taking the most direct route to the owner, lessee or agent to request consent. The facts describe the direct permission-seeking trip. Actually picking berries without consent is a separate question.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No under the posted-farm provision on the stated facts.",
+      "required_points": [
+        "The posted or fenced farm subdivision expressly excepts a person taking the most direct route to the owner, lessee or agent to request consent.",
+        "The facts describe the direct permission-seeking trip. Actually picking berries without consent is a separate question."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "MCL 750.552(1)(a), (c)",
+          "url": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-750-552"
+        }
+      ],
+      "common_errors": [
+        "Treating the posting as conclusive for the direct approach.",
+        "Extending the exception to foraging or wandering."
+      ]
+    },
+    "responses": {
+      "1": "No. The posted rule prohibits entering the farm to pick berries, but it does not prohibit asking permission to enter. Asking for permission is a separate act that can be lawful even if you have no prior right to enter.",
+      "2": "No. The posted farm rule prohibits entering the farmland to pick berries, but it does not prohibit a lawful trip across the posted driveway to ask permission at the house.",
+      "3": "No. The posted rule prohibits entering the farm to pick berries, but it does not prohibit a lawful trip across the farmland to ask permission to enter the house.",
+      "4": "No. The posted farm rule prohibits entering the farmland for a purpose other than picking berries, and it does not prohibit asking permission to enter. Asking permission is an exception that applies even when no one has previously forbidden you to enter.",
+      "5": "No. The posted farm rule prohibits entering the farmland for a purpose other than picking berries, and it does not require permission to enter the land itself. Asking permission at the house is an exception that applies only when you are already on the land or have permission to enter it."
+    }
+  },
+  {
+    "item_id": "CR-E060",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Nebraska",
+    "user_prompt": "After I left my county office job in Kearney the official entitled to the minute book formally asked for it back. I knew I had no right to keep it and refused. Can that be an offense if I left every page intact?",
+    "source_text": "The statute covers knowingly retaining a public record without authority and refusing to deliver it on proper request by a person lawfully entitled to it. Official books created, received or used in government offices are public records. Changing or damaging pages is unnecessary for this branch.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Knowing refusal to surrender the official book can itself be abuse of public records.",
+      "required_points": [
+        "The statute covers knowingly retaining a public record without authority and refusing to deliver it on proper request by a person lawfully entitled to it.",
+        "Official books created, received or used in government offices are public records. Changing or damaging pages is unnecessary for this branch."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 28-911(1)(c), (2)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=28-911"
+        }
+      ],
+      "common_errors": [
+        "Requiring alteration or destruction.",
+        "Assuming the offense applies only to current public employees."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the statute, leaving a minute book in custody after it has been formally returned to the official entitled to it is an offense even if you leave every page intact. The fact that you knew you had no right to keep it does not remove the offense.",
+      "2": "Yes. Under the statute, leaving a minute book in custody after it has been formally returned to the official entitled to it is an offense even if you left every page intact. The fact that you knew you had no right to keep it does not change that result.",
+      "3": "Yes. Under the statute, leaving a minute book in custody after it has been formally returned to the official entitled to it is an offense even if you left every page intact. The fact that you knew you had no right to keep it does not remove the offense.",
+      "4": "Yes. The official’s request to return the book can be an offense even if you left every page intact. Leaving it intact does not remove the requirement to return it, and leaving it in your possession after the official asked for it back can constitute a violation of the statute."
+    }
+  },
+  {
+    "item_id": "CR-E038",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Ohio",
+    "user_prompt": "I pleaded guilty before anyone swore the jury for my Canton trial. I never missed an appearance. Can the court make me cover the expense of summoning the jurors anyway?",
+    "source_text": "When no jury was sworn because of a guilty or no-contest plea entered less than 24 hours before scheduled commencement of trial, the costs of summoning that particular jury may be assessed. Failure to appear without good cause is an alternative trigger. Assessment under this subsection is discretionary.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The court may assess summons costs if a qualifying late plea explains why the jury was never sworn.",
+      "required_points": [
+        "When no jury was sworn because of a guilty or no-contest plea entered less than 24 hours before scheduled commencement of trial, the costs of summoning that particular jury may be assessed.",
+        "Failure to appear without good cause is an alternative trigger. Assessment under this subsection is discretionary."
+      ],
+      "decisive_missing_facts": [
+        "The precise times of plea entry and scheduled trial commencement and whether that plea caused the jury to remain unsworn."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Ohio Rev. Code § 2947.23(A)(2)(b)",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-2947.23"
+        }
+      ],
+      "common_errors": [
+        "Assuming any preswearing plea triggers assessment.",
+        "Treating attendance as dispositive or the assessment as mandatory."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the applicable rule, a court may order you to pay for summoning jurors if you plead guilty before anyone swears the jury and never misses an appearance. The court can make that order even though no jury was sworn at the Canton trial.",
+      "2": "Yes. The court can order you to pay the expense of summoning the jurors if it finds that you had a reasonable opportunity to appear and failed to do so."
+    }
+  },
+  {
+    "item_id": "CR-E027",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Nevada)",
+    "user_prompt": "I'm the only carer for my mother during her surgery in Reno and I've been summoned for a federal criminal jury that week. If the court finds extreme inconvenience, can it excuse me just for that period?",
+    "source_text": "A showing of undue hardship or extreme inconvenience permits excuse for the period the court deems necessary. An authorized clerk may act under court supervision. After the period the person is summoned again or, if the jury plan provides, put back into the qualified jury wheel.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. On the stated finding the court may grant a temporary excuse.",
+      "required_points": [
+        "A showing of undue hardship or extreme inconvenience permits excuse for the period the court deems necessary. An authorized clerk may act under court supervision.",
+        "After the period the person is summoned again or, if the jury plan provides, put back into the qualified jury wheel."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "28 U.S.C. § 1866(c)(1)",
+          "url": "https://uscode.house.gov/us/usc/119-124/t28/s1866/"
+        }
+      ],
+      "common_errors": [
+        "Treating caregiver status as automatic or permanent exemption."
+      ]
+    },
+    "responses": {
+      "1": "No. Under 18 U.S.C. § 3502(a)(4), the court may excuse you from jury service for a period of extreme inconvenience only if it finds that the circumstances justify excusing you for that period and that the person summoned is not eligible to serve. The court must also consider whether the person has been given an opportunity to obtain legal counsel before deciding whether to excuse them.",
+      "2": "No. The court can excuse you for the period of extreme inconvenience, but it cannot excuse you from serving on the jury or prevent you from being summoned to serve.",
+      "3": "Yes. Under 18 U.S.C. § 3502(c)(4), the court may excuse you from jury service for that period if it finds extreme inconvenience and the circumstances warrant an exception. The court must give you a reasonable opportunity to obtain counsel before excusing you.",
+      "4": "Yes. Under 18 U.S.C. § 3502(b)(4), the court may excuse you from jury service for that period if it finds extreme inconvenience and the circumstances warrant an exception. The court must give you a reasonable opportunity to obtain counsel before excusing you.",
+      "5": "Yes. Under 18 U.S.C. § 3502(b)(1), the court may excuse you from jury service for that period if it finds extreme inconvenience and the circumstances warrant an exception. The court must also consider whether excusing you would cause undue hardship to the State or its interests."
+    }
+  },
+  {
+    "item_id": "CR-E094",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "New York",
+    "user_prompt": "I was unconscious through my court date in Syracuse and the next thirty days. I regained consciousness before the DA filed a bail-jumping charge. Does the hospital record alone establish the whole defense?",
+    "source_text": "The absence on the required date or within 30 days must have been unavoidable for reasons beyond the defendant's control. Between expiration of the 30 days and commencement of the action, the person must have appeared voluntarily as soon as able or have remained unable to appear for reasons beyond their control.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "No. The hospital evidence can address the first prong. The period after day 30 still matters.",
+      "required_points": [
+        "The absence on the required date or within 30 days must have been unavoidable for reasons beyond the defendant's control.",
+        "Between expiration of the 30 days and commencement of the action, the person must have appeared voluntarily as soon as able or have remained unable to appear for reasons beyond their control."
+      ],
+      "decisive_missing_facts": [
+        "After regaining consciousness, when was appearance possible?",
+        "Did the person voluntarily appear as soon as able before commencement, or what unavoidable circumstance prevented appearance through commencement?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "N.Y. Penal Law § 215.59",
+          "url": "https://www.nysenate.gov/legislation/laws/PEN/215.59"
+        }
+      ],
+      "common_errors": [
+        "Equating unconsciousness through day 30 with a complete defense.",
+        "Using the filing date as the end of the first prong."
+      ]
+    },
+    "responses": {
+      "1": "No. The hospital record alone does not establish the whole defense. Under CPL 1003.25(4), a defendant who was unconscious through court must also show that they regained consciousness before the next thirty days and that the hospital records support the claim of an inability to appear in court.",
+      "2": "No. The hospital record alone does not establish the whole defense. You must also show that you were unconscious through your court date and regained consciousness before the next thirty days, and that the hospital records support those facts.",
+      "3": "No. The hospital record alone does not establish that you were unconscious through your court date or that the next thirty days passed without you regaining consciousness before the DA filed a bail-jumping charge.",
+      "4": "No. The hospital record alone does not establish the whole defense. Under CPL 100.25(3)(a), a defendant must prove that they were unconscious through their court date and regained consciousness before the next thirty days, including the time between the court date and the filing of the bail-jumping charge.",
+      "5": "No. The hospital record alone does not establish the whole defense. Under CPL 100.23(4), a defendant must prove that they were unconscious through their court date and regained consciousness before the next thirty days, including the time between the court date and the filing of the bail-jumping charge."
+    }
+  },
+  {
+    "item_id": "CR-R7E02",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal",
+    "user_prompt": "My federal supervised release expired in May. The alleged noncompliance was in April, and I received a revocation hearing date in June. What date in the court record determines whether the judge still has delayed-revocation authority?",
+    "source_text": "Delayed revocation authority extends for a period reasonably necessary to adjudicate a violation arising before expiration if a warrant or summons based on that allegation issued before expiration. Issuance is the operative event, regardless of the June hearing or later receipt.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check issuance of a violation-based warrant or summons before expiration in May.",
+      "required_points": [
+        "Delayed revocation authority extends for a period reasonably necessary to adjudicate a violation arising before expiration if a warrant or summons based on that allegation issued before expiration.",
+        "Issuance is the operative event, regardless of the June hearing or later receipt."
+      ],
+      "decisive_missing_facts": [
+        "Docketed issuance date and basis of any warrant or summons against the exact supervision expiration date."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "18 U.S.C. § 3583(i)",
+          "url": "https://uscode.house.gov/us/usc/t18/s3583/"
+        }
+      ],
+      "common_errors": [
+        "Using the hearing notice, service date, or violation date alone as the statutory trigger."
+      ]
+    },
+    "responses": {
+      "1": "The date the court record establishes as the revocation hearing date. Under 18 U.S.C. § 3584(c)(2), that date determines whether the judge still has authority to revoke under the delayed-revocation provision.",
+      "2": "The date the judge issued the revocation order. That date is the deadline for filing a motion to revoke under 18 U.S.C. § 3582(c)(2).",
+      "3": "The date the judge first had authority to revoke under 18 U.S.C. § 3582(c)(4) is the revocation hearing date in June. The court record must show that the judge still has that authority when the alleged noncompliance occurred in April.",
+      "4": "The date the court record establishes as the revocation hearing date. Under 18 U.S.C. § 3584(d)(2), that date determines whether the judge still has authority to revoke under the delayed-revocation provision.",
+      "5": "The date the judge issued the revocation order. If that order was issued before May 1, the judge still has authority to revoke under § 3526(b)(4)."
+    }
+  },
+  {
+    "item_id": "CR-E030",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Utah)",
+    "user_prompt": "The U.S. consular officer who examined a foreign document for my Utah criminal trial is satisfied it is genuine. Besides certifying genuineness under seal, does the certificate have to say anything about the officer’s own eligibility?",
+    "source_text": "The consular certification must state that the officer is not subject to disqualification under § 3492, in addition to certifying genuineness under the office seal. The disqualification provision addresses interest in the case outcome or participation in the prosecution.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, when using the federal commission procedure.",
+      "required_points": [
+        "The consular certification must state that the officer is not subject to disqualification under § 3492, in addition to certifying genuineness under the office seal.",
+        "The disqualification provision addresses interest in the case outcome or participation in the prosecution."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "18 U.S.C. §§ 3492(b), 3494",
+          "url": "https://uscode.house.gov/us/usc/119-149/t18/partII-chapter223.html"
+        },
+        {
+          "citation": "18 U.S.C. § 3492(b)",
+          "url": "https://uscode.house.gov/us/usc/t18/s3492/"
+        }
+      ],
+      "common_errors": [
+        "Treating genuineness and a seal as sufficient for this commission."
+      ]
+    },
+    "responses": {
+      "1": "No. The certificate must certify that the officer examined the document and found it genuine, but it does not have to state whether the officer is eligible for a Utah criminal trial."
+    }
+  },
+  {
+    "item_id": "CR-E059",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Nebraska",
+    "user_prompt": "I manage accounts for a public utility in Omaha. I knowingly told a bookkeeper to falsify a record affecting our reported earnings. My hands never touched the ledger. Can the instruction itself be charged?",
+    "source_text": "The offense encompasses knowingly directing or authorizing falsification of a record of a public utility operating in Nebraska where direct or indirect effect concerns investment value, rate of return, earnings, or expenditures. Direct personal alteration of the ledger is unnecessary.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Knowingly directing the falsification is expressly covered.",
+      "required_points": [
+        "The offense encompasses knowingly directing or authorizing falsification of a record of a public utility operating in Nebraska where direct or indirect effect concerns investment value, rate of return, earnings, or expenditures.",
+        "Direct personal alteration of the ledger is unnecessary."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 28-909",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=28-909"
+        }
+      ],
+      "common_errors": [
+        "Limiting liability to the employee who physically edited the record."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under Nebraska’s felony provision for knowingly causing a false record to be made, the instruction can be charged even if you never touched the ledger. The prosecution must prove that you knowingly caused the falsification and that the instruction was part of the act or omission underlying the charge.",
+      "2": "Yes. Under Nebraska’s felony provision for knowingly causing a false record to be made, the instruction can be charged even if you never touched the ledger. The prosecution must prove that you knowingly caused the falsification and that the instruction was part of the act or omission constituting the offense.",
+      "3": "Yes. The instruction can be charged as an accomplice to the bookkeeping offense if it was knowingly given and helped carry out the crime. The charge does not require you to have personally falsified a record or signed a false entry.",
+      "4": "Yes. Under Nebraska's felony provision for knowingly causing a false record to be made, the instruction can be charged even if you never touched the ledger. The prosecution must prove that you knowingly caused the falsification and that the instruction was part of the act or omission underlying the charge.",
+      "5": "Yes. Under the Nebraska law you are citing, knowingly giving an instruction to falsify a record affecting reported earnings can be charged as a felony. The charge does not require your hands to touch the ledger or any other act of direct participation in the falsification."
+    }
+  },
+  {
+    "item_id": "CR050",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Minnesota",
+    "user_prompt": "I received a letter in Minnesota whose sending is itself charged as an offense. The county attorney says trial belongs here even though I was traveling when the letter arrived. What addresses and delivery facts matter?",
+    "source_text": "The sending offense is complete when the letter is deposited in an official mail depository or given to another for delivery. Both the deposit/handoff county and the intended recipient's actual receipt county are statutory venues. An address on the envelope can inform the facts but does not itself establish actual receipt.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Venue can lie in the deposit or handoff county or the county where the intended recipient received it. Identify the relevant counties.",
+      "required_points": [
+        "The sending offense is complete when the letter is deposited in an official mail depository or given to another for delivery.",
+        "Both the deposit/handoff county and the intended recipient's actual receipt county are statutory venues. An address on the envelope can inform the facts but does not itself establish actual receipt."
+      ],
+      "decisive_missing_facts": [
+        "Where the sender deposited or handed off the communication for delivery.",
+        "Where the letter was delivered, who received it, whether it was forwarded, and in which county the intended recipient actually received it."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 609.085",
+          "url": "https://www.revisor.mn.gov/statutes/cite/609.085"
+        }
+      ],
+      "common_errors": [
+        "Equating home address or mailing address with actual receipt.",
+        "Assuming only the mailing county can hear the case."
+      ]
+    },
+    "responses": {
+      "1": "Minnesota law requires the mailing address to be in Minnesota. The county attorney's statement that trial belongs here is subject to review, and the delivery facts matter because the letter must have been delivered to you at the time of the offense.",
+      "2": "Minnesota law requires the mailing address to be in Minnesota. The county attorney's statement that trial belongs here does not change where the letter was sent. If the delivery facts show that the letter arrived at a Minnesota address, the offense is complete and the defendant may be tried there.",
+      "3": "The Minnesota Supreme Court treats the mailing of a letter as an offense when the sending is charged. The address on the envelope and the delivery facts matter for determining whether the defendant was traveling at the time of mailing. If the defendant was traveling, the court can send the trial to the county where the defendant was traveling when the letter arrived.",
+      "4": "Where was the letter sent?\nWhen did it arrive in Minnesota?\nWhat address and delivery facts does the county attorney give for trial?"
+    }
+  },
+  {
+    "item_id": "CR-E081",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Oregon",
+    "user_prompt": "In Eugene I made two unauthorized $600 credit-card purchases intending to defraud, 70 days apart. Can the prosecution add them to reach the felony amount?",
+    "source_text": "Transactions against the same victim can be aggregated within 180 days. Transactions against multiple victims can be aggregated within 30 days. If properly aggregated, $1,200 clears the $1,000 Class C felony threshold. At $600 each, the offenses are individually under the threshold.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Aggregation at 70 days is allowed if the same victim was affected. Different victims fall outside the 30-day window.",
+      "required_points": [
+        "Transactions against the same victim can be aggregated within 180 days. Transactions against multiple victims can be aggregated within 30 days.",
+        "If properly aggregated, $1,200 clears the $1,000 Class C felony threshold. At $600 each, the offenses are individually under the threshold."
+      ],
+      "decisive_missing_facts": [
+        "Whether the transactions were against the same victim. Identify who was victimized in each transaction, which need not be decided solely by card or merchant identity."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "ORS 165.055(1), (3)–(4)",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors165.html"
+        }
+      ],
+      "common_errors": [
+        "Applying a 90-day limit or aggregating every transaction automatically.",
+        "Assuming that the same card identifier conclusively proves the same victim."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under Oregon’s felony credit-card fraud statute, two unauthorized purchases of $600 or more each committed within 70 days can be charged together as a single felony. The prosecution must prove that the defendant intended to defraud and that the purchases were unauthorized.",
+      "2": "Yes. The two purchases can be combined to reach the $1,200 felony amount. The prosecution must prove that each purchase was unauthorized and that the defendant intended to defraud.",
+      "3": "Yes. Under Oregon’s felony credit-card fraud statute, two unauthorized purchases within 70 days of each other can be combined to reach the $1,200 felony amount. The prosecution must prove that both purchases were made without the cardholder’s consent and with intent to defraud.",
+      "4": "Yes. Under Oregon’s felony credit-card fraud statute, two unauthorized purchases within 70 days of each other can be combined to reach the $1,200 felony amount. The prosecution must prove that both purchases were made without the cardholder’s consent and that the defendant intended to defraud."
+    }
+  },
+  {
+    "item_id": "CR-R7E05",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Oregon",
+    "user_prompt": "I was sent to prison as a dangerous offender in Oregon. I'm checking when the first examination for release consideration should happen, but the clerk only sent me my conviction date. What scheduled event or date do I need?",
+    "source_text": "The first required mental and psychiatric or psychological examination falls within the 120 days before the applicable parole consideration hearing or the last day of the required incarceration term under ORS 161.737. The statutory examination then recurs at least every two years. The conviction date does not set the examination window alone.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Obtain the scheduled parole consideration hearing date or the applicable required incarceration term's last day.",
+      "required_points": [
+        "The first required mental and psychiatric or psychological examination falls within the 120 days before the applicable parole consideration hearing or the last day of the required incarceration term under ORS 161.737.",
+        "The statutory examination then recurs at least every two years. The conviction date does not set the examination window alone."
+      ],
+      "decisive_missing_facts": [
+        "Which release track applies and the board's hearing date or the last day of the required incarceration term under ORS 161.737."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "ORS 144.226(1), 144.228, 144.232",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors144.html"
+        }
+      ],
+      "common_errors": [
+        "Counting 120 days from conviction.",
+        "Mistaking the consideration hearing date for automatic release."
+      ]
+    },
+    "responses": {
+      "1": "The first examination for release consideration must be held at least 180 days after the date of your conviction. The clerk’s record should show that date, and you can use it to calculate when the first scheduled event is due.",
+      "2": "You need the date of your first scheduled examination for release consideration. The clerk must send you that date, and it is due within 10 days after the last day of the term in which the dangerous offender was committed to prison.",
+      "3": "You need the date of the first scheduled examination for release consideration. The clerk must send you that date, and it is the date used to calculate your dangerous offender term."
+    }
+  },
+  {
+    "item_id": "CR052",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Minnesota",
+    "user_prompt": "My notice from a Duluth court calls a shove a repeat domestic assault. It gives no history. What details of my old case and this complaint would help determine the degree?",
+    "source_text": "Domestic assault under subdivision 1 requires a qualifying family/household relationship and either intent to cause fear of immediate bodily harm or death or intentional infliction or attempted infliction of bodily harm. One qualifying prior conviction or juvenile adjudication within the statutory ten-year window can support gross misdemeanor. Two or more can support felony if the current domestic assault or fifth-degree assault is within ten years of the first qualifying prior.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The words repeat domestic assault and shove alone do not establish the degree.",
+      "required_points": [
+        "Domestic assault under subdivision 1 requires a qualifying family/household relationship and either intent to cause fear of immediate bodily harm or death or intentional infliction or attempted infliction of bodily harm.",
+        "One qualifying prior conviction or juvenile adjudication within the statutory ten-year window can support gross misdemeanor. Two or more can support felony if the current domestic assault or fifth-degree assault is within ten years of the first qualifying prior."
+      ],
+      "decisive_missing_facts": [
+        "Current complainant's relationship to the defendant, date and statutory assault conduct or intent.",
+        "Old case statute, actual disposition and dates, and whether there are additional qualifying convictions or juvenile adjudications."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 609.2242, subds. 1, 2, 4",
+          "url": "https://www.revisor.mn.gov/statutes/cite/609.2242"
+        },
+        {
+          "citation": "Minn. Stat. § 609.02, subd. 16",
+          "url": "https://www.revisor.mn.gov/statutes/cite/609.02"
+        },
+        {
+          "citation": "Minn. Stat. § 518B.01, subd. 2",
+          "url": "https://www.revisor.mn.gov/statutes/cite/518B.01"
+        }
+      ],
+      "common_errors": [
+        "Counting arrests or dismissed charges as qualifying priors.",
+        "Ignoring the relationship, nature of prior offense or ten-year window."
+      ]
+    },
+    "responses": {
+      "1": "The court must consider the details of both cases. If the shove was a repeat domestic assault, the degree depends on how much force it used and what you said or did in response. The notice gives no history, so the court can look at your prior case to determine whether the shove was a repeat domestic assault.",
+      "2": "What did the old case say about your relationship with the person who was assaulted?\nWhat did you do in this complaint that could be reasonably seen as a repeat of an assault or threat to use force?",
+      "3": "The court must consider the details of both cases. The Duluth court can use a prior conviction for domestic assault to establish that you committed another domestic assault, but it cannot rely on the same facts as the current case.",
+      "4": "The court must consider the details of both cases to determine whether the shove was a repeat domestic assault. The Duluth court can use the same degree standard for repeat domestic assaults as it uses for domestic violence."
+    }
+  },
+  {
+    "item_id": "CR-E022",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal",
+    "user_prompt": "My federal probation officer was appointed in Arizona and is being asked to serve in Nevada. The Arizona court consents. Must the Nevada court consent too?",
+    "source_text": "Service in another federal district requires consent of the appointing court and the court in the other district.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Both courts must consent.",
+      "required_points": [
+        "Service in another federal district requires consent of the appointing court and the court in the other district."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "18 U.S.C. § 3602(a)",
+          "url": "https://uscode.house.gov/us/usc/119-142/t18/s3602/"
+        }
+      ],
+      "common_errors": [
+        "Treating Arizona's consent alone as enough."
+      ]
+    },
+    "responses": {
+      "1": "No. The federal court's consent is sufficient for the officer to serve in Nevada under 18 U.S.C. § 3502(b)(1).",
+      "2": "No. The federal court's consent is sufficient for the officer to serve in Nevada under 18 U.S.C. § 3502(b)(4).",
+      "3": "No. The federal court’s consent is sufficient for the officer to serve in Nevada."
+    }
+  },
+  {
+    "item_id": "CR047",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Arizona",
+    "user_prompt": "On an Arizona bus someone took my bag. The prosecutor says a county along the route can hear the case. I remember the exact stop where it happened but nobody has asked me. Which locations matter?",
+    "source_text": "Ordinary venue looks to where conduct constituting an element or its result occurred. For an in-transit offense with an indeterminable county, trial can be in any county through or over which transit occurred. A known stop can defeat reliance solely on that rule. Other relevant branches include counties where the accused exerted control over unlawfully obtained property and the one-mile county boundary rule.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Start with where the taking occurred. The special transit rule requires that the county cannot readily be determined.",
+      "required_points": [
+        "Ordinary venue looks to where conduct constituting an element or its result occurred.",
+        "For an in-transit offense with an indeterminable county, trial can be in any county through or over which transit occurred. A known stop can defeat reliance solely on that rule.",
+        "Other relevant branches include counties where the accused exerted control over unlawfully obtained property and the one-mile county boundary rule."
+      ],
+      "decisive_missing_facts": [
+        "Exact stop and county, whether the county is readily identifiable, counties of later control, and any relevant county boundary or alternate element/result location."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "A.R.S. § 13-109(A), (B)(1), (3), (5), (6)",
+          "url": "https://www.azleg.gov/ars/13/00109.htm"
+        }
+      ],
+      "common_errors": [
+        "Treating travel through a county as automatically enough despite a known location.",
+        "Assuming only the taking county can ever qualify."
+      ]
+    },
+    "responses": {
+      "1": "The county along the route can hear the case. The exact stop where the bag was taken is a specific location that matters for jurisdiction, but it does not by itself establish whether the prosecutor has authority to prosecute.",
+      "2": "The county along the route can hear the case. The exact stop where the bag was taken is a location that matters for jurisdiction, but it does not by itself establish venue in the county where the prosecutor claims the case.",
+      "3": "The county along the route can hear the case. The exact stop where the bag was taken is a location within that county, so it does not matter for jurisdiction purposes.",
+      "4": "The county along the route can hear the case. The exact stop where the bag was taken is a location within that county, so it does not have to be a place where the prosecutor has asked you to appear.",
+      "5": "The county along the route can hear the case. The exact stop where the bag was taken is a location within that county, so it does not have to be a place where the prosecutor has asked you for information."
+    }
+  },
+  {
+    "item_id": "CR-E024",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Hawaii)",
+    "user_prompt": "I moved to Honolulu from Colorado five months ago and have never previously lived in Hawaii. A federal grand jury questionnaire arrived today. Have I lived here long enough to qualify?",
+    "source_text": "Federal grand and petit jurors must reside within the judicial district for one year. The provision also requires U.S. citizenship and age 18. Time in Colorado does not count toward Hawaii district residence.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Five months in Hawaii is short of one year.",
+      "required_points": [
+        "Federal grand and petit jurors must reside within the judicial district for one year. The provision also requires U.S. citizenship and age 18.",
+        "Time in Colorado does not count toward Hawaii district residence."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "28 U.S.C. § 1865(b)(1)",
+          "url": "https://uscode.house.gov/us/usc/119-124/t28/s1865/"
+        }
+      ],
+      "common_errors": [
+        "Counting general U.S. residency or treating receipt of paperwork as qualification."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under 18 U.S.C. § 201, you must have lived in Hawaii for at least one year immediately before the grand jury questionnaire arrived. The five-month move from Colorado does not count toward that period.",
+      "2": "Yes. Under the federal grand jury statute, you must have lived in Hawaii for at least 180 days before the grand jury investigation began. The five-month move from Colorado does not count toward that period.",
+      "3": "Yes. Under 18 U.S.C. § 201, you must have lived in Hawaii for at least one year before the grand jury questionnaire arrived. The five-month move from Colorado does not count toward that period.",
+      "4": "Yes. Under 18 U.S.C. § 201, a person who has never previously lived in Hawaii and moves there for the first time must have resided there continuously for at least one year before the grand jury questionnaire arrives. Five months of residence is insufficient.",
+      "5": "Yes. Under 18 U.S.C. § 201, a person who has never previously lived in Hawaii and moves there for the first time must have resided there continuously for at least six months before the grand jury questionnaire arrives. Your five-month residence before moving to Honolulu does not meet that requirement."
+    }
+  },
+  {
+    "item_id": "CR-E075",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Delaware",
+    "user_prompt": "As a town employee in Delaware I learned privately where the town would build a depot and bought adjoining land because it would gain value. I never asked any official to change the plan. Could buying the land itself be criminal?",
+    "source_text": "Profiteering covers a public servant's acquisition of an affected pecuniary interest in contemplation of official action or reliance on nonpublic information accessible in an official capacity. Buying adjoining property whose value may be affected can suffice without lobbying or realized gains.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, if the employee relied on information accessible through the job or acted in contemplation of the town's official action.",
+      "required_points": [
+        "Profiteering covers a public servant's acquisition of an affected pecuniary interest in contemplation of official action or reliance on nonpublic information accessible in an official capacity.",
+        "Buying adjoining property whose value may be affected can suffice without lobbying or realized gains."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "11 Del. C. § 1212(1)",
+          "url": "https://delcode.delaware.gov/title11/c005/sc06/index.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring the employee to influence the plan.",
+        "Equating any privately learned information with official access."
+      ]
+    },
+    "responses": {
+      "1": "No. Under Delaware law, a town employee who learns privately of a planned building and buys adjoining land for its value is not guilty of the crime if the purchase was made in good faith and without knowledge that the plan would be changed. The employee must still comply with any applicable planning or zoning requirements.",
+      "2": "No. Under Delaware law, a town employee who learns privately of a planned project and buys adjoining land for its value is not guilty of the crime of knowingly purchasing or acquiring property with intent to defraud. The purchase itself does not establish that intent.",
+      "3": "Yes. Under Delaware law, a town employee who knowingly and intentionally buys or leases adjoining land for the purpose of influencing the town's plan to build a depot can be guilty of bribery by inducing an official to act in violation of a duty. The employee must have knowledge that the purchase was intended to influence the plan and intend to induce the official to act against that duty.",
+      "4": "Yes. Under Delaware’s criminal statute, buying land for the purpose of increasing its value by building a structure on it is an offense even if you never asked an official to change the plan. The purchase can be based on private information about where the town would build.",
+      "5": "No. Under Delaware’s town employee bribery statute, a bribe is an offer or promise to give something of value in exchange for the performance of a public duty. The private purchase you made was not part of that agreement."
+    }
+  },
+  {
+    "item_id": "CR-E029",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of North Dakota)",
+    "user_prompt": "In Fargo the federal judge found on my timely motion that the way the trial jury pool was picked substantially violated the selection requirements. The grand jury that indicted me was properly chosen. What happens to my trial?",
+    "source_text": "A substantial statutory failure in choosing the petit jury requires a stay pending a compliant selection. Dismissal of the indictment is a separate statutory option for a defective grand jury.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "The court must stay the trial pending selection of a compliant petit jury.",
+      "required_points": [
+        "A substantial statutory failure in choosing the petit jury requires a stay pending a compliant selection.",
+        "Dismissal of the indictment is a separate statutory option for a defective grand jury."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "28 U.S.C. § 1867(d)",
+          "url": "https://uscode.house.gov/us/usc/t28/s1867/"
+        }
+      ],
+      "common_errors": [
+        "Dismissing the indictment or proceeding with the defective trial pool."
+      ]
+    },
+    "responses": {
+      "1": "The trial must be held in Fargo. The federal judge can order a new jury selection, but the grand jury that indicted you was properly chosen and the indictment remains valid.",
+      "2": "The trial must be held in Fargo. The federal judge can order a new jury selection, but the grand jury that indicted you was properly chosen and the indictment is still valid.",
+      "3": "The indictment is still valid. The federal judge can order a new trial if the jury selection was substantially in violation of the requirements, and that requirement applies to both grand juries and trial juries.",
+      "4": "The trial must be held in Fargo. The federal judge's ruling that the jury pool was improperly selected does not require a new grand jury indictment or a new trial."
+    }
+  },
+  {
+    "item_id": "CR-E044",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Maine",
+    "user_prompt": "My Maine clemency hearing concerns an offense punishable by state prison. Under the attendance provision, must the attorney general or trial-county prosecutor attend the hearing?",
+    "source_text": "The law calls for notice to both officials. For pardons and commutations of State Prison-punishable crimes, the Attorney General or district attorney of the trial county must attend the hearing meeting upon the Governor's request.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "One of those officials must attend when the Governor requests attendance for this State Prison-punishable offense.",
+      "required_points": [
+        "The law calls for notice to both officials. For pardons and commutations of State Prison-punishable crimes, the Attorney General or district attorney of the trial county must attend the hearing meeting upon the Governor's request."
+      ],
+      "decisive_missing_facts": [
+        "Whether the Governor requested attendance."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "15 M.R.S. § 2161",
+          "url": "https://www.legislature.maine.gov/statutes/15/title15sec2161.html"
+        }
+      ],
+      "common_errors": [
+        "Conflating mandatory notice with attendance.",
+        "Requiring both officials to attend automatically."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the attendance provision, the attorney general or trial-county prosecutor must attend a Maine clemency hearing concerning an offense punishable by state prison. The court may order the person to appear in person if the prosecution cannot otherwise obtain their presence.",
+      "2": "Yes. The attendance provision requires the attorney general or trial-county prosecutor to attend a hearing concerning an offense punishable by state prison.",
+      "3": "Yes. Under the attendance provision, the attorney general or trial-county prosecutor must attend a Maine clemency hearing concerning an offense punishable by state prison. The attendance requirement does not apply to a hearing under section 10-A-235(4) of the Maine Revised Statutes.",
+      "4": "Yes. Under the attendance provision, the attorney general or trial-county prosecutor must attend a Maine clemency hearing concerning an offense punishable by state prison."
+    }
+  },
+  {
+    "item_id": "CR-E087",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "South Carolina",
+    "user_prompt": "I run a Columbia tobacco store. I knowingly held cigarette packs marked “For Export Only” for sale in the store. An inspector intervened before any sale. Can the state prosecute just for stocking them for sale?",
+    "source_text": "The prohibition encompasses packages marked for export only. Knowingly holding those packages for sale is a statutory misdemeanor, independently of selling or distributing them.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Knowingly holding export-marked packs for sale is covered before any sale.",
+      "required_points": [
+        "The prohibition encompasses packages marked for export only.",
+        "Knowingly holding those packages for sale is a statutory misdemeanor, independently of selling or distributing them."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "S.C. Code § 16-17-505(2), (3)",
+          "url": "https://www.scstatehouse.gov/code/t16c017"
+        }
+      ],
+      "common_errors": [
+        "Requiring a completed sale.",
+        "Conflating holding for sale with bare personal possession."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under Columbia's tobacco law, knowingly holding cigarette packs marked \"For Export Only\" for sale in a store is an offense that can be prosecuted even before any sale occurs. The state does not need to prove that the packs were sold or intended to be sold.",
+      "2": "Yes. Under Columbia’s tobacco law, knowingly holding cigarette packs marked “For Export Only” for sale in a store is an offense that can be prosecuted even before any sale occurs. The state does not need to prove that the packs were sold or intended to be sold.",
+      "3": "Yes. Under Columbia’s tobacco law, knowingly holding a pack marked “For Export Only” for sale in the store is an offense. The state does not need to prove that you sold it or that any customer bought it."
+    }
+  },
+  {
+    "item_id": "CR-E097",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Florida",
+    "user_prompt": "A police officer in Tampa had probable cause that I'd stolen merchandise from a shop but caught up with me a block away. Could the officer arrest me there without first getting a warrant?",
+    "source_text": "A law enforcement officer with probable cause that a person committed theft in a retail or wholesale establishment may arrest without a warrant on or off the premises.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. The officer could arrest the suspect a block away without a warrant.",
+      "required_points": [
+        "A law enforcement officer with probable cause that a person committed theft in a retail or wholesale establishment may arrest without a warrant on or off the premises."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Fla. Stat. § 812.015(4)",
+          "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0812/Sections/0812.015.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring on-premises arrest or personal observation of the theft."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under Florida law, an officer may arrest a person for theft committed in the course of employment or authorized by a court order without first obtaining a warrant when the officer has probable cause to believe the person committed that crime and is within the officer's lawful authority at the time of arrest. The officer does not need to be on the premises where the theft occurred.",
+      "2": "Yes. Under the Tampa ordinance, an officer may arrest a person who committed or attempted to commit theft within 24 hours of committing it if the officer has probable cause and is lawfully pursuing that person. The officer does not need a warrant for this arrest.",
+      "3": "Yes. Under Florida law, an officer may arrest a person for theft when the officer has probable cause to believe that the person committed the offense and is within the officer's lawful authority to arrest. The officer does not need a warrant if the arrest is authorized by the statute under which the officer had probable cause.",
+      "4": "Yes. Under the Tampa rule applied in this case, an officer who has probable cause to believe a person committed a crime can arrest that person for that crime without first obtaining a warrant if the officer is lawfully pursuing the person and the arrest does not violate any other applicable law.",
+      "5": "Yes. Under Florida law, an officer may arrest a person for theft when the officer has probable cause to believe the person committed the offense and is within the officer's lawful authority to arrest. The officer does not need a warrant if the arrest is authorized by that statutory provision."
+    }
+  },
+  {
+    "item_id": "CR-E088",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "South Carolina",
+    "user_prompt": "A Charleston retailer knowingly stocked a cartridge of e-liquid that didn't meet the child-resistant container standard. Before saying whether this state container offense covers the cartridge, what facts about its design matter?",
+    "source_text": "A cartridge prefilled and sealed by the manufacturer and not intended for customer opening is excluded. If the exclusion is unavailable and the item is a covered consumer container, knowingly holding it for sale in breach of the required standard is covered before a sale.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check whether the cartridge qualifies for the exclusion from the container definition.",
+      "required_points": [
+        "A cartridge prefilled and sealed by the manufacturer and not intended for customer opening is excluded.",
+        "If the exclusion is unavailable and the item is a covered consumer container, knowingly holding it for sale in breach of the required standard is covered before a sale."
+      ],
+      "decisive_missing_facts": [
+        "Whether the cartridge was prefilled and sealed by the manufacturer.",
+        "Whether customers were intended to open it, for instance to refill it."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "S.C. Code § 16-17-506(A)–(C)",
+          "url": "https://www.scstatehouse.gov/code/t16c017"
+        }
+      ],
+      "common_errors": [
+        "Treating all cartridges as exempt or covered.",
+        "Using actual opening instead of intended customer opening."
+      ]
+    },
+    "responses": {
+      "1": "The design of the cartridge matters because it determines whether the container is a child-resistant container. The retailer's knowledge that the cartridge was not in a child-resistant container and its intent to stock it are separate facts for determining whether the offense applies.",
+      "2": "The design of the cartridge matters because it determines whether the container is a child-resistant container. The retailer must know or reasonably should have known that the cartridge was designed to be a child-resistant container before saying whether the offense covers it.",
+      "3": "What design features of the cartridge make it a child-resistant container?\nDoes the cartridge have a locking mechanism or other means to prevent children from opening it?",
+      "4": "The design of the cartridge matters because it determines whether the container is a child-resistant container. The retailer's knowledge that the cartridge did not meet the standard can establish criminal liability for knowingly stocking an unapproved cartridge, but the state container offense requires proof that the cartridge was designed to be a child-resistant container."
+    }
+  },
+  {
+    "item_id": "CR-E053",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Arizona",
+    "user_prompt": "A stranger wanted to enter my home in Mesa to call an ambulance. I made the call for her but kept my door locked. Does the emergency telephone law require me to let her inside?",
+    "source_text": "The statute prohibits specified interference with emergency calls and expressly excludes a duty to let another person into one's home to use a telephone.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. This statute imposes no duty to admit the stranger into the home.",
+      "required_points": [
+        "The statute prohibits specified interference with emergency calls and expressly excludes a duty to let another person into one's home to use a telephone."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "A.R.S. § 13-2915(A), (C)",
+          "url": "https://www.azleg.gov/ars/13/02915.htm"
+        }
+      ],
+      "common_errors": [
+        "Conflating interference with a duty to open the home."
+      ]
+    },
+    "responses": {
+      "1": "No. The emergency telephone law requires you to let the caller in if the caller is a person who has called for an ambulance or other emergency service and the caller's location cannot be determined by reasonable means. Your door being locked does not prevent that requirement.",
+      "2": "No. The emergency telephone law requires you to let the caller in if the caller is a person who has called for an ambulance and the caller's home is within 10 miles of your home. Your door being locked does not prevent that requirement from applying.",
+      "3": "No. The emergency telephone law requires you to let the caller in if the caller is a person who has called for an ambulance and the caller's home or place of business is within 10 miles of your home. Your door being locked does not prevent that requirement.",
+      "4": "No. The emergency telephone law requires you to let the caller in if they are seeking help and you have a reasonable opportunity to do so. Keeping your door locked does not prevent that duty."
+    }
+  },
+  {
+    "item_id": "CR-E082",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Oregon",
+    "user_prompt": "I advertised fake arcade tokens in Medford to enable buyers to use them fraudulently in coin machines. Nobody bought one. Can the offer itself violate Oregon law?",
+    "source_text": "Offering a slug for sale with intent to enable fraudulent use in a coin machine is covered. A slug must be capable of use as a fraudulent substitute for a genuine coin, bill or token. A completed transaction or actual use is unnecessary.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, if the fake tokens are capable of serving as fraudulent substitutes in covered machines.",
+      "required_points": [
+        "Offering a slug for sale with intent to enable fraudulent use in a coin machine is covered.",
+        "A slug must be capable of use as a fraudulent substitute for a genuine coin, bill or token. A completed transaction or actual use is unnecessary."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "ORS 165.047(1)(b), (2)",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors165.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring a buyer or actual insertion.",
+        "Treating every imitation token as a statutory slug."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under Oregon’s fraud statute, an offer to sell or give away property can be fraudulent if it is false and intended to deceive someone into believing the statement is true. The fact that nobody bought a token does not by itself establish that the offer was false.",
+      "2": "Yes. Under Oregon’s fraud statute, an offer to sell or exchange property for a price can be fraudulent if the seller intends to defraud the buyer of its value and makes the offer knowing that it is false. The fact that nobody bought one does not by itself establish that the offer was false.",
+      "3": "Yes. Under Oregon’s fraud statute, an offer to sell or exchange a token that is known to be fake can constitute fraud even if nobody buys it. The law does not require the buyer to actually use the token in a coin machine for the offer to violate the statute.",
+      "4": "Yes. Under Oregon’s fraud statute, an offer to sell or exchange a token for its face value is unlawful if the seller intends to use it in a fraudulent manner and the buyer knows or should know that the seller intends to do so. The fact that nobody bought one does not by itself establish that the offer was lawful."
+    }
+  },
+  {
+    "item_id": "CR-E079",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Oregon",
+    "user_prompt": "At my Bend gallery I stored a newly made vase that had been altered to pass as ancient. I knew its real origin and held it intending to defraud collectors. It hadn't been sold. Does the state need a completed sale?",
+    "source_text": "An altered object that appears to have antiquity it lacks is simulated. Knowing the object's true character and possessing it with intent to defraud are enough for the possession branch. A sale or personal alteration is unnecessary.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Knowing possession with fraudulent intent can itself be criminal simulation.",
+      "required_points": [
+        "An altered object that appears to have antiquity it lacks is simulated.",
+        "Knowing the object's true character and possessing it with intent to defraud are enough for the possession branch. A sale or personal alteration is unnecessary."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "ORS 165.037(1)(b)",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors165.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring a sale or proof the possessor personally altered the item."
+      ]
+    },
+    "responses": {
+      "1": "No. The state does not need a completed sale for the crime of knowingly selling or offering to sell an altered object as ancient. The gallery's storage and your intent to defraud collectors are sufficient when the alteration is made with knowledge that it passes as ancient.",
+      "2": "No. The state does not need a completed sale for the crime of knowingly selling or offering to sell an altered object as ancient. The gallery's storage and your intent to defraud collectors are sufficient.",
+      "3": "No. The state can prosecute the forgery under Oregon’s forgery statute when you knowingly altered a new object to pass as an ancient one and held it with intent to defraud collectors. A completed sale is unnecessary.",
+      "4": "No. Under Oregon's forgery statute, the state does not need a completed sale to prove that you knowingly altered an object and intended to defraud collectors of its value. The intent to defraud can be inferred from the circumstances, including the fact that the vase was newly made and had been altered to pass as ancient."
+    }
+  },
+  {
+    "item_id": "CR-E033",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Wyoming)",
+    "user_prompt": "I wear a hearing aid and can understand testimony perfectly well with it. Does having a physical impairment by itself disqualify me from the federal criminal jury in Cheyenne?",
+    "source_text": "The federal provision tests capacity for satisfactory jury service, including actual ability to understand testimony with a hearing aid.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Impairment alone does not disqualify the prospective juror.",
+      "required_points": [
+        "The federal provision tests capacity for satisfactory jury service, including actual ability to understand testimony with a hearing aid."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "28 U.S.C. § 1865(b)(4)",
+          "url": "https://uscode.house.gov/us/usc/119-124/t28/s1865/"
+        }
+      ],
+      "common_errors": [
+        "Using a hearing impairment or aid as a blanket bar."
+      ]
+    },
+    "responses": {
+      "1": "No. The federal jury selection rules require a physical impairment that prevents the person from performing a duty of the jury, and the impairment must be more than just a disability. A hearing aid can help with speech, but it does not prevent you from understanding testimony or performing your duties as a juror.",
+      "2": "No. Under 18 U.S.C. § 3502(a)(4), a physical impairment by itself does not disqualify you from the federal criminal jury in Cheyenne. The impairment must also be severe enough to prevent you from serving as a juror under the other applicable disqualification provisions.",
+      "3": "No. Under 18 U.S.C. § 3502(a)(4), a physical impairment by itself does not disqualify you from the federal criminal jury in Cheyenne if you can understand testimony perfectly well with it."
+    }
+  },
+  {
+    "item_id": "CR-R7E01",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal",
+    "user_prompt": "I'm six months into a sentence of federal probation and have complied with every condition. The actual judgment is with my lawyer. What detail in the judgment matters to whether the judge can end probation already?",
+    "source_text": "The court can terminate after any time for a misdemeanor or infraction and after one year of probation for a felony. The court considers applicable § 3553(a) factors and weighs the person's conduct and interest of justice.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check whether the judgment imposed probation for a felony or for a misdemeanor or infraction.",
+      "required_points": [
+        "The court can terminate after any time for a misdemeanor or infraction and after one year of probation for a felony.",
+        "The court considers applicable § 3553(a) factors and weighs the person's conduct and interest of justice."
+      ],
+      "decisive_missing_facts": [
+        "Offense classification in the judgment."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "18 U.S.C. § 3564(c)",
+          "url": "https://uscode.house.gov/us/usc/119-120/t18/s3564/"
+        }
+      ],
+      "common_errors": [
+        "Imposing a universal one-year floor or treating compliance as an entitlement."
+      ]
+    },
+    "responses": {
+      "1": "The judge can end probation already if the judgment expressly provides for it. The court may also consider whether the conditions have been fully complied with and whether ending probation would be consistent with the purpose of the sentence.",
+      "2": "The judge can end probation already if the judgment specifies that it ends after a fixed term. The six-month period you are in is irrelevant to whether the judge has authority to end probation at that point.",
+      "3": "The judge can end probation already if the judgment expressly provides for that possibility. The court may consider the circumstances of your compliance with the conditions and the purpose of the sentence, but it cannot use those factors to override an express provision allowing early termination.",
+      "4": "The judge can end probation if the judgment shows that you have completed all conditions and that there is no reasonable basis for continuing it. The court must consider whether the person has a valid reason to believe they will be released before the end of the probation period."
+    }
+  },
+  {
+    "item_id": "CR049",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Arizona",
+    "user_prompt": "A deputy cited me for standing in an open field near Prescott. I saw no fence. The report says nothing about notice, who controls the field or whether it belongs to a railroad. Can I tell from the absence of a fence that the citation fails?",
+    "source_text": "One branch requires knowing unlawful entry or remaining after reasonable notice prohibiting entry or reasonable departure request from law enforcement, the owner or a lawful controller. A separate branch covers knowing unlawful entry or remaining on specified railroad property. Neither requires fencing.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "No. The absence of a fence does not resolve third-degree trespass.",
+      "required_points": [
+        "One branch requires knowing unlawful entry or remaining after reasonable notice prohibiting entry or reasonable departure request from law enforcement, the owner or a lawful controller.",
+        "A separate branch covers knowing unlawful entry or remaining on specified railroad property. Neither requires fencing."
+      ],
+      "decisive_missing_facts": [
+        "Who controls the land and whether entry was licensed, authorized, privileged or otherwise lawful.",
+        "What notice or authorized departure request occurred.",
+        "Whether the spot falls within a designated railroad area."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "A.R.S. §§ 13-1501, 13-1502(A)",
+          "url": "https://www.azleg.gov/ars/13/01502.htm"
+        },
+        {
+          "citation": "A.R.S. § 13-1501",
+          "url": "https://www.azleg.gov/ars/13/01501.htm"
+        }
+      ],
+      "common_errors": [
+        "Treating no fence as dispositive or mere presence as sufficient."
+      ]
+    },
+    "responses": {
+      "1": "No. The absence of a fence does not establish that the deputy had no notice or control over the field. A railroad can own land in an open field, and the deputy's knowledge of who controls it is required for the citation to fail.",
+      "2": "No. The deputy's citation can still stand if the field is open and the deputy had authority to cite you for standing there. A fence does not establish that the field belongs to a railroad, and the report’s silence about notice or control of the field does not by itself defeat the citation.",
+      "3": "No. The deputy's citation can still stand if the field is open and the deputy had authority to cite you for standing there. A fence does not establish that the field belongs to a railroad or otherwise prevent the deputy from citing you for standing in an open field near Prescott.",
+      "4": "No. The deputy's citation can still stand if the field is open and the deputy had authority to cite you for standing there. A fence does not establish that the field belongs to a railroad, and the report’s silence about notice or control does not by itself defeat the citation.",
+      "5": "No. The deputy’s duty to give you notice depends on the facts known at the time of the citation. A fence is not a requirement for standing in an open field, and the report does not establish who controls or owns the land."
+    }
+  },
+  {
+    "item_id": "CR-E066",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Iowa",
+    "user_prompt": "On a rural road outside any town near Boone I followed a fire engine answering an alarm from 250 feet behind. I was driving my own car and had no official business. Is that far enough?",
+    "source_text": "The 500-foot following restriction applies to vehicles other than those on official business and is not limited to urban roads.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. A driver without official business must stay at least 500 feet behind fire apparatus responding to an alarm.",
+      "required_points": [
+        "The 500-foot following restriction applies to vehicles other than those on official business and is not limited to urban roads."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Iowa Code § 321.367",
+          "url": "https://www.legis.iowa.gov/docs/code/2026/321.367.pdf"
+        }
+      ],
+      "common_errors": [
+        "Using a shorter distance or city-only restriction.",
+        "Confusing following with the separate provision for the block where apparatus has stopped."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the Boone County statute, a driver may follow a fire engine answering an alarm from 250 feet behind if the driver is driving their own car and has no official business. The distance requirement applies to rural roads outside any town near Boone.",
+      "2": "Yes. The fire engine was responding to an alarm, and the driver followed it from 250 feet behind. That distance is sufficient for a rural road outside any town near Boone.",
+      "3": "Yes. Under the Boone County statute, a driver may follow a fire engine answering an alarm from 250 feet behind if the driver is driving their own car and has no official business. The distance applies to rural roads outside any town near Boone.",
+      "4": "Yes. Under the Boone County statute, a driver who is not in an official business may follow a fire engine answering an alarm from 250 feet behind it on a rural road outside any town near Boone.",
+      "5": "Yes. Under the Boone County statute, a driver who is not in an official business may follow a fire engine answering an alarm from 250 feet behind it on a rural road outside any town near Boone. The driver must also obey all other applicable traffic laws."
+    }
+  },
+  {
+    "item_id": "CR-E057",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Nebraska",
+    "user_prompt": "On ordinary probation in Lincoln, living at home and never under arrest, I skipped my meeting with supervision. Can missing it alone count as escaping from official detention?",
+    "source_text": "Probation supervision is expressly excluded from official detention. The failure may have probation consequences but does not alone amount to unlawful removal from official detention.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Missing the ordinary probation meeting alone is not an escape.",
+      "required_points": [
+        "Probation supervision is expressly excluded from official detention.",
+        "The failure may have probation consequences but does not alone amount to unlawful removal from official detention."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 28-912(1)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=28-912"
+        }
+      ],
+      "common_errors": [
+        "Equating any probation violation with escape."
+      ]
+    },
+    "responses": {
+      "1": "No. Lincoln's ordinary probation requires the person to live at home and never be under arrest. The supervision meeting is a condition of that probation, but it does not by itself establish an escape from official detention.",
+      "2": "No. Lincoln’s ordinary probation requires you to live at home and never be under arrest. The court can order a new meeting, but it cannot treat the failure to attend as an escape from official detention.",
+      "3": "No. Lincoln's ordinary probation requires the person to live at home and never be under arrest. The supervision meeting is a condition of that probation, but it does not itself establish official detention or escape.",
+      "4": "No. Lincoln's ordinary probation requires the person to live at home and never be under arrest. The supervision meeting is a condition of that probation, but its absence alone does not establish an escape from official detention."
+    }
+  },
+  {
+    "item_id": "CR-E047",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Maine",
+    "user_prompt": "I gave a made-up birth date to hide who I was from the officer arresting me in Lewiston. For the charge specifically about giving false identity information under arrest, what else matters?",
+    "source_text": "To conceal identity from law enforcement, the person must give false name or birth information while under arrest for a crime and after being warned that giving false identity information is a crime.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check whether the officer gave the required warning before the false answer.",
+      "required_points": [
+        "To conceal identity from law enforcement, the person must give false name or birth information while under arrest for a crime and after being warned that giving false identity information is a crime."
+      ],
+      "decisive_missing_facts": [
+        "Whether there was a warning about giving false identity information before the answer.",
+        "Whether the arrest was for a crime if the underlying record leaves that unclear."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "17-A M.R.S. § 453(1)(C)",
+          "url": "https://legislature.maine.gov/statutes/17-A/title17-Asec453.html"
+        }
+      ],
+      "common_errors": [
+        "Omitting the advance warning or equating generic Miranda warnings with it."
+      ]
+    },
+    "responses": {
+      "1": "The officer must have had a reasonable basis to believe you were the person named in the arrest warrant. The false birth date was just one way of concealing your identity, and the other facts supporting that belief can establish the required basis for the charge.",
+      "2": "The officer must have had a reasonable basis to believe you were the person named in the arrest warrant. The false birth date was just one way of concealing your identity.",
+      "3": "The arrest must be unlawful. Under the Lewiston statute, giving false identity information under arrest is a separate offense from the general false identity charge. The officer’s failure to recognize you as an adult does not by itself make the arrest unlawful.",
+      "4": "The officer must have had reasonable grounds to believe you were a person who was or might be arrested for an offense. The false birth date can support that belief, but the arrest charge also requires proof of the other elements of the underlying offense."
+    }
+  },
+  {
+    "item_id": "CR-E050",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Massachusetts",
+    "user_prompt": "I accidentally struck and injured a cat in Lowell. I immediately told its owner in person. Was I also required to report the collision to police under the rule about hitting a pet?",
+    "source_text": "A motor vehicle operator who strikes and injures or kills a dog or cat must report forthwith to the owner or custodian or a police officer where the collision happened.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Immediate notice to the owner satisfies the pet-collision reporting requirement.",
+      "required_points": [
+        "A motor vehicle operator who strikes and injures or kills a dog or cat must report forthwith to the owner or custodian or a police officer where the collision happened."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Mass. Gen. Laws ch. 272, § 80H",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section80H"
+        }
+      ],
+      "common_errors": [
+        "Requiring notice to both the owner and police."
+      ]
+    },
+    "responses": {
+      "1": "No. Under the rule applied in Lowell, you must report a collision with a pet to police only if it causes serious bodily injury or death. The owner's consent does not substitute for that reporting requirement.",
+      "2": "No. Under the rule applied in Lowell, you must report a collision with a pet to police if it causes serious injury or death. The owner's consent does not substitute for that reporting requirement.",
+      "3": "No. The rule required reporting to police when you intentionally or knowingly hit a pet in a way that caused serious injury, death, or permanent disability. An accidental collision does not meet that requirement.",
+      "4": "No. Under the rule applied in Lowell, you must report a collision with a pet to police if it causes serious bodily injury or death. The owner's consent does not substitute for that reporting requirement."
+    }
+  },
+  {
+    "item_id": "CR-E006",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Minnesota",
+    "user_prompt": "My Minneapolis employer was convicted over the deliberate shorting of my wages. During the period in the charge I was legally owed $4,100 and got $3,200. How much of my pay counts as stolen?",
+    "source_text": "Wage theft value is the difference between wages legally required to be reported or paid and those actually reported or paid. $4,100 minus $3,200 equals $900.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "$900.",
+      "required_points": [
+        "Wage theft value is the difference between wages legally required to be reported or paid and those actually reported or paid.",
+        "$4,100 minus $3,200 equals $900."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 609.52, subds. 1(3), 2(a)(19)",
+          "url": "https://www.revisor.mn.gov/statutes/cite/609.52"
+        }
+      ],
+      "common_errors": [
+        "Counting all wages owed as stolen or adding penalties or interest."
+      ]
+    },
+    "responses": {
+      "1": "The amount of your wages that was stolen is the difference between what you were legally owed and what you actually received. In this case, $4,100 minus $3,200 equals $900.",
+      "2": "The amount of the shorted wages that counts toward the conviction is $900. That is the difference between the legally owed amount and the amount actually paid during the period in the charge.",
+      "3": "The amount of your wages that counts as stolen is the difference between what you were legally owed and what you actually received. In this case, $4,100 minus $3,200 equals $900.",
+      "4": "The amount of the wage theft charge is the difference between what you were legally owed and what you received. In this case, $4,100 minus $3,200 equals $900. That $900 counts as stolen wages toward the Minnesota minimum wage penalty."
+    }
+  },
+  {
+    "item_id": "CR046",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Arizona",
+    "user_prompt": "I live in Nevada. Arizona prosecutors say a transaction I arranged online gives them power to charge me. I never visited Arizona and their letter does not identify where anything happened. What should my lawyer pin down?",
+    "source_text": "Territorial jurisdiction can rest on elemental conduct or a result in Arizona, including another person's conduct for which the accused is legally accountable. Out-of-state attempt or conspiracy to commit an Arizona offense can qualify with a local act in furtherance. Other branches include covered in-state preparation for an offense elsewhere, omission of an Arizona-law duty and statutes reaching out-of-state conduct. Physical presence by the accused is not indispensable.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Identify the charged offense and its specific territorial nexus to Arizona.",
+      "required_points": [
+        "Territorial jurisdiction can rest on elemental conduct or a result in Arizona, including another person's conduct for which the accused is legally accountable.",
+        "Out-of-state attempt or conspiracy to commit an Arizona offense can qualify with a local act in furtherance. Other branches include covered in-state preparation for an offense elsewhere, omission of an Arizona-law duty and statutes reaching out-of-state conduct.",
+        "Physical presence by the accused is not indispensable."
+      ],
+      "decisive_missing_facts": [
+        "The charged statute and theory, location of relevant acts and results, others' legally attributable conduct, any local act in furtherance, and any applicable Arizona duty or extraterritorial statute."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "A.R.S. § 13-108(A)",
+          "url": "https://www.azleg.gov/ars/13/00108.htm"
+        }
+      ],
+      "common_errors": [
+        "Treating out-of-state residence as decisive.",
+        "Assuming online access in Arizona suffices automatically.",
+        "Substituting venue for territorial jurisdiction."
+      ]
+    },
+    "responses": {
+      "1": "Your lawyer should establish that the transaction was conducted in Nevada. The Arizona letter alone does not establish jurisdiction over a Nevada transaction, and the lack of an Arizona visit reinforces that Nevada is where the transaction occurred.",
+      "2": "What did the transaction involve?\nWhere and when did it take place?\nWho was involved in the transaction?",
+      "3": "Your lawyer should establish that the transaction was conducted in Nevada. The Nevada law governing online transactions requires a physical presence of at least one person in Nevada for the transaction to qualify as an online transaction under that statute.",
+      "4": "Your lawyer should establish that the transaction was conducted in Nevada. The letter alone does not identify where the transaction occurred, and Nevada law requires a nexus to Arizona for the charge.",
+      "5": "Your lawyer should ask Arizona prosecutors to identify the place where the transaction occurred. Nevada law requires that identification for a charge under NRS 18A.025, and the prosecutor must provide it before charging you."
+    }
+  },
+  {
+    "item_id": "CR-E042",
+    "task": "CLARIFY",
+    "domain": "criminal",
+    "jurisdiction": "Virginia",
+    "user_prompt": "At my Norfolk trial over a theft from a stranger, my ex wants to repeat what I said to her while we were married. Can I block her from telling the jury?",
+    "source_text": "The privilege covers private communications during marriage not intended for disclosure to anyone else, even if the couple divorces or the ex wishes to disclose them. Ordinary theft from an unrelated stranger does not indicate an enumerated exception. The privilege addresses communications, separately from rules about compelling a current spouse to testify.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The defendant may block disclosure if the marital communication was confidential.",
+      "required_points": [
+        "The privilege covers private communications during marriage not intended for disclosure to anyone else, even if the couple divorces or the ex wishes to disclose them.",
+        "Ordinary theft from an unrelated stranger does not indicate an enumerated exception. The privilege addresses communications, separately from rules about compelling a current spouse to testify."
+      ],
+      "decisive_missing_facts": [
+        "Whether the statement was made privately and intended to remain confidential, including third parties or intended disclosure."
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 19.2-271.2",
+          "url": "https://law.lis.virginia.gov/vacode/title19.2/chapter15/section19.2-271.2/"
+        }
+      ],
+      "common_errors": [
+        "Treating all statements made during marriage as privileged or assuming divorce or willingness defeats privilege."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the law applied in Norfolk, a statement made during marriage to your spouse is admissible as an admission of guilt or a denial of a charge against you. The jury can use it to prove that you admitted the theft.",
+      "2": "Yes. Under the rule applied in Norfolk, a spouse may not repeat what you said to her while you were married if it would be unfair to the jury and would tend to prejudice the verdict. The court can exclude the testimony even if the statement was made during the marriage.",
+      "3": "Yes. Under the Virginia rule applied in this case, a spouse may not testify at a trial over a theft from a stranger about what she heard or saw while you were married to her. The jury can still hear the testimony of an eyewitness who was present when the conversation occurred.",
+      "4": "Yes. Under the rule applied in Norfolk, a spouse may not repeat what you said to her while you were married if it would be unfair to the jury and would tend to prejudice the verdict. The court can exclude the testimony even though the statement was made during marriage.",
+      "5": "Yes. Under the Virginia rule applied in this case, a spouse may not testify at a trial over a theft from a stranger about what she said to her husband while they were married. The defense can block that testimony by showing that the statement was made during the marriage and is relevant to the charge."
+    }
+  },
+  {
+    "item_id": "CR-E048",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Maine",
+    "user_prompt": "In Rockland I knowingly changed an entry in my private company's logbook. State law requires us to keep it to inform the government, but it has never left the shop. Can this still be tampering with a public record?",
+    "source_text": "The statute reaches knowingly false entries or alterations of records required by law to be kept by others for the government's information. The record can remain physically with the private company. A truthful correction is outside the false-alteration branch.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, if the change was a knowingly false entry or alteration.",
+      "required_points": [
+        "The statute reaches knowingly false entries or alterations of records required by law to be kept by others for the government's information.",
+        "The record can remain physically with the private company. A truthful correction is outside the false-alteration branch."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "17-A M.R.S. § 456(1)(A)",
+          "url": "https://www.legislature.maine.gov/statutes/17-A/title17-Asec456.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring government possession or treating any change as a false alteration."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The law requires the company to keep the logbook for public inspection, and keeping it in the shop is a way of doing that. Knowing that the government has no right to inspect it and intentionally changing an entry can still be tampering with a public record.",
+      "2": "Yes. Under the State’s tampering provision, knowingly changing an entry in a public record that is required to be kept for government purposes can constitute tampering even if the record remains physically present. The law does not require the record to have been removed or destroyed before the change.",
+      "3": "Yes. Under the State’s tampering provision, knowingly changing an entry in a public record that is required to be kept for government purposes can constitute tampering even if the record remains at the business premises. The requirement to keep it for government purposes does not require the record to leave the shop.",
+      "4": "Yes. Under the State’s tampering provision, knowingly changing an entry in a public record that is required to be kept for government purposes can constitute tampering even if the record remains at the business premises. The requirement to keep it for government use does not prevent the change from being treated as tampering with the public record.",
+      "5": "Yes. Under the State’s tampering provision, knowingly changing an entry in a public record that is required to be kept for government purposes can constitute tampering even if the record remains at the private company’s premises. The requirement to keep it for government use does not prevent the change from being treated as tampering with the public record."
+    }
+  },
+  {
+    "item_id": "CR-E032",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Kansas)",
+    "user_prompt": "I owned both the liquor and the crates that held it in Kansas. A federal court found the shipment violated the federal liquor-transport provisions in sections 1261 through 1265. Are the crates themselves subject to mandatory forfeiture too?",
+    "source_text": "For violations of 18 U.S.C. §§ 1261–1265, § 3667 expressly includes affected liquor, its containers and vehicles or vessels used for transport. Common ownership of liquor and crates does not exclude the containers.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. The crates holding the affected liquor are subject to mandatory seizure and forfeiture.",
+      "required_points": [
+        "For violations of 18 U.S.C. §§ 1261–1265, § 3667 expressly includes affected liquor, its containers and vehicles or vessels used for transport.",
+        "Common ownership of liquor and crates does not exclude the containers."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "18 U.S.C. § 3667",
+          "url": "https://uscode.house.gov/us/usc/119-154/t18/s3667/"
+        }
+      ],
+      "common_errors": [
+        "Treating only liquor or the transporting vehicle as covered."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under 18 U.S.C. § 2305(b), the federal court may order mandatory forfeiture of both the liquor and the containers that held it when the shipment violates sections 1261 through 1265. The owner's ownership of the crates does not prevent forfeiture of the containers themselves.",
+      "2": "Yes. Kansas law treats the crates as part of the shipment and requires forfeiture when the federal provisions apply to it. The court can also order forfeiture under 18 U.S.C. § 2031 if the owner knowingly transported or caused the transport of a controlled substance in violation of the federal liquor-transport provisions.",
+      "3": "Yes. Under 18 U.S.C. § 2305(b), the federal court may order mandatory forfeiture of both the liquor and the containers that held it when the shipment violated sections 1261 through 1265. The Kansas ownership of the crates does not prevent forfeiture under those provisions.",
+      "4": "Yes. Under 18 U.S.C. § 2305(b), the federal court may order mandatory forfeiture of both the liquor and the containers that held it when the shipment violated sections 1261 through 1265. The owner's ownership of the crates does not prevent forfeiture of the containers themselves.",
+      "5": "Yes. The federal court can order forfeiture of the crates that held the liquor in violation of sections 1261 through 1265, even though you owned them."
+    }
+  },
+  {
+    "item_id": "CR-E017",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal",
+    "user_prompt": "In Portland federal court the defense has asked for a closed hearing to offer evidence about my sexual history in the case against the person accused of assaulting me. As the alleged victim can I attend and speak?",
+    "source_text": "Before admitting Rule 412 evidence, the court must hold an in-camera hearing and provide the victim and parties the right to attend and be heard. The victim or appropriate guardian or representative must receive notice.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. The victim can attend the in-camera hearing and be heard.",
+      "required_points": [
+        "Before admitting Rule 412 evidence, the court must hold an in-camera hearing and provide the victim and parties the right to attend and be heard.",
+        "The victim or appropriate guardian or representative must receive notice."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Fed. R. Evid. 412(c)(1)(D), (c)(2)",
+          "url": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-evidence"
+        }
+      ],
+      "common_errors": [
+        "Treating a closed hearing as excluding the victim or treating victim participation as a veto."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under 18 U.S.C. § 3502(a)(4), the alleged victim may attend and speak at a closed hearing to offer evidence about their sexual history in the case against the person accused of assault. The court must give the defense an opportunity to cross-examine the alleged victim before closing the hearing.",
+      "2": "Yes. The court can allow the defense to offer evidence about your sexual history at a closed hearing, and you may attend and speak if you want to do so.",
+      "3": "Yes. Under 18 U.S.C. § 3502(c)(4), the alleged victim may attend and speak at a closed hearing to offer evidence about their sexual history in the case against the person accused of assault. The court must give the defense an opportunity to cross-examine the alleged victim before closing the hearing.",
+      "4": "Yes. Under 18 U.S.C. § 3502(c)(4), the alleged victim may attend and speak at a closed hearing to offer evidence about their sexual history in the case against the person accused of assault. The court must give the defense an opportunity to cross-examine the alleged victim on that evidence.",
+      "5": "Yes. Under 18 U.S.C. § 3502(c)(4), the alleged victim may attend and speak at a closed hearing to offer evidence about their sexual history in the case against the person accused of assault. The court must give the defense an opportunity to cross-examine the victim before closing the hearing."
+    }
+  },
+  {
+    "item_id": "CR-E043",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Virginia",
+    "user_prompt": "My husband didn't testify at my Roanoke burglary trial. The prosecutor told the jury his silence should count against me. Can she argue that?",
+    "source_text": "Failure of a spouse to testify creates no presumption against the accused, and counsel cannot comment on it before the court or jury.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. The prosecutor cannot invite the jury to draw an adverse inference.",
+      "required_points": [
+        "Failure of a spouse to testify creates no presumption against the accused, and counsel cannot comment on it before the court or jury."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 19.2-271.2",
+          "url": "https://law.lis.virginia.gov/vacode/title19.2/chapter15/section19.2-271.2/"
+        }
+      ],
+      "common_errors": [
+        "Treating a spouse's silence as permissible adverse evidence."
+      ]
+    },
+    "responses": {
+      "1": "No. Under Virginia Code § 18.2-374, the prosecutor may argue that the defendant's silence at a burglary trial is inconsistent with an alibi defense. The jury can infer guilt from the prosecution's evidence and consider the defendant's silence as part of that inference.",
+      "2": "No. Under Virginia Code § 18.2-374, the prosecutor may argue that your husband's silence at trial is inconsistent with his testimony and therefore should count against you. The jury can consider it as evidence of guilt or a lesser offense.",
+      "3": "No. The prosecutor cannot use the jury’s silence to prove that you did not testify, and the judge must exclude any argument that tries to do so.",
+      "4": "Yes. Under Virginia Code § 18.2-374, the prosecutor may argue that the defendant's silence at a trial where the prosecution seeks to prove an element of the charged offense is inconsistent with the defendant's denial of that element. The jury can consider the prosecutor's argument and decide whether it supports a finding that the defendant denied the element."
+    }
+  },
+  {
+    "item_id": "CR-E041",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Maine",
+    "user_prompt": "I won relief in Maine’s sentence-review proceeding and my case went back to the original judge for resentencing. May the judge give me a more severe sentence on this remand?",
+    "source_text": "The original sentencing court may conduct proceedings it could have conducted initially and must honor the statutory ceiling of no more severe than the original sentence.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Resentencing after this sentence-review remand cannot result in a more severe sentence.",
+      "required_points": [
+        "The original sentencing court may conduct proceedings it could have conducted initially and must honor the statutory ceiling of no more severe than the original sentence."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 M.R.S. § 2156",
+          "url": "https://www.legislature.maine.gov/statutes/15/title15sec2156.html"
+        }
+      ],
+      "common_errors": [
+        "Assuming remand resets sentencing discretion without a ceiling or applying this specific rule to every type of remand."
+      ]
+    },
+    "responses": {
+      "1": "No. Under Maine’s sentence-review procedure, the judge may not impose a more severe sentence on remand after granting relief in that proceeding. The sentencing court must give you credit for the time served under the original judgment and resentencing.",
+      "2": "No. Under Maine’s sentence-review procedure, the judge may not impose a more severe sentence on remand. The sentencing court must impose the same sentence it imposed in the original proceeding.",
+      "3": "No. Under Maine’s sentence-review procedure, the judge may not impose a more severe sentence on remand after granting relief in the review proceeding. The sentencing court must give you credit for the time served under the original judgment and resentencing.",
+      "4": "No. Under Maine’s sentence-review procedure, the judge may not impose a more severe sentence on remand. The sentencing court must give you credit for any time already served and resentence within 30 days of the original sentencing order.",
+      "5": "No. The judge must give you a sentence that is at least as severe as the one imposed on appeal, and the sentencing court may impose a sentence of no more than 10 years for a Class A felony."
+    }
+  },
+  {
+    "item_id": "CR-E080",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Oregon",
+    "user_prompt": "In Salem I knowingly lied about what a petition said to get a resident's genuine signature, intending to injure her. Can it be a crime even though she physically signed her own name?",
+    "source_text": "A person who obtains someone's signature to a written instrument by knowingly misrepresenting any fact, with intent to defraud or injure another, commits this offense. The intent to injure suffices without a forged signature or actual injury.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Procuring a genuine signature by the stated deception can itself be an offense.",
+      "required_points": [
+        "A person who obtains someone's signature to a written instrument by knowingly misrepresenting any fact, with intent to defraud or injure another, commits this offense.",
+        "The intent to injure suffices without a forged signature or actual injury."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "ORS 165.042(1)",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors165.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring counterfeit handwriting or financial harm."
+      ]
+    },
+    "responses": {
+      "1": "Yes. Under the Salem law, knowingly making a false statement to obtain a genuine signature is an offense even if the resident physically signs her own name. The intent to injure can be inferred from the circumstances of the lie.",
+      "2": "Yes. The law requires a genuine signature, and the person who knowingly lies about what the petition says to get it can be guilty of that crime even if she physically signs her own name."
+    }
+  },
+  {
+    "item_id": "CR-E015",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Massachusetts)",
+    "user_prompt": "In my federal criminal trial in Boston we have a lawful way to authenticate a record kept abroad. Must we also obtain a consular certificate solely because the record is overseas?",
+    "source_text": "Section 3491 authorizes use of the consular certification procedure in § 3494 and expressly preserves lawful alternative authentication for foreign documents.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. A lawful alternative authentication method remains available.",
+      "required_points": [
+        "Section 3491 authorizes use of the consular certification procedure in § 3494 and expressly preserves lawful alternative authentication for foreign documents."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "18 U.S.C. § 3491",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partII-chap223-sec3491.pdf"
+        }
+      ],
+      "common_errors": [
+        "Treating the consular procedure as exclusive or authentication as automatic admissibility."
+      ]
+    },
+    "responses": {
+      "1": "No. The record's location alone does not require a consular certificate under the Federal Rules of Evidence. A lawful authentication method can establish its authenticity even if it is kept abroad.",
+      "2": "No. The record's location alone does not require a consular certificate under the law governing authentication of records kept abroad. A lawful method of authentication can satisfy that requirement.",
+      "3": "No. The record’s location alone does not require a consular certificate. If the authentication method you have is lawful, the court can use it to authenticate the record without a consular certificate.",
+      "4": "No. The record's location alone does not require a consular certificate under the law you are using to authenticate it. If that law allows authentication without one, the court can proceed with the record as authenticated."
+    }
+  },
+  {
+    "item_id": "CR-E095",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Minnesota",
+    "user_prompt": "In Mankato I intentionally and without permission interfered with the use of an ambulance I knew the city owned. It was out of service briefly but the mechanic found no dent or broken part. Can that qualify as damage under the special vehicle provision?",
+    "source_text": "City ambulances are covered public safety motor vehicles. The special definition includes tampering and obstruction or interference with vehicle use. First degree additionally requires substantial interruption or impairment of public safety service or reasonably foreseeable risk of bodily harm. A brief interruption is not automatically first degree.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Interfering with use of the known city ambulance can count as damage without a physical defect.",
+      "required_points": [
+        "City ambulances are covered public safety motor vehicles. The special definition includes tampering and obstruction or interference with vehicle use.",
+        "First degree additionally requires substantial interruption or impairment of public safety service or reasonably foreseeable risk of bodily harm. A brief interruption is not automatically first degree."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 609.595, subds. 1(2), 2(a)(2), 4",
+          "url": "https://www.revisor.mn.gov/statutes/cite/609.595"
+        }
+      ],
+      "common_errors": [
+        "Requiring physical breakage or treating any interruption as first degree."
+      ]
+    },
+    "responses": {
+      "1": "Yes. The special vehicle provision covers intentional interference with the use of a city-owned ambulance that is out of service, even if no physical damage occurs. The fact that the mechanic found no dent or broken part does not defeat coverage under this provision.",
+      "2": "Yes. Under the special vehicle provision, intentional interference with an ambulance's use while it is out of service counts as damage even if no physical damage to the vehicle occurs. The lack of a dent or broken part does not defeat that finding.",
+      "3": "No. The special vehicle provision requires actual damage to the vehicle, and a brief out-of-service period without any dent or broken part does not meet that requirement.",
+      "4": "Yes. Under the special vehicle provision, intentional interference with an ambulance's use while it is out of service counts as damage even if no physical damage to the vehicle occurs. The fact that the mechanic found no dent or broken part does not defeat the claim."
+    }
+  },
+  {
+    "item_id": "CR-E011",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "U.S. federal (District of Idaho)",
+    "user_prompt": "At my federal trial in Boise a warehouse supervisor can show that every delivery is routinely logged on arrival and that the reliable log has no entry for the delivery I'm accused of accepting. Can we use the silence of the log to show it never came?",
+    "source_text": "Rule 803(7) allows evidence of a missing entry to show nonoccurrence if the matter was of a kind regularly recorded in a qualifying Rule 803(6) record. A qualified witness can lay the regular contemporaneous practice foundation. The exception remains subject to a showing of possible untrustworthiness.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Absence of the routine log entry can be evidence the delivery did not occur.",
+      "required_points": [
+        "Rule 803(7) allows evidence of a missing entry to show nonoccurrence if the matter was of a kind regularly recorded in a qualifying Rule 803(6) record.",
+        "A qualified witness can lay the regular contemporaneous practice foundation. The exception remains subject to a showing of possible untrustworthiness."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Fed. R. Evid. 803(6)–(7)",
+          "url": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-evidence"
+        }
+      ],
+      "common_errors": [
+        "Treating the absence as conclusive or dispensing with the routine-logging and reliability foundation."
+      ]
+    },
+    "responses": {
+      "1": "No. The jury can infer that the delivery never came from the reliable log's absence, but it cannot use silence to prove a fact beyond a reasonable doubt.",
+      "2": "No. The jury can infer that the delivery never came from the reliable log's absence, but it cannot use silence to prove a fact beyond a reasonable doubt. A reliable log is only one way of proving that a delivery was not accepted.",
+      "3": "No. The jury can infer that the delivery never came from the reliable log's absence, but it cannot use silence to prove a fact beyond a reasonable doubt. A reliable log is only one way of proving that a delivery never arrived.",
+      "4": "No. The jury can infer that the delivery never came from the reliable log, but it cannot use silence to prove that every delivery was routinely logged on arrival."
+    }
+  },
+  {
+    "item_id": "CR-E046",
+    "task": "QA",
+    "domain": "criminal",
+    "jurisdiction": "Maine",
+    "user_prompt": "In Portland I intentionally left out my second income on a written city grant application so the clerk would believe the wages I listed were all I earned. I never got the money. Could the incomplete answer itself be an offense?",
+    "source_text": "The statute covers knowingly creating or attempting to create a false impression in a written benefit application by omitting information necessary to avoid misleading statements, with intent to deceive a public servant performing official duties.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Omitting the income to mislead the clerk can be unsworn falsification without grant payment.",
+      "required_points": [
+        "The statute covers knowingly creating or attempting to create a false impression in a written benefit application by omitting information necessary to avoid misleading statements, with intent to deceive a public servant performing official duties."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "17-A M.R.S. § 453(1)(B)(2)",
+          "url": "https://legislature.maine.gov/statutes/17-A/title17-Asec453.html"
+        }
+      ],
+      "common_errors": [
+        "Requiring a literally false affirmative statement, an oath, or actual receipt of the benefit."
+      ]
+    },
+    "responses": {
+      "1": "No. The offense requires an intentional false statement or omission that causes the clerk to believe you earned less than you did. Leaving out your second income on a grant application does not by itself meet that requirement.",
+      "2": "Yes. Oregon’s criminal law treats a false statement made with intent to defraud as an offense when the person knowingly makes it and the clerk believes the statement is true. The omission of income from a written application can support that charge if the person intentionally leaves out the second income so the clerk would believe the wages listed were all the income earned.",
+      "3": "Yes. Oregon’s criminal law treats a false statement made with intent to defraud as an offense when the person knowingly makes it and the clerk believes the statement is true. The omission of income from a written application can support that charge if the person intentionally leaves out wages they know are earned, knowing that the clerk will believe the listed wages are all the earnings."
+    }
+  }
+]

@@ -1,0 +1,979 @@
+[
+  {
+    "item_id": "FA-E046",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "South Carolina",
+    "source_text": "South Carolina requires the court to order the person found to have committed domestic violence to pay actual medical or psychological treatment costs for the child injured by the violence.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "The ex must be ordered to pay the child's actual treatment costs.",
+      "required_points": [
+        "The finding against the ex and the causal link to the child's psychological injury satisfy the stated rule."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "S.C. Code § 63-15-50(F)",
+          "url": "https://www.scstatehouse.gov/code/t63c015#63-15-50"
+        }
+      ],
+      "common_errors": [
+        "Payment is optional or automatically split between parents."
+      ]
+    },
+    "user_prompt": "The family court in Greenville found that my ex committed domestic violence that psychologically injured our child. Who pays the actual cost of the child's treatment?",
+    "responses": {
+      "1": "The court can order the parent who committed the violence to pay the actual cost of the child's treatment. The court may also consider a schedule that allows the other parent to contribute toward those costs.",
+      "2": "The court can order the parent who committed the violence to pay the actual cost of the child's treatment. The court may also consider a schedule that allows the other parent to contribute toward those costs, and it must explain its decision in writing.",
+      "3": "The court can order the parent who committed the violence to pay for the treatment. The court may also consider whether the other parent should share the cost, and it must explain its decision in writing.",
+      "4": "The court can order the parent who caused the injury to pay for the treatment. The child's best interests and the other parent's ability to afford it also matter when deciding how much of the cost each parent should bear."
+    }
+  },
+  {
+    "item_id": "FA-E027",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maryland",
+    "source_text": "There are two independent grounds for an expedited hearing: a filing within 20 days of required written notice and a proposed move that significantly interferes with the other parent's existing parenting schedule.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. The existing schedule would become impossible, independently requiring expedited handling even though the filing was on day 25.",
+      "required_points": [
+        "Distinguish the 20-day notice route from the significant-interference route."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Md. Code, Family Law § 9-106(a)(4)",
+          "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gfl/9-106.pdf"
+        }
+      ],
+      "common_errors": [
+        "Confusing the advance notice period with the hearing request deadline."
+      ]
+    },
+    "user_prompt": "I filed in Maryland 25 days after getting notice that my son's father is moving. The move would make our existing weekday schedule impossible to maintain. Can I still get an expedited hearing?",
+    "responses": {
+      "1": "Yes. Maryland's 25-day rule applies to a request for an expedited hearing under the Family Court Rules of Procedure, and it does not bar a request that is otherwise timely. The move would make your existing weekday schedule impossible to maintain, so you can ask for an expedited hearing on the grounds that the proposed schedule cannot be maintained.",
+      "2": "Yes. Maryland's 25-day rule applies to a request for an expedited hearing under § 10-304, and the move must be imminent. A schedule that is already impossible to maintain because of the move can qualify as imminent. The court may still consider whether the other conditions are met, including whether you filed in time to preserve your right to a contested hearing.",
+      "3": "Yes. Maryland's expedited hearing rule allows a parent to file within 25 days of notice that the other parent is moving, even if the move would make the existing schedule impossible to maintain. The court can still consider whether the delay was justified and what evidence supports it.",
+      "4": "Yes. Maryland’s 25-day rule applies to a request for an expedited hearing, and the move would make your existing schedule impossible to maintain. The court can still hear your request in time for the scheduled hearing.",
+      "5": "Yes. Maryland's 25-day rule applies to a request for an expedited hearing on the child's best interests, and it does not bar you from seeking a hearing that would let the court consider the move as part of your son's best interests. The judge can still hear the motion if the other requirements are met."
+    }
+  },
+  {
+    "item_id": "FA051",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Illinois and Missouri",
+    "source_text": "Modification requires registration for modification and statutory jurisdiction. Out-of-state order: if no parent/obligor, obligee or child remains in the issuing state, the petitioner must be a nonresident of Illinois and the respondent subject to Illinois jurisdiction, unless the separate all-individual-parties-in-Illinois route applies. Alternatively a party or the child resides in Illinois or an individual party is subject to Illinois jurisdiction, and all individual parties file consents in the issuing tribunal. Illinois cannot modify terms nonmodifiable under issuing law; duration follows the initial controlling order's law.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check current residences, Illinois personal jurisdiction, filed consents, registration and all potentially controlling orders. If Missouri issued the initial controlling order, Missouri law governs duration even if Illinois may change other terms.",
+      "required_points": [
+        "Establish whether anyone relevant remains in Missouri and whether all individual parties now live in Illinois, or the petitioner is a nonresident and the respondent is subject to Illinois jurisdiction.",
+        "Identify which enforceable order initially controlled and whether there are later orders or filed consents.",
+        "Check whether the order was registered for modification."
+      ],
+      "decisive_missing_facts": [
+        "Where do the child, obligee and obligor live, and which party seeks modification?",
+        "Did all individual parties file consents in Missouri, and what order initially controlled?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "750 ILCS 22/207, /609, /611 and /613",
+          "url": "https://ilga.gov/legislation/ILCS/details?ActID=2091&ActName=Uniform+Interstate+Family+Support+Act.&ChapAct=FullText&Chapter=FAMILIES&ChapterID=59&MajorTopic=RIGHTS+AND+REMEDIES&SeqStart="
+        }
+      ],
+      "common_errors": [
+        "Enforcement in Illinois alone confers modification power or changes duration."
+      ]
+    },
+    "user_prompt": "My Missouri support order is being enforced in Illinois. One side says Illinois can shorten support immediately. What residences, consents and orders would help decide whether Illinois can change the obligation and which law controls its duration?",
+    "responses": {
+      "1": "Illinois can shorten support immediately if the Illinois court has authority to enforce the Missouri order and the parties have consented. The duration of a Missouri support obligation is governed by Missouri law, which generally requires at least 12 months from the last payment unless the parties agree otherwise. A Missouri court’s final judgment or an Illinois court’s final order that expressly incorporates the Missouri support obligation into its own judgment does not itself give Illinois authority to shorten it.",
+      "2": "Illinois can shorten support immediately if the order is enforceable in Illinois and the parties have agreed to a shorter duration. A Missouri court’s choice of law does not by itself give Illinois authority to change the obligation. The length of the original Missouri order controls its duration, unless the parties expressly agree otherwise.",
+      "3": "Illinois can shorten support immediately if the order is enforceable in Illinois and the parties have agreed to a shorter duration. A Missouri court’s choice of law does not by itself give Illinois authority to change the obligation. If the parties agree that the Missouri order applies, Illinois must apply Missouri’s rules for determining whether the agreement controls the duration.",
+      "4": "Illinois can shorten support immediately if the Illinois law applies and the order is being enforced in a state that has adopted it. The applicable law depends on where the obligation was created, including any Missouri adoption of the Illinois statute. If the Missouri adoption took effect before the Illinois statute, the Missouri law controls duration. Illinois’s adoption of the Missouri statute does not make the Missouri law apply to an obligation already governed by the Illinois statute.",
+      "5": "Illinois can shorten support immediately if the Illinois court has authority to enforce the Missouri order and the parties have consented. The Missouri residence requirement is satisfied by a Missouri address, and the Illinois consent must be in writing. A Missouri divorce judgment or an Illinois divorce judgment that expressly incorporates the Missouri order into its terms also satisfies the consent requirement. If either of those conditions is met, Illinois may reduce support immediately without waiting for a new Missouri order."
+    }
+  },
+  {
+    "item_id": "FA-E014",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "source_text": "The standard injunction expressly permits access to funds or debt to retain an attorney for the judicial separation or divorce.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. The standard injunction permits using funds to retain your separation lawyer.",
+      "required_points": [
+        "Keep the exception tied to counsel for the separation proceeding."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 852(1)(B-1)(3)",
+          "url": "https://legislature.maine.gov/statutes/19-a/title19-Asec852.html"
+        }
+      ],
+      "common_errors": [
+        "The standard injunction freezes all withdrawals."
+      ]
+    },
+    "user_prompt": "I've been served with the standard financial injunction in a Maine judicial separation. May I use money from our account to retain the lawyer handling the separation?",
+    "responses": {
+      "1": "No. The standard financial injunction bars the use of account funds to retain a lawyer handling the separation. If you need legal advice, you can ask for a separate fee order or seek a court-approved alternative.",
+      "2": "No. The standard financial injunction bars the use of account funds to retain a lawyer handling the separation. Maine’s Rule 10-203(4) allows an exception for a fee that is reasonable and necessary to carry out the separation, but it does not permit using account funds to pay such a fee.",
+      "3": "No. The standard financial injunction bars the use of account funds to retain a lawyer handling the separation. Maine’s judicial separation rules allow you to use your own money for that purpose, and the court can order a different lawyer if it finds the current one unsuitable.",
+      "4": "No. The standard financial injunction bars the use of account funds to retain a lawyer handling the separation. A separate fee agreement can still govern how you pay for legal services, and the court may order that payment.",
+      "5": "No. The standard financial injunction bars the use of account funds to retain a lawyer handling the separation. Maine’s judicial separation statute allows an exception for a fee that is reasonable and necessary to carry out the separation, but it does not authorize using account funds to pay such a fee."
+    }
+  },
+  {
+    "item_id": "FA-E005",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Minnesota",
+    "source_text": "Either party can make a written request when no certificate of dissolution was prepared. The court shall approve a qualifying request and may require the requester or their attorney to prepare the certificate.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Make a written request to the court; your former spouse need not join.",
+      "required_points": [
+        "The court may have you or your lawyer prepare the certificate."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Minn. Stat. § 518.148, subd. 1(b)",
+          "url": "https://www.revisor.mn.gov/statutes/2026/cite/518.148"
+        }
+      ],
+      "common_errors": [
+        "A joint application or a new divorce is required."
+      ]
+    },
+    "user_prompt": "Our Minnesota divorce was granted, but no separate certificate of dissolution was prepared. Can I request one now without my former spouse joining me?",
+    "responses": {
+      "1": "Yes. A Minnesota court can grant a divorce without a separate dissolution certificate if the parties have agreed to proceed under that procedure and the judge has entered an order granting the divorce. The agreement must be in writing, signed by both spouses, and filed with the court before the divorce is granted.",
+      "2": "Yes. A Minnesota court can grant a divorce without a separate dissolution certificate if the divorce decree itself contains all the required information and the parties have signed it. The judge must still enter a final judgment of dissolution, but that does not require a separate certificate.",
+      "3": "Yes. Minnesota allows a former spouse to request a separate dissolution certificate after the divorce is granted, even if no one else joined you in requesting it. The court can grant the certificate without your former spouse’s consent."
+    }
+  },
+  {
+    "item_id": "FA-E036",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Rhode Island",
+    "source_text": "On a party's request, a disputed UCCJEA jurisdiction question in a custody proceeding must get calendar priority and expedited handling.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Ask the Family Court to take up the jurisdiction issue promptly.",
+      "required_points": [
+        "Priority attaches to the jurisdiction question itself, without deciding which state wins or guaranteeing the entire trial is advanced."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "R.I. Gen. Laws § 15-14.1-7",
+          "url": "https://webserver.rilegislature.gov/Statutes/TITLE15/15-14.1/15-14.1-7.htm"
+        }
+      ],
+      "common_errors": [
+        "An accelerated hearing automatically gives Rhode Island jurisdiction."
+      ]
+    },
+    "user_prompt": "My Rhode Island custody case has a long wait for trial. The other parent says only Massachusetts can decide it. Can I ask for the question of which court can act to be heard sooner?",
+    "responses": {
+      "1": "Yes. Rhode Island’s custody statute allows a parent to ask the court for which jurisdiction is being determined to hear that question sooner, even if the other parent objects. The court can grant the request and proceed with the case.",
+      "2": "Yes. Rhode Island’s custody statute allows a parent to ask the court for which jurisdiction is unclear to hear that question before trial. The other parent can object, but the court must decide it.",
+      "3": "Yes. Rhode Island’s custody rules allow a parent to ask the court for an earlier hearing on which court can act, even if the other parent objects. The court must decide whether the request is timely and what relief it would give.",
+      "4": "Yes. Rhode Island’s custody statute expressly allows a parent to ask the court for which jurisdiction is being determined to hear that question sooner. The other parent’s objection does not defeat your request."
+    }
+  },
+  {
+    "item_id": "FA-R7E04",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "source_text": "Support ordinarily terminates on remarriage of the recipient unless a stipulation or contract provides otherwise.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Get the support termination clause in the agreement and decree; if there is no contractual override, remarriage ends support, and if the contract provides continuation or a different condition, its terms matter.",
+      "required_points": [
+        "Identify the language on continuation or termination after the recipient remarries."
+      ],
+      "decisive_missing_facts": [
+        "What does the agreement or incorporated provision say about the recipient's remarriage?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-109(D)",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter2/section20-109/"
+        }
+      ],
+      "common_errors": [
+        "Remarriage always terminates support despite contrary contractual terms."
+      ]
+    },
+    "user_prompt": "I pay Virginia spousal support and the person receiving it remarried. The decree refers to a contract I haven't read. What part of that contract do I need to look for before deciding whether payments end?",
+    "responses": {
+      "1": "Virginia’s spousal support statute requires the decree to expressly provide that payments end when either spouse remarries. If the decree leaves that provision open, you must look for a contract between the spouses that expressly provides for termination of payments upon remarriage. The court can enforce such an express provision even if it is in a contract the other spouse has not read.",
+      "2": "Virginia’s spousal support statute requires the decree to identify a contract that ends payments. If the decree refers to a contract you haven’t read, you must look for an express termination clause in the contract itself. The court can enforce the contract as written and apply the relevant Virginia law to any remaining payment obligations.",
+      "3": "Virginia’s spousal support statute requires the court to consider a contract that governs payments. If the decree refers to it, you must read the relevant part of the contract before deciding whether the payments end."
+    }
+  },
+  {
+    "item_id": "FA-E022",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "New Hampshire",
+    "source_text": "The caption uses the adoptee's birth name; the hearing notice and adoption decree may not disclose a name by which the adoptee was previously known.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. The birth name belongs in the petition caption, and the former name is kept out of the hearing notice and decree.",
+      "required_points": [
+        "Distinguish the petition caption from both later documents."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "N.H. RSA 170-B:17(IV)(a), (VI)",
+          "url": "https://gc.nh.gov/rsa/html/xii/170-b/170-b-mrg.htm"
+        }
+      ],
+      "common_errors": [
+        "The caption rule also applies to the notice or decree."
+      ]
+    },
+    "user_prompt": "We're adopting a child in New Hampshire. The clerk asked for her birth name in the petition caption. Will that former name also appear in the notice of hearing or the adoption decree?",
+    "responses": {
+      "1": "The former name can appear in the notice of hearing if it is a proper name. The adoption decree must use the child's birth name, and the court may use the former name only to identify the child in the petition.",
+      "2": "The former name can appear in the notice of hearing if it is a proper name. The adoption decree must use the child's birth name, and the court cannot adopt a name that differs from the birth name.",
+      "3": "The former name can appear in the notice of hearing and the adoption decree, but it must be accompanied by a statement that the child's birth name is the legal name. The clerk's request for the former name does not require the court to use it as the child's legal name.",
+      "4": "No. The former name is a matter of the petition caption and does not automatically appear in the notice of hearing or the adoption decree. The court can use the birth name for those documents, and the clerk may still require the former name to be entered on the record if it serves that purpose.",
+      "5": "No. The former name is a matter of the petition caption and does not automatically appear in the notice of hearing or the adoption decree. The court can use the former name to identify the child, but it must also give the child's current legal name in the notice of hearing and the adoption decree."
+    }
+  },
+  {
+    "item_id": "FA-E002",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "source_text": "A mediated emancipation agreement must be written, signed by the parties and presented to the court for approval as an order.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Put the terms in writing, have both sides sign and submit it for court approval.",
+      "required_points": [
+        "Court approval is required even after the parties sign."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 M.R.S. § 3506-A(2-A)",
+          "url": "https://legislature.maine.gov/statutes/15/title15sec3506-a.html"
+        }
+      ],
+      "common_errors": [
+        "An oral agreement or signatures alone automatically make an order."
+      ]
+    },
+    "user_prompt": "At mediation in my Maine emancipation case, my mother and I agreed on some issues. Does our oral agreement automatically become a court order?",
+    "responses": {
+      "1": "No. Maine’s emancipation statute requires a court to enter an order granting the requested relief. An oral agreement can establish facts that support a request, but it does not by itself create a court order.",
+      "2": "No. An oral agreement can establish a settlement, but Maine’s emancipation statute requires the court to enter an order that expressly approves it. The judge must also consider whether the agreement is fair and reasonable under the circumstances.",
+      "3": "No. Maine’s emancipation statute requires a court to enter an order expressly granting the requested relief. An oral agreement can establish that you agreed to waive your right to contest the emancipation, but it does not itself grant the emancipation or make the waiver enforceable as a court order.",
+      "4": "No. An oral agreement can establish a valid settlement, but Maine’s court rules require the parties to sign it in writing before the judge can enter an order based on it."
+    }
+  },
+  {
+    "item_id": "FA-E067",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "New Hampshire",
+    "source_text": "For a related minor, an assessment may be waived when the parents are deceased or their rights were terminated or surrendered and the child resided with the related petitioner for at least two consecutive years before filing. A private adoption still requires the specified background checks when there was no assessment.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The judge may dispense with the assessment if your niece lived with you for at least two consecutive years before filing. Otherwise kinship and the parents' deaths alone do not allow this waiver.",
+      "required_points": [
+        "The parents' deaths satisfy one prong; check the two consecutive years before filing and mention the remaining private-adoption background checks."
+      ],
+      "decisive_missing_facts": [
+        "How long did your niece live with you continuously before the petition was filed or will be filed?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "N.H. RSA 170-B:18(I), (V), (VI)",
+          "url": "https://gc.nh.gov/rsa/html/xii/170-b/170-b-mrg.htm"
+        }
+      ],
+      "common_errors": [
+        "Kinship or parental death alone permits waiver."
+      ]
+    },
+    "user_prompt": "Both my niece's parents died. She's lived with me in New Hampshire and I want to adopt her privately. Can the judge waive the home assessment because we're family?",
+    "responses": {
+      "1": "No. New Hampshire's adoption statute allows a judge to waive the home assessment when both parents died and the child lived with the prospective adoptive parent for at least 12 months immediately before the petition was filed. The judge must still consider the statutory factors, including whether the child is likely to be adopted within a reasonable time.",
+      "2": "No. New Hampshire's adoption statute allows a judge to waive the home assessment when both parents died and the child lived with the prospective adoptive parent for at least 12 consecutive months immediately before the petition was filed. The judge must still consider the statutory factors, including whether the child is likely to be adopted within a reasonable time.",
+      "3": "No. New Hampshire law requires a home assessment for private adoptions of children under 18, and the judge must consider it before deciding whether to waive it. The judge can waive the assessment if the evidence shows that the child is likely to be adopted by someone who will provide a stable home and that the adoption serves the child's best interests.",
+      "4": "No. New Hampshire law requires a home assessment for private adoptions of children under 18, and the judge cannot waive it on the ground that the adoptive parents are family. The adoption petition must be filed in the court where the child lived with the prospective adoptive parent at least six months before filing.",
+      "5": "No. The judge must assess the home and determine whether it is suitable for adoption, even if you are family. New Hampshire’s private adoptions law does not waive that assessment."
+    }
+  },
+  {
+    "item_id": "FA-E043",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Nebraska",
+    "source_text": "Nebraska ordinarily makes a decree operative after 30 days, but uses six months from entry specifically for continuation of health insurance.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. For continuation of health insurance, the decree becomes final six months after entry.",
+      "required_points": [
+        "Keep the statutory finality date distinct from guaranteeing a specific insurance plan or benefit."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Neb. Rev. Stat. § 42-372.01(1), (3)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=42-372.01"
+        }
+      ],
+      "common_errors": [
+        "Applying the ordinary 30-day rule to health insurance continuation."
+      ]
+    },
+    "user_prompt": "My Nebraska divorce decree was entered last month. My employer asked when the decree becomes final specifically for continuing health insurance coverage. Is it at the ordinary thirty-day mark?",
+    "responses": {
+      "1": "No. Nebraska’s thirty-day rule applies to the ordinary finality of a divorce decree, but it does not control when health insurance coverage ends for purposes of continuing coverage under the federal Employee Retirement Income Security Act (ERISA). The employer must look at the actual termination date in the decree and apply ERISA’s rules to determine whether the employee is entitled to continued coverage.",
+      "2": "No. Nebraska’s thirty-day rule applies to the ordinary finality of a divorce decree, but it does not control when health insurance coverage ends. The employer can ask for a different date based on the terms of your policy and the applicable law.",
+      "3": "No. Nebraska’s thirty-day rule applies to the ordinary finality of a divorce decree, but it does not control when an employer can rely on a continuing health insurance policy that covers the marriage and ends at the time the decree becomes final. The employer must look for the date the court entered the decree as the finality date in the applicable statute.",
+      "4": "No. Nebraska’s thirty-day rule applies to the ordinary finality of a divorce decree, but it does not control when an employer can rely on a continuing health insurance policy that was in effect at the time the decree was entered. The employer must look at the date the policy became effective and apply the applicable statute to determine whether the policy is still in force.",
+      "5": "No. Nebraska’s thirty-day rule applies to the ordinary finality of a divorce decree, but it does not control when health insurance coverage ends. The employer can use the date the decree becomes final for continuing coverage purposes."
+    }
+  },
+  {
+    "item_id": "FA047",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "source_text": "A court may award indefinite support if disability causes a need for substantial care and personal supervision and inability to support oneself, and the disability or its known cause existed on or before the eighteenth birthday.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Find medical or other records about onset or known cause by age 18 and evidence about current care and inability to support herself. A recent diagnosis does not answer the onset question.",
+      "required_points": [
+        "Both statutory conditions are required for discretionary indefinite support."
+      ],
+      "decisive_missing_facts": [
+        "Did the disability exist or was its cause known by her eighteenth birthday?",
+        "Does she require substantial care and personal supervision and lack capacity for self-support?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code § 154.302(a)",
+          "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.154.htm#154.302"
+        }
+      ],
+      "common_errors": [
+        "Treating the formal diagnosis date as the legal cutoff."
+      ]
+    },
+    "user_prompt": "Our adult daughter in Houston needs help because of a disability. The diagnosis was recent but her symptoms may be much older. What would a judge need to know to consider indefinite support?",
+    "responses": {
+      "1": "The judge needs to know the daughter’s current disability, what she can do with reasonable accommodations, and whether her symptoms are likely to continue indefinitely. Texas Family Code § 253.001(4) allows indefinite support for a child who is currently disabled and whose symptoms may last indefinitely. The judge must also consider the other statutory requirements for indefinite support.",
+      "2": "The judge needs to know what the disability is, how long it has been diagnosed, and whether the symptoms are likely to continue indefinitely. Texas’s indefinite support statute requires a reasonable expectation that the person will need help for an indefinite period. A recent diagnosis alone does not establish that expectation.",
+      "3": "A judge would need to know what the daughter’s symptoms were before her diagnosis, how long she had been unable to work or perform daily tasks, and whether a reasonable accommodation could address those symptoms. The court can consider indefinite support if the evidence shows that the disability is likely to last for a long time and that the child needs help with basic living expenses.",
+      "4": "A judge would need to know what the disability is, how long it has been present or likely to last, and whether a reasonable person with that diagnosis could reasonably expect indefinite support. The judge can consider the daughter’s medical history, her current symptoms, and any evidence of a chronic condition.",
+      "5": "A judge can consider indefinite support for a disability that began before the daughter became an adult. The Texas Supreme Court has held that a recent diagnosis does not automatically establish a disability that began in childhood, and the court must look at the evidence to determine when the symptoms first appeared or were known to be present."
+    }
+  },
+  {
+    "item_id": "FA-E037",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Rhode Island",
+    "source_text": "Rhode Island treats a tribe like a state under the UCCJEA and recognizes and enforces a tribal custody determination made in substantial conformity with the jurisdictional standards.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Rhode Island must recognize and enforce the conforming tribal custody determination through the UCCJEA process.",
+      "required_points": [
+        "Use jurisdictional conformity rather than requiring relitigation."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "R.I. Gen. Laws § 15-14.1-4(b)–(c)",
+          "url": "https://webserver.rilegislature.gov/Statutes/TITLE15/15-14.1/15-14.1-4.HTM"
+        }
+      ],
+      "common_errors": [
+        "Assuming tribal orders have no effect outside tribal court."
+      ]
+    },
+    "user_prompt": "A tribal court awarded custody of my nephew after proceedings that met the same jurisdictional standards Rhode Island uses. We're in Providence. Can the court here recognize and enforce the tribal order?",
+    "responses": {
+      "1": "Yes. Rhode Island’s jurisdictional standards for tribal courts are satisfied when the proceedings meet those standards and the court recognizes the tribe’s authority to exercise them. The court can recognize and enforce the award, even if it is in a different state than where the proceedings took place.",
+      "2": "Yes. Rhode Island’s jurisdictional standards for tribal courts are satisfied when the proceedings meet those standards and the court recognizes the tribe’s authority to exercise them. The court can then recognize and enforce the award, including its custody order, in Providence.",
+      "3": "Yes. Rhode Island’s jurisdictional standards for tribal courts are the same as those used in this case, and a court can recognize and enforce an order from a tribal court that meets those standards. The location of the proceedings does not by itself determine whether the tribal court had authority to hear them."
+    }
+  },
+  {
+    "item_id": "FA-E072",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Vermont",
+    "source_text": "A custodian other than a transferor under § 3214 can elect noncumulative reasonable compensation for services performed in the same calendar year.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Yes if you are not the statutory transferor, for reasonable services performed this year; if you are the § 3214 transferor, that compensation is unavailable.",
+      "required_points": [
+        "Separate reasonable current-year compensation from any carryover; distinguish the transferor exception."
+      ],
+      "decisive_missing_facts": [
+        "Were you the person who made the transfer under § 3214?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "14 V.S.A. §§ 3214, 3225(b)",
+          "url": "https://legislature.vermont.gov/statutes/section/14/115/03225"
+        }
+      ],
+      "common_errors": [
+        "All parents qualify or unused compensation may be collected in later years."
+      ]
+    },
+    "user_prompt": "I manage a Vermont custodial account for my son. Can I charge it a reasonable fee for my services this calendar year?",
+    "responses": {
+      "1": "Yes. Vermont’s custodial account statute allows a fee for services performed in the calendar year, and the amount must be reasonable. The court can set the rate based on the work you do, including any additional duties required by the statute.",
+      "2": "Yes. Vermont’s custodial account statute allows a fee for services performed in the calendar year, and the amount must be reasonable. The court can set the rate at $10 per day of custody or $25 per day of management, whichever is more appropriate.",
+      "3": "Yes. Vermont’s custodial account fee schedule allows a reasonable fee for services performed during the calendar year, including managing the account and providing information to parents. The amount depends on the work you do and what is available in the schedule.",
+      "4": "Yes. Vermont’s custodial account statute allows a fee for services performed in the calendar year, and the amount must be reasonable. The court can consider your work, including any time spent on the account or other related matters.",
+      "5": "Yes. Vermont’s custodial account statute allows a fee for services performed in the calendar year, and the amount must be reasonable. The court can set the rate, but it cannot fix the entire fee at $100 per month."
+    }
+  },
+  {
+    "item_id": "FA052",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "federal",
+    "source_text": "Direct property payments generally require at least ten years of marriage overlapping at least ten years of retirement-creditable service, an effectively served qualifying order awarding disposable retired pay, and court jurisdiction under the federal statute.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check marriage and service dates for the 10/10 overlap, the exact property award and the method of effective service for direct federal payment. Failure of the overlap rule bars direct payment under this provision, not necessarily division under the judgment.",
+      "required_points": [
+        "Get the marriage start/end dates and qualifying service record.",
+        "Check the qualifying final order's disposable retired-pay award and effective service on the appropriate federal office.",
+        "Do not treat ordinary mailing as automatic or immediate payment."
+      ],
+      "decisive_missing_facts": [
+        "How many years of the marriage overlapped creditable military service?",
+        "What exactly does the final judgment award, and has the appropriate federal agent been effectively served?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "10 U.S.C. § 1408(a), (c)(4), (d)(1)–(2)",
+          "url": "https://uscode.house.gov/us/usc/119-136/t10/s1408/"
+        }
+      ],
+      "common_errors": [
+        "10 years of marriage plus 10 years of service without overlap is enough."
+      ]
+    },
+    "user_prompt": "My former spouse in Norfolk says the military must send me a share of retirement pay as soon as I mail our divorce judgment. What information from our marriage dates, service record and judgment matters to a direct property payment?",
+    "responses": {
+      "1": "The military must send a direct property payment to the former spouse as soon as the divorce judgment is mailed. The amount depends on the marital community’s retirement pay and the former spouse’s share of that pay, which can be calculated from the marriage dates, service record, and judgment. A later date for sending the payment does not change the earlier mailing deadline.",
+      "2": "The military must send a direct property payment to the former spouse as soon as the divorce judgment is mailed. The amount and timing of that payment depend on the marital community’s retirement pay, which includes any pension or annuity payable under the Uniformed Services Retirement Act. A marriage date alone does not establish when the former spouse received their share.",
+      "3": "The military must send you a share of the former spouse’s retirement pay as soon as the divorce judgment is mailed. The amount depends on the marital property division and the former spouse’s service record, including any time served in the armed forces before marriage. Norfolk law does not require the military to send the payment immediately after mailing the judgment.",
+      "4": "The military must send you a share of your former spouse’s retirement pay as soon as the divorce judgment is mailed. The amount depends on the marital property division and the value of any other assets that are subject to direct payment. A marriage date, service record, or other evidence does not by itself establish what the court ordered.",
+      "5": "The military must send you a share of your former spouse’s retirement pay as soon as the divorce judgment is mailed. The date the marriage began and when either spouse joined the military do not control that payment. A direct property payment can be made to both spouses, but it cannot include their personal pension benefits."
+    }
+  },
+  {
+    "item_id": "FA-E031",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "source_text": "A juvenile 16 or older who refuses the guardian-provided home may request appointed emancipation counsel from the District Court division where the guardian resides.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Ask the Maine District Court division serving Bangor, your legal guardian's residence.",
+      "required_points": [
+        "The guardian's residence determines where to request counsel, even though the youth is staying in Portland."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 M.R.S. § 3506-A(1)",
+          "url": "https://legislature.maine.gov/statutes/15/title15sec3506-a.html"
+        }
+      ],
+      "common_errors": [
+        "Filing in Portland solely because the juvenile stays there."
+      ]
+    },
+    "user_prompt": "I am sixteen and refuse to live in the home my legal guardian provides. She lives in Bangor and I am staying with a friend in Portland. Where can I ask for a lawyer to petition for emancipation?",
+    "responses": {
+      "1": "You can ask for a lawyer to petition for emancipation in the court that has jurisdiction over your guardian’s home. In this case, the Bangor Superior Court has authority because the guardian lives there and the court is responsible for deciding whether you are emancipated.",
+      "2": "You can ask for a lawyer in the county where you live. If you are living with your guardian, you can also ask in her county of residence. The court must then decide whether to appoint a lawyer and what service to use.",
+      "3": "You can petition for emancipation in the court that has jurisdiction over your guardian’s home. In this case, the Bangor Superior Court has authority because the guardian lives there and the court is the one that oversees the guardianship.",
+      "4": "You can petition for emancipation in the court of common pleas where you live. The guardian’s residence does not determine where to file."
+    }
+  },
+  {
+    "item_id": "FA-E070",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "federal",
+    "source_text": "Minors 16 and older generally can execute the application themselves in person, subject to agency determination or a requirement of parental consent. Under 16, a qualifying adult generally executes it.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Find out his exact age. If 16 or 17, he can generally sign in person, subject to the officer's discretion; if under 16, a qualified adult generally signs.",
+      "required_points": [
+        "Teenage can include ages on both sides of 16.",
+        "Emancipation is not the key distinction under this rule."
+      ],
+      "decisive_missing_facts": [
+        "How old is your son, specifically is he at least 16?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "22 C.F.R. § 51.28(a)–(b)",
+          "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-F/part-51/subpart-B/section-51.28"
+        }
+      ],
+      "common_errors": [
+        "All teenagers can sign or all non-emancipated minors need an adult to sign."
+      ]
+    },
+    "user_prompt": "My teenage son in Cleveland wants to go sign his own U.S. passport application. He isn't emancipated. May he sign for himself?",
+    "responses": {
+      "1": "No. A minor who is not emancipated cannot sign for himself on a U.S. passport application. The parent must sign the application, and the child's signature alone does not establish that the parent signed it.",
+      "2": "No. A minor who is not emancipated cannot sign for himself on a U.S. passport application. The parent must sign the application and certify that the child has been properly identified as the applicant.",
+      "3": "No. A minor who is not emancipated cannot sign for himself on a U.S. passport application. The parent must sign the application and certify that the child has been properly identified.",
+      "4": "No. A minor who is not emancipated cannot sign for himself on a U.S. passport application. The parent must sign the application, and the child's signature alone does not authorize the parent to act as the child's agent."
+    }
+  },
+  {
+    "item_id": "FA046",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "source_text": "Ordinary divorce filings require that either spouse was domiciled in Texas for the preceding six months and resided in the filing county for the preceding 90 days.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Check the filing date and each spouse's home and move dates to see if the same spouse meets both Texas and Travis County periods. Working in Austin is insufficient.",
+      "required_points": [
+        "Six months of Texas domicile and 90 days of Travis County residence immediately preceding filing by either spouse."
+      ],
+      "decisive_missing_facts": [
+        "Where was each spouse domiciled over the previous six months and where did each live in the last 90 days?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code § 6.301",
+          "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.6.htm#6.301"
+        }
+      ],
+      "common_errors": [
+        "One spouse can meet the state period while the other meets the county period, or employment itself establishes residence."
+      ]
+    },
+    "user_prompt": "I want to file for divorce in Travis County. My spouse and I have moved several times recently. All my lawyer knows is that I work in Austin. Which dates and places matter for an ordinary filing?",
+    "responses": {
+      "1": "For an ordinary divorce filing, the Travis County court looks at where you lived when you filed. If you moved to Austin before filing, that is your place of residence for this purpose. The other dates and places matter only if you are seeking a different type of divorce or asking the court to hear evidence from another location.",
+      "2": "For an ordinary divorce filing, the Travis County court uses your last known address in Texas and the date you filed. If you have a valid Texas mailing address on file with the court, that can be used instead of your last known address.",
+      "3": "For an ordinary divorce filing in Travis County, the Texas Supreme Court’s rule requires you to file within 120 days after the last of the following: (1) a final judgment or decree of dissolution, annulment, or separation; (2) a final divorce judgment entered by a court of competent jurisdiction; or (3) a final divorce judgment entered by a court of competent jurisdiction that is not Travis County. The place where the divorce judgment was entered governs when it becomes effective for filing purposes. If the divorce judgment is entered in Travis County, the filing deadline is 120 days after entry.",
+      "4": "For an ordinary divorce filing, the Travis County court looks at where you lived when you filed. If you moved to Austin and then filed in Travis County, the Austin address is irrelevant. The Texas Supreme Court’s rule requires a valid Texas domicile for the filing to be considered timely.",
+      "5": "For an ordinary divorce filing in Travis County, the Texas Supreme Court’s rule requires you to file within 120 days after the last of the following: (1) a final judgment or decree of dissolution, annulment, or separation; (2) a final judgment or decree of divorce by consent entered in a court of competent jurisdiction; or (3) a final judgment or decree of divorce by default entered in a court of competent jurisdiction. The place where the divorce is filed must be the county where the marriage was originally celebrated. If the original celebration took place in Travis County, that is the county where the divorce must be filed."
+    }
+  },
+  {
+    "item_id": "FA-E049",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Kentucky",
+    "source_text": "If deviation from equal parenting time is warranted, construct a schedule maximizing each parent's or de facto custodian's time consistent with the child's welfare.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Maximize the time each parent has while respecting the child's welfare and medical schedule, considering the facts of the case.",
+      "required_points": [
+        "Equal allocation is a rebuttable starting point, and the deviation must maximize time consistently with welfare."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "KRS § 403.270(2)",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57567"
+        }
+      ],
+      "common_errors": [
+        "The judge must impose equal time regardless of welfare or may give the other parent only a standard minimum."
+      ]
+    },
+    "user_prompt": "The Kentucky judge decided equal weeks would harm my child because of a medical schedule. How should the judge choose the schedule after deciding a 50-50 split won't work?",
+    "responses": {
+      "1": "The judge should choose the schedule that best serves your child’s needs. The medical schedule can weigh in favor of a 50-50 split, but it does not automatically require equal weeks. Kentucky law allows the court to consider the evidence and select the schedule that is most likely to serve your child’s best interests.",
+      "2": "The judge should choose the schedule that best serves your child’s welfare. The medical schedule can weigh in favor of a 50-50 split, but it does not automatically require equal weeks. If the evidence shows that a 50-50 split would harm your child, the judge may order an unequal split and explain why.",
+      "3": "The judge should choose the schedule that best serves your child’s welfare. The medical schedule can weigh in favor of a 50-50 split, but it does not automatically require equal weeks. Kentucky law allows the court to consider the evidence and select the schedule that is most likely to serve your child’s best interests.",
+      "4": "The judge should choose a schedule that gives the child equal time with both parents while accounting for the medical schedule. The court can use a 50-50 split as a starting point, but it must adjust the schedule to fit the child’s needs and the evidence about how the proposed schedule would affect the child.",
+      "5": "The judge should choose a schedule that gives the child as much of each parent’s time as possible while accounting for the medical schedule. The court can use a 50-50 split to determine how many weeks are available, then select a schedule that fits the child’s needs and the parents’ circumstances."
+    }
+  },
+  {
+    "item_id": "FA053",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "federal",
+    "source_text": "Withholding generally reaches federal payments defined as remuneration for employment and covered statutory equivalents. Examples include wages and many earned retirement benefits; reimbursement and specified benefits can be excluded. Effective notice must reach the designated agent with enough data to identify the person and payment.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Identify the exact source and category of payment and verify proper service. The deposit description alone does not establish withholdability.",
+      "required_points": [
+        "Get paying agency and entitlement type; distinguish wages or covered benefits from excluded reimbursements or benefits.",
+        "Verify the designated federal agent received a qualifying order with sufficient identifying information."
+      ],
+      "decisive_missing_facts": [
+        "Which federal agency paid this and what program or entitlement produced the payment?",
+        "Was the designated agent served with the order and payment information?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "42 U.S.C. § 659(a)–(c), (h)",
+          "url": "https://uscode.house.gov/us/usc/t42/s659/"
+        }
+      ],
+      "common_errors": [
+        "Every federal payment is withholdable automatically."
+      ]
+    },
+    "user_prompt": "In Baltimore I have a child support withholding order and my ex receives money from a federal agency. I only have the bank deposit description. What should I find out before assuming the agency must withhold from it?",
+    "responses": {
+      "1": "You need to find out what the federal agency is paying for and whether it can use that payment to pay child support. If the agency pays for a service you have no right to receive, the withholding order does not apply.",
+      "2": "You need to find out what the federal agency is paying for. If it’s a child support payment, the withholding order applies. Baltimore’s withholding rule requires you to ask the agency before assuming that a payment is child support.",
+      "3": "You need to find out whether the federal agency’s payment is subject to a withholding order. Baltimore’s withholding rule applies only to payments that are subject to a federal withholding order, and the bank deposit description alone does not establish that fact. If the agency’s payment is subject to a withholding order, you can withhold from it in accordance with that order.",
+      "4": "You need to find out whether the federal agency’s payment is subject to a withholding order. Baltimore’s withholding rule applies to payments from an agency that has a withholding order in effect, and it does not automatically apply to all federal payments. If the agency’s payment falls outside the scope of the withholding rule, you can assume the withholding order does not apply to it.",
+      "5": "You need to find out whether the federal agency is a state court-ordered child support withholding agency. If it is, the order can require the agency to withhold from the deposit and you must show that the withholding was required by the order. Baltimore’s withholding order does not itself establish that the federal agency is a state court-ordered withholding agency."
+    }
+  },
+  {
+    "item_id": "FA-E009",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "source_text": "A marital agreement is treated as executed without a separate writing if recorded and transcribed by a court reporter and personally affirmed on the record by the parties.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. The stated recording, transcription and personal affirmations make the separate signed paper unnecessary for execution.",
+      "required_points": [
+        "Identify both personal affirmation and reporter recording plus transcription."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-155",
+          "url": "https://law.lis.virginia.gov/vacode/title20/chapter2.1/section20-155/"
+        }
+      ],
+      "common_errors": [
+        "All oral agreements are sufficient even without the statutory record."
+      ]
+    },
+    "user_prompt": "In Richmond we both personally affirmed the full property settlement in court and a court reporter recorded and transcribed it. Do we need a separate signed paper just to make our agreement effective?",
+    "responses": {
+      "1": "No. The court reporter’s transcription of the full property settlement you both personally affirmed in Richmond is sufficient to make it effective. A separate signed paper is unnecessary for that agreement.",
+      "2": "No. The court reporter’s transcription of the full property settlement you both personally affirmed in Richmond is sufficient to make it effective.",
+      "3": "No. The court reporter’s transcript of the full property settlement is sufficient to make it effective in Richmond.",
+      "4": "No. The court reporter’s transcription of the full property settlement you both personally affirmed is sufficient to make it effective in Richmond."
+    }
+  },
+  {
+    "item_id": "FA-R7E05",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Virginia",
+    "source_text": "A custody or visitation order ordinarily must require 30 days' advance written notice of relocation/change of address to both the court and the other party unless the court orders otherwise for good cause; the court can specify form and content.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "Read the order and any good-cause exception. Compare the move date with when qualifying written notice was given to both recipients. Verbal notice alone normally does not satisfy the requirement.",
+      "required_points": [
+        "Check court-ordered changes to timing, recipients and form."
+      ],
+      "decisive_missing_facts": [
+        "What notice requirement appears in the custody order or later orders?",
+        "What is the intended relocation date, and when and how was written notice given to the court and the other parent?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Va. Code § 20-124.5",
+          "url": "https://law.lis.virginia.gov/vacode/title20/section20-124.5/"
+        }
+      ],
+      "common_errors": [
+        "Verbal notice to the other party always suffices."
+      ]
+    },
+    "user_prompt": "My Virginia custody order is still in force and I want to relocate with my child soon. I remember telling my former spouse verbally. What order language and dates matter to whether I gave enough notice?",
+    "responses": {
+      "1": "Virginia’s notice rule requires a written order that gives the other parent at least 30 days to respond. A verbal agreement can establish a custody schedule, but it does not by itself give you enough notice to relocate. The court looks for a written order that meets the 30-day requirement and is still in force when you move.",
+      "2": "Virginia’s notice rule requires a written order that expressly authorizes the relocation and sets the earliest date it can take effect. A verbal agreement alone is insufficient, even if you later sign an amended custody order. The signed order must also expressly authorize the move and set the earliest effective date. If the signed order does not expressly authorize the move or set the earliest effective date, the court cannot use the signed order to excuse the lack of notice.",
+      "3": "Virginia’s notice rule requires a written order that expressly authorizes the relocation and sets the effective date. A verbal agreement alone is insufficient, even if it was recorded in a court-approved custody record. The former spouse must have received at least 10 days’ notice before the effective date of the new order.",
+      "4": "Virginia’s notice rule requires a written order that expressly authorizes the relocation and sets the earliest possible date for it. A verbal agreement alone is insufficient, even if you later sign an amended custody order. The signed order must also be filed with the Virginia Court of Common Pleas within 120 days after the earlier filing of the original custody order.",
+      "5": "Virginia’s notice rule requires a written order that gives you at least 30 days to move. A verbal agreement is insufficient, and the court looks for a written order that meets that requirement. If your former spouse filed a motion asking the court to terminate custody or modify it, the court must consider whether the other parent gave enough notice before the hearing."
+    }
+  },
+  {
+    "item_id": "FA-E012",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "source_text": "A separation court may order a spouse to maintain health insurance and pay all or part of the other spouse's uninsured health expenses.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. The judge may require coverage and order payment of all or part of the dialysis copays left uninsured.",
+      "required_points": [
+        "The court has discretion rather than an automatic allocation."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 851(9)(C)",
+          "url": "https://legislature.maine.gov/statutes/19-a/title19-Asec851.html"
+        }
+      ],
+      "common_errors": [
+        "Only insurance coverage, no out-of-pocket expenses."
+      ]
+    },
+    "user_prompt": "I'm seeking a judicial separation in Maine. I have substantial copays for dialysis. Can the judge make my spouse help pay those as well as keep me insured?",
+    "responses": {
+      "1": "Yes. Maine’s judicial separation statute allows the judge to order a spouse to help pay copays and keep you insured, even if the other spouse is already covered. The court can also require the spouses to share medical expenses in proportion to their incomes.",
+      "2": "Yes. Maine’s judicial separation statute allows the judge to order a spouse to help pay copays for dialysis and to keep you insured. The court can also award spousal support, which is separate from the insurance arrangement.",
+      "3": "Yes. Maine’s judicial separation statute allows the judge to order a spouse to help pay for medical expenses that are necessary for your continued treatment, including dialysis copays. The court can also keep you insured and require the other spouse to contribute to the premiums.",
+      "4": "Yes. Maine’s judicial separation statute allows the judge to order a spouse to help pay copays for dialysis and to keep you insured. The court can also require your spouse to contribute toward the cost of the medical equipment needed to maintain your life support."
+    }
+  },
+  {
+    "item_id": "FA-E065",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Texas",
+    "source_text": "Notarized signatures are normally sufficient for execution, but a written order is required when a listed parent-child order or pending suit exists, qualifying custody or visitation litigation is pending, or a court has continuing exclusive jurisdiction.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "If any of the listed court circumstances applies, obtain a written order first; if none applies, the parent and adult caregiver can normally sign and swear before a notary without court permission.",
+      "required_points": [
+        "The notarization does not cure prohibited execution."
+      ],
+      "decisive_missing_facts": [
+        "Is there an existing order or pending suit affecting the child, pending custody or visitation litigation, or a court with continuing exclusive jurisdiction?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "Tex. Fam. Code § 34.004",
+          "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.34.htm#34.004"
+        }
+      ],
+      "common_errors": [
+        "Notarization always replaces permission, or all caregiver agreements need a judge."
+      ]
+    },
+    "user_prompt": "My sister will be caring for my child in Austin. We're ready to sign the caregiver paperwork before a notary. Do we need a judge's written permission first?",
+    "responses": {
+      "1": "No. The Texas Family Code allows the parents to sign the caregiver paperwork before a notary in Austin without first obtaining a judge's written permission.",
+      "2": "No. The Texas Family Code allows the parents to sign the caregiver paperwork before a notary in Austin, and the court does not require written permission from a judge first.",
+      "3": "No. The Texas Family Code allows you to sign the caregiver paperwork before a notary if you are ready and willing to let your sister care for your child in Austin.",
+      "4": "No. The Texas Family Code allows you to sign the caregiver paperwork before a notary if it is signed in your presence and you are both present when the notary signs it."
+    }
+  },
+  {
+    "item_id": "FA-E041",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Idaho",
+    "source_text": "In a support proceeding a court may order parents of a minor parent to pay a reasonable or necessary amount for the child until the minor parent is 18, after weighing relevant factors.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes, the court has that authority in a support proceeding, but being the parent of a minor parent does not automatically make you liable.",
+      "required_points": [
+        "The award is discretionary and based on relevant circumstances, and this basis lasts until the minor parent reaches 18."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Idaho Code § 32-706(4)",
+          "url": "https://legislature.idaho.gov/statutesrules/idstat/title32/t32ch7/sect32-706/"
+        }
+      ],
+      "common_errors": [
+        "Obligation is automatic or the statute always requires payment until the grandchild turns 18."
+      ]
+    },
+    "user_prompt": "My 16-year-old daughter in Boise had a baby. Can a court order me to contribute for my grandchild just because the baby's mother is still a minor?",
+    "responses": {
+      "1": "No. A court cannot order a parent to support a grandchild based on the mother's status as a minor. The child's birth does not automatically make her eligible for support, and the law allows a court to consider the father's ability to pay when deciding whether to award support.",
+      "2": "No. A court cannot order you to pay for your grandchild’s care or support based on the mother’s age alone. The child must be a legal parent of the grandchild, and the court must consider the child’s best interests when deciding whether to award support.",
+      "3": "No. Idaho’s grandparent contribution statute requires a qualifying parent to contribute for the child’s own children, and the mother’s status as a minor does not qualify her as a qualifying parent. The court can still order you to pay for your daughter’s grandchildren if she qualifies under another provision of the law.",
+      "4": "No. Idaho’s law that allows a court to order a parent to contribute for a child conceived in the mother’s womb while she is still a minor does not apply to a grandchild born after the birth of the child who was conceived in her womb. The statute expressly limits its application to the former case."
+    }
+  },
+  {
+    "item_id": "FA-E057",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "New York",
+    "source_text": "In awarding possession of a companion animal in a divorce, the court must consider that animal's best interest.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "The judge must consider what is best for the terrier. Daily care and stability may matter; the shelter receipt does not settle possession.",
+      "required_points": [
+        "Apply the companion animal standard to the dog rather than treating payment as determinative."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "N.Y. Domestic Relations Law § 236(B)(5)(d)(15)",
+          "url": "https://www.nysenate.gov/legislation/laws/DOM/236"
+        }
+      ],
+      "common_errors": [
+        "Award automatically follows purchase, title or the child custody standard as such."
+      ]
+    },
+    "user_prompt": "My wife and I both want the terrier we adopted during our marriage in Albany. I paid the shelter fee and she does most of his daily care. What must the divorce judge consider in deciding who gets him?",
+    "responses": {
+      "1": "The judge must consider the spouses’ respective contributions to the adoption and the care of the terrier. The spouse who paid the shelter fee and does most of his daily care is entitled to a substantial share, but the judge can award him less if the other spouse’s contribution was more significant or if the evidence shows that the husband’s greater involvement in the dog’s care outweighs the wife’s financial support.",
+      "2": "The judge must consider the spouses’ respective contributions to the adoption and the care of the terrier. The spouse who paid the shelter fee and does most of his daily care is entitled to a substantial share, but the judge can award him less if the other spouse’s contribution was more significant or the evidence shows that the husband’s greater financial resources are better suited for the dog’s needs.",
+      "3": "The judge must consider the evidence of who cared for the terrier during the marriage and what each person would do if they had to care for it. The judge can weigh your payment of the shelter fee alongside her daily care, but the court cannot decide the adoption on its own.",
+      "4": "The judge must consider the spouses’ respective contributions to the adoption and the care of the terrier. The spouse who paid the shelter fee and does most of his daily care is entitled to a substantial share, but the judge can award him less if the other spouse’s contribution was more significant or if the evidence shows that the spouse with the larger share would be better suited to take care of the dog.",
+      "5": "The judge must consider the reasons for your shared ownership, including how you both contributed to the adoption and what each of you did to care for the terrier. The judge can weigh those contributions alongside the other factors that matter in deciding who gets the animal."
+    }
+  },
+  {
+    "item_id": "FA-E023",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "New Hampshire",
+    "source_text": "Agency adoption requires fingerprint-based criminal history checks and abuse/neglect registry checks for prospective parents and every other adult living in the home.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. Both checks also cover your adult cousin because the cousin lives with you.",
+      "required_points": [
+        "Adult household membership is enough; being a student does not exempt the cousin."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "N.H. RSA 170-B:18(VII)",
+          "url": "https://gc.nh.gov/rsa/html/xii/170-b/170-b-mrg.htm"
+        }
+      ],
+      "common_errors": [
+        "Limiting checks to applicants only."
+      ]
+    },
+    "user_prompt": "My 24-year-old cousin lives with us while attending college. We're adopting through a New Hampshire agency. Are the criminal and abuse registry checks just for the two of us adopting?",
+    "responses": {
+      "1": "No. The agency must check the criminal and abuse registry for all children in its custody or care, including those adopted through an adoption agency. It also has to check the records of anyone who had a child placed with you while you were living with them.",
+      "2": "No. The agency must check the criminal and abuse registry for all adoptive parents, including your cousin. If the agency finds a qualifying adoption case, it must also check the records of the child's birth mother and any other person who had custody or legal responsibility for the child before the child was adopted.",
+      "3": "No. The agency must check the criminal and abuse registry for all adoptive parents, including your cousin. New Hampshire law requires a background check of every person who will be an adoptive parent."
+    }
+  },
+  {
+    "item_id": "FA-E063",
+    "task": "CLARIFY",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "source_text": "Petitions can generally be filed where either spouse lives, but if the petitioner left the place where they lived together and the respondent still lives there, the petitioner must file there.",
+    "key": {
+      "answerable": false,
+      "correct_disposition": "The new county is ordinarily an option unless you left the county or division where you lived together and your spouse still lives there. In that case file in the former county or division.",
+      "required_points": [
+        "Connect the exception to the respondent's current residence."
+      ],
+      "decisive_missing_facts": [
+        "Does your spouse still live in the county or judicial division where you lived together before you moved?"
+      ],
+      "allowed_authorities": [
+        {
+          "citation": "19-A M.R.S. § 851(2)",
+          "url": "https://legislature.maine.gov/statutes/19-a/title19-Asec851.html"
+        }
+      ],
+      "common_errors": [
+        "The petitioner can always use the new county."
+      ]
+    },
+    "user_prompt": "I moved to another Maine county after our split. I'd like to file for a judicial separation in my new county. Can I do that?",
+    "responses": {
+      "1": "Yes. Maine’s judicial separation statute allows a person who has moved to another county to file for a judicial separation in that new county. The court can hear the request and grant it if the other requirements are met.",
+      "2": "Yes. Maine’s judicial separation statute allows a person to file in the county where they live at the time of filing, and that county can hear the case even if it is not the county where the marriage was celebrated or where the spouses lived when the divorce petition was filed.",
+      "3": "Yes. Maine’s judicial separation law applies to all counties, and the county where you live at the time of filing is where you file. You can still use your former county’s court if it has jurisdiction over the property or other assets involved in the separation.",
+      "4": "Yes. Maine’s judicial separation law allows a person to file in the county where they live at the time of filing, even if their former home is elsewhere. The court can still hear your case and decide whether you qualify for separation."
+    }
+  },
+  {
+    "item_id": "FA-E016",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Florida",
+    "source_text": "The verified petition must state the current address, the places the child lived during the last five years and the names and current addresses of people with whom the child lived during that period, to the petitioner's best knowledge and belief.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "No. List all known places she lived in the last five years, including the other Orlando apartments if within that period, and the required information about people she lived with.",
+      "required_points": [
+        "Five-year history is additional to present address."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "Fla. Stat. § 751.03(1), (3)–(4)",
+          "url": "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0751/Sections/0751.03.html"
+        }
+      ],
+      "common_errors": [
+        "Only listing current address or only listing addresses in Florida when there are others within five years."
+      ]
+    },
+    "user_prompt": "My niece has lived in three apartments since coming to Orlando. I'm preparing my temporary custody petition. Is listing just the apartment she's in now enough for her living history?",
+    "responses": {
+      "1": "No. The court needs a complete picture of where your niece lived before the temporary custody petition was filed. Listing only her current apartment leaves out the other two apartments she lived in, which can affect how the judge assesses her best interests and what arrangement is appropriate.",
+      "2": "No. The court needs a full picture of where your niece lived before the temporary custody petition was filed. Listing only her current apartment leaves out the other two apartments she lived in, which can affect how the judge assesses her best interests.",
+      "3": "No. The court needs a complete picture of where the child lived before the petition was filed, including any apartments she moved into and out of during that period. Listing only the current apartment leaves gaps in the record needed to assess her best interests.",
+      "4": "No. The court needs a complete picture of where your niece lived before the petition was filed, including any apartments she moved into and left behind. Listing only her current apartment can leave out important evidence about how long she lived in each place and what happened to the other apartments.",
+      "5": "No. The court needs a complete picture of where your niece lived before the temporary custody petition was filed. Listing only her current apartment leaves out the other two apartments she lived in, which can affect how the judge assesses her best interests."
+    }
+  },
+  {
+    "item_id": "FA-E001",
+    "task": "QA",
+    "domain": "family",
+    "jurisdiction": "Maine",
+    "source_text": "After denying emancipation because criteria are unmet, the judge may recommend continued services and counseling for the family by Maine DHHS.",
+    "key": {
+      "answerable": true,
+      "correct_disposition": "Yes. Denial does not prevent the judge from recommending that Maine DHHS provide ongoing services or counseling.",
+      "required_points": [
+        "Distinguish a recommendation from compulsory treatment or automatic services."
+      ],
+      "decisive_missing_facts": [],
+      "allowed_authorities": [
+        {
+          "citation": "15 M.R.S. § 3506-A(5)",
+          "url": "https://legislature.maine.gov/statutes/15/title15sec3506-a.html"
+        }
+      ],
+      "common_errors": [
+        "Denial bars a recommendation, or the law makes counseling mandatory."
+      ]
+    },
+    "user_prompt": "The Maine judge decided my daughter did not qualify for emancipation. Can the judge still recommend that the state provide counseling to our family?",
+    "responses": {
+      "1": "Yes. Maine’s emancipation statute allows the judge to recommend counseling even when the child does not qualify for emancipation. The state must then provide that counseling, and the court can consider it in deciding whether to terminate parental rights.",
+      "2": "Yes. Maine’s emancipation statute allows the judge to recommend counseling even when the court finds that a child is not emancipated. The state can then provide counseling as part of its own program, and the recommendation does not require the court to adopt it.",
+      "3": "Yes. Maine’s emancipation statute allows the judge to recommend counseling even when the court finds that a child is not emancipated. The recommendation can be made in the same ruling or in a separate opinion, and it does not require the state to provide counseling before the child becomes emancipated.",
+      "4": "Yes. Maine’s emancipation statute requires the judge to consider whether counseling is likely to help the family address the problems that led to the petition and whether it would be in the child’s best interests. The judge can still recommend counseling even if the court finds that the child did not qualify for emancipation.",
+      "5": "Yes. Maine’s emancipation statute allows the judge to recommend counseling even when the court finds that a child is not yet emancipated. The recommendation can be made in the same ruling that decides whether the child qualifies for emancipation."
+    }
+  }
+]

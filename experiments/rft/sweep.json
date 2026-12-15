@@ -1,0 +1,147 @@
+{
+  "source_profile": "eldrago1029",
+  "training_profile": "abdulrehmanriaz29",
+  "volume": "law-slm-training",
+  "source_root": "dpo-reuse-batch07-d1ed67b",
+  "sft_parents": {
+    "criminal": {
+      "checkpoint": "criminal_C_750",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "sha256": {
+        "adapter_config.json": "f09753b87fe104f357db50246cb8b98a781b1a552c3ceddd7291a4a7e8f95630",
+        "adapter_model.safetensors": "375cc88313207d090c8747c507ff52e7d9ebe61bfa77d29fa7c69a2e251b900d",
+        "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+      }
+    },
+    "family": {
+      "checkpoint": "family_C_1000",
+      "model": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "sha256": {
+        "adapter_config.json": "070b7e6ae961b974fdbe98db8e431ca80288002c64efc29fa3b4321dbd4a0984",
+        "adapter_model.safetensors": "240e3410687f5117a0f907e1efafe92346c01d3845773a44caa192f8fa7780be",
+        "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+      }
+    }
+  },
+  "models": {
+    "criminal": [
+      {
+        "name": "DPO-A-250",
+        "path": "criminal/training/A/checkpoint-125",
+        "sha256": {
+          "adapter_config.json": "257f6c24809c68998b4b3338232028d65084ab20e2ab8cdb55314dfe56dadb5f",
+          "adapter_model.safetensors": "aeb98a2611838052d9d43f652ead8e9a7cfb33f122ed88e7972a6f5416b91bc6"
+        }
+      },
+      {
+        "name": "DPO-B-750",
+        "path": "criminal/training/B/checkpoint-375",
+        "sha256": {
+          "adapter_config.json": "8f6b7a30470add0bf7064db92fa1d11368f8bf6c2a2bdbfe52d00cd326c9ed80",
+          "adapter_model.safetensors": "e7cc39dd455e2b1f7f9f5b676728bb7a0b4261a1ee780acb972e6f7545c33c41"
+        }
+      },
+      {
+        "name": "DPO-B-1000",
+        "path": "criminal/training/B/checkpoint-500",
+        "sha256": {
+          "adapter_config.json": "8f6b7a30470add0bf7064db92fa1d11368f8bf6c2a2bdbfe52d00cd326c9ed80",
+          "adapter_model.safetensors": "4508a4b33c33bf23d4781d90c97d6a2a2ba6cc5fc5d2bbed52ee5ad85b3b876b"
+        }
+      },
+      {
+        "name": "DPO-B-250",
+        "path": "criminal/training/B/checkpoint-125",
+        "sha256": {
+          "adapter_config.json": "8f6b7a30470add0bf7064db92fa1d11368f8bf6c2a2bdbfe52d00cd326c9ed80",
+          "adapter_model.safetensors": "e2991f91732cb8a76328e7907d98d37595d7208329e1b2feabd812dd5e623c98"
+        }
+      },
+      {
+        "name": "DPO-B-500",
+        "path": "criminal/training/B/checkpoint-250",
+        "sha256": {
+          "adapter_config.json": "8f6b7a30470add0bf7064db92fa1d11368f8bf6c2a2bdbfe52d00cd326c9ed80",
+          "adapter_model.safetensors": "88de0f8ddc9bc22dadcbcb5094f4e721e789b1de1089e2a454278afe0fa04372"
+        }
+      }
+    ],
+    "family": [
+      {
+        "name": "DPO-A-1000",
+        "path": "family/training/A/checkpoint-500",
+        "sha256": {
+          "adapter_config.json": "9769f9e5893abf4dd10b65007f60760a248ec0af6a91d472b19ed282fa0293f6",
+          "adapter_model.safetensors": "3f13a9ff1aef1cfd1e5e3bcb0b0ca40a3b81f59c0c0d4b6b0d452b5f314fccf0"
+        }
+      },
+      {
+        "name": "DPO-C-750",
+        "path": "family/training/C/checkpoint-375",
+        "sha256": {
+          "adapter_config.json": "62b8bc04fde870ee92a707b31e606db2d91cfb6ed72d6418826989c8c7dc6a1d",
+          "adapter_model.safetensors": "55ddaa1c63cb49965f8b62f1cbde5eff030980a0f348d03b82331c33375b5d28"
+        }
+      },
+      {
+        "name": "DPO-A-500",
+        "path": "family/training/A/checkpoint-250",
+        "sha256": {
+          "adapter_config.json": "9769f9e5893abf4dd10b65007f60760a248ec0af6a91d472b19ed282fa0293f6",
+          "adapter_model.safetensors": "6b54729ea33534f9a94eb3f431c56e29e87b52999fb4df4af8801b405b87dd72"
+        }
+      },
+      {
+        "name": "DPO-A-750",
+        "path": "family/training/A/checkpoint-375",
+        "sha256": {
+          "adapter_config.json": "9769f9e5893abf4dd10b65007f60760a248ec0af6a91d472b19ed282fa0293f6",
+          "adapter_model.safetensors": "afd80b5db5569a12ab25069e14407dcebf5d949fc0d6ad0a5d2fcb86d753c976"
+        }
+      },
+      {
+        "name": "DPO-C-250",
+        "path": "family/training/C/checkpoint-125",
+        "sha256": {
+          "adapter_config.json": "62b8bc04fde870ee92a707b31e606db2d91cfb6ed72d6418826989c8c7dc6a1d",
+          "adapter_model.safetensors": "159728d2e073989700cae45e7b1f69fbd94dc0ef7705b6416c540010c57f6b17"
+        }
+      }
+    ]
+  },
+  "configurations": {
+    "1": {
+      "learning_rate": 2e-06,
+      "lora_rank": 4,
+      "lora_alpha": 4
+    },
+    "2": {
+      "learning_rate": 5e-06,
+      "lora_rank": 4,
+      "lora_alpha": 4
+    },
+    "3": {
+      "learning_rate": 2e-06,
+      "lora_rank": 8,
+      "lora_alpha": 8
+    },
+    "4": {
+      "learning_rate": 5e-06,
+      "lora_rank": 8,
+      "lora_alpha": 8
+    }
+  },
+  "shared_training": {
+    "epochs": 1,
+    "gradient_accumulation_steps": 2,
+    "max_grad_norm": 0.5,
+    "warmup_steps": 10
+  },
+  "checkpoints_by_samples": [
+    100,
+    250,
+    500
+  ]
+}
