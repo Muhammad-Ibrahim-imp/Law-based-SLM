@@ -7,3 +7,4 @@
 /data/legal_corpus/pending_official/statute_expansion/assembled_chart_candidate_2b/parent_plus_chart_and_ny_sos_2b.jsonl -text
 /evaluation/ny_fresh_retrieval_200.jsonl -text
 /evaluation/ny_independent_retrieval_200.jsonl -text
+/data/legal_corpus/chunks.jsonl -text
