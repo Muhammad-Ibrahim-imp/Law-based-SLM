@@ -1,0 +1,114 @@
+[
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-048",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-100",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-049",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/2-PenalLaw/215/215-00(a).pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-050",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-vehicle-traffic-law",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-075",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/2-PenalLaw/215/215-50(3).pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-076",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-215",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-077",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2).pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-078",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(4).pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_fresh_retrieval_200",
+    "id": "fresh-079",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_600/VTL-600-1.pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-001",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-002",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-003",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-004",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1212/1212.pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-005",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/judges/cji/3-VTL/VTL_1192/1192(2-a)(b)-drugs.pdf",
+    "exact_gold_link": true
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-006",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-007",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+    "exact_gold_link": false
+  },
+  {
+    "fixture": "ny_independent_retrieval_200",
+    "id": "blind-008",
+    "empty_reader_context": true,
+    "official_navigation_url": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies",
+    "exact_gold_link": false
+  }
+]
