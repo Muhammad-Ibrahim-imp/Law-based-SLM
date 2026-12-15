@@ -94,9 +94,24 @@ The app admits six active replies by default across guests and accounts. Set `SD
 
 Laya uses one CPU model to route the current question from each request. It uses six PyTorch threads by default and collects up to the configured admission limit, with a collection window of up to 20 milliseconds. It splits collected questions into model passes of at most 30,720 padded tokens to limit working memory. Qwen receives recent history for answer generation. The routing window defaults to 1,024 tokens including the decision template. Set `SD1_ROUTING_TOKENS` to 512 for the checkpoint training length or up to the encoder limit of 8,192 for evaluation. Confirm routing quality on long input before increasing it.
 
-Qwen defaults to 4,096 context tokens including the reply budget. Set `SD1_CONTEXT_TOKENS` as high as 262,144 for the bundled Qwen model if the runner has enough memory. SD-1 passes that window as `num_ctx` on every inference request. The three answer profiles share one Ollama model and its generation slots. The Linux Compose setup requests two generation slots unless you set `SD1_OLLAMA_PARALLEL` in your private deployment environment. The Windows launcher below requests eight. [Ollama concurrency settings](https://docs.ollama.com/faq#how-does-ollama-handle-concurrent-requests)
+Qwen defaults to 4,096 context tokens including the reply budget. Set `SD1_CONTEXT_TOKENS` as high as 262,144 for the bundled Qwen model if the runner has enough memory. SD-1 passes that window as `num_ctx` on every inference request. Each answer profile uses its own Ollama model tag. Ollama manages placement and generation slots per model. The earlier six-reply benchmark used only Qwen3.5 2B and must be repeated with all three models. The Linux Compose setup requests two generation slots unless you set `SD1_OLLAMA_PARALLEL` in your private deployment environment. The Windows launcher below requests eight. [Ollama concurrency settings](https://docs.ollama.com/faq#how-does-ollama-handle-concurrent-requests)
 
 Questions accept up to 262,144 characters. Guest history accepts up to 100 complete turns and 512 KiB of UTF-8 text. Message endpoints accept up to 5 MiB of JSON. The model token budget still applies, and earlier complete turns are removed as needed. Guest history stays in the open browser tab.
+
+### Install the specialist models
+
+SD-1 expects these local Ollama tags:
+
+| Route | Ollama tag | Override |
+|---|---|---|
+| Family Law | dpo-c-750-rft-4-500:latest | SD1_FAMILY_MODEL_ID |
+| Criminal Law | dpo-a-250-rft-4-500:latest | SD1_CRIMINAL_MODEL_ID |
+| None | qwen3.5:2b | SD1_MODEL_ID |
+
+Both calls Family then Criminal with the same recent chat history and question.
+If a specialist is missing, its route reports an inference error. It does not substitute the general model.
+
+Use existing Ollama tags, or create each tag from its merged Ollama-compatible GGUF export. For a GGUF, put a Modelfile beside it with a line such as `FROM ./model.gguf`, using the actual filename. Run `ollama create dpo-c-750-rft-4-500 -f <family-Modelfile>` and `ollama create dpo-a-250-rft-4-500 -f <criminal-Modelfile>`, replacing the placeholders with your paths. Keep the model's training chat template. The app fits context using the shared Qwen tokenizer and chat template in `results/qwen-demo`; specialist exports must be compatible with these. For Docker, import into the Ollama container's model store and pass any tag overrides into the app container.
 
 ### Run the measured 2B setup on Windows
 

@@ -45,6 +45,8 @@ class CapacityTests(unittest.TestCase):
             settings = Settings.from_env()
             self.assertEqual(settings.max_active, 6)
             self.assertEqual(settings.model_id, "qwen3.5:2b")
+            self.assertEqual(settings.family_model_id, "dpo-c-750-rft-4-500:latest")
+            self.assertEqual(settings.criminal_model_id, "dpo-a-250-rft-4-500:latest")
             self.assertEqual(settings.laya_threads, 6)
             self.assertEqual(settings.context_tokens, 4096)
 

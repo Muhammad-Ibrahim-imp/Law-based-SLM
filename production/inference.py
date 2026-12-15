@@ -108,7 +108,11 @@ class LocalModels:
         self.router = RoutingBatcher(router.route_states, settings.max_active)
         self.context_tokens = settings.context_tokens
         self.origin = settings.ollama_origin
-        self.model_id = settings.model_id
+        self.model_ids = {
+            "family": settings.family_model_id,
+            "criminal": settings.criminal_model_id,
+            "general": settings.model_id,
+        }
 
     def messages(self, profile, context):
         return [{"role": "system", "content": f"{ROLE_PROMPTS[profile]} {SHARED_PROMPT}"}] + [
@@ -174,7 +178,7 @@ class LocalModels:
 
     def generate(self, profile, context, emit):
         payload = json.dumps({
-            "model": self.model_id,
+            "model": self.model_ids[profile],
             "messages": self.messages(profile, context),
             "stream": True,
             "think": False,

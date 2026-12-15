@@ -36,6 +36,8 @@ class Settings:
     database: Path
     ollama_origin: str = "http://127.0.0.1:11434"
     model_id: str = "qwen3.5:2b"
+    family_model_id: str = "dpo-c-750-rft-4-500:latest"
+    criminal_model_id: str = "dpo-a-250-rft-4-500:latest"
     checkpoint: Path = ROOT / "results/laya_routing/c-20261115-finalist-02/final/final-inference"
     artifacts: Path = ROOT / "results"
     max_active: int = DEFAULT_ACTIVE_REPLIES
@@ -94,6 +96,8 @@ class Settings:
             database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
             ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
             model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:2b"),
+            family_model_id=os.environ.get("SD1_FAMILY_MODEL_ID", cls.family_model_id),
+            criminal_model_id=os.environ.get("SD1_CRIMINAL_MODEL_ID", cls.criminal_model_id),
             context_tokens=int(os.environ.get("SD1_CONTEXT_TOKENS", str(DEFAULT_CONTEXT_TOKENS))),
             laya_threads=int(os.environ.get("SD1_LAYA_THREADS", str(cls.laya_threads))),
             routing_tokens=int(os.environ.get("SD1_ROUTING_TOKENS", "1024")),
