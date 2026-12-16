@@ -1,12 +1,13 @@
 """Laya routing and streaming generation, independent of accounts and HTTP."""
 
-import json
 import re
 import sys
 from urllib.error import URLError
-from urllib.request import Request, urlopen
+from urllib.request import urlopen
 
 from .config import ROOT
+from . import ollama_chat
+from .ollama_chat import CONTEXT_TOKENS, OUTPUT_TOKENS
 
 
 ROLE_PROMPTS = {
@@ -25,8 +26,6 @@ SHARED_PROMPT = (
     "State uncertainty and do not invent sources, citations, or facts. "
     "Do not claim to be a lawyer or to have checked external sources."
 )
-CONTEXT_TOKENS = 4096
-OUTPUT_TOKENS = 512
 
 
 class InferenceError(RuntimeError):
@@ -34,7 +33,10 @@ class InferenceError(RuntimeError):
 
 
 class LocalModels:
+    profile_models = {}
+
     def __init__(self, settings):
+        self.profile_models = settings.profile_models
         sys.path.insert(0, str(ROOT / "System Design"))
         from sd1 import load_laya_router, tokenizer
 
@@ -173,13 +175,7 @@ class LocalModels:
             )
             if len(self.tokenizer.encode(prompt, add_special_tokens=False)) > CONTEXT_TOKENS - OUTPUT_TOKENS - 64:
                 raise InferenceError("Your question is too long to answer with the selected source material. Shorten it and try again.")
-            payload = json.dumps({
-                "model": self.model_id,
-                "messages": [{"role": "user", "content": prompt}],
-                "stream": True,
-                "think": False,
-                "options": {"num_ctx": CONTEXT_TOKENS, "num_predict": OUTPUT_TOKENS},
-            }).encode()
+            payload = self.chat_payload(domains[0], [{"role": "user", "content": prompt}])
             text = self.generate_prompt(payload, domains[0], emit, sources=chunks)
             if any(chunk.get("status") in {None, "unknown"} or not (
                     chunk.get("effective_from") or chunk.get("effective_date")) for chunk in chunks):
@@ -259,67 +255,29 @@ class LocalModels:
         return "\n\n".join(excerpts)
 
     def generate_prompt(self, payload, profile, emit, *, sources=None):
-        request = Request(
-            self.origin + "/api/chat", data=payload,
-            headers={"Content-Type": "application/json"}, method="POST",
-        )
         chunks = []
-        done_reason = None
         try:
-            with urlopen(request, timeout=120) as response:
-                for line in response:
-                    if not line.strip():
-                        continue
-                    event = json.loads(line)
-                    if event.get("error"):
+            for text, done, reason in ollama_chat.stream(self.origin, payload, urlopen):
+                if text:
+                    chunks.append(text)
+                    if sources is None:
+                        emit("chunk", {"profile": profile, "text": text})
+                if done:
+                    reply = "".join(chunks).strip()
+                    if not reply:
                         break
-                    text = event.get("message", {}).get("content", "")
-                    if text:
-                        chunks.append(text)
-                        if sources is None:
-                            emit("chunk", {"profile": profile, "text": text})
-                    if event.get("done") and chunks:
-                        reply = "".join(chunks).strip()
-                        if reply:
-                            if sources is not None:
-                                done_reason = event.get("done_reason")
-                                if not self.grounded_answer_is_complete(reply, sources, done_reason):
-                                    return self.grounding_refusal(sources)
-                                emit("chunk", {"profile": profile, "text": reply})
-                            return reply
+                    if sources is not None:
+                        if not self.grounded_answer_is_complete(reply, sources, reason):
+                            return self.grounding_refusal(sources)
+                        emit("chunk", {"profile": profile, "text": reply})
+                    return reply
         except (URLError, OSError, ValueError, AttributeError, TypeError) as error:
             raise InferenceError("The generation service could not complete the reply.") from error
         raise InferenceError("The generation service returned an incomplete reply.")
 
+    def chat_payload(self, profile, messages):
+        return ollama_chat.payload(self.profile_models.get(profile, self.model_id), messages)
+
     def generate(self, profile, context, emit):
-        payload = json.dumps({
-            "model": self.model_id,
-            "messages": self.messages(profile, context),
-            "stream": True,
-            "think": False,
-            "options": {"num_ctx": CONTEXT_TOKENS, "num_predict": OUTPUT_TOKENS},
-        }).encode()
-        request = Request(
-            self.origin + "/api/chat", data=payload,
-            headers={"Content-Type": "application/json"}, method="POST",
-        )
-        chunks = []
-        try:
-            with urlopen(request, timeout=120) as response:
-                for line in response:
-                    if not line.strip():
-                        continue
-                    event = json.loads(line)
-                    if event.get("error"):
-                        break
-                    text = event.get("message", {}).get("content", "")
-                    if text:
-                        chunks.append(text)
-                        emit("chunk", {"profile": profile, "text": text})
-                    if event.get("done") and chunks:
-                        reply = "".join(chunks).strip()
-                        if reply:
-                            return reply
-        except (URLError, OSError, ValueError, AttributeError, TypeError) as error:
-            raise InferenceError("The generation service could not complete the reply.") from error
-        raise InferenceError("The generation service returned an incomplete reply.")
+        payload = self.chat_payload(profile, self.messages(profile, context))
+        return self.generate_prompt(payload, profile, emit)

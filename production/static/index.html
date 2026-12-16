@@ -6,6 +6,10 @@
   <meta name="referrer" content="same-origin">
   <meta name="theme-color" content="#162333">
   <title>Laya | Legal Chat</title>
+  <link rel="manifest" href="/static/laya.webmanifest">
+  <link rel="apple-touch-icon" href="/static/laya-180.png">
+  <link rel="stylesheet" href="/static/install.css">
+  <script defer src="/static/install.js"></script>
   <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/static/vendor/daisyui.css">
   <link rel="stylesheet" href="/static/styles.css">
@@ -50,6 +54,7 @@
           <div class="entry-alternatives">
             <a class="btn btn-outline" id="sign-in" href="/auth/login" hidden>Continue with Google</a>
             <button class="btn btn-outline" type="button" id="continue-guest">Continue as guest</button>
+            <button type="button" class="btn btn-ghost" data-install hidden>Install Laya</button>
             <p class="field-hint">Guest chats clear when you refresh or sign in.</p>
           </div>
         </div>

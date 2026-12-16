@@ -177,6 +177,10 @@ def create_app(settings=None, *, store=None, models=None):
     def chat_page():
         return FileResponse(STATIC / "index.html")
 
+    @app.get("/sw.js")
+    def service_worker():
+        return FileResponse(STATIC / "sw.js", media_type="application/javascript")
+
     @app.get("/health")
     def health():
         return {"status": "ok"}

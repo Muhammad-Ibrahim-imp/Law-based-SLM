@@ -18,6 +18,7 @@ class Settings:
     database: Path
     ollama_origin: str = "http://127.0.0.1:11434"
     model_id: str = "qwen3.5:2b"
+    profile_models: dict[str, str] = field(default_factory=dict)
     qdrant_url: str = "http://qdrant:6333"
     qdrant_collection: str = "legal_chunks"
     qdrant_path: Path | None = None
@@ -86,6 +87,10 @@ class Settings:
             database=Path(os.environ.get("SD1_DATABASE", "production-data/chat.sqlite3")),
             ollama_origin=os.environ.get("SD1_OLLAMA_ORIGIN", "http://127.0.0.1:11434"),
             model_id=os.environ.get("SD1_MODEL_ID", "qwen3.5:2b"),
+            profile_models={
+                role: value for role in ("family", "criminal", "general")
+                if (value := os.getenv(f"SD1_{role.upper()}_MODEL_ID", "").strip())
+            },
             qdrant_url=os.environ.get("LEGAL_QDRANT_URL", "http://qdrant:6333"),
             qdrant_collection=os.environ.get("LEGAL_QDRANT_COLLECTION", "legal_chunks"),
             qdrant_path=Path(os.environ["LEGAL_QDRANT_PATH"]) if os.environ.get("LEGAL_QDRANT_PATH") else None,

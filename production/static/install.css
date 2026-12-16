@@ -1,0 +1,9 @@
+.laya-actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+dialog.laya-install {
+  margin:auto; width:min(26rem, 92vw); padding:1.6rem; border:none;
+  border-radius:1rem; background:var(--paper); color:var(--navy);
+}
+dialog.laya-install::backdrop { background:rgb(22 35 51 / 58%); }
+dialog.laya-install h2 { font: 1.65rem Trykker, serif; }
+dialog.laya-install p { margin:1rem 0; line-height:1.5; }
+@media (display-mode: standalone) { [data-install] { display:none; } }

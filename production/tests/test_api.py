@@ -49,6 +49,16 @@ class AccountAndChatTests(unittest.TestCase):
         self.bob = TestClient(app, base_url=BASE)
         self.addCleanup(self.bob.close)
 
+    def test_installable_client(self):
+        for page in ("/", "/chat"):
+            self.assertIn("/static/laya.webmanifest", self.alice.get(page).text)
+        manifest = self.alice.get("/static/laya.webmanifest").json()
+        self.assertEqual(manifest["start_url"], "/chat")
+        for icon in manifest["icons"]:
+            self.assertEqual(self.alice.get("/static/" + icon["src"]).status_code, 200)
+        self.assertIn("javascript", self.alice.get("/sw.js").headers["content-type"])
+        self.assertEqual(self.alice.get("/static/offline.html").status_code, 200)
+
     def sign_in(self, client, subject):
         start = client.get("/auth/login", follow_redirects=False)
         self.assertEqual(start.status_code, 303)

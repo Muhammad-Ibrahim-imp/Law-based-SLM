@@ -1,0 +1,16 @@
+{
+  "id": "/chat",
+  "name": "Laya Legal Chat",
+  "short_name": "Laya",
+  "description": "Explore family law, criminal law and legal terms in plain language.",
+  "start_url": "/chat",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#162333",
+  "background_color": "#f8f6f0",
+  "icons": [
+    {"src": "laya-192.png", "type": "image/png", "sizes": "192x192"},
+    {"src": "laya-512.png", "type": "image/png", "sizes": "512x512"},
+    {"src": "laya-maskable.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable"}
+  ]
+}

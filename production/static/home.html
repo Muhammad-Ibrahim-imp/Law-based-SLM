@@ -6,6 +6,10 @@
   <meta name="theme-color" content="#162333">
   <meta name="description" content="Laya is an AI legal chat for exploring family law, criminal law, and common legal concepts in plain language.">
   <title>Laya | Legal questions in plain language</title>
+  <link rel="manifest" href="/static/laya.webmanifest">
+  <link rel="apple-touch-icon" href="/static/laya-180.png">
+  <link rel="stylesheet" href="/static/install.css">
+  <script defer src="/static/install.js"></script>
   <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/static/vendor/daisyui.css">
   <link rel="stylesheet" href="/static/styles.css">
@@ -33,7 +37,10 @@
       <div class="home-shell home-intro">
         <h1 id="home-title">Legal questions in plain language</h1>
         <p>Ask Laya about family law, criminal law, or a legal term you want to understand.</p>
-        <a class="btn btn-primary home-cta" href="/chat">Try it out</a>
+        <div class="laya-actions">
+          <a class="btn btn-primary home-cta" href="/chat">Try it out</a>
+          <button type="button" class="btn btn-outline home-cta" data-install hidden>Install Laya</button>
+        </div>
         <p class="home-entry-note">Start as a guest or create an account to save your chats.</p>
       </div>
     </section>

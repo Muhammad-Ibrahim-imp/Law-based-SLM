@@ -1,0 +1,14 @@
+{
+  "family": {
+    "checkpoint": "DPO-C-750-RFT-4-500",
+    "sft": "240e3410687f5117a0f907e1efafe92346c01d3845773a44caa192f8fa7780be",
+    "dpo": "55ddaa1c63cb49965f8b62f1cbde5eff030980a0f348d03b82331c33375b5d28",
+    "rft": "c25d0ef31a6d327eadbe19a1d76bacb70bc35e116c3cf705b7138e7412672da9"
+  },
+  "criminal": {
+    "checkpoint": "DPO-A-250-RFT-4-500",
+    "sft": "375cc88313207d090c8747c507ff52e7d9ebe61bfa77d29fa7c69a2e251b900d",
+    "dpo": "aeb98a2611838052d9d43f652ead8e9a7cfb33f122ed88e7972a6f5416b91bc6",
+    "rft": "36200bab5a29d92cb0fd139c828179f2a7b61e09022d92eb84e222214f572855"
+  }
+}
